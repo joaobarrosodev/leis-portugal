@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14001-1927-691242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14001-1927-691242
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/16100/15031503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:40:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97f16890adb0acf9c9607ae754fb19a215d1b9d0e53375406cf23f5b7673de20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:40:47Z'
+  checked_at: '2026-12-23T19:04:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14001
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/16100/15031503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/16100/15031503.pdf)
+
+Tendo a administração do Asilo de D. Maria Pia, desta cidade, dado conhecimento de que luta com a falta de recursos financeiros para satisfazer os seus encargos, em virtude do desfalque praticado pelo ex-director A... V... V... J..., da importância do 257.730$05; o
+
+Tornando se necessário providenciar do forma a habilitar o reterido Asilo a restabelecer o seu equilibrio financeiro ;
+
+Usando da faculdade que mo confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 do Novembro de 1926, sob proposta dos Ministros de todas as Roparti-' ções:
+
+Ici por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º É autorizado o Instituto de Seguros Sociais Obrigatórios e de Previdência (oral, pelos saldos disponiveis da extinta Provedoria Central da Assistência de Lisboa, a satisfazer ao Ásilo de D. M... P... a importância dá 257.730$05, valor do roterido desfalque.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas us autoridades a quem o couhecimento e execução do presunte decreto com fôrca, de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Covôrno da República, em 29 de Junho de 1927. — António OscaR DE Fragoso CarMoNA — Adriano da Costa Mucedo — Munuel Rodrigues Júnior — Judo José Sinel de Cordes — Abilio Augusto Vuldês de Passos e Sonsu -- Jaime Afreixo — António Maria de Bettencourt Rodrigues —-Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magulhães — Felisberto Alves Pe-

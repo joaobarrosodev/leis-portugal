@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10962-1945-527982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10962-1945-527982
+  content_url: https://files.diariodarepublica.pt/1s/1945/05/10900/04210421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:11:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d311093e31d7efe1217b11fe30df0d3ba4006036eb56ae4f2194ba43c8502624
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:11:37Z'
+  checked_at: '2026-12-23T19:05:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10900/04210421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10900/04210421.pdf)
+
+vonsiderando que a classe de artífices de aviação, extinta pelo decreto-lei n.º 30:260, de 9 de Janeiro do 1940, foi restabelecida pelo decreto-lei n.º 32:985, de 23 de Agosto de 1943;
+
+Considerando que o curso de artífices de aviação, a que se referem os artigos 47.º e 48.º do regulamento da Escola de Aviação Naval A... G... C..., aprovado pela portaria n.º 9:287. de 10-de Agosto de 1939, necessita de alteração, em face das exigências actuais, resultantes do constante progresso do material aeronáutico:
+
+Manda o Govêrmo de República Port tuguesa. pelo Ministro da Marinha, que os artigos 47.º e 48.º do regulamento da Escola de Aviação Nav al A... G... C..., aprovado pela portaria n.º 9:287, de 10 de Agosto de 1939, passem a ter a seguinte redacção:
+
+Artigo 47.º O curso de artífices de aviação tem por fim ministrar aos alunos artífices a instrução necessária ao fabrico, reparação e montagem de material aeronáutico nas oficinas dos centros de aviação naval, instrução que deverá ser diferenciada de forma a obter os seguintes grupos de artifices:
+
+a) Artífices de aviação montadores;
+
+b) Artífices de aviação de motores;
+
+c) Artífices de aviação electricistas.
+
+Art. 48.º O curso de artífices de aviação compreende, além da instrução necessária para à sua preparação física, militar naval e aeronáutica, as disciplinas julgadas necessárias à preparação dos três grupos de artífices indicados no artigo anterior.
+
+Ministério dá Marinha, 19 de Maio de 1945. — O Ministro da Marinha, Américo Deus Rodrigues Tomaz.

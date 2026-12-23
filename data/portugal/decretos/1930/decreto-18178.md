@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18178-1930-534229
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18178-1930-534229
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/08100/06460647.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:25:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 077a60ff0dfdd0d3452945c9038115c1fc188854a640fcaf6632be45b4186c4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:25:57Z'
+  checked_at: '2026-12-23T19:04:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18178
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08100/06460647.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08100/06460647.pdf)
+
+Considerando quo o decreto n.º 17:664, de 25 de Novembro de 1929, que foz cessar todas as autorizações dadas para a emissão e venda nas estações, do selos comemorativos especiais e de assistência, mandou entregar Os existentes à Administração Geral dos Correios o Telégrafos ;
+
+Considerando que há diversos pedidos, tanto de nacionais como do estrangeiros, para a aquisição de alguns daqueles selos, para fins filatélicos, o que é de boa economia deferir;
+
+Considerando ainda que se acha reduzida apenas a um membro a comissão pró Sanatório dos Empregados dos Correios e Telégrafos o que, tendo os fundos existentes para aquele fim sido concedidos pela Administração Ge. ral dos Correios e Telégrafos, pela participação dada no produto da emissão dos selos comemorativos do 1.º Centenário de C... Castelo Branco, convém que a mesma Administração Geral tenha interferência na administração e aplicação dos mesmos fundos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Mi. nistros de todas as Ropartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Pela Administração Geral dos Correios é Telégrafos serão postos à venda ao público, durante três meses, únicamente para fins filatólicos, os selos especiais, retirados da circulação, comemorativos dos centenários de C... C... B... M... P... e os dos Padrões da Grande Guerra.
+
+§ único. O produto da venda dos selos de quo trata êste artigo será entregue às respectivas comissões.
+
+Art. 2.º Expirado o prazo indicado no artigo anterior, a Administração Geral dos Correios e Telégrafos procederá imediatamente à inutilização pelo fogo dos selos sobrantes ou, se assim o julgar mais conveniente, pô-los há em circulação depois de sobrecarregados e cumpridas as disposições regulamentares.
+
+Art. 3.º Os fundos provenientes da emissão dos selos comemorativos .do centenário de C... Castelo Branco, destinados ao Sanatório dos Empregados dos Correios é Telégrafos, serão ontregues a ama comissão de três membros nomeados pelo administrador geral dos correios o telégrafos, competindo a essa comissão a administração daqueles fundos e a sun utilização.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-so portanto a todas as autoridades a quem o conhecimento o vuxecução do presente decreto com fórça de lei pertencer o cumpram o façam cumprir o guardar tam inteiramente como nêlo se contém.
+
+Os Ministros do todas as Repartições o façam imprimir; publicar e correr. Dado nos Paços do Govêrno da República, em 8 de Abril de 1930. — AnTóxiO Óscar DE Fracoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — L...:Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia— Fernando Augusto Branco— João Antunes Guimardes — Gustavo Cordeiro Ramos — Jenrique Linhares de Lima.

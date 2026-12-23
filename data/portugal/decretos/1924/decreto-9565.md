@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9565-1924-652355
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9565-1924-652355
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/07300/04950495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c00b5da2c1cea328699144a0b7c36675ead4699748f94dfdcdbf7dbca7866f36
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:50Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9565
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07300/04950495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07300/04950495.pdf)
+
+Hei por bem, sob proposta do Ministro. da Marinha e usando da faculdado concedida pelo artigo, 3.º da lei n.º 1:545, de 7 de Fevereiro do ano.corrente, decretar o seguinte:
+
+Artigo 1.º Aos escrituráriós, operários: é marinheiros do trôço do mgr. da Direcção dos, Serviços Marítimos e de Mobilização pode ser concedida licença, ilimitada, quando o serviço o permita, pelo; período minimo de seis meses, sem vencimento, quando a solicitem, dependendo o seu regresso ao respectivo quadro, de haver vacatura. Não a. havendo, depois da sua aprêsentação, aguardam que a haja para entrarem no quadro e começazem a perceber os vencimentos das.suas respectivas classes.
+
+“ Art. 2.º O actual quadro do pessoal do trôço do mar, que compreendo. 4 cabos. da ponte, 14 patrões o 160 marinheiros, passa a ser de.4 cabos, 14 patrões e 120 marinheiros.
+
+8 único. Os marinheiros do quadro que estejam ao serviço e excedam o quadro alterado por êste artigo serão considerados adidos até a sua entrada no quadro para preenchimento de vacatura. ss
+
+Art. 3.º Fiça revogada a. legislação em contrário. Paços: do Govêrno da República, 2 de Abril de 1924. — M... T..., G... — F... A... P... da:S.... To ———

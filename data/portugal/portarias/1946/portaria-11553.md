@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11553-1946-149845
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11553-1946-149845
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/24700/10011002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fe6fd522b69069d5155eab693957fd3f6a9ebdd9fefae1e2506e29536ef74194
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:22Z'
+  checked_at: '2026-12-23T19:05:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11553
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/24700/10011002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/24700/10011002.pdf)
+
+Expirando em 31 do mês corrente o prazo da adjudicação da exploração do matadouro de Gondomar e devendo este passar a ser directamente explorado pela Câmara Municipal daquele concelho : manda o Governo da República Portuguesa, pelos Ministros do Interior e da Economia, que, a partir daquela data, a Câmara Manicipal de Gondomar seja incluída, para efeitos de cobrança das taxas de utilização do matadouro, no grupo E da relação n.º 1 anexa à portaria n.º 9:708, de 23 de Dezembro de 1940.
+
+—"———————— ——————— eo ———————e tee tem ———— eee aaa.
+
+Fica, portanto, anulada a disposição contida no n.º 7.º daquela portaria,
+
+Ministérios do Interior e da Economia, 31 de Outubro de 1946. -— O Ministro do Interior, Júlio Carlos Alves Dias Botelho Moniz. — O Ministro da Economia, Clotário Luiz Supico Ribeiro Pinto.
+
+Direcção Geral dos Negócios Políticos e da Administração Interna
+
+———o
+
+Aviso
+
+Por ordem superior se faz público que, segundo comanica a Legação da Suíça em Lisboa, foi entregue em 20 de Junho de 1946 à Legação do mesmo país em Paris a notificação da adesão da República da Síria à Convenção para a melhoria da situação para os feridos e doentes nos exércitos om campanha, concluída em Genebra em 27 de Julho de 1929.
+
+Direcção Geral dos Negócios Políticos e da Administração Interna, 14 de Agosto de 1946. — O Director Geral, Marcelo Matias.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35888-1946-150339
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35888-1946-150339
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/22400/09170917.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac3127fdfe190f64e574f8fb841d1167d2e72e8f78548606b3c8f103d21ff60c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:31Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35888
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/22400/09170917.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/22400/09170917.pdf)
+
+A Câmara Municipal do concelho da Feira requereu ao (Governo o reconhecimento da utilidade pública e urgência da expropriação, que pretende efectuar, dos terrenos necessários para a construção de edifícios escolares do Plano dos Centenários nas freguesias da Feira e de Moselos.
+
+Organizou-se o respectivo precesso, que seguiu todos os trâmites legais e obteve os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça.
+
+Atendendo a que o Conselho de Ministros reconheceu a utilidade pública e a urgência da expropriação de que se trata por seu despacho de 24 de Setembro último;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta o eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Camara: Municipal do concelho da Feira a expropriar, por utilidade pública urgente, ao abrigo do disposto no decreto com força de trução de dois edificios escolares do Plano dos Centenários, as duas seguintes parcelas de terreno escolhidas e aprovadas pela comissão respectiva:
+
+aq) Com a superfície de 3:000 metros quadrados, pertencente a H... R... S..., que faz parte de duas propriedades conjuntas, denominadas Quinta das Penas e Quinta do Montinho, situadas no lugar do Montinho, freguesia da Feira, confrontando do norte com A... G... C... J... e outros, do sul com a estrada municipal, do uascente com a Ruã Dr. J... M... e do poente com M... P... S...;
+
+b) Com a área de 5:000 metros quadrados, a destacar de uma terra de mato pertencente a F... F... C... A... e denominada R... de Cima, situada no lugar de Sobral, freguesia de Moselos, que confronta do norte e poente com o mesmo proprietário e do sul e nascento com o ramal da estrada necional n.º 10-1.º do P... a Esmoriz. .
+
+Art. 2.º As obras terão início dentro do prazo de trinta dias a contar da data em que a Câmara Municipal da Feira entrar na posse efectiva dos terrenos a expropriar o deverão estar concluídas dentro dos trezentos e sessenta dias que se seguirem,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Outubro de 1946. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar.

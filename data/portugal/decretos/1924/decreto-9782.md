@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9782-1924-544161
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9782-1924-544161
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ece9f38a24d47b4bc61e90ad73df88d52f69540a426a09d6d986ad4a33ee0bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:19Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9782
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf)
+
+Sob proposta do Ministro, da Agricultura, com fundamento-no n.º 8.º do artigo 1.º do decreto n.º 9:204, de 1 de Novembro de 1923: hei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto a favor do da Agricultura um crédito especial da quantia de 20.000$, a inscrever, sob as rubricas «Laboratório de Patologia Vegetal (V... A...) — Despesas diversas dos serviços de administração autónoma», no capítulo 2.º, artigo 14.º, do orçamento do segundo dos citados Ministérios aprovado para o ano econômico de 1923-1924, anulando-se, nos termos da disposição legal citada, igual importância que constituía a dotação para « Extinção de acrídios — Despesas de pessoal e outras relativas à extinção de acrídios», deserita sob estas rubricas no capítulo 13.º, artigo 37.º, do orçamento referido.
+
+ste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1:º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos termos da alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repáblica, 9 de Junho de 1924. — ManuEL TEIXEIRA Goxes — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Nuno Simões — Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro.
+
+IMPRENSÁ-NÁGIONÁL DE LISBOA

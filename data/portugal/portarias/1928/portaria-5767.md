@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5767-1928-602987
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5767-1928-602987
+  content_url: https://files.diariodarepublica.pt/1s/1928/12/28000/24382438.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cbcb5da214b854b405cbf3ca906cdb739389cea33f2363e2ee7bd8a441d6ea9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:55Z'
+  checked_at: '2026-12-23T19:04:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5767
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/28000/24382438.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/28000/24382438.pdf)
+
+Tendo-se reconhecido que na redacção da portaria n.º 518, de 10 de Novembro de 1915, publicada no Diário do Govêrno n.º 230, daquela data, se encontra uma inexactidão que pode criar embaraços à exequibilidade de todos os actos resaltantes do disposto no decreto n.º 2:027, de 6 de Novembro de 1915, promulgado no uso das faculdades conferidas pela lei n.º 373, de 2 de Setembro do mesmo ano; .
+
+Convindo rectificar que à data da citada portaria a. Fábrica de Adubos e Produtos Químicos da Póvoa de Santa Iria, as suas instalações, pertenças, dependências e anexos constituíam propriedade da Companhia Real Promotora de Agricultura Portuguesa, que as dera de arrendamento à firma Henry Bachofen & C.º por eseritura pública de 9 de Julho de 1898:
+
+Manda o Govêrno da República Portuguesa, pelo Mi-. nistro do Comércio e Comunicações, que seja rectificada a portaria n.º 518, de 10 de Novembro de 1915, passando a ler-se «à Companhia Real Promotora de Agricultara Portuguesa» onde se lê: «à massa falida de Henry Bachofen & O.º».
+
+Paços do Govêrno da República, 3 do Dezembro de 1928. — O Ministro do Comércio e Comunicações, Eduardo Aguiar Bragança.
+
+DSL I... A D...

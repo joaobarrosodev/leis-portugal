@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37159-1948-368436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37159-1948-368436
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/26500/12721273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:34:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ebe1ea95071f6d418605a2510ef7809beb085df4961cca23ad3be9332255b7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:34:44Z'
+  checked_at: '2026-12-23T19:05:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37159
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26500/12721273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26500/12721273.pdf)
+
+Considerando que foram adjudicados a C... B... os trabalhos da empreitada de construção do aterro e perré junto à vila de Coruche (Variante — Perfis O a 8);
+
+Considerando que para execução de tais trabalhos, como se verifica do respectivo caderno de encargos, estão fixados trezentos e sessenta e cinco dias, prazo que abrange parte do ano económico de 1948 e do de 1949; .
+
+Tendo em vista o disposto no § único do artigo 4.º do - Decreto n.º 27:563, de 13 de Março de 1987;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Serviços Hidráulicos a celebrar contrato com C... B... para a execução dos trabalhos de construção do aterro e perré junto à vila de Coruche (Variante — Perfis O a 8), pela importância de 668.850$. o
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá a Direcção-Geral dos Serviços Hidráulicos despender com pagamentos relativos aos trabalhos executados por virtude de contrato mais de 120.000$ no corrente ano e 548.850$, ou o que se apurar como saldo, no ano de 1949.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Novembro de 1948. — AxTÓxIO ÓSCAR DE FRAGOSO CARMONA — Antônio de Oliveira Salazar — João Pinto da Costa Leite — José Frederico do Casal Ribeiro Ulrich.

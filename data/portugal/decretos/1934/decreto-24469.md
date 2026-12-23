@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24469-1934-444906
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24469-1934-444906
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21000/16801681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21b9e1400858d67288eec146d3447229403d7f648a991696b03bcb5ef08d23c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:01Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24469
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21000/16801681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21000/16801681.pdf)
+
+Usando da faculdade conferida pelos n.º* 3.º e 4.º do artigo 108.º da Constitoição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal do Asilo NEW || W|——————— mm de I... D... J... F... C..., da ..., e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Pessoal contratado:
+
+1 directora. . ....ccc.. - .- 1.248$00 1 professora. PP 960800 lescriturário. . . cc... 0... 7.68500
+
+Pessoal assalariado:
+
+1 serventuário. +. .. ..... 192800 1 encarregado das compras. . .... 288800 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Setembro de 1934,.— AxtTóxIO ÓSCAR DE FRAGOSO CARMONA — Antonino Raúl da Mata Gomes Pereira,

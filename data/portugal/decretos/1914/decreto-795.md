@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/795-1914-486731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/795-1914-486731
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/15100/07590759.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73f85d653dbc4b0b1eeffe5befdffa6d997e9acd90e82b38f5b8ee48380c2cd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:27Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 795
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15100/07590759.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15100/07590759.pdf)
+
+Sendo-me presente a consulta do Supremo “Pribunal (Administrativo, acêrca do recurso n.º 14:689, por J... |... D... M... S..., interposto do despacho do auditor administrativo de Castelo Branco, de 18 de Dezembro de 1913, que de conformidade com o parecer do agente do Ministério Público, rejeitou, por estar prescrita, a reclamação do recorrente, apresentadá em 20 do Novembro de 1913, contra a deliberação da Câmara Munícipal de Vila Velha do Ródão, de 16 de Outubro de 1911, confirmada pela estação tutelar em 6, o intimada ao recorrente em 20 de Novembro dêsse ano de 1911, pela qual fôra o mesmo recorrente demitido do cargo de secretário da Câmara recorrida:
+
+Ouvido o recorrente, que argúi o despacho de não cstar fundamentado, e alega a falta de prescrição e a ilegalidade da demissão ;
+
+Visto o parecer do Ministério Público ;
+
+Considerando que ao auditor administrativo incumbo rejeitar a reclamação a requerimento co Ministério Público, ou ex oficio, se da petição o documentos anexos se mostrar que foi apresentada fora do tempo, artigo 11.º do regulamento de 27 do Julho de 1901; e do procosso consta que em 20 de Novembro de 1913 tinham decorrido os dois anos estabelecidos para a prescrição do. direito do reclamar, no artigo 337.º, § 1.º, do Código Administrativo de 1896, pois a deliberação de 1911 tivera desde logo execução, noticiando-se ao recorrente,

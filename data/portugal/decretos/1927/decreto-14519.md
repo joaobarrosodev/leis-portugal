@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14519-1927-677779
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14519-1927-677779
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/24200/21502150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:19:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9fb0847cd7e3e32ebdfbef1cfd574c923ea22ea1b6873b72dee767e7bf5d818c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:19:12Z'
+  checked_at: '2026-12-23T19:04:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14519
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24200/21502150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24200/21502150.pdf)
+
+Sob proposta dos Ministros da Justiça e dos Cultos é da Agricultura, com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920;
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferida da verba inseripta no capitulo 2.º do artigo 4.º do orçamento do Ministério da Agricultura em vigor no actual ano eoohômico de 1927-1928 a quantia de 5.970$ para o orçamento do Ministério da Justiça e dos Cultos vigente no aludido ano económico, devendo a mesma importância ser inscrita no capítulo 5.º «Serviços Prisionais», Administração e Inspecção Geral das Prisões, artigo 14.º, pessoal transferido do Ministório da Agricultura,
+
+A referida importância transferida do orçamento do Ministério da Agricultura para o da Justiça e dos Cultos respeita aos vencimentos dos meses de Setembro de 1927 a Junho de 1928 da praticante do quadro especial I... F... A..., que por decreto de 99 de Junho último publicado no Diário do Govêrno n.º 130, 2.º séria, de 15 de Setembro de 1997, foi transferida do Ministério da Agricultura para o da Justiça e dos Cultos.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, em 1 de Novembro de 1927.— Antoxio Óscar DE Fraço-0 Carmona — José Vicente de Freitas — Manuel Podrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

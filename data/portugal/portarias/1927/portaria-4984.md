@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4984-1927-690456
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4984-1927-690456
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17000/15931593.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6eddbd34fc79abeff1dd195263be4c2223a8255700b40b598c36f130202b3e7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:37Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4984
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15931593.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15931593.pdf)
+
+À corporação encarregada do culto católico na freguesia de Salvador de Paço de Sousa, concelho de Penafiel, pediu a entrega em uso e administração, nos termos, para os fins e efoitos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1936, de vários bens destinados ao culto.
+
+Ouvida a Comissão Jurisdicional dos Bens Cultais, foi ela de parecer favorável ao pedido.
+
+Assim:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida corporacão sejam cedidos em uso e administração, nos termos, para os fins e efeitos dos artigos 10.º e 11.º do decreto n.º 11:887, os bens seguintes:
+
+A igreja paroquial da freguesia de Salvador de Paço de Sousa, com suas dependências e alfaias; as capelas de Nossa Senhora de Lourdes, com suas dependências é alfaias; de Santa Luzia, com suas dependências e alfuias; de S. Lourenço, com suas dependências e alfaias e a residência paroquial e quintais anexos que lhe servem de logradouro.
+
+A entrega deverá ser feita pela junta de freguesia, com a assistência! do administrador do concelho de Penafiel e um delegado da Comissão Jurisdicional dos Bens Caltuais, observando-se rigorosamente o disposto na portaria n.º 1:244, de 4 de Março de 1918, devendo a cessionária tomar o encargo das despesas de conservação, reparação e seguro dos bens cedidos.
+
+Esta codência caducará desde que soe dêem quaisquer das hipóteses previstas no § 2.º do artigo 11.º e artigo 13.º do decreto n.º 11:887.
+
+Paços do Govêrno da República, 3 de Agosto de 1927.— O Ministro da Justiça 'e dos Cultos, Manuel Rodrigues Júnior. ,

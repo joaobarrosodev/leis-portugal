@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5844-1929-368976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5844-1929-368976
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01000/00800081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 296f189435de65eab2b282b0dea3889820500f447f959ff30cf3a08d3d2a17a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:04Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5844
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01000/00800081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01000/00800081.pdf)
+
+Tendo sido reduzido a três, pelo decreto n.º 16:233, de 12 de Dezembro último, o número de ofícios do juízo de direito da comarca de Santo Tirso e tendo ficado suprimido um dos quatro lugares de escrivães pela aposentação do escrivão do segundo ofício, A... L... N...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça o dos Cultos, nos termos do § único do artigo 284.º e artigo 4.º das disposições transitórias do Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), que o ofício do juizo de direito da comarca de Santo Tirso que fica desde já extinto seja o segundo, devendo o réspectivo cartório ser distribuído pelos três ofícios restantes, excepto na parte referente ao registo criminal; que o antigo quarto ofício passe a denominar-se segundo, conservando o primeiro e terceiro a mesma denominação, e que, emquanto existirem quatro oficiais de diligências, seja o respectivo serviço por êles distribuído igualmente, conforme determinação do juiz de direito.
+
+Paços do Govêrno da: República, 12 de Janeiro de 1929. O Ministro da Justiça e dos Cultos, Mário de Figueiredo.

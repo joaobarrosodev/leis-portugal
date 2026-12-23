@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36760-1948-152944
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36760-1948-152944
+  content_url: https://files.diariodarepublica.pt/1s/1948/02/04100/01310132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:32:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b279843585b87eaffe0be3f5ce6928cdf4ad91582a9ebd9506b43c1710e0e2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:32:11Z'
+  checked_at: '2026-12-23T19:04:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36760
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/02/04100/01310132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/02/04100/01310132.pdf)
+
+Convindo esclarecer ou definir melhor as disposições do Estatuto da Cruz Vermelha Portuguesa referentes à constituição dos corpos gerentes da benemérita sociedade;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O § 2.º do artigo 13.º do decreto-lei n.º 36:612, de 24 de Novembro de 1947, é desdobrado em dois parágrefos, com a redacção seguinte:
+
+Artigo 18.º 1 lc § 2.º Os quarenta membros do Conselho Supremo referidos no corpo deste artigo são eleitos por três anos pela assembleia geral, podendo ser reeleitos por uma só vez e para novo período de trôs anos.
+
+8 3.º Para além do número anteriormente referido são vogais natos do Conselho Supremo da Cruz Vermelha Portuguesa:
+
+Um representante do C... P... L...;
+
+Um representante do Ministério dos Negócios Estrangeiros;
+
+O director do serviço de saúde militar ; O inspector de saúde naval;
+
+O director geral de saúde;
+
+O director geral da assistência;
+
+O governador civil de L...;
+
+O comandante geral da Legião Portuguesa ; O comissário geral da Mocidade Portuguesa; O provedor da Misericórdia de Lisboa; Os membros do conselho fiscal e da comissão executiva; | :
+
+A presidente do conselho geral e as componentes da direcção da secção auxiliar feminina ;
+
+Às presidentes das comissões de acção social, acção assistencial e acção cultural referidas no artigo 24.º
+
+Art. 2.º Para a comissão executiva, conselho fiscal e direcção da secção auxiliar feminina poderão, quando assim seja julgado necessário ou conveniente, ser designados vogais suplentes, mas o seu número não deverá exceder dois no primeiro caso e um nos restantes.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Fevereiro de 1948. — AntTÓNIO ÓscaR DE FraGoso CarMoNA — António de Oliveire Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

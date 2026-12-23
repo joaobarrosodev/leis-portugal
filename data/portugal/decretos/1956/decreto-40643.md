@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40643-1956-231498
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40643-1956-231498
+  content_url: https://files.diariodarepublica.pt/1s/1956/06/11800/09930994.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fecca8a865e9862482b833066cb1f42d4bbe58d1680f6c16ce71595d7578397e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:26Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/06/11800/09930994.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/06/11800/09930994.pdf)
+
+Tendo sido adjudicada ao artista J... B... a «Execução de um painel em cerâmica policromada, com 5,60m na sua maior altura por 2,70m na sua maior | O rr O E te err eee e largura, no patamar do grande anfiteatro do novo edifício da Faculdade de Letras da Universidade de Lisboa» ;
+
+Considerando que, nos termos do respectivo contrato, os referidos trabalhos serão levados a efeito nos anos de 1956 e 1957;
+
+Tendo em vista o disposto no & único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Comissão Administrativa dos Novos Edifícios Universitários a celebrar contrato com o artista J... B... para a «Execução de um painel em cerâmica policromada, com 5,60 m na sua maior altura por 2,70 m na sua maior largura, no patamar do grande anfiteatro do novo edifício da Faculdade de Letras da Universidade de Lisboa», pela importância de 90.720$.
+
+Art. 2.º Seja qual for o valor dos trabalhos a rea- ' lizar, não poderá a Comissão Administrativa dos Novos Edifícios Universitários despender com pagamentos relativos ao trabalho executado, por virtude de contrato, mais de 60.480$ no ano corrente e 30.240$, ou o que se apurar como saldo, no ano de 1957.
+
+Publique-se e cumpra-se como nele se contém
+
+Paços do Governo da República, 9 de Junho de 1956. — Fraxcisco Hrerxo CraveIrRO LoPEs — Antônio de Oliveira Salazar — Antônio Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3432-1917-495291
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3432-1917-495291
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:36:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e5e5f27a7a4b70cbfd39bdf5fa4453af9ee83bd7a8bc9ab328f3515210535dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:36:24Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3432
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf)
+
+- Considerando que as circunstâncias especiais derivadas do estado da guerra, diminuindo a frequência, dos transportes por mar e tornando-os muito caros, obstam a que os alunos do Liceu Nacional de Macau venham à metrópole concluir o curso de instrução secundária;
+
+Atendendo à representação do Lial Senado da Câmara daquela cidade, na qual se obriga a custear as despesas resultantes da- elevação a central do referido Liceu até 0 máximo de 2:250$ (5:000 patacas), emquanto essa importância couber, como agora sucede, nas receitas do município destinadas -à instrução ;
+
+- E-sendo essa verba bastante para retribuir o pessoal docente necessário às disciplinas das secções complementares do ensino liceal;
+
+Ouvido o Conselho de Ministros, e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte: . a
+
+Artigo 1.º É .provisóriamente.elevado à categoriá de liceu central o Liceu Nacional de Macau, sem prejuízo da futura reforma da instrução pública da colónia.
+
+§ único. O Licen Central de Macau é equiparado, para efeito de admissão nos cursos superiores, aos liceus centrais da metrópole... ct
+
+Art. 2.º Os. vencimentos do- pessoal docente e menor do Liceu Central de Macau .são iguais aos estabelecidos para o aetual liceu nacional.
+
+Art. 8.º É autorizada-a despesa resultante do funcionamento das secções complementares de letras e seiências do Liceu até o máximo de 2.250, devendo a F'azenda da Colónia ser reembolsada anualmente desta importância pelo L... S... C... M....
+
+Art. 4.º É autorizado o governador da colónia, ouvido o Conselho do Govêrno, a adoptar as providências necessárias à boa execução dêste decreto.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Os Ministros das Colónias' e de Instrução Pública assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Outubro de 1917, — Ber-NARDINO M... — Ernesto Jardim de Vilhena — Artur R. de Almeida Ribeiro.

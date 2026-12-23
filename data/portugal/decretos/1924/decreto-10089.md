@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10089-1924-555271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10089-1924-555271
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/20700/13111311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:45:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35c2b1854bdd12f54dcc6f04ee37411e459a7683b907cb5ff3bbe4085bd84f98
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:45:57Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20700/13111311.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20700/13111311.pdf)
+
+Tendo em consideração que o notável desenvolvimento .actual da indústria em Oliveira de Azeméis e nas povoações vizinhas merece do Estado medidas que fomentem o seu progresso, procurando ministrar a essas indústrias pessoal devidamente instruído, para o que se deverá ali alargar a esfera de acção de ensino técnico;
+
+Considerando que foi já com êste ffm que o Estado criou pelo decreto n.º 9:736, de 28 de Maio findo, a Escola de Artes e Ofícios de S... B..., que iniciará no próximo ano lectivo o seu ensino em Palmaz;
+
+Considerando que para o desenvolvimento do ensino técnico naquela localidade muito.tem contribuído o jornal O Comércio do Pôrto, que não só construía o edificio escolar que em Palmaz entregou ao Estado, mas está promovendo a construção de outro em Oliveira de Azeméis, em terreno cedido pela Câmara Municipal, que tem manifestado também todo o seu interêsse por êste ramo de ensino;
+
+Considerando que o decreto n.º 9:736, de 28 de Maio findo, previa a transferência da Escola de Artes e Oficios de S... B... para a sede do concelho, o que deixaria sem finalidade o edifício construido em Palmaz, visto que 8le foi doado ao Estado com a condição única de não lhe poder ser dado outro destino, e sem ensino técnico êsse centro importante de produção industrial;
+
+Tendo em vista o disposto no artigo 162.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º A Escola de Artes e Ofícios de S... B..., criada pelo decreto n.º 9:736, de 28 de Maio de 1924, torá a sua sede em Palmaz, no edifício doado ao Estado pelo jornal O Comércio do Pórto, na qualidade de testamenteiro de F... A... S... B....
+
+Art. 2.º Será criada em O... de Azeméis uma escola de artes e ofícios que se denominará Escola de Artes e Ofícios de O Comércio do Pôrto, que se destinará ao ensino da marcenaria e talhas, serralharia civil e mecânica e trabalhos femininos, que será instalada no edifício que o jornal O Comércio do Porto vier a entregar ao Estado para aquele fim é ao 'qual não poderá ser dado outro destino.
+
+Art. 3.º O pessoal docente da Escola de Artes e Ofícios de O Comércio do Pôrto será constituído por:
+
+a) Um professor de desenho geral e especializado. b) Um mestre de marcenaria e talhas.
+
+c) Um mestre de serralharia civil e mecânica.
+
+d) Uma mestra de trabalhos femininos.
+
+Art. 4.º (transitório). Emquanto não estiverem inscritas no Orçamento Geral do Estado as verbas destinadas à Escola de Artes e Ofícios de O Comércio do Porto, será ela custeada pelas verbas do fundo de melhoramentos do ensino industrial e comercial.
+
+Art. 5.º Ficam revogadas as disposições em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 12 de Setembro de 1924. — MAanuEL TEIXEIRA Gomes — Henrique Sátiro Lopes Pires Monteiro.

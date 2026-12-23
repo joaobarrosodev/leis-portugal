@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/439-1914-664103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/439-1914-664103
+  content_url: https://files.diariodarepublica.pt/1s/1914/04/06100/02360236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:06:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e7bce4f357c914702d22d92d5f1880a117e154906d9b6637298e7b1b5427822
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:06:34Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 439
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06100/02360236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06100/02360236.pdf)
+
+T... L... C..., casado, proprietário, podido a remissão dum encargo enfitêutico de duas galinhas, com laudémio de cinco-um, quo onera 0 seu prédio composto dum torreno de monte, situado no Monte da Costa, freguosia do Campanhã, concelho e distrito do Pórto, e que actualmente está incorporado na sua propriedade n.º 40, na Lameira do Cima, antigamente Monte da Costa, foreiro ao paço episcopal daquela cidade, e hoje ao Estado; o
+
+Considerando quo a remissão dos foros inventariados, por virtude da Lei da Separação do Estado das Igrejas, é obrigatória como a do todos aqueles a que so refere o decreto de 23 de Maio do 1911, observando-so as mais disposições legais em vigor sôbro o assunto:
+
+Hei por bem, sob proposta do Ministro da Justiça, e conformando-me com o parecer da Comissão Contral do H... J... da Separação, decretar que seja auto-Tigula a Comissão do Administração dos Bens Eelosiásticos do bairro oriontal do Porto, a proceder à romissão o liquidação do encargo enfitôutico do requerente, L... C..., e a outorgar na respectiva escritura, crendo quo se esforçará para que ao prédio aforado seja atribuído um justo valor, nunca inferior ao inscrito na matriz predial, para quo o laudômio seja, com justiça, fixado.
+
+Dado nos Paços do Govêrno da República, e publicado cm 21 de Abril do 1914.== Munuel de Arriaga =: Manuel Monteiro. sa

@@ -30,7 +30,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +53,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11478-1946-150716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11478-1946-150716
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/20300/08210822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 62f0aa1f4e3b608b69cc02b85e2efa424bdb869e27de12832bdaa9794df1a2a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:58Z'
+  checked_at: '2026-12-23T19:05:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20300/08210822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20300/08210822.pdf)
+
+A Companhia dos Caminhos de Ferro Portugueses, a Companhia dos Caminhos de Ferro Portugueses da Beira Alta e a Companhia Nacional de Caminhos de Ferro, de acordo com as deliberações das respectivas assembleias gerais, requereram ao Governo a transferência para a primeira dessas companhias das concessões de linhas férreas que às duas outras foram atribuídas.
+
+Como, de facto, essa transferência constitui um passo de substancial alcance dentro dos objectivos da lei n.º 2:008, de 7 de Setembro de 1945, cujo plano de concessão única está sendo estudado, a pretensão formulada é de deferir.
+
+E assim, para efeito da execução. da referida lei e de harmonia com o disposto no artigo 63.º do decreto n.º 13:829, de 17 de Junho de 1927, manda o Governo [DDw—>w>——>——>———>—>—>—>—>—>— Et da República Portnguesa, pelo Ministro das Obras Públicas e Comunicações, o seguinte:
+
+1.º autorizada a transferência para a Companhia dos Caminhos de Ferro Portugueses das concessões outorgadas à Companhia dos Caminhos de Ferro Portugueses da Beira Alta pelos contratos de 3 de Agosto de 1878 e de 3 de Setembro de 1879.
+
+2.º E autorizada a transferência para a Companhia dos Caminhos de Ferro Portugueses das concessões outorgadas à Companhia Nacional de Caminhos de Ferro pelos contratos de 30 de Julho de 1884, de 29 de Julho de 1885 e de 24 de Maio de 1902.
+
+3.º As transferôncias autorizadas nos dois números anteriores serão feitas sem prejuízo de qualquer das cláusulas das referidas concessões.
+
+4.º E autorizada a rescisão do traspasse da exploração das linhas da Régua a Chaves, de P... a M... D... I... e da Régua a Vila Franca das Naves (em construção), feito pela Companhia dos Caminhos de Ferro Portugueses à Companhia Nacional de Caminhos de Ferro, ao abrigo do decreto 'n.º 14:612, de 19 de Novembro de 1927, por contrato de 27 de Janeiro de 1928, ficando a exploração das referidas linhas a ser exercida pela Companhia dos Caminhos de Ferro Portugueses, nos termos do contrato de 11 de Março de 1927.
+
+As transferências e a rescisão de que trata esta portaria efectivar-se-ão nas datas que forem acordadas entre as empresas interessadas.
+
+Ministério das Obras Públicas e Comunicações, 7 de Setembro de 1946. — O Ministro das Obras Públicas e Comunicações, Augusto Cancella de Abreu.
+
+coca DE prtmemememm

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14230-1927-682784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14230-1927-682784
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/19700/18031803.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:27:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 744e6f7772b41bc7c23ef13a282d34a4877b691a254c958be9ca617a09006c37
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:27:07Z'
+  checked_at: '2026-12-23T19:04:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14230
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19700/18031803.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19700/18031803.pdf)
+
+Tendo sido transferido do Ministério do Comércio e Comunicações para o Ministério do Interior, por decreto de 8 de Agosto de 1927, publicado na-2.º série do Diá-M... M... M..., que foi colocado definitivamente na Repartição de Turismo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros das Finanças, Interior e Comércio e Comanicações, e tendo ouvido o Conselho de Ministros : ec
+
+Hei por bem decretar que seja transferida do capítulo 3.º, artigo 13.º, do orçamento do Ministério do Comércio e Comunicações para o ano econômico de 1927-1928, para o capítulo 10.º, «Serviços de Turismo», artigo 109,º, Repartição de Turismo «pessoal do quadro», do orçamento do Ministério do Interior, do mesmo ano económico, a importância de 8.134$50, relativa aos vencimentos, correspondentes aos meses de Agosto de 1927 a Junho de 1928, a que tem direito o segundo oficial M... M... M..., transferido para o último dos citados Ministérios por decreto de 8 de Agosto de 1927.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, em 25 de Agosto de 1927. — AntÓNIO OscaR DE Fragoso CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreigo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+ELG D... DT:

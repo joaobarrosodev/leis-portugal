@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7908-1921-579707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7908-1921-579707
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25200/15261527.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd2d84497bceb2bccb51e4730a9a3f38f3e0e25a527adfd3f0aa154ab75a9cd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:32Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7908
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25200/15261527.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25200/15261527.pdf)
+
+Hei por bem decretar, sob proposta do Ministro da Guerra, que é considerado de utilidade pública para os efeitos de expropriação, em harmonia com o n.º 1.º do artigo 2.º da lei de 26 de Julho de 1912, um trato de terreno, com a área de 304"2,81, para o estabelecimento, em Vendas Novas, dum campo para aterragem de aeroplanos militares, com o fim de se dar instrução sôbre observação aérea de tiro, na Escola de Artilharia de Campanha.
+
+O referido trato de terreno é composto de duas parcelas contíguas, uma de 37"2,01, pertencente a A... M... L..., proprietário em Vendas Novas, e outra de 326"2,80, pertencente -a F... M... C..., industrial, residente em ....
+
+A primeira confina pelo norte com terreno do mesmo proprietário e em parte com a estrada de Vendas Novas a Montemor-o-Novo, pelo sul com terreno do mesmo proprietário e de F... M... C..., a leste com a estrada já reforida e terrenos do mesmo proprietário, por oeste com terrenos do mencionado C.... A segunda parcela confronta a norte com terrenos do mesmo proprietário, a sul e a oeste com a linha férrea, a leste com terrenos do mesmo proprietário e de A... L....
+
+Ambas as parcelas de terreno ficam situadas na freguesia de Vendas Novas, concelho e comarca de Montemor-o-Novo, distrito de Evora.
+
+Os Ministros da Justiça e dos Cultos, da Guerra e das Finanças o façam publicar. Paços do Govêrno da República, 13 de Dezembro de 1921. — ANTÓNIO JOSÉ DE AL-MEIDA — Vasco Guedes de Vasconcelos — João E. Pinto de Magalhães — Francisco Aavier Peres Trancoso.
+
+DGE O... DOES,

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17896-1930-532010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17896-1930-532010
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:21:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aafc5497bfb894a8b884109f49cf1c6bdde339fbb1b20c0b02cb39cdf3bafc12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:21:09Z'
+  checked_at: '2026-12-23T19:04:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf)
+
+Usando da faculdade que me confere 6 n.º 2.º do artigo 2.º do . decreto n.º 12:740, dé 26 de Novembro de 1926. por força dô disposto no artigo 1.º do decreto n.º 15:331, dê 9 de Abril de 1928, sob proposta do Miáistro da Justiça e dos Cultos: hei por bem deeretar, nos tormos do artigo 104.º da lei de 20 de Abril de 1911, que à Junta da Freguesia de Beduído, concelho de Estarreja, “distrito de Aveiro, seja tedido um trato dé terreno, que confronta pelo nascente com M... O... M..., póente com o caminho da igreja; sul com à éstrada nacional n.º 32 e horte com o cemitério público, para ampliação deste cêmitério; mediante a indemnização única, para os efeitos do citado artigo 104.º, de 3508, que serão pagos à Comissão Jurisdicional dos Bens Cuiltuais, logo após a publicação: deste decreto de cedêntia, que ficará sem efeito se a êntidade cessionária não der ao terreno a aplicação aqui consignada ou não o aplicar ao fim para que é cedido, no prazo de um ano, contado da publicação do presente diploma. O pagamento da indemnização será feito por intermédio da comissão administrativa dos bens calthais no concelho de Estarreja.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 94 de Janeiro de 1930. — AnTóÓxIO OsCaR DE FRAGosO Carmona — Luts Maria Lopes da Fonseca

@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4578-1918-223221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4578-1918-223221
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15501/11761176.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0bd7d2bdf24cd648a0cd66a5e0bdeeed473fbff1090ebb1de2dda38b761ac4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:06Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4578
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15501/11761176.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15501/11761176.pdf)
+
+Considerando que ao Govêrno da' República Portuguesa cumpre honrar de todas as maneiras a memória dos grandes portugueses, e reconhecendo .quanto é deprimente para a dignidade da Nação associar o humilhante espectáculo em que, pela extrêma carência de meios, se debatem as irmãs de A... Q..., ao nome dêste excelso poeta, uma das figuras culminantes da nossa história literária, que tam alto ergueu perante o mundo o nome da Pátria. pela criação duma imarcessivel obra de arte, e que dentro do país teve pelo seu carácter, exalçado das mais raras virtudes cívicas e morais, prestígio sem par:
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: ,
+
+Artigo 1.º E concedida a pensão mensal de 604 a favor das irmãs de A... Q..., D. A... Q... e D. M... Q....
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado da Instrução Pública e interino das Finanças o façam publicar. Paços do Govêrno da República, 25 de Maio de 1918,— Srpónio Pais— Joaquim Mendes do Amaral— José Alfredo Mendes de Magalhães. =

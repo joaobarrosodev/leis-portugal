@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7187-1931-503456
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7187-1931-503456
+  content_url: https://files.diariodarepublica.pt/1s/1931/10/22700/21382138.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:59:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 799fd78645606a521c74b65d0cdfc9cbb99fa95358d51a2a88fcfa796cd66b61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:59:00Z'
+  checked_at: '2026-12-23T19:05:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7187
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/22700/21382138.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/22700/21382138.pdf)
+
+Havendo conveniência para o serviço em alterar a lotação da canhoneira Raúl Cascais, aprovada por portaria n.º 4:243, de 17 de Outubro de 1924, modificada pelas portarias n.º 4:289, de 20 de Novembro de 1924, 4:419, de 6 de Junho de 1925, 4:546, de 10 de Dezembro de 1925, e 5:355, de 1 de Maio de 1928: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a lotação do referido navio em completo estado de armamento passe a ser constituída pelo pessoal seguinte:
+
+Oficiais: o
+
+Primeiro tenente, comandante. . ...... 1 Segundo tenente . ....ccccccc cs. 1 Segundo tenente ou guarda-marinha maquinista condutor. +... o. o . da
+
+Brigada de marinheiros: o
+
+Primeiro sargento de manobra . 1 Cabo de manobra. . i Marinheiros de manobra-. 3 Grumetes de manobra. 8 Marinheiro sinaleiro. . +... cc. 1 Primeiro ou segundo sargento enfermeiro. 1 Primeiro cozinheiro . Ce l Segundo cozinheiro . l Criado de câmara . 1 48
+
+Brigada de artilheiros: '
+
+Primeiro ou segundo sargento artilheiro . 1 Marinheiros artilheiros. . . ... 2 3
+
+Brigada de mecânicos:
+
+Sargento ajudante condutor de máquinas ou primeiro sargento condutor de máquinas . +... 1 Segundos sargentos condutores de máquinas (a) . 2: Cabo. fogutiro Cena rr rraa 1 Marinheiros fogueiros . . «cc. c cuco. 6 Grumetes fogueiros . Ceasa & Cabo telegrafista . . cc sccccccca 1 Marinheiro torpedeiro . 1º 46
+
+Total . 40 (a) Que possam. tomar a responsabilidade de quartos.
+
+Paços do Govêrno da República, 1 de Outubro de 1931.—0 Ministro da Marinha, Luiz António de Magalhãis Correia, |

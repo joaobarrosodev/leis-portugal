@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10852-1945-625860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10852-1945-625860
+  content_url: https://files.diariodarepublica.pt/1s/1945/01/02000/00570057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d4e8f72739892e309515ac7f424bf9447527934b907b504b7ed3c0efac1e7c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:42Z'
+  checked_at: '2026-12-23T19:05:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10852
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/02000/00570057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/02000/00570057.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, nos termos do decreto-lei n.º 29:105, de 8 de Novembro de 1938, que se introduzam as seguintes alterações, pela forma abaixo indicada, na actual tabela dos valores de exportação, publicada pela portaria n.º 10:321, de 23 de Janeiro de 1943, e alterada
+
+.4) Introduzir a nova rubrica:
+
+«Sal refinado». . . ... 8500 por quilograma d) Modificar a rubrica «sal» para asal comum».
+
+c) Fixar os novos valores para as mercadorias:
+
+Águas minerais — Vidago, Pedras Salgadas, Melgaço e Sabroso, em garrafas de 4/, de litro . ...... 2350 cada
+
+Cal aérea em barricas, bidons ou cai-
+
+Xxas. ..... cc. e + + + 1.000$00 por tonelada Cimentos. .... .lcilo., 450500 por tonelada Cerveja. . .. cc... ... 12550 por litro
+
+Madeira em obra — em caixilhos, portasejanelas .......... 10.000$00 por tonelada Azulejos coco. 4500 por quilograma Ferro forjado — em louça esmaltada 75800 por quilograma
+
+Ministério das Finanças, 25 de Janeiro de 1945.— O Ministro das Finanças, João Pinto da Costa Leite.
+
+0 —
+
+Caixa Geral de Depósitos, Crédito e Previdência
+
+Despacho
+
+Determino, nos termos do artigo 12.º do decreto-lei n.º 32:277, de 24 de Novembro de 1943, que seja transferida no orçamento dos serviços privativos da Caixa Geral de Depósitos, Crédito e Previdência a quantia de 17.516$20 da alínea b) «Pessoal de nomeação vitalícia a preencher de futuro por contrato» para a álínea c) «Pessoal contratado».
+
+Caixa Geral de Depósitos, Crédito e Previdência, 24 de Janeiro de 1945. — O Administrador Geral, Guilherme Luizelo Alves Moreira.

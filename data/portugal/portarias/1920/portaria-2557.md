@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2557-1920-395543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2557-1920-395543
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/26700/17831783.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21f627fe686ca6cbb733fcbfcbab81a18aedfab3dece18a7c49d44a2ae887a99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:41Z'
+  checked_at: '2026-12-23T19:04:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/26700/17831783.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/26700/17831783.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação em estado de meio arinamento para O contra-torpedeiro Vouga, que faz parte desta portaria e baixa assinada pelo contra-almirante major general da armada. : 7
+
+Paços do Govêrno da República, 31 de Dezembro de 1920.— O Ministro da Marinha, Júlio do Patrocinio Martens.
+
+Lotação em estado de meio armamento para o contra-torpedeiro «Vouga», a que se refere
+
+* a portaria desta data
+
+Encarregado do comando, capitão-teuente. pl puré q Primeiro tenente . . . . + e e eo
+
+Primeiro tenente engenheiro maquinista. ;..
+
+5.º? Brigada: .
+
+Primeiro ou segundo sargento artífice torpedeiro electricista. 2... 1 Despenseiro . . .. aeee 1 Criado de Câmara. . ... e... 1 Cozinheiro de 2.º classe à... 1... o. NA |
+
+Total 1... 2... .. 59 M... General da Armada, 31 de Dezembro de 1920.— O Major General da Armada, J... G..., contra-almirante. |
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8643-1923-338423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8643-1923-338423
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/03100/01470147.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b60632b8ae7999f236810791bedb0e5142c5b784f06c903f1eede1452ad0cd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:44Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03100/01470147.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03100/01470147.pdf)
+
+Atendendo ao que representou a mesa administrativa da Irmandade de Nossa Senhora do Livramento, erecta na cidade de Angra do Heroísmo ;
+
+Vistas as informações oficiais e o voto favorável da respectiva assemblea geral:
+
+Hei por bem, sob proposta do Ministro do Trabalho, autorizá-la a contrair um empréstimo da quantia de 22.000$, moeda insulana, ao juro não superior a 8 por cento ao ano e amortizável em quatro unidades, a fim de ser aplicado ao pagamento de vários fornecimentos “em dívida destinados ao Asilo de Infância D... O... B... J... B... M..., a cargo da referida irmandade.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Ctovêrno da República, 14 de Fevereiro de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — Alberto da Cunha Rocha Saraiva.

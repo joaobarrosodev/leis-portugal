@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/456-1914-664936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/456-1914-664936
+  content_url: https://files.diariodarepublica.pt/1s/1914/04/06500/02470248.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:08:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd46aaf543e666c5cb597203a9eafe4e9c6299e5cacdbfeb3e61fce2d4196f7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:08:43Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 456
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06500/02470248.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06500/02470248.pdf)
+
+Sendopo presento a consulta do Supremo 'Pribunal Administrativo actren do recurso n.º 14:008, em que é
+
+948 ' recorrente 0 júri do concurso para o provimento de duas vagas de ajudantes farmacêuticos do Hospital de S. José, e Anexos, recorrido o Ministro do Interior, e de que Íoi relatorso Vogal efectivo, Dr. Abel de Andrade: |
+
+Mostra-se que, sobre reclamação do concorrente M... F... G..., o director do Hospital de S. José é Anexos anulou, por despacho de 21 de Abril de 1913, o concurso para provimento de duas vagas do ajudantes farmacêuticos do mesmo hospital, cuja abertura havia sido anunciada em 19 de Outubro de 1912, no Diário do Govêrno n.º 246;:e com esta deliberação se conformou o Ministro do Interior que, por despacho do 7-de Junho - de 1913, proferido sôbre informação da 1.º Repartição da Direcção Geral de Assistência, mandou organizar: novo concurso; e dôste despacho de 7 de Junho de 1913 recorreu O júri do concurso para o Supremo Tribunal Administrativo. . No
+
+Foi ouvido o Ministro recorrido a fl. 4. o O que tudo visto e ponderado, ouvido o Ministério Pá-

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2479-1920-393853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2479-1920-393853
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/21600/14531453.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa129b912dcbdef9c2d3993a890c63d44d3afe7afccd939db307b304d7972da2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:05Z'
+  checked_at: '2026-12-23T19:05:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21600/14531453.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21600/14531453.pdf)
+
+Tendo a Irmandade do Santíssimo Sacramento da freguesia do S. Cristóvão de Lisboa sido autorizada, por portaria de 15 de Junho último, a contratar a remissão de um fôro anual do 88, com D. M... R... S..., impPrsil di? [P... S... HA I... UM MAULICIA, EU d TU, desta cidade, pelo preço de 8508;
+
+Atendendo a que o aludido prédio foi vendido a J... RR RIR R... RO DRE SIR RR IR SAR SR C... D... S... antes de se efectuar o respectivo contrato com a dita senhora; e
+
+Atendendo ainda a que 0 actual eufiteuta deseja realizar o referido contrato pelo preço de 9108;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder àquela corporação a necessária antorização - para realizar o referido contrato com o actual eufiteuta, ficando assim anulada a portaria n.º 2:324, de 15 de Junho de 1920.
+
+Paços do Governo da República, 26 de Outubro de 1920. — O Ministro do Trabalho, Jútto Ernesta de Lima Dune. .
+
+LDL AS dO PE O O DAS S... L... LS LL DLL S DIA

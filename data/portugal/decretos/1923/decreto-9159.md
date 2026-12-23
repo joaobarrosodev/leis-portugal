@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9159-1923-378480
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9159-1923-378480
+  content_url: https://files.diariodarepublica.pt/1s/1923/10/21100/11381138.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04605903d60b0026281c336b59b6cc4642f80e622a5b5d05b2eb707dcb77f7d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:34Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9159
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/21100/11381138.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/21100/11381138.pdf)
+
+Estando vago o lugar de Deputado pelo circulo n.º 45 Angola) por virtude do falecimento do cidadão J... a... L... R..., e sendo necessário preenchê-lo: hei por bem, sob proposta do Ministro das Colónias, e usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa, designar o dia 18 de Novembro do corrente ano para a realização da eleição de Deputado pelo círculo n.º 45 (Angola).
+
+O Ministro das Colónias assim o tenha entendido é faça executar. Paços do Govêrno da República, 2 de Outubro de 1928. — AnTÓNIO JosÉ DE ALMEIDA — Alfredo Rodrigues Gaspar.

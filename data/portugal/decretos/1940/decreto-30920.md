@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30920-1940-200245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30920-1940-200245
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/27700/13701370.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 569c282ce4a42b5f05c0c60bf1d599753570688078d2a2cae8f6d9424ab4b981
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:22Z'
+  checked_at: '2026-12-23T19:05:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30920
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/27700/13701370.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/27700/13701370.pdf)
+
+Considerando que, por despacho de 29 de Julho do corrente ano do Sub-Secretário de Estado das Obras Públicas e Comunicações, foi aprovado o projecto de refôrço no perfil do empedrado a executar na doca de Faro, que constitue uma alteração ao projecto a que se refere o contrato de 2 de Setembro de 1938, relativo à execução das obras que constituem a empreitada de . conolusão da doca de F..., adjudicada a F... B... V... por despacho ministerial de 8 de Abril do mesmo ano;
+
+Considerando que há necessidade de celebrar com o empreiteiro um contrato adicional, para execução da alteração ao projecto a que se refere o contrato primitivo, autorizado a lavrar por decreto m.º 28:678, de 20 de Maio de 1938;
+
+Considerando que o prazo necessário à execução das respectivas obras vai além do corrente ano e que a conclusão das mesmas obras deverá verificar-se no amo de 1941, dando assim o contrato adicional a celebrar lugar a encargo orçamental que abrange êste e o próximo ano económico;
+
+Sendo necessário autorizar a entidade competente a celebrar o referido adicional;
+
+Com fundamento no disposto no § único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizada a Direcção Geral dos Serviços Hidráulicos e Eléctricos a celebrar com F... B... V... um adicional ao contrato de 2 de Setembro de 1938, velativo à execução das obras que comstituem a empreitada de conclusão da doca de Faro, para execução do projecto de refôrço no perfil do empedrado a executar na doca de Faro, que constitue uma alteração ao projecto a que se refere o aludido contrato. A despesa a efectuar com o adicional não poderá exceder a quantia de 138.400$.
+
+Art. 2.º Seja qual fôr o trabalho realizado, a Direcção Geral dos Serviços Hidráulicos e Eléctricos não poderá ser obrigada no corrente ano a efectuar pagamentos cujo total exceda 40.000$, efectuando em 1941 o pagamento do que faltar para complemento da empreitada.
+
+Publique-se e cumpra-se como mêle se contém.
+
+Paços do Govêrmo da República, 28 de Novembro de 1940. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Juão Pinto da Costa Leite — Duarte Pacheco.

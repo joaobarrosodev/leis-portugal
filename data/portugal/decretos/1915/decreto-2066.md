@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2066-1915-417993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2066-1915-417993
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23800/12791279.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 135948a51666462a6bba08dfc6b90df4613a65b695d7fdb77a22a858b27e02b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:11Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23800/12791279.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23800/12791279.pdf)
+
+Atendendo às “actuais circunstâncias roforentos aos alunos do Tistituto Superior 'Tócnico e aos da Escolivde Construções, Indústria e Comércio, de Lisboa, circunstâncias resultantes das reclamações quo, baseadas espocinlmente no confronto: das habilitações dos alunos de uma c outra escola, tem sido, formuladas contra a lei n.º 465, pela qual o Parlamento concedeu a matricula, Semestre ne. Er! eldo du BO! de sélo por eada um, doyendo vir
+
+' ... : “ 3350 acompanhados das respoctivas importâncias. Ag po N... 2550 publicações Hterúrius do quo so recebam 2 exems plares anunclam-so gratultamento.
+
+nos cursos especiais daquele Tustituto aos alunos habilitados com cursos da Escola do Construções, Indústria o Comércio ; .
+
+Considerando sor de manifesto, valor pura os intorêsses do ensino a harmonia entre os.alunos dos diferentes .astabciccimentos de instrução, sendo urgonte cvitar, assim, que se estabeleçam animosidades ou malqueronças entre ôles, já reveladas nos últimos dias, cm prejuízo da serenidade que aos trabalhos académicos deve presidir;
+
+Considerando outrossim que a aplicação do artigo 42.º e -sou parágrafo o do artigo 43.º da lei orçamental de 31 de Agosto do corrento ano, relativos aos liceus, tem levantado acentuada oposição, filiada em prejuízos de várias ordens alegados por parte das entidades de Lishoa e Parto, a quem à assunto mais' directamente diz respeito, e atendendo às condições especiais dos edifícios particulares em que so acham instalados no Pôrto os liceus ;
+
+"Tendo o CGovêrno providenciado de modo a dar plena execução às eitadas disposições das referidas leis, o quo tem originado reclamações em tal número que mester so torna sejam apreciadas tambêm pelo Parlamento na sua próxima sessão ;
+
+Baseado na lei n.º 373, de 2 do Setembro último:
+
+“Hei por bem, sob proposta do Ministro da Instrução . Pública, e ouvido o Conselho de Ministros, decretar o seguinto: o o
+
+Artigo 1.º A matricula no Instituto Superior 'Tócnico dos alunos da Escola de Construções, Indústria c Comércio, à quo se referó a lei n.º 465, far-se hi imediatiubente à resolução do Parlamento na próxima sessão de Dezombra, desde, que, apreciadas as reclamações contra a refovida lei, o Parlamento se pronuncie a favor “da sua exocução imediata, matrícula que, efectuada, assegurará aos respectivos alunos todas as garantias de frequência completa do ano lectivo, como se houvesse sido realizada desde já, sendo-lhes nosso caso facultados cursos especinis suplementares, equivalentes ao tempo decorrido desde a abertura das antas até cutão. .
+
+Art. 2.º Provisóriamente c a título condicional, até que “o Parlamento, na próxima sossão do Dezembro, resolva «lofinitiviunonte sôbre o assunto, adoptar-so há nos três liceus de Lisboa, onde se leccionam cursos complementares, o regime vigento no ano lectivo transacto, funcionando no Liceu do Rodrigues do Freitas o curso complementar de sciências € à 7.º classo de lotras, e nó Liceu de Alexandre Ferenlano o curso complementar de letras o a 7.º elusso de sciências.
+
+O Presidento do Ministério c os Ministros de todas as Repartições assim o tenham entendido e façam executar. P... nos Paços do G... da República em 18, e publicado em 19 do Novembro do 1915. — Bernurdino Machao — José de Castro — João Catanho de Meneses — Vitorino Máximo de Curvalho Guimaraes — José Mendes " Ribeiro Norton de Matos — Mannel Monteiro — Alfredo Rodrigues Gaspar— João Lopes da Silva Murtins Jú, ron.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6243-1919-350561
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6243-1919-350561
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24000/24332434.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aca3db018136ebac26c559e4c954e6433e91951398cb484ecac032ada316f242
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:25Z'
+  checked_at: '2026-12-23T19:04:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6243
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24000/24332434.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24000/24332434.pdf)
+
+Tondo sido anuladas, pelos tribunais competentes, as eleições municipais dos concelhos do Mogadouro e Vimioso e dos procuradores à Junta Geral do distrito de Bragança, pelo último dos referidos concelhos, c não se tendo realizado as eleições de procuradores à Junta Geral do mesmo distrito de Bragança, no dia para isso designado, no já mencionado concelho de Mogadouro e nos de Bragança, Freixo de Espada-à-Cinta e Mirandola : hei por bem, no uso da faculdade que me confere o n.º 3.º do artigo 1.º da loi n.º 891, do 22 de Setembro do -corrente ano, que alterou a Constituição Politica da Repúgaga blica Portaguesa, designar o dia 4 de Janeiro de 1920 para a realização das eleições dos corpos administrativos acima mentionados, à outrossim declarar nulos e de nenhum efeito os decretos n.º 6:230, de 18 do corrente mês, c 6:170, inserto no Diário do Govêrno de 21 de Outubro último, na parte respectiva à declaração de Juntas Gerais. Ve
+
+O Presidento do Ministério e Ministro do Interior o faça publicar. Páços do Govêrno. da República, 25 dg. ” Novembro de 1919. — A... J... DE A... — Ái-. “F... E... S.... C.... o

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6004-1919-366268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6004-1919-366268
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/15600/18631863.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7effc32b47ca232349808d848995b1f7007cf147a7ae804c8f506f84878320c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:22Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6004
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15600/18631863.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15600/18631863.pdf)
+
+Não se tendo realizado no dia fixado o acto eleitoral para & eleição das juntas de freguesia, nas freguesias: de Vila Nova de Baronia, do concelho de Alvito; Albernoa, Cabeça Gorda, S. Matias, Salvada, T... M..., do concelho de Beja; Peroguarda, Ferreira (vila), Figueira dos Cavaleiros, Odivelas e Santa Margarida, do concelho de Ferreira do Alentejo; S. Miguel de Pinheiro, S. João dos Caldeireiros e 8. P... S..., do concelho de Mértola; Amareleja, do concelho de Moura; Santa Maria e S. Salvador da Vila de Odemira e Vila Nova de Milfontes, do concelho de Odemira; C... S... L..., do concelho de Ourique; Vale de Vargo e Aldeia Nova de S. Bento, do concelho de Serpa, e Vila de Frades e Selmes, do concelho da Vidigueira: hei por bem, sob proposta do Ministro do Interior, e no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, fixar o dia 21 de Setembro próximo, para a realização das eleições das mencionadas juntas de freguesia.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Agosto de 1919. — João Do Canto E CastTRO SILVA ANTUNES — Alfredo Ernesto de Sá Car-

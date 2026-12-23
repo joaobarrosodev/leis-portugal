@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2061-1915-418009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2061-1915-418009
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23700/12761277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffdd75c39e3d0670d6cfbc62fafdf07dc9f525309ba945db8b97ae34bd378742
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:24Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2061
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12761277.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12761277.pdf)
+
+Atendendo a que o Conselho Superior Técnico da Direeção Geral da Agricultura reconheceu a utilidade pú-
+
+18 DE NOVEMBRO DE 1915 :
+
+mM o blica da inclusão, no regime florestal, dum polígono de arborização, sito nas encostas do S... S... S... M..., concelho e distrito de Braga, por o julgar nas condições previstas pelo artigo 25.” da parte vi do decreto de 24 de Dezembro de 1901, que organizou os serviços florestais e aquicolas;
+
+Considerando que o parecer do referido Conselho foi . emitido sôbre o reconhecimento geral corográfico, a que se refere o capítulo 111 do decréto de 24 de Dezembro de 1903, que regulamentou a execução do regime florestal;
+
+Tendo em atenção o preceituado no artigo 14.º dêsse mesmo decreto de 24 de Dezembro de 1903; e
+
+Sob proposta do Ministro do Fomento: , - Hei por bem determinar que se proceda ao levantamento da planta, na escala de 1:500$, dos terrenos pertencentes a corporações adrinistrativas e a particulares, compreendidos no referido polígono, de cêrca de 300 hectares de superfície, cuja linha de contôrno, tendo por ponto de partida a M... B... J..., segue a oeste, € na direcção norte-sul, pelo caminho do Dadim, e conti-. nuando pela ravina, onde assenta parte da Mata dos Órfãos, sobe pela garganta denominada Cruzinha. do Fojo, até a cota de 521 metros no Monte de Santa Marta, e dali, contornando pelo sul, a el vação do S..., dirige-se a leste e de sul a norte à estrada de Espinho, que, por sua vez, ficará servindo de linha extrema até o encontro do ponto de partida na M... B... J..., c bem assim que, tendo sido cumprido o disposto nos artigos 12.º ce 18.º do citado regulamento de 24 de Dezembro de 1903, se dê execução ao determinado no artigo 14.º do mesmo regulamento.
+
+O Ministro do Fomento assim o tenha entendido c faça executar. Dado nos Paços do Govêrno da República em 13, e publicado cm 18 de Novembro de 1915. — Berna; dino M... — Manuel Monteiro. .
+
+a cure e HC mm .

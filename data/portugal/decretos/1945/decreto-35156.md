@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35156-1945-464434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35156-1945-464434
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/25900/09530954.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:10:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c6e6bbc0da5080210c0f0fe57e604225651c59d28a0a96e51999d2fc92dc7bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:10:53Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35156
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25900/09530954.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25900/09530954.pdf)
+
+Com fundamento no dispesto no artigo 2.º do decretolei n.º 24:914, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte!
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 250.000$, destinado a «Publicidade e propaganda (Diário das Sessões, impressão de pareceres, anúncios, circulares, avisos, etc.)», devendo a mesma importância ser adicionada à verba inscrita no n.º 1) do artigo 96.º, do capítulo 4.º, do orçamento respeitante ao corrente ano econômico do Ministério das Finanças.
+
+Art. 2.º E anulada a importância de 250.000$ na verba inscrita no n.º 1) do artigo 287.º, do capítulo 15.º, do referido orçamento.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:81, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+P... do Govêrno da República, 21 de Novembro de l945. — António Óscar-DE F... CARMONA — A... O... Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — J... P... C... Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caciro da Mata -—Clotário Luiz Supico Ribeiro Pinto.
+
+—— ate
+
+Direcção Gerai das Contribuições e Impostos

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40466-1955-248849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40466-1955-248849
+  content_url: https://files.diariodarepublica.pt/1s/1955/12/28400/13131314.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c22125fe14cee84e0e785d13b0c3ad775af1a6d98b09b7d7f5fd39a86a58447
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:54Z'
+  checked_at: '2026-12-23T19:05:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40466
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28400/13131314.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28400/13131314.pdf)
+
+Considerando que pelo Ministério do Exército foi adju-. dicada a M... G..., L.ºº, a empreitada designada por «Construção em Lisboa de quinze edifícios para paióis» ;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de cento e oitenta dias, que abrange o ano económico de 1955 e parte do de 1956;
+
+Tendo em vista o disposto no 8 único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º É autorizado o Ministério do Exército a celebrar contrato com o empreiteiro M... G..., L.º?, para execução da empreitada designada por «Construção em Lisboa de quinze edifícios para paióis», pela importância de 2:075.000$, que, somada às despesas de administração da obra, perfaz a importância total de 2:178.750$. .
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá o Ministério do Exército despender com pagamentos relativos ao encargo no artigo antecedente mais do que as importâncias a seguir discriminadas:
+
+No ano económico corrente . 1:050.000$00 No ano económico de 1956 . +... 1:128.750$00
+
+2:178.750$00 “1314
+
+§ único. A verba a despender em 1956 poderá ser acrescida do saldo que porventura se verifique existir em 1955.
+
+Publique-se e cumpra-se como nele se contém.
+
+Pagos do Governo da República, 28 de Dezembro de 1955. — F... H... C...EIRO L... — Á... O... Salazar — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

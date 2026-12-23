@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6425-1920-629632
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6425-1920-629632
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/04300/03080308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:26:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90263941b4d1ada69a6861f28031e14679a7a19293aa7ef138564a9893afc3bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:26:03Z'
+  checked_at: '2026-12-23T19:04:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6425
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/04300/03080308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/04300/03080308.pdf)
+
+Atendeudo ao que representou a Associação dYs Creches de 8. V... P..., da cidade do Porto;
+
+Vistas as informações oficiais e o disposto no artigo 438.º do Código Administrativo de 1896:
+
+Hei por bem aprovar o seguinte quadro e respectivos vencimentos anuais dos empregados da Associação das Creches de 8. Vieente de Paula:
+
+1 Cartorário. . cc cc cc cc. BEDAOO 1 Regente... cc 432500 1 Ajudante de 1.º classe (sub-regente) . . . . 360500 2 Ditas de 2.º classe, a 240300. . +... 420500 4 Serventes, 2 192500 . +. . . cc... 768500 1 Costureira. . cc cc cc cr. 90800
+
+O Ministro do Trabalho assim o tenha entendido e faça exocutar. Paços do Govêrno da República, 27 de Fevereiro de 1920.— Axmróxio José DE ALMEIDA — Ainilcor da Silva amada Curto.

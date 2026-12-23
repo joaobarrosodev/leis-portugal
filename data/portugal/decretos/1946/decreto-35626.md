@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35626-1946-341254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35626-1946-341254
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/09500/03170318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a33ec35a2845877b6f2a7f01a6ff2a84adf9dace9976d59f1227f48ce7f9f52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:23Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35626
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/09500/03170318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/09500/03170318.pdf)
+
+Com fundamento nas disposições do artigo 3.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a 8.º Repartição da Direcçião Coral da Contabilidade Pública a mandar satisfazer, em conta da verba para pagamento de despesas de anos económicos findos inscrita no artigo 141.º do capítulo 10.º do orçamento do Ministério das Obras Públicas e Comunicações para o corrente ano económico, as seguintes importâncias, que ficaram em dívida no ano económico de 1945:
+
+Ajudas de custo de diversos funcionários da Direeção Geral dos Serviços de Viação . .. 2.416$50 Ajudas de custo dos pagadores dos serviços das obras públicas. . +... .ccc cc. 10.073$30 Encargos com telefones e telegramas do Gabinete do Ministro das Obras Públicas e Comunicações .. 1.101$60 Subsídio de 15 por cento aos subsidiados pelo
+
+Comissariado do Desemprego que serviram na Direcção Geral dos Serviços de Viação, sendo :
+
+J... J... L.... . ... 75890
+
+J... M... R... L... 69800 144390 Subsídio para despesas de deslocação aos mestres de valas da Direcção Geral dos Serviços Iidráulicos . ....cllccs cc. 4.600$00 Companhia dos Caminhos de Ferro Portugueses:
+
+Transportes fornecidos à Direcção Geral dos
+
+Edifícios e Monumentos Nacionais. . .. 391475 Companhia das Águas de Lisboa:
+
+Aluguer do contador da Secção de Estudos de Hidráulica Fluvial . ........ 21500
+
+18.749$05 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Maio de 1946. — Axróxio Óscar DE Fragoso CarMoNA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

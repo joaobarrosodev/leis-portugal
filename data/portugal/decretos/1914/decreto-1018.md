@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1018-1914-485667
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1018-1914-485667
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/20400/11461147.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:28:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c54c100715b09c3cb6c6acb9251315e3a650fe87ccb0d501448010bc7e04c45c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:28:11Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1018
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20400/11461147.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20400/11461147.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo acêrca do recurso n.º 14:868, por A... C..., oportunamente interposto do acórdão do Conselho da Direcção Geral das Contribuições e Impostos, de 21 de Março de 1914, que, revogando a decisão do secretário de finanças do concelho de Cantanhede, condenou o recorrente no pagamento do sêlo devido e multa correspondente por exercer, sem prévia licença administrativa, a indústria de agente de emigração: ' .
+
+Mostra-se que o processo seguiu os trâmites do decreto de 26 de Maio de 1911, regulador da punição das infracções das leis do sêlo, sujeitas a multa, tendo-se verificado pelos depoimentos e documentos de fl. ... que o recorrente, autuado em 30 de Janeiro de 1914, acompanhara à administração do concelho, a pedido dum amigo ausente no Brasil, a criada dêste que pretendia obter os papéis necessários para seguir com os filhos para aquela República, não: se conhecendo outro facto revelador do exercício da indústria atribuida ao mesmo recorrente. -
+
+Ouvidos o Conselho e o Ministério Público :

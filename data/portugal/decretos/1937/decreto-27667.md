@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27667-1937-419845
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27667-1937-419845
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/09500/03890390.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ea8d754ee4c910f4a6afe93c352df5e3bc2b3f839f993b4aedcc9ab180d5e0e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +91,76 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:13Z'
+  checked_at: '2026-12-23T19:04:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27667
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09500/03890390.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09500/03890390.pdf)
+
+Ouvida a Câmara Corporativa; e
+
+Usando da faculdade conferida pelo n.º 3.º do ar. tigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aprovado o plano de arborização de ser. rás e dunas, construção de estradas e caminhos flores» tais, apresentado pelo Govêrno à Câmara Corporativa, para os efeitos do disposto na lei n.º 1:914, de 24 de Maio de 1935, e no decreto n.º 27:423, de 30 de Dezemhbro de 1936.
+
+Art. 2.º O referido plano integrar-se-á no plano geral em elaboração e será executado pelas verbas inscritas no orçamento do Ministério da Agricultura, sob os artigos 177.º e 178.º, em conformidade com a distribuição constante do mapa anexo a êste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Abril de 1937. — AntónIO Óscar DE Fracoso CARMONA — Ántónio de Oliveira Salazar — Rafael da Silva Neves Duque. |
+
+Mapa anexo ao decreto n.º 27:667
+
+(Artigo 177.º do orçamento do Ministério da Agricultura)
+
+Plantação
+
+Port — Sementvuiras 5 ànel rimet: — Oortiin
+
+Orimetros amaro, (Hestares) mp! Cias Serra do Gerezg 670:000 — 300.000,500 Terras de Bouro 100:000 100 70.000:300) Serra da C... 460:000 100 230.000$00 Serra da Padrela 1.100:000 300 300.000;500 Serra do Marão 500:000 500 2010.000500 Mondim de Basto 200:000 500 150.000 500 Serra do Buçaco — 3500 300.000;:500 Serra da Lousã 15:000 330 200.000$00 Dunas de Ovar | — 600 600.000$00 Dunas de Mira — 1:900 1:500.000:500 Dunas de Quiaios — 1:500 2:000.000$00 Dunas de A...- — 76 100.000$00 feira. : i : Instalação do — — 50.000$00 novo viveiro fio- . :
+
+restal em Amarante.
+
+(Artigo 178.º do orçamento do Ministério da Agricultura) Perímetros Construção de estradas e caminhos TImportâncias
+
+: florostais
+
+Serra do Gerez. . Prolongamento da estrada de 80.000g800
+
+C... L... S... C... T... da estrada do Zebral, da 280.000$00 estrada de Vieira do Minho à Serra da C... por Castelãis e trôço da cstrada de ligação da casa da guarda dos Anjos.
+
+Serra da Padrela Conclusão da estrada de T...- 150.000,00 las a Três Minas e ligação de 'FTinhelas com Grilhade.
+
+Serra do Marão Ligação da estrada de Ama- 200.000$00 rante a Vila Real, das proximidades do Alto de Espinho. à casa da guarda da
+
+Sapinha.
+
+Serra da Lousã Continuação dá estrada que 100.000g£00 atravessa o perímetro.
+
+Serra do Buçaco Continuação da estrada que 80.000;500 atravessa o perímetro.
+
+M.... . .. Ligação do perímetro, no sitio 150.000,500 da Fonte Santa, com o perímetro da Covilhã, na N... A....
+
+C... N... . . Ligação dêste perímetro com 60.000:500 o de Alcongosta, servindo todo o perímetro e à povoação do mesmo nome.
+
+Dunas de Ovar. . Ligação da estrada Ovar-Fu- 40.000$00 radouro com a casa da guarda de Furadouro.
+
+Dunas de Mira. . Ligação da estrada Lagoa- 110.000$00
+
+Praia de Mira, no local da casa da guarda da Lagoa, com a do Areão. .
+
+Dunas de Quiaios Continuação da estrada que 250.000$00 acompanha as sementeiras destas dunas. *
+
+* Ministério da Agricultura, 24 de Abril de 1937.— O Ministro da Agricultura, Rafael da Silva Neves Duque.

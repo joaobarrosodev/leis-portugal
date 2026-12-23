@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7699-1921-510415
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7699-1921-510415
+  content_url: https://files.diariodarepublica.pt/1s/1921/09/17800/10941094.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33cd5b9bee7c2e7008f1094a0ba199a4b64e7733454b65a03e946db9504c2d99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:29Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/17800/10941094.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/17800/10941094.pdf)
+
+Tendo sido promulgados com inexactidões os decretos n.º 7:115 e 7:152, respectivamente de 13 e 22 de Novembro de 1920, em virtude de deficientes informações prestadas pelos respectivos estabelecimentos à 11.º Repartição da Direcção Geral da Contabilidade Pública ;
+
+Com fundamentv, no § único do artigo 2.º do decreto n.º 7:088, de 4 de Novembro de 1920, e sob proposta do Ministro do Trabalho:
+
+Hei por bem decretar as seguintes rectificações aos referidos decretos n.º 7:115 e 7;152, respectivamente de 13 e 22 de Novembro de 1920:
+
+Os funcionários constantes do presente diploma têm direito às subvenções diferenciais necessárias para que as somas dos vencimentos dos seus cargos com essas
+
+AAARDARA +
+
+4 S... — NUMERO 8 subvenções atinjam em cada mês, líquidas dos descontos de imposto de rendimento e da cota para a Caixa de Aposentações, às importâncias seguidamente descritas:
+
+A abonaí desde 1 de Setembro de 1990:
+
+Escriturária do Asilo do' Almirante Reis (no decreto n.º 7:152 figura como secretária) . 180500 E... A... J... E... C... M... ....c.c.lvcccc.... 180600 Guarda-prefeito do Ásilo de D. M... P... (no
+
+Pã nsº 7:152 figura como professor-preeito). ..ccrnrrccrrc cs. 180800 Professores de instrução primária do Asilo de
+
+D. Maria Pia— Importância igual à abonada aos professores de instrução primária da Casa
+
+P... L... +. .,.ccaecicc...
+
+À abonar desde 1 do Fevereiro de 1921:
+
+Regente-directora do Instituto de Luísa Paiva de Andrade ..1 . ...... “co 200500 Chefe de desinfectadores do Posto de Desinfecção Pública de Lisboa . ....... “170800 Desinfectadores dos Serviços Sanitários do oo
+
+Porto de Leixões e dos Postos de Desinfecção Pública de Lisboa e Pôrto . . . <.. 160500 Segundo escriturário do Asilo de D. Maria Pia 170500
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Góvêrno da República, 1 de Setembro de 1921.— AntóxiOo José DE ALMEIDA — Júlio Ernesto de Lima Duque.
+
+" “ + am cao
+
+DARAAABAMMDDAL DADO DAMA th.: FENSA NACIONAL DE LISBOA

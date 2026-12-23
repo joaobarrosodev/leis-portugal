@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17146-1959-588453
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17146-1959-588453
+  content_url: https://files.diariodarepublica.pt/1s/1959/05/09900/04770478.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d7b0a6668888f1042ba6c086cc43729c4e949a1a66f29e73bd59ce8f494ef1be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,154 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:46Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17146
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/09900/04770478.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/09900/04770478.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada em 11 de Maio de 1959, no estado de armamento, duas fragatas, com as designações de P... P... A... C... e a seguinte lotação normal provisória:
+
+Oficiais
+
+Capitão-de-fragata
+
+Capitão-tenente
+
+Primeiro-tenente . trp é a, & e
+
+Segundos-tenentes a
+
+Segundo-tenente médico. . ......,
+
+Primeiro-tenente engenheiro maquinista ou maquinista naval... ..... fuma
+
+Segundo-tenente de administração naval l
+
+Segundo-teneute auxiliar do serviço naval
+
+(cond.) . cc ll. 1 10
+
+Sargentos e praças
+
+Primeiro-sargento artilheiro .
+
+Segundos-sargentos artilheiros .
+
+Cabos artilheiros . . ....
+
+Marinheiros artilheiros . . . . ....(b
+
+Primeiros-grumetes artilheiros. . . . .(b
+
+Primeiro-sargento artífice electricista . . (c
+
+Segundo-sargento artífice electricista . . (
+
+Primeiro ou segundo-sargento artífice radioelectricista +. ...ccc... 1
+
+Primeiro-sargento artífice condutor de máquinas ....cccccccc.
+
+Segundos-sargentos artífices condutores de máquinas. .....cc...
+
+Primeiro-sargento fogueiro-motorista .
+
+Segundos-sargentos fogueiros-motoristas SOS
+
+Cabos fogueiros-motoristas: .
+
+Marinheiros fogueiros-motoristas foé
+
+Primeiros-grumetes fogueiros-motoristas
+
+Primeiro ou segundo-sargento radiotelegrafista ......
+
+Cabo radiotelegrafista o.
+
+Marinheiros radiotelegrafistas . ...
+
+Primeiros-grumetes radiotelegrafistas .
+
+Primeiro ou segundo-sargento radarista
+
+Cabo radarista . e. ,
+
+Marinheiros radaristas C... H... ota O tw RC HH
+
+Primeiros-grumetes radaristas . . ...
+
+Primeiro ou segundo-sargento electricista
+
+Cabo electricista . . ..
+
+Marinheiros electricistas .
+
+Primeiros-grumetes electricistas .
+
+Primeiro ou segundo-sargento torpedeiro-
+
+-detector rr e
+
+Cabo torpedeiro-detector o.
+
+Marinheiros torpedeiros-detectores .
+
+Primeiros-grumetes torpedeiros-detecto-
+
+TOS Lc
+
+Primeiro-sargento de manobra .
+
+Cabo de manobra . ...
+
+Marinheiros de manobra. .
+
+Primeiros-grumetes de manobra .
+
+Primeiro ou segundo-sargento sinaleiro
+
+Cabo sinaleiro .
+
+Marinheiros sinaleiros
+
+-Primeiros-grumetes sinaleiros .
+
+Primeiro-sargento enfermeiro . ga AD DCI S... AD H... a a A E
+
+Primeiro-despenseiro
+
+Segundo-despenseiro
+
+Primeiro-cozinheiro . .
+
+Segundos-cozinheiros . .
+
+Primeiros-criados.
+
+Segundo-criado. .
+
+Marinheiro clarim . o.
+
+Primeiro-sargento escriturário .,
+
+Cabo escriturário . +... . cc... 1
+
+Marinheiros escriturários . . .... . 2 156
+
+Soma ...clclclcl. lc. 166 (a) Deverão ser aperfeiçoados em artilharia, armas submarinas, comunicações.
+
+(b) Deverão compreender. na totalidade treze apontadores e seis preditores.
+
+(c) Deverá ser um do ramo AEA e o outro do ramo ABS. Ministério da Marinha, 1 de Maio de 1959. — O Mi. “nistro da Marinha, F... Q... M... * Dias.

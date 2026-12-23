@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23256-1933-324499
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23256-1933-324499
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/27100/20522052.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:29:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7dacc3dc335e60d6e1b09af76522b88000efb29da1dfc6a8f4af71d269ae639a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:29:07Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23256
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27100/20522052.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27100/20522052.pdf)
+
+Usando da faculdade conferida pelon.º 4.º do artigo 108.º da Constituição, o Govêrno decreta o seguinte:
+
+Artigo 1.º É declarado sm efeito, por se dar a hipótese prevista no artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, o detreto n.º 8:052, de 9 de Março de 1922, em virtude do qual foi cedida à Caixa Geral de Depósitos, para instalação de uma sua filial na cidade do Funchal, a ala oriental do antigo paço episcopal daquela cidade.
+
+Art. 2.º E definitivamente cedida a ala oriental do antigo paço episcopal da cidade do Funchal, para ampliação dos serviços escolares do Liceu de Jaime Moniz, à comissão administrativa da Junta Geral do distrito do. Funchal, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 24.000$, que serão pagos à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua delegada no concelho do Funchal, logo após a publicação dêste decreto.
+
+Art. 3.º O presente decreto ficará sem efeito, não sendo devida qualquer indemnização ou restituição à cessionária, se o preço da cedência não fôr pago na data marcada ou se à alã do paço episcopal agora cedida se não tiver dado a aplicação aqui consignada.
+
+Art. 4.º Fica revogada a legislação em contrário. Publique-se.
+
+Paços do Govêrno da República, 27 de Novembro de 1933. — AnxtóNIO Oscar DE FRAGoso CarMmoNA — Manuel Rodrigues Júnior.

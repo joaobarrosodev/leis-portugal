@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/461-1914-664946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/461-1914-664946
+  content_url: https://files.diariodarepublica.pt/1s/1914/04/06600/02500250.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:08:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d2e2347af022e19d72a7a0465d4b354e90271bfbc1d39e64768f00ba81c7047
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:08:51Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 461
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06600/02500250.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06600/02500250.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo, acêrca do recurso 14:566, interposto por L... W... do acórdão do Conselho da Direcção Geral das Contribuições e Impostos, que confirmou a decisão do Secretário de Finanças do 3.º bairro de Lisboa, e condenou o recorrente .por transgressão das leis do selo: .
+
+Mostra-se que em 13 de Agosto de 1913, o fiscal de 2.2 classe, F... A... G..., levantou auto contra o recorrente, como incurso na penalidado do regulamento de 9 de Agosto de 1902, artigo 210.º, por falta de sêlo em dois anúncios de papel, afixados no estabelecimento de vinhos e bebidas na ..., contendo cada um duas indicações do teor seguinte: «F... Ancora, destilação a vapor, fundada em 1882, licores, aperitivos, aguardentes, conhaques e xaropes superfinos, preço corrente para Lisboa c para as províncias com guia do real de água, director L... W..., escritório e depósito geral Rua do Alecrim, 32 a 42, sucursal Rua do Ouro, 72, telefone 91. Lisboa».
+
+O Secretário de .Finanças julgou subsistente a transgressão, sendo confirmada a sua decisão pelo Conselho da Direcção Geral das Contribuições e Impostos, de cujo acórdão vem o presente recurso, interposto em tempo, com o fundamento de não ter o recorrente nenhuma responsabilidade na afisação do anúncio, que não é cartaz mas frontispício de uma tabela de preços que um lojista da Rua do Arsenal se lembrou de cortar e colar numa vitrine do estabelecimonto ;
+
+Informou o Conselho, minutou o recorrente c interpôs seu parecer o Ministério Público.
+
+Tudo ponderado :
+
+Considerando que o dístico mencionado no auto de infracção constitui um anúncio sujeito a sélo que não se mostra pago; .
+
+Considerando que está desacompanhada de prova a asserção de ser o recorrente estranho à afixação do anúncio relativo à sua fábrica Ancora;
+
+Hei por bem, sob proposta do Ministro das Finanças, conformando-me com a referida consulta, nos termos dos artigos 354.º, n.º 2.º, e 355.º do Código Administrativo de 1896, decretar a denegação de provimento no recurso.
+
+O Ministro das Finanças assim o faça imprimir, publicar c correr. Dado nos Paços do Govêrno da República, e publicado cm 29 de Abril do 1914,== Manuel de Arriaga == Tomás Cabreira.

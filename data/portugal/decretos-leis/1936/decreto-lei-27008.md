@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27008-1936-363729
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27008-1936-363729
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/21700/10991100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:13:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3cb2cddf7feee19753a6c7f8b7eb6ea6e78eebfed2cbf4b3aad5ad3dbab50ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:13:08Z'
+  checked_at: '2026-12-23T19:04:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27008
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/21700/10991100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/21700/10991100.pdf)
+
+Pelo decreto n.º 22:186, de 13 de Fevereiro de 1933, foi fixada em 115:000 contos a importância a despender "com à conclusão de edifícios em construção ou em grande reconstrução.
+
+Muitas obras foram concluídas e outras estão em via de conclusão; algumas porém, por imprevistos surgidos durante a execução, por se ter reconhecido a conveniência de ampliações e transformações dispendiosas, mas indispensáveis para uma melhor utilização dessas construções, exigem um maior dispêndio para a sua conclusão, que se impõe seja levada a efeito em curto prazo.
+
+Estão nestas condições as obras em curso nos seguintes edifícios: Palácio da Assemblea Nacional, nova Casa da Moeda, Novo Manicómio de Lisboa, Museu de Arte Antiga, de Lisboa, Govêrno Civil e repartições públicas de Beja, Paços do Concelho de Setúbal e Maternidade J... D..., do Pôrto..
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É elevada para 151:0D00 contos a importância de 115:000 a que se refere o decreto n.º 22:186, de 13 de Fevereiro de 1933.
+
+Art. 2.º O Ministro das Obras Públicas e Comunivações fixará, por portaria, qual a importância necescourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque. DATADO QODDOODODODDAKDIODO DID TIA

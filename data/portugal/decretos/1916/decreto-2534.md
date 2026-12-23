@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2534-1916-270828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2534-1916-270828
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/15100/07380738.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2e58bad06d3f453ac79d834f0ff5326f4505e67e29fa63b80964e62ec9ca300
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:20Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2534
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/15100/07380738.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/15100/07380738.pdf)
+
+Atendendo ao que pela Intendência dos Beos dos Ini-migos foi representado sôbre a impossibilidade de manter os serviços da sua Secretaria, desde já e sómente pela receita prevista no artigo 7.º do decreto n.º 2:471, de 24 de Junho de 1916;
+
+Considerando que, por serem demoradas as liquidações de bens de inimigos, se torna impossível a pronta efectivação das receitas previstas no citado artigo 7.º e está portanto a Intendência temporáriamente privada dos meios indispensáveis para ocorrer às suas inadiáveis despesas ;
+
+Considerando que ao Govêrno cumpre obviar a cou:promissos, tomados ums em face de disposições legais vigentes, resultantes outros de necessário cumprimento das mesmas disposições;
+
+Considerando, porêm, que as providências a adoptar devem ser tomadas de modo que delas não venha a resultar qualquer prejuízo par: os interêsses do Tesonro:
+
+Usando das autorizações concedidas pela lei n.º 378, de 2 de Setembro de 1915:
+
+Hei por bem. onvido o Conselho de Ministros e sob proposta de Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º Para pagamento das despesas liquidadas « a liquidar no actual ano económico, por virtude e nos termos do disposto no artigo 7.º do decreto n.º 471, de 24 de Junho de 1916, serão abertos pela Direcção Geral da Contahilidade Pública o crédito ou eréditos necessários, a favor do Ministério .das Finanças, e a inscrever na tabela das despesas do mesmo Ministério, em capítulo e artigo e pel importância que em diploma especial fôr determinado. j
+
+Art. 2.º À medida que a Intendência dos Bens dos Inimigos realizar receitas por fórça da execução do artigo 7.º do mencionado decreto, irá recmbolsando o Estado das quantias por êle pagas.
+
+art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Pagos do Govêrno da República, 81 de Julho de 1916. B... M... — António José de Almeida — Brás Mousinho de Albuquerque — Luis Pinto de Mesquita Curvalho -— José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Fernandes Costa—Joaguim Pedro Martins— António Maria da Sitra.

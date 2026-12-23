@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17352-1959-429466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17352-1959-429466
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/21200/10551056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15e6cdc6609ef9391e7e165fa02150f3e7152cb2db892a3fed8d1ef38de8d122
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +88,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:33Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17352
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21200/10551056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21200/10551056.pdf)
+
+Considerando a conveniência de criar o Centro de Comunicações da Armada:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aprovar e publicar o seguinte:
+
+1.º É criado o Centro de Comunicações da Armada (C.'C. A.), na directa dependência do chefe do Estado-Maior da Armada e destinado a processar e encaminhar as mensagens transmitidas por esta entidade ou a ela endereçadas.
+
+2º O GC. CG. A. serve também todos os organismos do Ministério da Marinha a ele ligados.
+
+3.º O C. €. A. é chefiado por um primeiro-tenente habilitado com o curso de aperfeiçoamento em comunicações.
+
+4.º À terminal telegráfica da Estação Radionaval Comandante N... R... é desligada desta estação e integrada no O. C. A.
+
+5.º É extinto o gabinete de cifra do Ministério da “Marinha, cujas funções passam a ser desempenhadas pelo C. C. A.
+
+6.º O CG. GC. A,, do ponto de vista técnico, de electrotecnia e de comunicações, fica subordinado à Direc-. ção do Serviço de Electricidade e Comunicações.
+
+Ministério da Marinha, 15 de Setembro de 1959. — “ O Ministro da Marinha, Yermando Quintanilha Mendonça Dias, -

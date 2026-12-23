@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2117-1915-420380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2117-1915-420380
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/24700/13261326.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2cb34940be6e3fe45e895637e6b12d99b2c5172d8f451b7553956ce7d3e511d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:03Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2117
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24700/13261326.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24700/13261326.pdf)
+
+Estando já a funcionar a Escola Normal Superior de Lisboa, e sendo das atribuições do Govêrno o deterthi-. nar quais os liceus centrais desta cidade, onde deve ser ministrada a prática pedagógica dos alunos da referida Escola;
+
+Considerando 'que é' conveniente não limitar êsse ensino prático a um único dos liceus centrais de Lisboa, com exclusão de todos os outros;
+
+Usando, da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+- Hei por bem, sob proposta do Ministro. de Instrução Pública, decretar'o seguinte: |
+
+Artigo 1.º A prática pedagógica a que se refere a segunda alínea do § 2.º do artigo 33.º do 'decreto com fórça de lei, de 21 de Maio de 1911, que criou as escolas normais superiores das Universidades dé Lisboa e de Coimbra, poderá ser ministrada nos Liceus Centrais de Camões, de Passos Manuel e de P... N..., da cidade de Lisboa.
+
+Art. 2.º Para a execução do artigo antecedente, comunicará. o director da Escola Normal Superior de Lisboa, a cada um dos reitores dos liceus acima menciona-. dos, a nota do grupo ou grupos, cuja prática pedagógica se deverá realizar nesse estabelccimento de ensino, a fim de se proceder à cleição dos professores de metodologias especiais, nos termos do § 1.º do referido artigo 33.º
+
+§ único. Na eleição dêstos professores terão os conselhos escolares dos liceus sempre cm vista a reconhecida e especial competência dos profossores escolhidos para o ensino. das metodologias especiais.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro. de Instrução Pública assim o tenha entondido e faça executar. Dado «nos Paços do CGovêrno da República em 27 de Novembro, e publicado em 3 de Dezembro de 1915. — Bernardino Machado — João Lopes da Silva Martins Júnior.

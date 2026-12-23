@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5702-1919-274869
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5702-1919-274869
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09810/10881088.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ab618c835ff1ac24c81f78b58f2a687a4038785cb7735cbf12a92ea93e2bc0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:23Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5702
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09810/10881088.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09810/10881088.pdf)
+
+Tendo-se reconhecido pelas experiências práticas realizadas em presença de peritos oficiais, e ainda em face dos relatórios dos mesmos, a conveniência e vantagem da aquisição para os serviços do exército português do invento «Sistema especial para a adaptação dos camiões e outros veículos de carga ao transporte de feridos e doentes», que constitni o objecto da patento portuguesa de invenção, com o núniero geral 9:886 e n.º 600 da clasge 14.º, concedida ao inventor J... G... C..., cidadão brasileiro, casado, residente em ..., à ....º andar, por diploma expedido pelo Ministério do Fomento, com data de 14 de Junho de 1917 e sua-adição de 22 de Março de 1918, » para todos os efeitos em pleno vigor:
+
+Em nomo da Nação o Govêrno da República Portaguesa- decreta, e eu promulgo, para valer como lei, o seguinte: . .
+
+Artigo 1.º O Govêrno da República Portuguesa, usando da faculdade que lhe confere o artigo 45.º do regulamento de 28 de Março de 1915 sobre: propriedade industrial, expropria amigávelmente o invento do «Sistema especial para adaptação dos camides e outros veículos de carga, ao transporte de feridos e doentes», qne constitui 0 objecto da patento portuguesa de invenção, com o número geral 9:836 e n.º 600 da classe 14.2, concedida ao inventor J... G... C..., cidadão brasileiro, e sua adição, mediante a indemnização de 70.000.
+
+Art. 2.º Fica o Govêrno da República Portuguesa autorizado por êste decreto a mandar pagar pelo Ministório da Guerra ao proprietário da patente a que se refere o artigo 1.º a importância consignada no mesmo artigo, na sua totalidade e por uma só vez, devendo êsse pagamento ser feito, após a publicação dêste decreto, pela verba «Despesas excepcionais resultantes da guerra».
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução dêste decreto com fôrça de lei pertencer, o cumpram € façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todos as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — J... po Canto » Castro Sriva ANTUNES — “Domingos Leite Pereira — António Joaquim Granjo— Amilcar da Silva Ramada Curto — Aútónio Maria Baptista—Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra-— Jorge de Vasconcelos Nunes — Imts de Brito Quimardes.
+
+E... DATADO

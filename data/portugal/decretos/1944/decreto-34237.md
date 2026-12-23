@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34237-1944-568148
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34237-1944-568148
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/27900/12611262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:08:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32881c81278044920539b4b579fb91da18a25295e1dc14cb20c7e91a93059b0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:08:15Z'
+  checked_at: '2026-12-23T19:05:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34237
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/27900/12611262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/27900/12611262.pdf)
+
+Com fundamento nas disposições do artigo 2.º do deereto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, à favor do Ministério da Educação Nacional, um crédito especial da quantia de 43.396$80, destinado a inscrever e a reforçar as seguintes dotações do orçamento do segundo dos mencionados Ministérios para o rorrente ano económico:
+
+CAPÍTULO 5.º
+
+Direcção Geral do Ensino Técnico Elementar e Médio Escola Industrial c C... B... M...
+
+A inscrever:
+
+Artigo 764.º — Remunerações certas ao pessoal em exercicio:
+
+1) Pessoal dos quadros aprovados por lei:
+
+laspirante. ...cc.c....
+
+Escola de Regentes Agricolas de Coimbra
+
+A inscrever:
+
+Artigo 786.º — Encargos administrativos:
+
+3) Pagamento de eerviços c encargos não especificados:
+
+b) Encargos com a avaliação dos prédios que interessam à Escola ...cccccco.. 1.676$80 Escola Prática de Agricultura C... S. B..., de Santo Tirso
+
+A reforçar:
+
+Artigo 808.º — Remunerações certas ao pessoal em exercício:
+
+3) Pessoal assalariado:
+
+Para satisfação dos encargos com o pessoal assalariado que, pela necessária e especial aptidão, tem o carácter de relativa permanência. Do e a O O a 38.320$00
+
+48.396$80 Art. 2.º São anuladas as seguintes importâncias nos capítulos 3.º e 5.º do orçamento do Ministério da Educação Nacional para o corrente ano económico:
+
+No artigo 423.º, n.º D) cc. 17%,.120800 No artigo 764.º, n.º 1), Escola Industrial O Co.
+
+mércio do Pôrto . . .....ccicccl. 8.400$00 No artigo 778.9, nº DD)... cc. 11.876$80 No artigo 811.º, n.º 1), alínea a) +. ........ 6.000$00
+
+43.396$80 “Este crédito foi registado na Direcção Cteral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 398.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém. Paços do Govêrno da República, 18 de Dezembro de 1944. — António Óscar DE Fragoso CARMONA — Ántento de Oliveira Salazar — Júlio Carlos Alves. Dias EBetelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves 4Álves C... — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11084-1925-210272
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11084-1925-210272
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/19800/11611162.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fb073e07ac533226c56273d7c7289fb9c7343914130ede519c31fe4cafe15bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:44Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11084
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19800/11611162.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19800/11611162.pdf)
+
+Considerando que a larga frequência que têm os cursos da Escola Industrial e C... B... M..., de ..., obriga a admitir em cada ano lectivo professores provisórios para a regência das disciplinas de língua pátria e francésa, e atendendo à necessidade de que nessa Escola seja professada a diseiplina de princípios de física e química e noções de tocnologia, criada pelo decreto n.º 10:287, de 12 de Novembro de 1924, suspenso pelo decreto n.º 10:361, de 29 do mesmo mês e ano;
+
+ba e et mm tt ii ee
+
+Tendo em vista e disposto nos artigos 162.º e 234.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918, e no decreto n.º 10:116, de 24 de S...- | bro de 1924;
+
+Usando da Faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 4.º É acrescentado ao quadro do pessoal docente da Escola Industrial o C... B... M..., de ..., um professor, a cargo do qual ficará a regência da língua francesa, ficando o actual professor de língua pátria e francesa apenas com a regência da disciplina de língua pátria.
+
+Art. 2.º É acrescentado ao plano de estudos da Escola Industrial oe C... B... M...- - res, de B..., a disciplina de princípios de física e química é noções de tecnologia, a qual ficará a cargo do professor de electrotecnia, que passará a figurar no quadro como professor de princípios de física e química e noções de tecnologia e electrotecnia.
+
+Art. 3.º Ficam revogadas todas as disposições em contrário e especialmente o decreto n.º 10:287, de 12 de Novembro de 1924.
+
+Os Ministros das Finanças e do Comércio e Comunieações assim o tenham entendido e façam executar. Pacos do Govêrno da República, 16 de Setembro de 1925. — ManveL Teixeira Gomes — Antônio Alberto Tôrres Garcia — Nuno Simões.

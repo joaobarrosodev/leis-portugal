@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42067-1958-342608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42067-1958-342608
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/28200/15621562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:45:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a82dd9327925120c2f3d45d25f84d4026216278473a5f19b02ce1d8d612ce82f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:45:53Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42067
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28200/15621562.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28200/15621562.pdf)
+
+Considerando que foi adjudicado ao comerciante Dr. K... S..., com escritório ma ....º, direito, da cidade de Lisboa, o fornecimento e montagem na respectiva oficina da Imprensa Nacional de uma máquina para impressão de formulá-, rios de formato variável, marca Goebel, de fabrico alemão, modelo Variforma 500, com vários acessórios;
+
+Atendendo a que, como se verifica da proposta apresentada pelo adjudicatário, para execução de tal fornecimento está fixado prazo que ultrapassa o presente ano económico, a contar da data da encomenda, resultando encargo a satisfazer em ano posterior âquele em que o contrato é celebrado;
+
+Com fundamento no disposto no ártigo 22.º e 8 1.º do Decreto-lsei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Imprensa Nacional de Lisboa a celebrar contrato no corrente ano económico com o comerciante Dr. K... S..., com escritório na ....º, direito, desta cidade, para fornecimento e montagem na respectiva oficina daquele estabelecimento de uma máquina para impressão de formulários de formato variável, marca Goebel, de fabrico alemão, modelo Variforma 500, com vários acessórios, pela quantia de 2:172.710$.
+
+Art. 2.º O encargo total deste contrato, no valor de 8:172.710$, será pago da seguinte maneira: 1:500.000$ no corrente ano económico e 672.710$ no ano económico de 1960. .
+
+Art. 3.º À entrega da importância de 1:500.000$$, a realizar por conta do orçamento do corrente ano económico, terá lugar logo que o respectivo contrato seja visado pelo Tribunal de Contas e o adjudicatário preste garantia bancária reputada idónea.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 29 de Dezembro de 1958. — Américo Deus Ronricues THomaz — António de Oliveira Salazar — Arnaldo Schulz — António Manuel Pinto Barbosa.

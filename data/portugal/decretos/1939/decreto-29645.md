@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29645-1939-198167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29645-1939-198167
+  content_url: https://files.diariodarepublica.pt/1s/1939/06/12700/05570558.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3dc8790d3c5f7c69bcf39f80b3727941cc2d060ac0588c5f820eee6e4b4249c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:17Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29645
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/12700/05570558.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/12700/05570558.pdf)
+
+O estabelecimento de uma linha aérea sôbre o Atlãntico Norte, ligando Lisboa aos Estados Unidos da América, com escala nos Açôres, permite, além da permuta de .malas-avião com êste arquipélago, transmitir com notável celeridade o correio aéreo para todos os destinos actualmente servidos por via New-York.
+
+Assim, entendeu o CGovêrno fixar desde já as sobretaxas postais respectivas, de molde a facultar ao público, a partir da primeira carreira regular, que oportunamente será anunciada, a utilização dessa nova linha aérea. - Por isso, é para dar cumprimento ao disposto na base v da lei n.º 1:959, de 3 de Agosto de 1937, se publica o presente decreto.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º As sobretaxas a aplicar às correspondências-avião que utilizem a via aérea Lisboa-Açõres-New-York são as que constam da tabela anexa a êste decreto e que dêle faz parte integrante.
+
+Art. 2.º As correspondências-avião expedidas dos Açõres, via Lisboa, para todos os destinos não indicados na tabela a que se refere o artigo 1.º dêste decreto aplicam-se as sobretaxas estabelecidas para as correspondências-avião originárias do continente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 1 de Junho - de 1939.— AxTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántô: mio de Oliveira Salazar — Duarte Pacheco. '
+
+Correio aéreo
+
+Correspondências-arião expedidas pela via aérea
+
+Lisboa-Açóres-New-York
+
+Tabela das sobretaxas
+
+Do continente - para os Açõres ou dos Açõres para 0 continente — 1575 por cada. 10 gramas ou fracção. Do continente ou dos Açõres para os seguintes destinos:
+
+Por cada 5 gramas ou fracção:
+
+Estados Unidos .....ccccccso... 8800 Alaska, A... Neerlandesas (St. M...,
+
+St. E... S...), B..., Bermudas, Canadá, Cuba, Dominicana (República), Haiti, llhas Virgens, J..., México e Pôrto Rico 4800 C... R..., Guadalupe, Guatemala, M...,
+
+Nicarágua, Panamá, S... T... . . 5500 Hawai ou Sandwich, Ionduras (República) e
+
+Honduras Britânico. . - 6800 A... N... A..., “Bonaire e Curaçao), Colômbia, Equa or; G..., Peru P e Venezuela . . cc TBOO Marianas (Ilhas) e co. 9800
+
+Ministério das Obras Públicas 6 » Comunicações, 1 de Junho de 1939.— 0 Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

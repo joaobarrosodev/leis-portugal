@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41149-1957-277821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41149-1957-277821
+  content_url: https://files.diariodarepublica.pt/1s/1957/06/13400/06110611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7dc8e0915f4b5f9d49616447951f30aa5afa6c45829bea46c6a83fa9043c3423
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:54Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41149
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/06/13400/06110611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/06/13400/06110611.pdf)
+
+Considerando que foi adjudicada à firma A... A... &... F... a conclusão de diversos trabalhos de construção civil nas instalações da esquadra n.º 13 do grupo de detecção, alerta e conduta da intercepção n.º 1, na serra da Estrela;
+
+Considerando que para a execução de tal obra está fixado um prazo que abrange parte dos anos económicos de 1957 e de 1958;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte :
+
+Artigo 1.º É autorizado o conselho administrativo do Estado-Maior da Força Aérea a celebrar contrato com a firma A... A... &... F... para a execução da empreitada referente à conclusão de diversos trabalhos de construção civil nas instalações da esquadra n.º 13 do grupo de detecção, alerta e conduta da intercepção n.º 1, da serra da Estrela, pela importância de 2:759.926$.
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, só poderá o conselho administrativo do Estado-Maior da Força Aérea despender com pagamentos relativos aos trabalhos executados, por virtude do contrato, as importâncias abaixo indicadas :
+
+Em 1957, 700.000$ ;
+
+Em 1958, 2:059.926$ e o que se apurar como saldo de 1957.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de -Junho de 1957. — Axróxio DE OLiveira SALAZAR — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz.

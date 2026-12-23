@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10929-1925-211581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10929-1925-211581
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/15800/07890789.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eca32589bda2590fe21f55fb2c19131b556ff2643905b5edcf9a580e0ad17104
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:00Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10929
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15800/07890789.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15800/07890789.pdf)
+
+Considerando que, por decreto de 15 do Junho de 1914, publicado no Diário do .Govêrno n.º 99, 1.º série, de 17 do mesmo mês 9 ano, foram cedidos, a título do arrendamento, à Câmara Municipal do concelho de Vaterreno do passal da freguesia de Alfena, para a construção de um edifício escolar ;
+
+Considerando que, embora a cessionária tenha pago a renda fixada, não iniciou até agora a construção da escola por lhe não ter sido concedido o subsídio que para êsse fim solicitou; |
+
+Considerando que à Junta de Freguesia de Alfena, pelo cidadão, ali residente, M... M... F... M..., para perpetuar a memória de sua falecida filha, foi oferecido construir à sua custa um edifício modêlo para instalação das escolas oficiais e residência dos professores; |
+
+Considerando que, para efectuar obra tam importante, carece a junta de freguesia de que lhe seja cedido todo o terreno do passal é também o antigo presbitério;
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos dos artigos 6.º da lei n.º 420, de 11 de Setembro de 1915, e 104.º da lei de 20 de Abril de 1911:
+
+Hoi por bem decretar que seja considerado sem efeito o decreto do 15 de Junho de 1914, publicado no Diário do Govêrno n.º 99, 1.º série, de 17 do mesmo mês e ano, cedendo, a título de arrendamento, à Câmara Manicipal do concélho de Valongo, distrito do Porto, 1:500 metros quadrados do terreno do passal da freguesia de Alfena para construção de um edifício escolar, e que todo o terreno dêsse passal bem como o antigo presbitério sejam definitivamente cedidos à Junta do Freguesia de Alfena para a construção de edifícios destinados à instalação das escolas de ensino primário geral, habitação dos professores, campo de gimnástica e do jogos e jardim, obras custeadas pelo benemérito cidadão M... M... F... M..., que renuncia a qualquer direito de propriedado, que pertence à cessionária. Esta obriga-se a pagar, para os efeitos do citado artigo 104.º da lei de 20 de Abril de 1911, à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Valongo, e Jogo após a publicação daste decreto, a quantia dg 10.000$ como indemnização.
+
+Êsto decreto será declarado sem efeito e os prédios cedidos reverterão à posse do Estado sem que a cessionária fique com direito a indemnização ou restituição no caso de so dar aplicação diversa da consignada a êsses prédios ou se as obras se não iniciarem e concluirem no prazo, respectivamente, de seis e vinte e quatro moesos.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de J... de 1925. — ManugL Terxeiga Gomes — Augusto Casimiro Alves Monteiro.

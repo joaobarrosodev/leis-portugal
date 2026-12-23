@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4551-1925-204473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4551-1925-204473
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/27100/18461846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8881e1f30c6c66210b002e300526021c30b542057d72c79e0a046575169e56a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:44Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4551
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/27100/18461846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/27100/18461846.pdf)
+
+Atendendo a que no regimento dos oficiais da armada não se atendeu à situação dos oficiais da armada que prestam serviço na Junta Autónoma das Obras do Novo Arsenal, visto êste organismo não ser de carácter permanente;
+
+Mas não sendo justo que aos oficiais que estão prestando serviço naquele organismo, que estão na situação de serviço na armada, deixe de se lhes contar tirocínio para promoção :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, o seguinte:
+
+O serviço de direcção nas repartições da Junta Autónoma das Obras do Novo Arsenal, prestado pelos oficiais engenheiros construtores, médicos e de administração, é - equiparado, em cada uma das classes e postos, ao indicado respectivamente nas condições 2.º dos artigos 213.º, 214.º, 231.º e 282.º, 3.º do artigo 286.º e 2.º do artigo 287.º do regimento dos oficiais da armada, aprovado pelo decreto n.º 11:306, de 30 de Novembro de 1925.
+
+Paços do Govêrno da República, 16 de Dezembro de 1925. — O: Ministro da Marinha, Fernando Augusto Pereira da Silva.
+
+Rectificação
+
+Tendo saído com inexactidões o decreto n.º 11:293, publicado no Diário do Govêrno n.º 258, 1º série; de 28 de Novembro de 1925, rectifica-se o seguinte:
+
+No preâmbulo do decreto, p. 1704 do Diário do Govêrno, 1.º coluna, linha 40.º, deve-se substituir o ponto final por uma vírgala e ler, seguidamente, «o com material marítimo mobilizável».
+
+No artigo 20.º, 9.º linha, deve-se eliminar o ponto final e, seguidamente, ler «nessa qualidade».
+
+Repartição do Gabinete, 17 de Dezembro de 1925. — -O Chefe do Gabinete, A... C... F... C..., capitão de fragata.
+
+eram ESEC mr

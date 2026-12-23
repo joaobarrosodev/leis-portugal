@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16662-1929-354949
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16662-1929-354949
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/07000/07150715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5df0c0b39fa40491b0640b4ec6e035627bfa18d4314f2f682dc1f2cd0d67b0ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +94,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:04Z'
+  checked_at: '2026-12-23T19:04:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07000/07150715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07000/07150715.pdf)
+
+Considerando que o Instituto Médico Pedagógico, secção que «4 Casa P... L... mantém desde 1914 na T... das Terras, a Santa Isabel, é um importante estabelecimento de educação e cura de atardados, gagos e outros nervosos, e que muito valiosa tem sido a sua assistência em vários estabelecimentos de ensino dependentes: do Ministério da Instrução Pública; i
+
+Considerando o papel que o Instituto pode vir a desempenhar quando dentro do Ministério da Instrução Públiea, não só como centro de educação mas também come selector e orientador na instalação de escolas e classes de ortofrenia e ortofonia; ' S
+
+Usando da faculdade que me confere o n.º 2.º do artiszo 2.º do decrete n.º 12:740, de 26 de Novembro de 1926, por fôrea do disposto no .artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Mk nistros de todas as Repartições: EO
+
+Hei por bem decretar, para valer como lel, o se. guinte: | oo oo -Ártigo 1.º É desanexzado da Casa P... L... e transferido para o Ministério da Instrução Pública, de euja Secretaria Geral ficará directamento dependente, o Institute Médico Pedagógico, secção para crianças anormais, que aquela instituição de beneficôncia mantém na T... das Terras, a Santa Isabel. em
+
+§ único. O Instituto Médico Pedagógico passa a de. R... I... A... A... C... Fer-
+
+Art. 2.º O edifício onde funciona o Instituto, bem como todo a mobiliário, aparelhagem, material e mais pertences são cedidos gratuitamente ao Ministério da Instrução Pública. SN o
+
+Art. 3.º O quadro do pessoal é constituído pelos fimcionários que ali prestavam serviço em Fevereiro dêste o.
+
+: Art. 4.º Para ocorrer às despesàãs com o pessoal, alt mentação dos alunos, material e diversos, até o fim do corrente ano económico, serão transferidas do erçanzento do Ministério da Interior para e do Ministério da Ioestrução Pública às verbas correspordentes. . CG
+
+Art, 5.º Ne ano cconómico futero serão inscritas no orçamento do Ministério da Imstrução Públiea as verbas necessárias so fancioramento do E... A... A... C... F.... |
+
+Art. 6.º No Instituto de António Aurélio da Costa Ferreira poderá. a Cása P... L... colocar até vinte erianças anormais do seu internato. oo
+
+S único. Tadas as criznças anormais que em Fevereiro última existiam no Instituto Médico Pedagógico ingressam no Instituto de António Aurélio da Costa Fer-Teira. '
+
+Art. 7.º À Seeretarin Geral do Ministâário da Instroção Pública elaborará o regulamento do Instituto de Antório Aurélio da Costa Ferreira. !
+
+Art. 8.º Fica revogada a logistação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram à façam eumprir e guardar tam inteiramente como nêle se contém. —
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno: da República, em 27 de Março doe 1929. ——A... Os-CAR DE F... CARMONA — José Vicente de Freitas— Mário de Figueiredo— António de Oliveira Salazar— Júlio Ernesto de Morais Sarmento — Aníbal de Mesquita Guimarães — Manuel Carlos Quintão Meireles — José Bacelar Bebiano— Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29631-1939-198120
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29631-1939-198120
+  content_url: https://files.diariodarepublica.pt/1s/1939/05/12100/04110411.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 47c053ece6dd5581731466e45abdd4249049c4c083ee1cbd79af64c519f57327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:07Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29631
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/05/12100/04110411.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/05/12100/04110411.pdf)
+
+À Câmara Municipal de Oeiras requereu a expropriagão por utilidade pública urgente, nos termos do decreto com fôrça de-lei n.º 17:508, de 22 de Outubro de 1929, do edifício conhecido por «Cocheiras do Marquês» e de uns terrenos anexos, destinados à nova instalação dos Paços do Concelho.
+
+O processo foi instruído de harmonia com os preceitos legais aplicáveis e dêle constam os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça, respectivamente de 21 de Março e de 10 de Maio de 1939. e. NA =
+
+Atendendo a que o Conselho de Ministros resolveu considerar de utilidade pública a expropriação;
+
+Usando da faculdade conferida pelo n.º 3.º do artigô 109.º da Constituição, o Govêrno decreta e eu promulgo 9 seguinte: .. o ,
+
+Artigo 1.º E autorizada a Câmara Municipal de Oeiras a expropriar por utilidade pública urgente, nos termos do decreto com-fórca de lei n.º 17:508, de 22 de Outubro de 1929, para instalação da nova sede dos Paços'do Concelho: e Cn = 4J70 prédio conhecido por «Cocheiras do Marquês», situado na vila de Oeiras e pertencente aos herdeiros do M... P..., que se compde de um edifício de dois pavimentos eom a, área coberta de DI4"2.84 de um logradouro, contíiguo à fachada nascente, com a área .de 104"2,49, confrontando. do norte é poente com nal n.º 11-1.º), do nascente com a Rua 7 de Junho de 1759 e do sul com o quintal da propriedade do Dr. L... B... G...;
+
+b) Um terreno anexo, com a área de 280"2,97, pertencente ao Dr. L... B... G... e que confronta do norte com o edifício chamado «Cocheiras do Marquês», do sul com terrenos do mesmo proprietário, do nascente com a Rua 7 de Junho de 1759 e do poente com o Largo Marquês de Pombal (variante da estrada nacional n.º 11-1.º).
+
+Art. 2.º As obras de adaptação dos referidos edifício e terrenos ao fim a que se destinam terão início no prazo de trinta dias, contado da data em que aquela Câmara Municipal entrar na posse efectiva dos mesmos edifício , e terrenos e estarão concluídas em 1 de Dezembro de 1940. q
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Maio de 1939. — AxtÓóxio Oscar DE FRAGOSO CARMONA -— António de Oliveira Salazar.
+
+T... LT COL ADDRESS OT O... o

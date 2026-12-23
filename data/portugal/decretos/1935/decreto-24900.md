@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24900-1935-467645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24900-1935-467645
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00800/00720073.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:18:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b9c2c0b12b9ed762512f2739982246e981a62d15b8265be1d9f65aa97126b3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:18:07Z'
+  checked_at: '2026-12-23T19:05:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24900
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00800/00720073.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00800/00720073.pdf)
+
+Senão já hoje insuficiente o número de enfermeiras especializadas para o cabal desempenho da função a que - 10 DE JANEIRO DE 1935 se destina a Maternidade Dr. A... C... e podendo, por outro lado, dispensar-se algum pessoal médico, o que tudo a prática e o tempo vieram demonstrar ;
+
+Considerando qne, admitindo a mesma Maternidade, como tirocinantes, alunas da escola de enfermagem e do carso de parteiras, prepara pessoal de enfermagem competente para futuras vagas;
+
+Considerando que estas medidas, sendo absolutamente indispensáveis, não representam contudo qualquer aumento de despesa;
+
+Tendo em vista o disposto nos artigos 9.º e 10.º do decreto n.º 19:410, de 5 de Março de 1931;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São extintos cinco lugares de médicos internos da Maternidade Dr. A... C..., e criado igual número de lugares de enfermeiras especializadas de 2.º classe, com os vencimentos da respectiva tabela.
+
+Art. 2.º É autorizada a Maternidade Dr. A... C... a admitir como internas, até ao número de dez, para efeitos de tirocínio, alunas da Escola de Enfermagem A... Ravara e do curso de parteiras da Faculdade de Medicina de Lisboa.
+
+& único. Podem porém permanecer na mesma situação de tirocinantes depois de concluídos os cursos é terão preferência, em igualdade de circunstâncias, para O preenchimento das vagas do enfermeiras especializadas de 2.º classe.
+
+Art. 3.º É extensivo a todo o pessoal contratado da Maternidade Dr. A... C..., na parte aplicável, o disposto no artigo 5.º e seu parágrafo do decreto n.º 23:765, de 14 de Abril de 1934.
+
+Art. 4.º Para os contratos dos médicos da Maternidade Dr. A... C... poderem' ser mantidos é in-“dispensável a apresentação anual de trabalhos da especialidade, sôbre os quais o director do mesmo estabelecimento emitirá parecer que fundamentará a manutenção ou rescisão do contrato.
+
+Publique-se e cumpra-se como nêle se contém,
+
+Paços do Govêrno da República, 10 de Janeiro de 1985. — Axtóxio Óscar DE Fragoso CarMONA — Henrique Linhares de Lima.

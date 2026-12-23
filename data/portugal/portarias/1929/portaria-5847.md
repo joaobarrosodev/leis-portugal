@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5847-1929-368979
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5847-1929-368979
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01000/00810081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 401c0ee267dc768b266b7e35b2f1e74a369734d650d7473307b1ac5fc6a8c5a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:12Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5847
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01000/00810081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01000/00810081.pdf)
+
+Tendo sido fixado em dois, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de oficios do juízo de direito da comarca de Caminha e tendo sido aposentado o oficial de diligências do segundo ofício, J... M... R... C...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º e artigo 4.º das disposições transitórias do mesmo Estatuto, que fique desde já extinto o lugar de oficial de diligências do terceiro oficio do juízo de direito da comarca de Caminha, passando para o segundo ofício os oficiais B... L... C... J... A... A... J..., respectivamente substituído e substituto do antigo terceiro ofício, e que, emquanto existirem três escrivães, seja 0 serviço dos oficiais de diligências de todo o juízo distribuído igualmente pelos dois oficiais que ficam existindo, conforme determinação do juiz de direito.
+
+Paços do Govêrno da República, 12 de Janeiro de 1929. - O Ministro da Justiça e dos Cultos, Mário de Figueiredo.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9262-1923-372017
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9262-1923-372017
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/25300/13841384.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:39:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a284dfba4f6470aa5e0eb91ae3870e69d071326ca0b8531002f2b8d11fd6001
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:39:23Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9262
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/25300/13841384.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/25300/13841384.pdf)
+
+Tornando-se de manifesta vantagem para o ensino e representando evidento economia para o Estado o anexar à Escola de Artes o O... B... M..., de ..., à Escola Comercial da mesma localidade, completando-se" e tórnando' mais profícuo o ensino das duas escolas sem necossidade de admissão de novo pessoal;
+
+Tenda em vista o disposto no § único do artigo 15.º e no artigo 103.º do decreto com fôrça de lei n.º 5:029, de 1 do Dezembro de 1918, e no § único do artigo 3.º do regulamento aprovado pelo decreto n.º G:146, de 3 de Outubro de 1919; ,
+
+PRM E Nag meato
+
+IMP NSA NACIONAL (O (I... U... da faculdade que me confere o n.º 3.º do. artigo 47.º da Constituição Política da República Portaguesa;'
+
+“ Sob proposta do: Ministro do Comércio e Comunica--. ções: .
+
+Hei por bem deeretar o seguinte:
+
+Artigo. 1.º E anexada à- Escola Comercial de Braga; que passará a denominar-se Escola Industrial e C... B... M..., a Escola de Marcenaria de: B... M..., da mesma cidade. .
+
+Art. 2.º. Q quadro do pessoal docente, administrativo e-menor da Escola Indtstrial e Comercial-de B... M... será constituído pelo pessoal pertencente às duas escolas a que se refere o artigo 1.º do presente decreto.
+
+Art. 8.º Transitam para a Escola Industrial c C... B... M... todo o pessoal e material das escolas anexadas; bem como as respectivas verbas que lhe estão consignadas no orçamento para o corrente ano econômico.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Novembro de 1923. — ManvgL Teixeira Gomes— Francisco Pinto da Cunha Leal — Pedro Góis Pita.
+
+da MO curto a Tor E dns

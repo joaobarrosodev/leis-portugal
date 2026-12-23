@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4373-1925-437271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4373-1925-437271
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c746b37b8f11cbe739c976e5add7f60f1d5d1afff7bbd7af587d8a9fd4471d43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:55Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4373
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf)
+
+Determina o artigo 8.º do regulamento dos serviços “de estatística agrícola, aprovado pelo decreto de 13 de dulho de 1918, que o manifesto das produções de milho de regadio e azeite so faça no periodo decorrido desde 1 de Outubro até 15 de Fevereiro de cada ano; mas |
+
+Considerando que surgiram dificuldades para aquisicão dos impressos. necessários na Imprensa Nacional, devido à falta de autorização legal para o respectivo pagamento dentro dos duodécimos, aprovados pelo Congresso da República Portugnesa, da proposta orçamental das despesas dêste Ministério no corrente ano económico ;
+
+Considerando portanto ter sido impossível dar cumprimento ao dispósto no mencionado artigo; '
+
+Considerando finalmente que os aludidos entraves já foram removidos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que o prazo estabelecido na alínea a) do artigo 8.º do regulamento dos serviços de estatística agrícola, aprovado pelo decreto n.º 4:634, de 13 de Julho de 1918, para o manifesto das produções de milho de regadio e de azeite, seja prorrogado até 15 do Abril do corrente ano.
+
+Paços -do Govêrno da República, -12 de Março de 1925. — OgMinistro da Agricultura, F... C... do' A... R.... RE I... N... DE L... .

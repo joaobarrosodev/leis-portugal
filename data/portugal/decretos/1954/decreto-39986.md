@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39986-1954-675837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39986-1954-675837
+  content_url: https://files.diariodarepublica.pt/1s/1954/12/28500/15461546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:15:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a79d4f48fdbf6f9a2083820e34e039e38c0925a1ad2f8050b12dcb3e86d94469
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:15:20Z'
+  checked_at: '2026-12-23T19:05:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39986
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/28500/15461546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/28500/15461546.pdf)
+
+Considerando que foi adjudicada a E... C... G... a obra de construção de arruamentos e acessos aos edifícios da base aérea n.º 6, no Montijo.
+
+Considerando que para a execução de tal obra, como se verifica no respectivo caderno de encargos, está fixado o prazo de cento e oitenta dias, que abrange parte do ano económico de 1954 e do de 1955;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto n.º 27 563, de 13 de Março de 1987;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Comissão Administrativa das Novas Instalações para a iMarinha a celebrar contrato com E... C... G... para a execução da obra de construção de arruamentos e acessos aos edifícios da base aérea n.º 6, no Montijo, pela importância de 320.000$.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Comissão Administrativa das Novas Instalações para a Marinha despender com pagamentos relativos às obras executadas, por virtude do contrato, mais de 200.000$ no corrente ano e 120.000$, ou o que se apurar como saldo, no ano de 1955.
+
+Pubique-se e cunipra-se como nele se contém.
+
+Paços do Governo da República, 22 de Dezembro de 1954. — Francisco Higino CraveIrRO LoPESs — Ântónio de Oliveira Salazar — Fernando dos Santos Costa — Artur Aguedo de Oliveira — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira.

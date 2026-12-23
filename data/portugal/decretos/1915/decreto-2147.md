@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2147-1915-419204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2147-1915-419204
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/26100/13611361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d435bc80e7667a84181b8d2e3453fe1a0807548da226f8d3ee02111dc52e4533
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:50Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2147
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26100/13611361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26100/13611361.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo acêrca do recurso n.º 15:129, relatado pelo vogal efectivo Dr. João Marques Vidal, c oportumamento interposto pola direeção da Companhia das Lezirias do Tejo e Sado do acórdão do Conselho da Dirveção Cleral das Contribuições e Impostos, quo so abstove de conhecer do recurso que 4 reclunante, ora recorrente, interpusera da resolução da junta das matrizes do concelho de Santarêm, pelo ter interposto fora do prazo legal; o
+
+Alegando a recorrente que só por equivoco O Conselho recorrido assim julgou, por isso que o prazo para 0 julgunento das reclamações pela junta é do vinte dias, nos termos do artigo 61.º do Código da Contribuição Pre-
+
+ASBBINATURAS O proço dos anúmulos 6 de &U6 «q Iluba, acres
+
+Somestro , «', ce « DG50 eldo do $0t do sêlo por anda um, dovoudo vir acompanhados das respostivas importâncias. As 2850 publicações Iitorárias do quo so recebam 2 cxum-Avulso: ató d pág., 404; cada 1. de 2 pág. 2 mais, 802 plares anunelame-so gratultamento. ' ial e, sendo assim, O recurso interposto em 9 do Fevereiro estava em tempo; contando, a partir da abertura “do cofre en 2 do Janeiro, dez dias pira as reclamações, vinto dias para o julgamento, o dez dias, findos aqueles, para recorrer ;
+
+Havendo a recorrento alegado de direito, tendo sido ouvido o Ministério Público e tudo visto c devidamento "ponderado : *
+
+Cortificando-se o Supremo Tribunal Administrativo da legitimidade das partes o da competência do recurso; é
+
+Atendendo a que a lei de 22 de Dezembro de 1913 concedia o prazo do dez dias, a contar da abertura dos cofros, para os contribuintes poderem reclamar nos tormos o para os oleitos dos artigos 121.º e seguintes do citado Código da Contribuição Predial; oo
+
+Atendendo a que, quanto a recursos, o § único do artigo 124.º manda quo estes sejam interpostos nos mosmos prazos o processados nos mesmos termos do que, no referido Código, so acha disposto para a organização das matrizos; mas, quanto ao prazo do julgamento das reclamações pelas juntas de matrizes, dispõe o artigo 125.º que Gle seja de dez dias o não de vinte, como se presereve no artigo 61.º; o não há dúvida do quo é aquelo o não êste o artigo mandado aplicar pela lei de 22 de Degembro, tanto mais que o § único do artigo 124.º só so refore aos prazos do interposição dos recursos o não aquele, dentro do qual-tem de julgur-so as reclamações dos contribuintos; e nestas condições ”
+
+Tendo na verdado sido interposto, fora do prazo, para o Conselho da Direcção Gorul das Contribulções o Impostos, o recurso da reclumanto, ora recorrento:
+
+Hei por hem, conformando-me com a consulta de Supremo Tribunal Administrativo, e sob proposta do Ministro das Finanças, decrotar à denegação de provimento no recurso, confirmando o acórdão recorrido.
+
+O Ministro das Finanças assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da República em 18, o publicado em 24 do Dezembro do 1915. — Beruardino Machado — Afonso Costa.
+
+—— ate ——
+
+MIMSTÉRIO DOS NEGÓCIOS ESTRANGEIROS

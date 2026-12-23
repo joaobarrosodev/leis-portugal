@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6872-1930-224386
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6872-1930-224386
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16700/14521452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 051500f8814bed5a1be52ef387e0a48e2ecb259d9e431504af17904040b42afb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:10Z'
+  checked_at: '2026-12-23T19:04:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6872
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16700/14521452.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16700/14521452.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo M... do Comércio e Comunicações, que, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefónicos, semafóricos e da fiscalização das indústrias eléctricas em vigor, sejam criados é abertos à exploração os postos telefônicos públicos de Almeirim e Alpiarça, do distrito de Santarém, e que às suas conversações sejam aplicadas as seguintes taxas:
+
+De Almeirim para Alpiarça ou reciprocamente 1800 De Almeirim e Alpiarça para:
+
+Santarém, Alcanhões, Fonte Boa, Vale de S... V... F... . . 1500. C... P.... Co 2800 Tôrres Novas, Entroncamento, Barquinha, C... P... R... 3500 Outras estações do distrito de Santarém 8550 Lisboa Por e er rr + 4800 Outras estações do distrito de Lisboa 3550 Estações do distrito de Leiria .. 3550 Estações dos distritos de Coimbra e Setúbal . +... Ce 4800 Estações dos distritos de Aveiro, Braga,
+
+Portalegre, Viseu e Pôrto (menos Penafiel) ..clccrccc 5500 Estações do distrito de Evora . 5850 Estações do distrito de Castelo Branco 6800 Estações do distrito de Viana do Castelo 7500 Estações do distrito de Vila Real . . 7550 Penafiel, as mesmas taxas aplicadas às estações do distrito de Santarém.
+
+Paços do: Govêrno da República, 16 de Julho de 1980. — O Ministro do Comércio e Comunicações, João Antunes Guimarães,
+
+(Para o' engenheiro administrador geral dos correios e telégrafos).

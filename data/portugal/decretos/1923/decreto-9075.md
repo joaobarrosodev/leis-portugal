@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9075-1923-318372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9075-1923-318372
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/18300/09430944.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d048a90b2b2a05069b07ab068a92d26b3354f0187fe2951ef8adede9f357bd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:28Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9075
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18300/09430944.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18300/09430944.pdf)
+
+Atendendo a que os emolumentos quo actualmente vigoram para os diferentes actos do registo civil, pel gua exiguidado, têm solicitado justas reclamações dos respectivos funcionários, a que urge dar solução;
+
+Usando da faculdade que me é conferida pelo n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa e atendondo ao quo mo foi proposto pelo M...- ' tro du Justiça e dos Cultos, no uso da faculdado quo lho confere 0 artigó 7.º da lei n.º 1:456, de 6 do Agosto de 1923: .
+
+. W... por bem decrotar o seguinte:
+
+- Artigo 1.º São aplicávois aos diferentes actos do registo civil todos os emolumentos constantes da tabela n.º 2, anexa à lei do 10 de Julho de 1912, multiplicados pelos seguintes coeficientos: pelo coeficiente D os emolumentos fixados ho n.º 35.º do artigo 2.º e os dos artigos 5.º e 8.º; pelo cocficiente 6 os referidos no n.º 36.º do artigo 2.º, o estabelecido na parto final do artigo 4.º, bem como os referidos no artigo 6.º; pelo conficiente 8 os referidos no n.º 33.º do artigo 2.º; pelo coeficionte 10 todos os restantes emolumentos estabelecidos pela aludida tabola, com excepção dos fixados nos n.º 7.º, 81.º, 92.º, 97.º, 38.º, 40.º 0 d2.º do artigo 2.º o dos fixados na 1.º parto do artigo 4.º, os quais continuam a ser regulados pela tabela aprovada pelo decroto n.º 6:421, de 97 de Fovoreiro de 1920, com as modificações ostabelecidas pela lei n.º 1:302, de 1U de Agosto de 1922.
+
+Art. 2.º Continuam cm pleno vigor todos os emolumentos não compreendidos no tabela a que se rofero o artigo anterior, estabelecidos por diplomas posteriores À lei de 10 de Julho de 1912, sendo a verba estabelecida pelo n.º 4.º do artigo 2.º, anexa a essa lei, simplesmente aplicável fora dos casos previstos no n.º 6.º do artigo 2.º da tabela aprovada pelo decreto n.º 6:421, de 27 do Fe vereiro de 1920,
+
+Art. 3.º Para execução do disposto no n.º 87.º do artigo 2.º da tabela anexa ao decreto n.º 6:421, de 27 de Fevereiro de 1920, fica o respectivo escrivão do inventário obrigado a fazer a entrega dos respectivos emolumentos, dentro de dez dias depois de recobidas as custas, ao conservador ou oficial respectivo.
+
+Art. 4.º Fica révogada a legislação em contrário. ' Pagos do Govêrno da República, 25 do Agosto de 128 AntÓxiO JOSÉ DE ALMEIDA — A... A... errão.
+
+B... TDT N... SSD TETO

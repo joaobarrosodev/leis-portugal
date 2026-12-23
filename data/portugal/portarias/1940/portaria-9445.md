@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9445-1940-189519
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9445-1940-189519
+  content_url: https://files.diariodarepublica.pt/1s/1940/01/02300/01010102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:13:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c28f89416a562aad3aa31f896ac9d2813b20eaf5dd3a26dce5a0e8f9e298955c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:13:30Z'
+  checked_at: '2026-12-23T19:05:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/02300/01010102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/02300/01010102.pdf)
+
+Tornando-se necessário facilitar à Caixa Geral de Depósitos, Crédito e Previdência o cumprimento do disposto no n.º 1.º da portaria n.º 9:410, de 20 de Dezembro de 1939: manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e das Finanças, esclarecer :
+
+1.º Que nas contas dos processos judiciais devem figurar as duas rubricas seguintes: «Conselho Geral da Ordem dos Advogados» e «Cofre de Previdência da Ordem dos Advogados», com a indicação discriminada das importâncias que, segundo as leis, são atribuídas àqueles Conselho Geral e Cofre de Previdência da referida Ordem.
+
+2.º Que as guias dos respectivos depósitos, também com a discriminação das correspondentes importâncias, devem ser duas, cada uma passada em triplicado, sendo um dos exemplares remetido à Ordem dos Advogados.
+
+Ministérios da Justiça e das Finanças, 27 de Janeiro -de- 1910. — M... R... J... — A... O...- veirá Salazar.
+
+DP WWW D[DD]>[—Ww>—Ww>—>—————— Comarca d...

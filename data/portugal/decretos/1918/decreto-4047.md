@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4047-1918-404083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4047-1918-404083
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07000/03500350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab030f850afc78458501b509ec1db16b458751e91d65f8adc7cc60f45379b01a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:49Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4047
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07000/03500350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07000/03500350.pdf)
+
+Tendo em vista o disposto no artigo 62.º da lei n.º 226, de 30 de Junho de 1914;
+
+Tornando-se necessário, para à indispensável amplitude e desafôgo do novo edifício da Escola de Farmácia “da Universidade do Pôrto, proceder-se à aquisição do mais 180 metros quadrados de terreno, nos termos da carta de lei de 26 de Julho de 1914;
+
+Usando da faculdade que me confere o artigo 47.º, n.º 3.º, da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte :
+
+Artigo 1.º Quo sejam expropriados, por utilidade pública, com destino à construção do novo edifício da Escola de Farmácia da Universidade do Pórto, 130 metros quadrados, correspondentes à expropriação de terreno edificado com duas casas de ilha, com frente para a T... C..., e uma casa contígua dependência da casa n.º 1 da mesma T..., pertencentes a A..., F... A..., casada com C... A... M..., confrontando do norte e nascente com prédios da expropriada, do poente com o novo edifício da Escola de Farmácia (já em construção) é do sul com o Largo e T... C....
+
+§ único. Que seja de seis meses o prazo para a expropriação.
+
+O Ministro da Instrução Pública o faça publicar, Paços do Governo da República, 3 de Abril de 1918. — S... Pais —Jusé Alfredo Mendes de Magalhães.

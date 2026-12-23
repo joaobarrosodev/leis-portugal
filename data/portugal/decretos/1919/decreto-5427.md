@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5427-1919-204231
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5427-1919-204231
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08300/06750675.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ec48dfd9a3f1dfefa25991a91fb51e389f370c8a3d3f1528bf86572954a2755
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:07Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5427
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08300/06750675.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08300/06750675.pdf)
+
+- Considerando que nas transmissões de propriedade, por título onoroso, quando pela avaliações feitas a requerimento dos contratantes ou dos secretários de finanças se reconhece que o valor dos prédios .ó superior ao declarado, são os contribuintes condenados nas custas do processo;
+
+onsiderando que nas transmissões de propriedade, por titulo gratuito, dando-se as mesmas circunstâncias, a condenação em custas sómente tem lugar no caso das avaliações terem sido requeridas pelos contribuintes ;
+
+Considerando que não há motivo plausível que justifique esta desigualdade, que só pode atribuir-se a uma omissão do regulamento de 23 de Dezembro de 1899:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º Se pelas avaliações requeridas pelos contribuintes on pelo secretário de finanças, nas transmis- cial; sões por titulo gratuito, se verificar que o valor dos bens é superior ao que pelos contribuintes foi declarado, serão estes condenados nas custas do processo, nas quais se incluirá o salário de todos os lonvados. .
+
+Art. 2.º Ficam revogadas as disposições regulamen- ções: tares em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com
+
+GTA força de lei competir, que q” cumpram e façam cumprir e guardar tam inteiramente como nele se contêm. -
+
+Os Ministios de todas as Repartições 6 façam: publicar. Pagos do" Govôrno da República, 22 de Abril de 1919.—- J... v... C... E C... S... Â...— António Maria Baptista — António Joaquim Granjo — Amilcar de Silva Ramada Curto — Vitor José de Deus de Nacedo Pinto— Xavier da Silva Júnior — J..., do P... M... — João Lopes Soares — Leonardo José Coimbra — Attyusto Dias da Silva — Jorge de Vaseqncetos Nunes — Luis de Brito Guimarães. |
+
+— Dom
+
+Direcção Geral das Contribuições e Impostos
+
++.º Repartição
+
+Decreto n.º B:dRS
+
+Considerando quo é nós concelhos da sua naturalidade que os empregados do corpo da fiscalização, dos impostos molhor podom exercor, com vantagem para 0 serviço a cargo do mesmo corpo, as suas funções, por isso que é de presumir que af tenhâm mais perfeito conhecimento das condições fiscais do cada contribuinte;
+
+Considerando que 8 actual situação econóinica dêstes emprogados pode, em párto, ser niólhórada com os recursos «-Que mais fácilmente' disponham nossas terras, “pela 'sua mais' próxima residência da do pessoas de família que os auxiliem ;
+
+Considorando que tais funexnários, exorcerdo funções semelhantes às de todo o restante pessoul das repartições de finanças, são os únicos aos quais é vedado, segundo as leis vigentes, prestarem serviço nos concólhos da sua naturalidade; -
+
+"- Considerando que os funcionários que não cumprirem fielmente com os seus deveres são disso responsáveis disciplinarmente, facto que tanto se pode dar nos von. celhos de sua naturalidade como em quaisquer outros:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar que sejam. revogadas as disposições do artigo 125.º do regulamento aprovado por decreto do 9 de. Agosto de 1902. -
+
+O Ministro das Finanças o faça publicar. Paços do Govêrno da República, 22 de Abril de 1919. — João DO CANTO E CasTRO SILVA ANTUNES — Amilcar da Silva Ramada Curto. -

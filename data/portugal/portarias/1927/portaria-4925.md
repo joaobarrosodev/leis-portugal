@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4925-1927-688783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4925-1927-688783
+  content_url: https://files.diariodarepublica.pt/1s/1927/06/13600/12231223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2dfd0967caf49abe0786737ab7602f43fe64115f509179c0a1ab7abcb287618e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:45Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4925
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/13600/12231223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/13600/12231223.pdf)
+
+Considerando que a falta de pessoal telegrafista da mada, nos diversas serviços radiotelegráficos, é bastante sensível;
+
+' Considerando que os quadros respectivos se acham incompletos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que, provisôriamente, sejam reduzidas as lotações do pessoal telegrafista dos diversos navios da armada e bem assim fixar as lotações dos postos fixos radiotelegráficos da armada, pela forma seguinte:
+
+Navios tação Adamastor. «2. c cre.
+
+República . «cc. clico
+
+V... G... ..
+
+C... A... . a... o.» as. 0... s.
+
+Beira. cc... e...» . E)
+
+Bengo. «ca. e...» .
+
+Ibo. cc cc. . vos. .. .
+
+Raúl Cascais. . . evo is .. .a “o iu 0 ... .. .
+
+Daire «cc... o. . ls “o... ... a B... C... cervo. Albacora . ..
+
+Gil Eanes . .. e cw GO AD 39 pd poa fia fel RO dd AS fd fá fuel qd fas FA O 9 O A 4 P... A... P... L... . . o... ..
+
+MN. B. Sagres . Y. a . . o... o... ... ..
+
+Vouga 1. q.
+
+Guadiana « .. e ...
+
+Á.... cc... e... .. .
+
+Sado . .
+
+Tâmega . ..
+
+Aviação Marítima. “o
+
+Escola Naval .'. e... . sa
+
+Postos fixos
+
+M... . . ...ccccccc cc. 15 Gravato. +... Ce. cc. 15 Boa Nova. . .. cv. Cc... 7 Lavadores. +. ... . Cc ea 7 Faial. .cclcllllcccl cr aaa . 6 Funchal. ....lcclccrccccccrra.o B Cascais — Radiogoniómetro. . «. ... «vc. T Central do Comando Geral. . .. cc. v0.0. 6
+
+(a) Canhoneira em estação naval.
+
+Pagos do Govêrno da República, 30 de Junho de 1927. — O Ministro da Marinha, Jaime Afreixo.

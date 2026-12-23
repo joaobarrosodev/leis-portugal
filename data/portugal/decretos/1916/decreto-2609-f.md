@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-f-1916-626024
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-f-1916-626024
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/17903/848CCC848DDD.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:24:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f622831953a1a65ad5e9137861a85ae6d5cdc1cb4b70c3c4b35dad5216c516e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:24:11Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2609-F
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17903/848CCC848DDD.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17903/848CCC848DDD.pdf)
+
+Tendo o comandante geral da guarda nacional republicana ponderado as dificuldades com que estão lutando os comandantes das diversas uridades para, dentro do auxilio fixado por lei, fornecerem às praças da referida guarda uma alimentação conveniente, exigida pela natureza dos serviços que prestam, em virtude do encarecimento dos géneros de primeira necessidade :
+
+Hei por bem, sob proposta do Ministro do Interior, e no uso das faculdades que me conferem as leis n.º 373, de 2 de Setembro de 1915, o 491, de 12 de Março do corrente ano, ouvido o Conselho de Ministros, decretar o seguinto:
+
+Artigo 1.º E aumentado, em mais 405 diários por cada praça arranchada, o auxílio para rancho das praças da guarda nacional republicana, emquanto subsistirem as actuais circunstâncias anormais.
+
+Art. 2.º A despesa resultante da providência a que se refere o artigo anterior será satisfeita, no actual ano económico, nos termos do artigo 4.º da lei n.º 550, de 26 Maio último, pela dotação de 5300.0008 consignada na tabela n.º 3 da citadalei, para o Ministério do Interior.
+
+Art. 3.º O Govêrno, pelo Ministério do Interior, promoverá a inclusão no Orçamento de 1917-1918 das verbas necessárias para satisfação da providência ordenada por êste decreto.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior e os das mais Repartições assim o tenham entendido o façam executar. Pagos do Govêrno da República, 4 de Setembro de 41916. — Bex-NARDINO M... — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — A... C... — J... M...: R... N... E... suplemento é distribuido com o «Diário do Govêrno» de 7'de Setembro de 1946.
+
+848-DDD
+
+M... — Vitor Ilugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — - Joaquim Pedro Martins —- António Maria da Silva.

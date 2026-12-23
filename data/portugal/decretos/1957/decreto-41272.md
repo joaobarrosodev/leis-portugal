@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41272-1957-254633
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41272-1957-254633
+  content_url: https://files.diariodarepublica.pt/1s/1957/09/21000/08870888.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:06:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 365266572dcb578e3e39e803d41c62dc1963f8ebcd8b1b13a937db6aaab7e172
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:06:01Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/09/21000/08870888.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/09/21000/08870888.pdf)
+
+Tendo surgido dúvidas acerca da linha divisória entre as freguesias de P... P..., concelho de Bragança, procedeu-se ao estudo necessánio para o seu esclarecimento;
+
+Considerando o resultado do estudo efectuado pelo Governo Civil de Bragança, com o qual concordaram os corpos administrativos interessados;
+
+Tendo sido observadas as formalidades previstas no artigo 12.º do Código Administrativo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte: .
+
+Artigo único. O limite entre as freguesias de P... P..., concelho e distrito de Bragança, é definido por uma linha orientada ma direcção norte-sul, com início a norte, na marra do Pica-Porco, seguindo dali à marra das Antas e desta a um marco agora colocado em substituição de outro que ali existiu, Junto à fraga de Fonte do S..., deste ponto ao marco do Alto das Cabanas, a 1020 m do anterior, e daqui ao de Ciradelha, junto à estrada de Roças, 200 m adiante, e, em linha T..., sempre na direcção sul, continua por mais 300 m, até ao marco colocado no sítio da Tapada, junto ao caminho público'e a 30m da estrada de Bragança-Izeda, que cruza, prosseguindo à margem da mesma estrada até ao quilómetro 26, onde se encontra outro marco, por mais 1600 m; deste ponto a linha seguirá até ao marco do Cabeço da Nogueira, 200 m a sul, para 888:
+
+terminar no Alto do N..., a 200m daquele, na mesma orientação, mum último marco que assinala a convergência dos termos das freguesias de Pinela, P... S....
+
+§ único. A Câmara Municipal de Bragança procederá, no prazo de sessenta dias, à colocação de marcos, onde se tornem necessários, de modo que fiquem bem patentes os limites fixados neste artigo.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 17 de Setembro de 1957. — Francisco Hicino CravEIRO LOPES — Antómio de Oliveira Salazar — Joaquim Trigo de Negreiros.

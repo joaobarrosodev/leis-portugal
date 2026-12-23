@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5758-1919-275206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5758-1919-275206
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09814/12231223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12bb28a9aa1b78a3dbf53e9d6f636de3db3fe287d6540d647ad29832ec77fd20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:52Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5758
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12231223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12231223.pdf)
+
+Não tendo o decreto n.º 5:408, de-17: de Abril de 1919, abrangido os oficiais dos quadros auxiliares dos serviços de engenharia, artilharia e do secretariado militar que so acham em iguais condições e sendo de justiça que a mesma doutrina lhes seja aplicada:
+
+Em nome da Nação, o tivvârno-da República Portaguesa decreta, e- eu: promulgo, para. valer como lei,.o seguinte: . o
+
+Artigo 1.º É extensivo Ros coronéis dos quadros auxiliares dos serviços de engenhgria e artilharia. o do. secretariado militar que passaram à situação de reserva nos termos-do artigo 3.º do decreto n.º 4472, do 22 de Junho do 1918, a doutrina do deereto n.º 5:408, de 17 de Abril do corrente ano.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-so portanto que todas às autoridades, a quem o conhecimento e a execnção- do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contém.
+
+Os Ministros de todas:as- Repartições assim o tenham entendido e façam publiegt. Paços dg G... R... pública, 10-de Maio de 1919:— J... Do. Canto É. C... S.... Anmunks— Domingos Leite Pereira — Amtônio Joaquim Grano — A... S... R... Curto-— António Maria Baptista — V... «J... D... M.... P...-— Xavier da Silva Jíniar— J...: do Patrocinio. M... — João Lopes Sourea — Leonardo José Coimbra-— Jorge de Vasconcelos Nines-— Luis de Brito Guimardes. ut een pre o, 1º Rapartição

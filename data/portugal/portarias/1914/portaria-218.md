@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/218-1914-486709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/218-1914-486709
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/15200/07630763.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9cf099b4ce33f2c139b70d282b77ce6a01125825c5944733636681a4974c13cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:45Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 218
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15200/07630763.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15200/07630763.pdf)
+
+Atendendo a que, por decreto 'n.º 766, de 18 do corrente, está o Govêrno autorizado a proceder à instalação dos armazêns gerais industriais necessários para auxílio das indústrias que mais atingidas são pelo estado “anormal em que se encontra a Europa:
+
+Manda o Govêrno da República Portuguesa, em harmonia com as disposições do mencionado decreto n.º 766, que seja instalado em Setúbal um armazêm'/geral industrial des- , tinado a auxiliar as indústrias que se ocupam do fabrico de conscrvas alimentícias, e que ficará subordinado ao disposto no decreto n.º 766, datado de 18 do corrente, e ao regulamento para execução do mesmo decreto, aprovado por decreto n.º 783, de 21 do corrente.
+
+Na árca dêste armazêm ficam compreendidas as secções de depósitos de: Pederneira, Almada, Cascais, Cezimbra, Peniche e Santiago do Cacêm.
+
+Para os efeitos do prescrito no artigo 30.º do decreto n.º 766, de 18 do corrente, sio nomeados:
+
+Para chefe de armazêm, E... J... D... M... S....
+
+Para amanuense, G... S... V....
+
+Para ficl de armazêm, A... C... M... C.... .
+
+Dada nos Paços do Governo da República, e publicada em 26 de Agosto do 1914.=-O Ministro do Fomen- ' to, João Maria de Almeida Lima.

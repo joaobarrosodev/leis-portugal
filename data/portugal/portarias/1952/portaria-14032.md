@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14032-1952-669168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14032-1952-669168
+  content_url: https://files.diariodarepublica.pt/1s/1952/08/16900/07970797.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06c4a6593dacd2d0f1fede61804472b3a4a1762a7c404ac5dfe9887eb6f7e5c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:20Z'
+  checked_at: '2026-12-23T19:05:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14032
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/16900/07970797.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/16900/07970797.pdf)
+
+Atendendo ao que foi requerido no sentido de ser autorizado o regime de draubaque na provincia de Cabo Verde para óleo de amendoim, azeite de oliveira e folha-de-flandres, destinados à indústria local de conservas de peixe;
+
+Ouvido o Conselho Superior Técnico das Alfândegas do Ultramar :
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 2.º do Decreto n.º 32:115, de 1 de Julho de 1942, o seguinte :
+
+1.º É concedido o regime de draubaque, na província de Cabo Verde, para a importação de óleo de amendoim, azeite de oliveira e folha-de-flandres a empregar na indústria local de conservas de peixe.
+
+2.º Por cada lata de 135 gramas exportada serão restituídos os direitos correspondentes a 28 mililitros de óleo de amendoim e azeite e a 458,5 de folha-de-flandres.
+
+Ministério do Ultramar, 2 de Agosto de 1952. — O Ministro do Ultramar, Manuel Maria Sarmento Rodriues.
+
+á Para ser publicada no Bolerim Oficial da provincia de Cabo Verde. — M. M. S... R....

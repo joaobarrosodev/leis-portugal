@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3066-1917-270249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3066-1917-270249
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05300/02210221.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5773708686b28a6b267204c38c602dcd8908a7587b476b36e9130b6688e6c13a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:49Z'
+  checked_at: '2026-12-23T19:04:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05300/02210221.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05300/02210221.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 90.º do decreto, com fôrça de lei, de 20 de Abril de 1911: hei por bem decretar que à Junta de Paróquia da freguesia de Paço de Sousa, do concelho de Penafiel, distrito do Pôrto, seja cedida, a titulo de venda, uma pequena capela, da invocação de Santo Amaro, a qual, alêm de ser desnecessária ao culto, que já ali so não exerce, não tem valor artístico nom histórico, para ser demolida e dar por isso mais largura à uma avenida que da estrada nacional vai direita ao antigo mosteiro de Paço de Sousa, mediante à quantia de 19%, ou sejam 123 pelo terreno e 78 pelos materiais, telha, madeiramento e alvenaria, quantia que será eatregue pela mencionada Junta de Paróquia à Comissão Central de execução da citada lei, por intermédio da sua delegada no dito concelho do Penafiel, sem direito para a Junta a qualquer outro ou outros objectos, alêm dos referidos, devendo tudo o que na mesma capela possa ser. aproveitado para o culto ser transferido para o mosteiro de Paço de Sousa, com a vigilância da respectiva comissão concelhia, ou de pessoa da sua. confiança.
+
+Paços do Grovêrno da República, 5 de Abril de 1917.— BERNARDINO MACHADO — Luis de Mesquita Carvalho.

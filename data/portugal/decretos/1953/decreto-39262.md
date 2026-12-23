@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39262-1953-641994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39262-1953-641994
+  content_url: https://files.diariodarepublica.pt/1s/1953/07/14000/09030903.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:35:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04936cafd735b2996cccb76493a133682c6f3938cb7ee25a37a0c93b101b3d42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:35:15Z'
+  checked_at: '2026-12-23T19:05:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39262
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/07/14000/09030903.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/07/14000/09030903.pdf)
+
+O Conselho Econômico e Social das Nações Unidas, em sessão de 27 de Maio de 1952, sob parecer da Organização Mundial da Saúde, considerou susceptíveis de produzir toxicomania determinados produtos químicos sintéticos, e esta decisão foi comunicada ao Governo Português pelo Secretariado-Geral das Nações Unidas.
+
+Ouvido o Conselho Superior de Higiene e Assistincia Social, reconhece-se a conveniência de submeter alguns desses produtos, que já se utilizam no País, ao rogime legal de importação e comércio de estupefacientes.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e en promulgo o seguinte:
+
+Artigo único. À partir da publicação deste decreto ficam sujeitos ao disposto no Decreto n.º 12 210, de 24 de Agosto de 1926, os seguintes produtos :
+
+«) Etil-cetona (hidroxifenil-3)-4 metil-1-piperidil-t, a que corresponde a fórmula Ci B... N..., seus sais O preparados, dos quais são conhecidos no comércio os denominados «Cetobemidone», «C...» e «Ketogan» ;
+
+b) Difenil-4.4 dimetilamino-6 heptanona-3, a que corresponde a fórmula Ca 1h; NO, seus sais e proparados, dos quais são conhecidos no comércio os denominados «Methadone» (nome comum internacional adoptado pela Organização Mundial da Saúde), «Amidone», «Ketalgine», «Physeptone», «Polamidon» e outros;
+
+c) Hidroxi-3 N-metilmorfinona, a que corresponde a fórmula Ci; Fhz NO, seus sais e preparados, dos quais -são conhecidos no comércio os denominados «Dromorane» e «Methorphinane».
+
+Publique-se e cumpra-se como nele se contém.
+
+Pagos do Governo da República, 3 de Julho de 1953. — Fraxcisco Higixo Craveiro Lopes — A... O... Salazar -- Joaquim Trigo de Negreiros.
+
+MINISTÉRIOS DAS FINANÇAS E DA ECONOMIA

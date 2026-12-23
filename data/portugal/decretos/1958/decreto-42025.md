@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42025-1958-340598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42025-1958-340598
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27300/14211422.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46c6a8b7d19ac943853de733aabfe5c27fc3e9da9d3c04e687c8cc5c2d6274fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,98 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:45Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42025
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14211422.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14211422.pdf)
+
+Com o fim de proceder à substituição de diversos tracados telefónicos em fios nus, necessita a Administração-Geral dos Correios, Telégrafos e Telefones de adjudicar o fornecimento e montagem de cabos aéreos com isolamento e manto de plástico. O encargo reparte-se por mais de um ano económico; há que dar cumprimento ao disposto no artigo 22.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Tica a Administração-Geral dos Correios, Telégrafos e Telefones autorizada, nos termos e para os efeitos do artigo 22.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957, a celebrar contrato com a Siemens, Companhia de Electricidade, S. A. R. L,, para o fornecimento e montagem de cabos aéreos com manto de plástico, ligando diversas redes telefónicas do continente, pela importância de 5:360.430$20.
+
+Art. 2.º A liquidação deste encargo deverá repartir-se pelos anos económicos de 1959, 1960 e 1961, despendendo-se no primeiro destes anos o valor máximo de 3:216.258$20, em 1960 a quantia de 1:072.086$, acrescida do que se apurar como saldo no ano de 1959, e em 1961 a diferença de 1:072.086$, acrescida do saldo que eventualmente se apurar no ano anterior.
+
+Publique-se e cumpra-se como nele se contém,
+
+Paços do Governo da República, 17 de Dezembro de 1958. — Américo Deus Ropricues THomaz — António de Oliveira Salazar — António Manuel Pinto Barbosa — Carlos Gomes da Silva Ribeiro.
+
+Despacho
+
+Determino, nos termos da base Ir da Lei n.º 1959, de 3 de Agosto de 1937, que seja efectuada no orçamento da despesa ordinária da Administração-Geral dos Correios, Telégrafos e Telefones em vigor no ano econômico corrente a seguinte transferência de verba: Artigo 22.º «Encargos administrativos»:
+
+Do n.º 4) «Abono de famíliav . . ...... — 109.500$00 Pata o n.º 5) «Pagamento de serviços e encargos não especificados» . . ........ + 109.500$00 Administração-Geral dos Correios, Telégrafos e Telefones, 12 de Dezembro de 1958. — O Correio-Mor, C... S....
+
+mea De meme
+
+Administração-Geral do Porto de Lisboa
+
+Declara-se que, por despacho do Conselho de Administração de 10 do corrente, foram autorizadas as modificações das seguintes verbas do orçamento privativo da Administração-Geral do Porto de Lisboa, nos termos do artigo 37.º do Decreto-Lei n.º 36 976, de 20 de Julho de 1948:
+
+Reforços
+
+Despesas com o pessoal:
+
+Artigo 3.º «Outras despesas com o pessoal»:
+
+1) «Ajudas de custos. . cc. cc... + 10.000$00
+
+Pagamento de serviços e diversos encargos :
+
+Artigo 12.º «Encargos administrativos»:
+
+14) «Abono de familias .......... + 10.000$00 Artigo 13.º «Outros encargos»:
+
+10) «Prémios e medalhas (artigos 81.º, 88.º e
+
+90.º do Decreto-Lei n.º 36 976, de 20 de
+
+Julho de 1948)» .. ....l.... + 5.000$00
+
++ 25.000$00 Ânulações
+
+Despesas com o pessoal:
+
+Artigo 3.º «Outras despesas com o pessoal»:
+
+3) «Abonos para falhas (artigo 82.º do Decreto-Lei n.º 36976)» ........ — 10.000$00 Pagamento de serviços e diversos encargos:
+
+Artigo 12.º «Encargos administrativos»:
+
+13) «Subsídios vitalícios nos termos do artigo 115.º do Decreto-Lei n.º 36976» — 10.000$00 Artigo 13.º «Outros encargos»:
+
+11) «Encargos com obras e instituições de carácter social e cultural, nos termos do artigo 91.º do Decreto-Lei n.º 36 976, de
+
+20 de Julho de 1948 [alineas a), db) ec) — 5.000$00
+
+— 25.000$00 Administração-Geral do Porto de Lisboa, 13 de Dezembro de 1958. — O Presidente do Conselho de Administração, S... S... N....
+
+— req
+
+Administração dos Portos do Douro e Leixões De harmonia com o preceituado no artigo 24.º do Decreto-Lei n.º 36 977, de 20 de Julho de 1948, se publica que, por meu despacho de hoje, proferido ao abrigo do disposto no artigo 9.º, n.º 5.º, do mesmo diploma, autorizei a seguinte transferência de verba no orçamento desta Administração para o corrente ano económico :
+
+Pagamento de serviços e diversos encargos:
+
+Artigo 12.º «Outros encargos»:
+
+Do n.º 7) «Constituição de fundos especiais» :
+
+b) «Fundo de Melhoramentos (artigo 20.º, alinea a) do artigo 21.º e artigo 22.º da lei orgânica)» . . ....... — 150.000$00 Para o n.º 4) «Encargos de empréstimos» :
+
+e) «Amortização da importância abonada pelo Estado por conta do empréstimo para portos, na parte referente ao porto de Leixões». . ....... —- 150.000$00 Administração dos Portos do Douro e Leixões, 13 de Dezembro de 1958. — O Presidente do Conselho de Administração, interino, F... J... A... M....

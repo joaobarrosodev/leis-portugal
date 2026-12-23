@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17337-1959-429243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17337-1959-429243
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/20400/10361036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f73b0418e3ff1cb3051f1d626cf844557660bbd794832de02bd7382ddfbc591
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:10Z'
+  checked_at: '2026-12-23T19:05:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17337
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20400/10361036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20400/10361036.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Educação Nacional, aprovar o R... P... E... L... C... S..., que baixa assinado pelo director-geral do Ensino Superior e das Belas-Artes.
+
+Ministério da Educação Nacional, 5 de Setembro de 1959. — Pelo Ministro da Educação Nacional, Baltasar Leite Rebelo de Sousa, Subsecretário de Estado da Educação Nacional.
+
+REGULAMENTO -
+
+DO PRÉMIO ENGENHEIRO LUÍS DE CASTRO E SOLA Artigo 1.º O prémio Engenheiro L... C... S... será atribuído, anualmente, ao aluno da Faculdade de Engenharia da Universidade do Porto que tenha completado a licenciatura em Engenharia de Minas durante o ano lectivo imediatamente anterior com mais elevada informação final, não inferior a 14 va-"lores.
+
+8 1.º Havendo dois ou mais alunos com a mesma informação final, o prémio será atribuído àquele que tenha mais elevada classificação média nas cadeiras sobre assuntos de minas e metalurgia.
+
+§ 2.º Nos anos em que não haja alunos em condições de receber o prémio será este retido para no primeiro ano em que se verificar a hipótese prevista no § 1.º ser atribuído ao aluno não premiado com mais elevada classificação média nas cadeiras referidas.
+
+§ 3.º Se o número de prémios acumulados exceder . o de alunos nas condições indicadas conservar-se-ão os restantes para 0 ano- seguinte em que a mesma hipótese se verificar, e assim sucessivamente.
+
+Art. 2.º O prémio será constituído pelo rendimento anual da importância de 200.000$ entregue pelos seus instituidores, que vai ser convertida em certificado de renda perpétua assentado à Faculdade. '
+
+Art. 3.º Compete ao reitor da Universidade do Porto a indicação do aluno ou alunos a quem cabe receber o prémio, nas condições do artigo 1.º e seus parágrafos, assim como a entrega do prémio, que, em princípio, será feita na sessão solene de abertura do ano lectivo.
+
+Direcção-Geral do Ensino Superior e das Belas-Artes, 6 de Setembro de 1959. — O Director-Geral, João Alevandre Ferreira de Almeida.

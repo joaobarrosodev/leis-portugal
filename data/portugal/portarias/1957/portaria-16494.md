@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16494-1957-252242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16494-1957-252242
+  content_url: https://files.diariodarepublica.pt/1s/1957/12/27400/12721272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1932d9a7b0bc3a3f62200dedcf3f86775df6eebfe837ffc91b706bddeb79c93a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:37Z'
+  checked_at: '2026-12-23T19:05:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16494
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/12/27400/12721272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/12/27400/12721272.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, ao abrigo do artigo 96.º do Estatuto das Juntas Autónomas dos Portos, aprovado pelo Decreto-Lei n.º 37 754, de 18 de Fevereiro de 1950, manter em vigor o Regulamento de Tarifas da Junta Autónoma do Porto de Setúbal, aprovado pela Portaria n.º 15 594, de 3 de Novembro de 1955.
+
+Ministério das Comunicações, 3 de Dezembro de 1957. — O Ministro dás Comunicações, Manuel Gomes de Araújo. e
+
+Administração-Geral dos Correios, Telégrafos e Telefones
+
+Despacho
+
+Determino, nos termos da base 11 da Lei n.º 1959, de 3 de Agosto de 1937, que seja efectuada no orçamento da despesa ordinária da Administração-Geral dos Correios, Telégrafos e Telefones em vigor no actual ano económico a seguinte transferência de verba:
+
+Artigo 2.º «Remunerações acidentais» :
+
+Do n.º 2) «Gratificações especiais». . +. +... — 5.000$00 Para o n.º 1) «Remunerações por trabalho extraordinário e nocturno» . +... cuco. + 5.000$00 Administração-Geral dos Correios, Telégrafos e Telefones, 28 de Novembro de 1957.— 0 Correio-Mor, C... S....

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18-1913-586601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18-1913-586601
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/15300/24522452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:26:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a713dac3079a75945d0b7c1b4453c9094d625f5bb40d45029856aad552fffca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:26:11Z'
+  checked_at: '2026-12-23T19:04:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15300/24522452.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15300/24522452.pdf)
+
+Por proposta do Ministro do Interior o nos"termos do disposto no artigo 52.º da lei de 9 de Setombro do 1908, pela verba consignada no capítulo 6.º, artigo 34.º da, tabela orçamental do Ministério do Intorivr: hei por bem decretar o abôno da gratificação de 4 escudos, durante dez dias, e o respectivo abôno dg viagem de ida e volta, a A... A... D..., pelo serviço de inquérito à " forma como foi feita a eleição de M... P... G... para o cargo de reitor do L... N... V... do Castelo. .
+
+O Ministro do Interior assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 3-de Julho-de 1913. = Manuel de Arriaga= Rodrigo José Rodrigues. .
+
+Tem o visto do Conselho Superior da Administração Financeira do Estado, de 24 de Junho: findo.
+
+Por portaria de 16 do Abril corrente, visada em 21 de Junho findo:
+
+P... G... — encarregado de, prôvisóriamente, desempenhar as funções de empregado menor do Liceu Central de Camões, em Lisboa, por motivo urgente de serviço:
+
+Por despacho de 2 de Junho findo, visado em 24: A... C... M... — nomeado professor provisório do Liceu Nacional de Guimarães em substituição do professor efectivo do 5.º grupo, A... S... V..., que cstá no gôzo de licença.
+
+Por despachos do 3 do mês findo:
+
+J... R... C..., empregado do Liceu Central de
+
+Camões, em Lisboa—nomeado, por conveniência urgente de serviço, amanuense interino do mesmo liceu em substituição do efectivo, A... A... R..., suspenso das suas funções por despacho de 17 de Maio. (Visado om 26 de Junho). . : Direcção Geral da Instrução Setundária Superior e Especial, em 2 de Julho de 1913.==0 Director Geral, intorino, J. M. de Q... V.... ”

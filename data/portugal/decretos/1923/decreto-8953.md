@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8953-1923-319328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8953-1923-319328
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/13700/07050706.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b3cafd796cba54affb2b21d826b3ecf0677fa539b4b64a09c68a4bee979744e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:25Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8953
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13700/07050706.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13700/07050706.pdf)
+
+Considerando que a lei n.º 1:376, de 13 de Setembro de 1922, autorizou o Govêrno a ocorrer a todos os encargos resultantes da execução da lei n.º 968, de 10 de
+
+Maio de 1920, e mencionadamente a fazer face às despesas com a reparação de pontes, estradas ou edifícios pertencentes ao Estado que foram danificados pela insurreição de carácter monárquico de 1919; '
+
+Considerando que o Ministério do Comércio e Comunicações, pela sua Direcção Geral das Estradas e Turismo, solicitou da Comissão Central de Indemnizações, criada nos termos do artigo 22.º da lei n.º 968, de 10 de Maio de 1920, a quantia de 530.000$, importância necessária para as reparações e reconstrução das pontes de Mosteiró, Entre-os-R... P..., destruídas pelos insurrectos monárquicos ;-
+
+Considerando que a Comissão Central de Indemnizações solicitou, pela Repartição competente, a transterôncia da quantia aludida da verba respectiva do orçamento do Ministério das Finanças para o do Ministério de Comércio e Comunicações:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, com fundamento na lei n.º 968, de 10 de Maio de 1920, e sob proposta do Ministro das Finanças, decretar o seguinte: h
+
+É transferida-a quantia de 530.000$ da verba de 392.000$ reforçada com 7.970$38 e 2:500.000$, respectivamente por decretos n.º 8:807 e 8:881, de 9 e 17 de Maio findo, inscrita no capitulo 24.º, artigo 983.º, do orçamento, aprovado para o actual ano económico, do Ministério das Finanças, sob a rubrica de «Indemnizações» — «Para pagamento de todas as despesas a que se refere a lei n.º 988, de 10 de Maio de 1920», para refôrço da - verba de 200.000$, inscrita no capitulo 4.º, artigo 45.º, do orçamento, aprovado para o mesmo ano econômico de 1922-1923, do Ministério do Comércio e Comunicações. sob a rubrica «Construções de estradas de 1.º e 2.* ordem» — «Pontes», constituindo a sub-rubrica «Para construção e reparações das pontes danificadas a quando da révolação de carácter monárquico em 1919:
+
+De Mosteiró ....cccccc.c... 500.000$00 -De Entre-os-Rios .........c... 25.000$00 P..., ,..cicccccc cc. 5.000$00
+
+530.000$00 Ao saldo da importância transferida são aplicáveis as disposições do artigo 11.º do decreto n.º 5:519, de 8 de Maio de 1919. .
+
+O Presidente do Ministério e Ministro do Interior eos | Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Junho de 1923. — AntónIO José DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria—Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas -- Alberto da Cunha Rocha Sáraiva — Abel Fontoura da Costa.
+
+e
+
+=. REDDIT ea

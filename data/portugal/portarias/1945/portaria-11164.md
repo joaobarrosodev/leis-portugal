@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11164-1945-464191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11164-1945-464191
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/25300/09340934.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 712e5cf44ad33816f0c2d20ed22f9093a08811e6824ec01ef2c5c719015ec6c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:23Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11164
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25300/09340934.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25300/09340934.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 6.º do decreto n.º 34:177, de 6 de Dezembro de 1944, abrir um crédito - especial de 320.000$, equivalente a 45.714:04:07 rupias, com contrapartida nos saldos positivos das contas de exercício. anteriores, destinado a reforçar com 20.000 e 3800.0008, respectivamente, us verbas do capítulo 10.º, «artigos 398. º, n.º 3), e 393.º, n.º 3), alínea d), ambos a pagar na metrópole, da tábela de despesa do Estado da Índia em vigor.
+
+-Para ser publicada no «Boletim Oficial» do Eso tado da Índia.
+
+Ministério das Colónias, 14 de Novembro de 1945. — O Ministro das Colónias, interino, Américo Deus Rodriques Tomaz.

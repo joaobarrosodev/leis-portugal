@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11822-1926-154377
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11822-1926-154377
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14100/06710671.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4fb29a05004584d0321dfc34e827c588d010709db18e5aeed2c22753b1ca6807
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:23Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11822
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14100/06710671.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14100/06710671.pdf)
+
+Considerando que a -aotual Câmara Municipal de Lisboa, por não estar integrada no pensamento quo fez vir à actual situação política: ...
+
+J... nome da Nação, o Govêrno da República Portqgucesa decreta, para valer como lei, o seguizte:
+
+Artigo ).º | dissolvida.a actual Câmara Municipal do Lisboa e a sua comissão executiva, sendo substituída pela seguinte comissão: José Vicente de Freitas, coronel de infantaria; E... C... M... F..., coronel de infantaria; A... S... D..., capitão de mar e guerra; A... B... S..., tenente-coronel de infantaria; H... Q... F..., capitão dg fragata; J... B... G..., major reformado do infantaria; J... A... F... L..., capitão-tônento da administração naval; F... M... C..., sub-dircetor do Hospital Veterinário Militar, e A... A... V... S..., nfajor médico.
+
+Art. 2.º A comissão de que trata 6 artigo antecedente terá.as mesmas atribuições executivas e deliberativas qne por lei competem aos corpos administrativos e funcionará até a posse da Câmara que fôr eleita.
+
+“Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrga dê lei pertencer o cumpram e” façam cumprir :a guardar tam inteiramente como nêle se contém.
+
+Os Ministros do todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 2 de Julho de 1926. — Munuel de Oliveira Gomes da Custa — A... Claro — Manuel Rodriguês Júnior — Filomeno da Câmara Melo Cabral .— Jaime Afreixo — António Oscar de Fragoso Carmona — Abilio Augusto Valdês de Passos e Sousa — Armando Humberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

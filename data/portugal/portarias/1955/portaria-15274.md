@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15274-1955-538381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15274-1955-538381
+  content_url: https://files.diariodarepublica.pt/1s/1955/02/04300/01460146.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3993a7ffbbee1479d254ed5fbf59d4bcb324fe493cff49fc73465f42ce642d29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:45Z'
+  checked_at: '2026-12-23T19:05:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15274
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04300/01460146.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04300/01460146.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos do artigo 1.º do Decreto-Lei n.º 28 940, de 25 de Agosto de 1988:
+
+a) Que sejam retirados da circulação os valores postais das seguintes emissões e taxas :
+
+Selos comemorativos do 3.º aniversário da Organização do Tratado do Atlântico Norte, de 18 e 3850.
+
+Selos comemorativos do VIII Campeonato do Mundo de Hóquei em Patins, de 13 e 3850.
+
+Selos comemorativos do centenário do nascimento do eminente matemático e professor Doutor G... T..., de 15 e 2830.
+
+Selos comemorativos do IV Centenário da Morte de S. Francisco Xavier, de 16, 25, 3500 e 55. Selos comemorativos do centenário da criação do
+
+Ministério das Obras Públicas, de 15, 1340, 28 e 3850.
+
+db) Que os selos indicados na presente portaria deixem de ter validade no prazo de três meses, a contar desta data:
+
+c) Que os mesmos selos possam ser trocados por outros em circulação nas estações do correio, telégrafo e telefone do Terreiro do Paço, urbana de Lisboa, e da Batalha, urbana do Porto, ou nas tesourarias da Fazenda Pública das outras localidades, dentro do prazo de seis meses, também a contar desta data.
+
+Ministério das Comunicações, 24 de Fevereiro de 1955. — O Ministro das Comunicações, Manuel Gomes de Araújo.

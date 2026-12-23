@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10642-1925-437022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10642-1925-437022
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b9cd52c3bf93414ad5484fad08073c232b7da3edeece0a214578548cccf4b2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:14Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10642
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf)
+
+Sob proposta do Miuistro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Freguesia de Bemposta, concelho de Abrantes, distrito de Santarém, sejam definitivamente cedidos, para instalação da escola de ensino primário geral e habitação do respectivo professor, o edifício da antiga residência paroquial da freguesia e o terreno anexo, com a área 90 metros quadrados.
+
+A Junta cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Abrantes, logo após a publicação dêste decreto, a título de indemuização, para os efeitos do citado artigo 104.º, a quantia de 1.500$, devendo a cedência caducar, sem que a cessionária tonha direito a indemnização ou restituição, se a quantia indicada não fôr satisfeita no prazo indicado ou se ao prédio se der destino diferente do que aqui se lhe consigna.
+
+O Ministro da Justiça e dos Cultos assim o tenha entondido e faça executar. Paçus do Govêrno da República, 26 de Março de 1925. — ManueL Teixeira Gomes — Ádolfo Augustu de Oliveira Coutinho.

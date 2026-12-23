@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17236-1959-433211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17236-1959-433211
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/14300/07290729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2251d11f1a4482769d9ad3dbaf4f349af942a71289c7ae1ae9e6cac738eeb53a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +84,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:23Z'
+  checked_at: '2026-12-23T19:04:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17236
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14300/07290729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14300/07290729.pdf)
+
+Nos termos: do disposto no artigo '1.º e seu § 2.º do Decreto-Lei n.º 31 913, de 12 de Março de 1942, e dos artigos 24.º, n.º 19.º, com a nova redacção dada pelo Decreto-Lei n.º 41 723, de 8 de Julho de 1958, e 170.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças e da Saúde e Assistência, que o quadro do pessoal de .direcção e chefia do T... R... Pais, constante da Portaria n.º 15 706, de 28 de Janeiro de 1956, passe a ter a seguinte constituição :
+
+Vencimentos * , ' segund Número . : : to artico 12.0 de . Categorias ; do > lugares e, ' Decreto-Lei
+
+' : n.º 26115 1 Director e. [2 1 Administrador . . E
+
+1 Chefe dos serviços clínicos . . G&
+
+1 Chefe dos serviços de laboratório nn" 1 Chete da secretaria. . TI 1 Chefe da contabilidade . K
+
+1 Tesoureiro (a). . M (a) É abonado mensalmente de 300 para falhas.
+
+Ministérios das Finanças e da Saúde e Assistência, 25 de Junho de 1959.— Pelo Ministro das Finanças, José Júlio Pizarro Beleza, Subsecretário de Estado do Orçamento. — O Ministro da Saúde e Assistência, H...-' rique de M... V... M... C....

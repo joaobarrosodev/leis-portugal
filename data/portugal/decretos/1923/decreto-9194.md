@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9194-1923-377562
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9194-1923-377562
+  content_url: https://files.diariodarepublica.pt/1s/1923/10/22800/12551255.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15abd575031dac17d2ee1d96fdcedc2ce4d7fdf166094b7f59f0f2da1e09cab7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:45Z'
+  checked_at: '2026-12-23T19:04:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9194
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22800/12551255.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22800/12551255.pdf)
+
+Sob proposta do Ministro do Interior e do Ministro da Agricultura, com fundamento no $ 4,º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+São transferidas das verbas inscritas no capitulo 2.º, artigo 6.º, e no capítulo 15.º, artigo 39.º, do orçamento do Ministério da Agricultura aprovado para o &no económico de 1923-1924 as quantias de 6008 e 4.3:388890, respectivamente, para o orçamento do Ministério do Interior aprovado para o aludido' ano económico, devendo a importância de 600% ser inscrita no capítulo 2.º, Secretaria Geral, artigo 3.º-A (artigo novo), «Pessoal transterido do Ministério da Agricultura», e a de 4.388$90 reforçar a verba inscrita no capítulo 1.º da despesa extraordinária, actualmente destinada à satisfação da melhoria de vencimentos.
+
+As referidas importâncias transferidas do orçamento do Ministério da Agricultura para o do Interíor respeitam aos vencimentos e melhorias respectivos a que tem direito, nos meses de Setembro de 1923 a Junho de 1924, o terceiro oficial do quadro especial E... S..., transferido para o Ministério do Interior por decreto de 25 de Julho último, publicado no Diário do Govêrno n.º 211, de 11 de Setembro do corrente ano.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 3 de Outubro de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — António de Abranches Ferrão — Francisco Gonçalves Velhinho Correia — Abel Fontoura da Costa — Domingos Leite Pereira— Alfredo Rodrigues Gaspar — João Teixeira de Queiroz Vaz Guedes— João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva— Joaquim António de Melo e Castro Ribeiro.

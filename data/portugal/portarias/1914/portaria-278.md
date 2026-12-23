@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/278-1914-507203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/278-1914-507203
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24000/14501450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:00:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e88e79b837bd43af9a3f30f1afc5f7b3e258a064702114dce5922b489d76b72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:00:29Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 278
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14501450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14501450.pdf)
+
+"Tendo sido subdividida em duas secções, por decreto n.º 1:173, de 5 de Dezembro corrente, a secção agrícola da 17.º Secção, com sede em Santarêm, a que se refere o artigo 54.º da lei n.º 26: manda o Govêrno da República Portuguesa, pelo Ministro -do Fomento, que, nos termos do referido decreto, fique pertencendo à 17.º Seccão, com sede em Santarêm, a área compreendida pelos concelhos de Santarêm, Rio Maior, Cartaxo, Almeirim, Alpiarça, Coruche, Salvaterra de Magos e Benavente, passando a constituir a 30.º Secção, com sede em Tomar, os concelhos de Tomar, Ferreira do Zézere, Vila Nova de Ourêm, Tôrres Novas, Alcanena, Barquinha, Abrantes, Sardoal, Mação, Chamusca, Constância e Colega.
+
+Dada nos Paços do Govêrno da República, e publicada m 22 de Dezembro de 1914.==0 Ministro do Fomento Eduardo Alberto Lima Basto. ' mm aiDECo— —

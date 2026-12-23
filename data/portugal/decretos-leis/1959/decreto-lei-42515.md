@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42515-1959-429434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42515-1959-429434
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/21600/11241125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a5689eeb91cba0b226eb44641dc5f3afc54f7855d6f60a1993a47d2f63e88df8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:36Z'
+  checked_at: '2026-12-23T19:04:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42515
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21600/11241125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21600/11241125.pdf)
+
+O desenvolvimento que em todos os campos se está a operar nas províncias de Angola e Moçambique vem acarretando acréscimo considerável, em número e complexidade, dos assuntos que demandam a atenção dos Governos daquelas províncias.
+
+Essa evolução impõe que se assegure a eficiência da acção governativa, mediante. adequado desdobramento de funções. |
+
+O aumento do número dos secretários provinciais previstos na Lei Orgânica e respectivos estatutos é a providência que, de momento, se afigura apropriada.
+
+Por outro lado, a recente criação dos cargos de comandante naval e de comandante de região aérea aconselha a inclusão destas individualidades na composição do conselho de governo das províncias ultramarinas, de- . signadamente nas de governo-geral.
+
+Nestes termos: |
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. As bases xxXIII, XXVII e xxIX da Lei n.º 2006, de 27 de Junho de 1953, a primeira com a nova 19. DE SETEMBRO DE 1959 CG
+
+PE OOo É redacção dada pela Lei n.º 2076, de 25 de Maio de 1955, passam a ter a seguinte redacção:
+
+BASE xXoI
+
+II — Nas províncias de Angola e Moçambique poderá haver quatro secretários provinciais, nomeados e exonerados pelo Ministro do Ultramar, sob proposta do governador-geral e equiparados a inspectores superiores de administração ultramarina, mas cujas funções cessam com a exoneração do respectivo governador-geral.
+
+' BASE XXVIH
+
+11 — Compõem o conselho de governo os vogais seguintes:
+
+Secretários provinciais e secretário-geral, comandante militar, comandante naval, comandante da região aérea, procurador da República, director dos serviços de Fazenda e dois vogais nomeados anualmente pelo governador-geral de entre pessoas de reconhecida idoneidade residentes na província, podendo uma delas ser funcionário público.
+
+BASE XXIX
+
+. 1— O conselho de governo será presidido pelo governador-geral ou por quem suas vezes fizer. Os secretários provinciais e secretário-geral são os vice-
+
+“presidentes do conselho de governo.e serão substituídos, nas suas faltas, ausências ou impedimentos, pelo comandante militar, comandante naval ou co-
+
+: mandante da região aérea, se estiverem presentes, ou pelo vogal oficial mais antigo no serviço na província. Os primeiros vice-presidentes serão os secretários provinciais, pela ordem da sua nomeação ou, sendo esta da mesma data, da idade. À prececência entre o comandante militar, comandante naval e comandante da região aérea será regulada pela patente que cada um tiver e, em igualdade, pela maior antiwuidade nela.
+
+III A
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Setembro de
+
+1959. — AmÉérIiICO DEUs . RopRIGUES THOMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira —
+
+Júlio Carlos Alves Dias Botelho Moniz — A...
+
+Seclvulz — João de Matos Antunes Varela — A...
+
+M... P... B... — A... M... A...
+
+F... — Fernando Quintanilha Mendonça Dias —
+
+Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — C... G... S...
+
+R... — Henrique Veiga de Macedo — H... de
+
+M... V... M... C....
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — Vasco Lopes
+
+A....

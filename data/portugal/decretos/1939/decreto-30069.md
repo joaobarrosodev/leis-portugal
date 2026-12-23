@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30069-1939-193044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30069-1939-193044
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/27000/12221222.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 582643c31cf511363b4c93f7892819342de4480d897396c0ade76389bf31c720
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:45Z'
+  checked_at: '2026-12-23T19:05:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27000/12221222.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27000/12221222.pdf)
+
+Considerando que a importância de 190.000$ transferida em Julho último do n.º 1) para o n.º 2) da alínea b) do n.º 3) do artigo 49.º, do capítulo 3.º, do actual orçamento do Ministério das Obras Públicas e Comunicações é insuficiente para ocorrer aos encargos com as obras de conservação a fazer no actual ano económico nos edifícios do pôrto de Lisboa, pelo que se torna indispensável elevar êsse refôrço a 375.000$;
+
+Considerando que aquela transferência abrangeu apenas as dotações da Direcção Geral dos Edifícios e Monumentos Nacionais, pelo que carece de ser considerada no orçamento privativo da Administração Geral do Pôrto de Lisboa;
+
+Com fundamento nas disposições do § 1.º To artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e na do artigo 37.º do decreto n.º 18:38], de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o (Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º No orçamento da Administração Geral do Pôrto de Lisboa em vigor para o corrente ano económico é transferida da dotação da alínea c) «Edifícios — Gares marítimas de A... e da R... C... Ó...» do n.º 1) do artigo 5.º a quantia de 375.000$ para refôrço da verba inscrita na alínea a) «Edifícios» do n.º 1) do artigo 7.º «Despesas de conservação e aproveitamento do material».
+
+Art. 2.º No actual orçamento do Ministério das Obras Públicas e Comunicações é reforçada com 185.000$ a dotação do n.º 2) da alínea b) do n.º 3) do artigo 49.º, do capítulo 3.º, por transferência da verba do n.º 1) da referida alínea, ficando assim igualmente elevada a 375.000$ a importância transferida no corrente ano económico da rubrica de «Construções» para a de «Reparações de edifícios do pôrtó de Lisboa».
+
+Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Novembro de 1939. — Axróxio Óscar DE Fragoso CarMoNA — dntónio de Oliveira Salazar — Duarte Pacheco.

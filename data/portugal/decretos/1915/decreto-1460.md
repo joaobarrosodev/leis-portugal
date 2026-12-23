@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1460-1915-285725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1460-1915-285725
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/06300/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5e93ef61423a17af2ab32dae6bcfbbd70c8b5df93db70264794832650ba04dc3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:37Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1460
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02860286.pdf)
+
+Atendendo ao requerimento de numerosos habitantes da cidade do Funchal, nacionais e estrangeiros, que se propõem fabricar objectos do vestuário para os soldados feridos na guerra curopcia c em que pedem isenção de direitos de importação para as matérias primas emempregadas nesses objuctos ;
+
+Atendendo aus intuitos de humanidade em que se bascia o pedido;
+
+Considerando que, nas deploráveis condições em que se encontra o comércio da maior parte dos países da Europa, deixam de ter aí consumo os tecidos bordados que tem constituído notória e importante indústria da Tha da Madeira, e por isso convêm, na actual, conjuntura, aproveitar, por todas as formas, os braços que naquela indústria se ocupavam ;
+
+Tendo ouvido o voto unânime do Conselho de M...: tros; e
+
+Usando das faculdades concedidas ao Ctovêrno da República Portuguesa no artigo 1.º da lei n.º 275, de 8 de Agosto do ano findo:
+
+Hei por bom, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º É permitida, até 30 de Abril próximo futuro, ua Alfândega do I"unchal, a importação temporária de tios o tecidos destinados a vestuário para os, feridos da actual guerra europeia;
+
+rias;
+
+d) Em acto sucessivo, o bilhete do despacho com « averbamento do termo de fiança e depois de preenchida; as restantes formalidades regulamentares, deverá se enviado à secção do contabilidade, quo abrirá nma cont, corrente ao importador, dehitando-o pela soma total da importâncias contadas no mesmo bilhete;
+
+e) Na exportação dos objectos de vostuário, fabricado com as matérias primas importadas temporáriamente, , exportador apresentará os volumes na Alfândega, é a mesmo tompo o competente bilheto de despacho, tend. neste sido exarada a quantidade, qualidade e pêso, po extenso, dos objectos contidos em cada volume, especifi cando-se em referência a cada espécie ou grupo de arte factos a respectiva matéria prima, e designando-se est de harmonia com a nomenclatará empregada pela ver ficação no corrolativo bilhete dc importação tempor! ria;
+
+$) Procedendo-se à verificação « confrontados as obje tos com as amostras a quo se refere à alínea b) o verif cada a cxactidão das declarações, o verificador assim dirá no bilhete, e, seguidos os mais trâmites fiscais, pas sará êste para a Sceção de Contabilidade, a fim de se ai dada descarga no débito do importador, nos termo das seguintes alíneas:
+
+9) À descarga pelos direitos dos fios importados de verá fazer-se tomando-se por base o pêso líquido dos m tefactos fabricados com êssos fios;
+
+h) A descarga pelos direitos dos tecidos importado será feita tomando-se por base o pêso de 100 quilogra mas de objectos de vestuário, como equivalente a 11 quilogramas do respectivo tecido ;
+
+à) O uxportador, no acto da exportação, justificará qu os respectivos objectos são destinados e consignados . Sociudade da Cruz Vermelha de Londres.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenhar entendido e façam executar. Dado nos Paços do G... da República, e publicado em 30 de Março de 1915.— Manuel de Arriaga — Joaquim Pereira Pimenta de Cas tro — Pedro Gomes Teixeira — Guilherme Alves Mo reira — José Jerónimy Rodrigues Monteiro — José Jou quim Xavier de Brito — Teófilo José da Trindade — J...: N... da Ponte—.osó Maria Teixeira Guimardes — Manuel Coulart de Medeiros.

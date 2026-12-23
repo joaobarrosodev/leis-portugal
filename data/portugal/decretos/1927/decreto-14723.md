@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14723-1927-681188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14723-1927-681188
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27500/23462346.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:25:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a68c45a9110ab9e49cf9867f325749d3b7cce0c1fbe70eacfc743f5aafc70642
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:25:27Z'
+  checked_at: '2026-12-23T19:04:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14723
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27500/23462346.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27500/23462346.pdf)
+
+Considerando que A... L... C... se impossibilitou, por doença, do exercício das suas funções de continuo da Procuradoria da República junto da Relação de Coimbra ;
+
+Considerando que, por decreto de 10 de Maio do corrente ano, publicado no Diário do Govêrno, 2.º série, de 14 do mesmo mês, foi exonerado, por motivo dessa impossibilidade, do seu lugar de continuo, mas tendo-lhe sido reservados expressamente todos os seus direitos à aposentação ;
+
+Considerando que ao tempo da exoneração, tinha pendente na repartição respectiva um processo para contagem do seu tempo de serviço, para o efeito da aposentação, contagem que havia requerido ;
+
+Considerando que veio agora a verificar-se, segundo informação oficial, que o referido ex-continuo tinha, quando da sua exoneração, dezóito anos de serviço para o efeito de aposentação, tempo bastante para lhe dever ser concedida a aposentação extraordinária, nos termos da legislação em vigor, especialmente se não houvesse sido exonerado antes de feita a referida contagem, para cuja demora de nenhuma forma contribuiu ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novombro de 1926, sob proposta dos Ministros de todas as Repartições +
+
+Hei por bem decretar, para valer como lei, O seguinte:
+
+Artigo 1.º É concedida a aposentação extraordinária como contínuo da Procuradoria da República, junto da Relação de Coimbra, correspondente a dezóito anos de serviço, a A... L... C....
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 13 de Dezembro de 1927. — AnTÓNIO Ós-Car DE F... CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

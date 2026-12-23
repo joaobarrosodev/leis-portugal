@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12732-1926-161282
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12732-1926-161282
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26600/20852086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80517d631499acec5d1d1b10b0deeebdfe972cc7cb771954b61dfd4aa9a092c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:15Z'
+  checked_at: '2026-12-23T19:04:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12732
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20852086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20852086.pdf)
+
+Considerando que, por contrato de 25 de Setembro de 1908, foi dada por arrendamento a A... B... N..., por si e pela emprêsa que organizasse, nos termos do programa ô condições publicadas no Diário do Govêrno n.º 198, de 4 de Setembro de 1908, a Real Fábrica de Vidros da Marinha Grande;
+
+Considerando que, por escritura de 7 de Ontubro de 19U8, o referido A... B... N... constituíu com outros uma sociedade anónima de responsabilidade limitada, denominada Emprêsa Exploradora da Real Fábrica da Marinha Grande, hoje representada, por cessão, pela Companhia Industrial Portuguesa, tendo por fim explorar a indústria vidreira na Real Fábrica de Vidros da Marinha Grande, nos termos do contrato acima referido;
+
+Considerando que o Estado, segúndo o estipulado no artigo 6.º do programa de licitação, que faz parte do contrato, e por intermédio das matas de Leiria, garantiu aos concessionários o fornecimento, em cada ano económico, de 15:000 esteres de lenha, durante os dezanove anos do prazo do contrato, e que o preço daquela lenha foi fixado em $05(1) por cada ester, ou 7633 pelos 15:000 estereos;
+
+Considerando que no ano econômico de 1917-1918 o Estado apenas entregou Aquela Companhia 11:109,5 esteres de lenha;
+
+Considerando que em 1918, por virtude do despacho de S. Ex.* o Sr. Ministro da Agricultura, o Estado suspendeu por completo o fornecimento de lenha;
+
+Considerando que, por portaria de 9 de Abril de 1919, publicada no Diário do Govêrno n.º 81, 2.º sério, foi aquele contrato dado por rescindido ;
+
+Considerando que, em 21 de Maio de 1919, o Estado se apossou da referida fábrica e seus aparelhos e pertences;

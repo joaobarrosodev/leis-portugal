@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3647-1917-511805
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3647-1917-511805
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/21100/12981298.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:53:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c24c6ae92378d60c3eef95a8f425333a8e035110f7c8df4f2da853f01dba16a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,22 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:53:53Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3647
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/21100/12981298.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/21100/12981298.pdf)
+
+Não. se tendj pódido efeatuar; em 4 de Novembro àt-: timô; as eleições da Câmara Munivipat "do concelho de Meda c do competente procurador à Junta Geral do Distrito; e bem-assim de um procurador à Junta Geral no concelho de Aguiar da Beira, as quais foram fixadas para, aquele dia .pelo decreto n.º 3:380, de 22 de Setembro último: hei por bem, sob proposta, do Ministro do Interior, e no uso da faculdade. que me confere o. n.º 3.º do. artigo 47.º da Constituição Política da República Portuguesa, designar o dia 20-do próximo mês de Janeiro, para a realização daquelas eleições nos mencionados concelhos de M... A... B..., do distrito da Guarda. “O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Novembro de 1917. — BERNARDINO MAcHADO — A... R. te 4Imeida Ibeiro, Opa em

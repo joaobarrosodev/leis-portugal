@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16669-1958-305206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16669-1958-305206
+  content_url: https://files.diariodarepublica.pt/1s/1958/04/08100/02530253.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d16f457407086a04800855704c9d7f41e47aa931eb2a128696580d6ff63fa53e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:32Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16669
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08100/02530253.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08100/02530253.pdf)
+
+Tendo em atenção o disposto no § 2.º do artigo 87.º do Regulamento da Medalha Militar, promulgado pelo Decreto n.º 35 667, de 28 de Maio de 1946:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e interino do Exército e da Marinha:
+
+1.º Têm direito ao uso da medalha comemorativa das expedições e campanhas das forças armadas portugue-«as todos os militares ou equiparados, da metrópole ou do ultramar, que, a partir de 1 de Julho de 1994, fizeram parte da guarnição militar do Estado da Índia ou das forças nele destacadas durante o prazo mínimo de seis meses.
+
+2.º A insígnia da medalha referida no número anterior é a constante da Portama n.º 12 731, de 4 de Fevereiro de 1949, suspensa de fita de seda branca orlada de vermelho com a legenda «Índia» e a indicação do ano ou anos civis em que o agraciado se manteve na situação que lhe dá direito à concessão da medalha, tudo nos termos do artigo 43.º do Regulamento da Medalha Militar.
+
+3.º A medalha comemorativa das expedições ao Estado da Índia pode ser concedida, independentemente do tempo de serviço, aos que, por motivo de ferimento em combate ou por desastre em serviço, houverem de regressar à metrópole ou à província ultramarina de partida antes de concluir o período de seis meses a que se refere o n.º 1.º; pode igualmente, a título póstumo, ser concedida a todo o militar ou equiparado que tenha morrido em acção de combate ou por motivo de desastre em serviço.
+
+4.º Os estudantes universitários que tiverem direito à medalha comemorativa a que se refere a presente portaria poderão ostentá-la ao peito, do lado esquerdo, quando façam uso do vestuário tradicional de capa e batina As miniaturas da medalha podem igualmente ser usadas por todos os agraciados, quando façam uso do traje civil, na botoeira do casaco do lado esquerdo.
+
+5.º À concessão da medalha a que se refere a presente portaria é da competência dos Ministros da Defesa Nacional, do Exército ou da Marinha, nos precisos termos dos artigos 37.º, 38.º, 40.º e 43.º do Regulamento da Medalha Militar.
+
+6.º A todos os promovidos por distinção por feitos praticados em missão de soberania no Estado da Índia a partir de 1 de Julho de 1954, bem como a todos os que em combate ou em acções de limpeza de qualquer natureza ficaram mutilados, estropiados ou inválidos, pode, por despacho ministerial, ser concedida a medalha ou medalhas referidas no artigo 44.º do já citado Regulamento da Medalha Militar.
+
+Presidência do Conselho e Ministério da Marinha, 19 de Abril de 1958. — O Ministro da Defesa Nacional e interino do Exército, Fernando dos Santos Costa. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

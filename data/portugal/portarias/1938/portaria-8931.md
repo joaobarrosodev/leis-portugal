@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8931-1938-230531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8931-1938-230531
+  content_url: https://files.diariodarepublica.pt/1s/1938/02/04200/05050506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:43:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd0363ec08439fd5041b7f5e83ceb45e6fd3ce947cef014b24e6d7331b2c4fb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:43:57Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8931
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04200/05050506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04200/05050506.pdf)
+
+Tondo a Hidro-Eléetrica Portuguesa, sociedade anónima de responsabilidade limitada, domiciliada no ..., na Rua 31 de Janciro, 181, requerido autorização para. emitir obrigações hipotecárias até ao montante de 2:000.000$, em séries de 500.000$, à taxa de 5 por cento ao ano, sem cncargos para os obrigacionistas, amortizáveis no prazo máximo de quinze anos, por sorteio ou compra no mercado, nos dias 2 de Janciro e 2 de Julho de cada ano, com início em 2 de Julho de 1940;
+
+Cumpridos os preceitos legais exigidos pelo artigo 7.º do regulamento da lei de 3 do Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Observado o disposto no decreto n.º 9:602, do 17 de Abril de 1924:
+
+Maúda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que seja autorizada a Hidro-Eléetrica Portuguesa, sociedade anónima de responsabilidade limitada, domiciliada no ...; na Rua 31 de Janeiro, 181, a emitir a 1.º sério de obrigações hipotecárias, no valor de 500.000$. à taxa de 5 por cento ao ano, livre de encargos para os obrigacionistas, amortizáveis no prazo máximo de quinze anos, por sorteio ou compra no mercado, nos dias 2 3 de Janeiro e 2 de Julho de cada ano, com início em 2 de Julho de 1940.
+
+Esta autorização é concedida nas seguintes condições: 1.º Que da omissão nenhuma responsabilidade de qualqua, uatureza ou espécie resultará para o Estado;
+
+* Que a emissão só poderá realizar-se depois dedarem entrada na Inspecção do Comércio Bancário o documento comprovativo de ter sido efectuado o competento registo na Conservatória Comercial, como determina o artigo 49.º do Código Comercial, e um exemplar do Diário do Gorêrno no qual a sociedade tenha feito publicar o respectivo plano de amortização ;
+
+3.2 Fica à responsabilidade da sociedade o pagamento dos impostos que competem aos portadores destas obrigações, que serão sempre calculados em relação à importância do juro ilíquido;
+
+4.º A autorização concedida é válida por noventa dias, contados da publicação desta portaria no Liário do Govêrno.
+
+Ministério das Finanças, 21 de Fevereiro de 1988. — Pelo Ministro das Finanças, Adriano Puis da Silva Vaz -Serra, Sub-Secretário de Estado das Finanças.
+
+AEE DDT DO DDD TEL ICT

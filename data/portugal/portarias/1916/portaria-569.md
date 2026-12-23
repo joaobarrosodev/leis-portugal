@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/569-1916-614369
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/569-1916-614369
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/01800/00470047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:29:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af1dac54b35153bd0e31ce56565b7bc79cda39cb2a4e8cd7874bffa659338ce2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:29:24Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 569
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/01800/00470047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/01800/00470047.pdf)
+
+Sendo, conveniente alterar a lotação do vapor Fulcano, durante a comissão que esti desempenhando na esqua-. drilha fiscal da costa: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a nova lotação do referido vapor, que faz parte desta portaria e baixa assinada pelo contra-almirante Major General da armada, interino.
+
+“F... do Govêrno da República, 1 de Fevereiro de 1916. — Vitor Ilugo de Azevedo Coutinho.
+
+Lotação do vapor «Vulcano» a que se refere a portaria desta data
+
+Estado maior
+
+“Comandante, primeiro tenente. . ..., «... 1 Imediato, primeiro ou segundo tenente. . .... 1
+
+Corpo de marinheiros
+
+1º Brigada
+
+Primeiro artilheiro cervo. Segundo artilheiro .. . cc .ccccceces
+
+2.* Brigada
+
+Sargento ajudante, condutor de máquinas, . ... Primeiro sargento, condutor do máquinas . ... Segundos sargentos, condutores de máquinas. .. Cabo fogueiro . ll. cccccclccc. pua pd DO da CO o E Primeiros fogueiros . +. ...ccccc cc. Segundos fogueiros. . ....ccccccc cs Chegadores . ..iscculcccc ca.
+
+. 81 Brigada
+
+Sargento de manobra . . . ... cc... Cabos marinheiros . . ..cclccscccos Primeiros marinheiros. . ....ccclccrs Primeiro ou segundo marinheiro T. 8. . ..... Grumetes .
+
+4> Brigada
+
+Primeiro torpedeiro . . +... cc cc Segundo torpedeiro . . . ....
+
+. 5a Brigada
+
+Sargento do 8. G. ...ccccrrcrsoo. Enfermeiro. ...ccccclCocrccas Primeiro cozinheiro . . . cc cc cc ca. já foot fot fã J... Segundo cozinheiro . +. cl cccccro. Dispenseiro . ....crccccrr te.
+
+“Total ..cc0.... M... Goneral da Armada, 1 de Fevereiro de 1916. O Major General da Armada, interino, A... A... C... F..., contra-almirante.
+
+mca ME amem

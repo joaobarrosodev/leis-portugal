@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5141-1928-264112
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5141-1928-264112
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/00100/00090010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b5fdc6c1aeb75854b8bc5b263d514e6f14f4c8c1246ffdcd1e38d280cacd1b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:17Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00100/00090010.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00100/00090010.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, sejam entregues, em uso e administração, à Irmandade do Santíssimo Sacramento da freguesia dos Restauradores, vulgo de Santa Justa e Rufina, do 2.º bairro da cidade de Lisboa, a tribuna do lado do Evangelho na capela-mor do edifício da igreja do S. Domingos, já em mero uso e administração da referida Irmandade, e os compartimentos qne dão acesso à mencionada tribuna, com entrada pelo n.º 7 da Rua-de B... Q..., tudo arrolado oportunamente com o edifício da igreja, por efeito da lei de 20 de Abril de 1911, devendo a entrega ser efectuada pelas entidades em cujo poder, guarda ou administração se encontram actualmente a tribuna e compartimentos referidos, com intervenção do administrador do 2.º bairro, observando-se o disposto na portaria n.º 1:244, de 4 de Março de 1918, e declarahdo a Irmandade cessionária, no competente auto de entrega, que toma a seu cargo as despesas anuais com a guarda, conservação, reparação e seguro, em nome do Estado, dos bens agora entregues.
+
+Esta entrega caducará caso se dê alguma das hipóteses previstas no § 2.º do artigo 11.º e no artigo 13.º do citado decreto n.º 11:887.
+
+Paços do Govêrno da República, 29 de Dezembro de 1927. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior,
+
+Por ter saído com omissões, novamente se publica a portaria n.º 5:119, publicada no Diário do Govêrno n.º 282, 1. série, de 21 de Dezembro de 1997 :

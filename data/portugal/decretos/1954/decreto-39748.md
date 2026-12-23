@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39748-1954-638138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39748-1954-638138
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/17200/08230824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:33:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b7a97936d2a07fcf738207371364175f529b1948ffa92ed098bd061c0d7c544
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:33:20Z'
+  checked_at: '2026-12-23T19:05:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39748
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17200/08230824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17200/08230824.pdf)
+
+Considerando que é de toda a conveniência promulgar certas medidas de caracter legislativo, propostas 824 o pelos governos ultramarinos, no sentido de lhes fornecer os meios para a Administração poder proceder à arrumação de algumas contas de operações de tesouraria e à correcção de uma inserição orçamental;
+
+Considerando que é urgente à necessidade de regulamentar a forma de provimento de um lugar de chefe de repartição da Direcção dos Serviços de Fazenda e Contabilidade de Angola;
+
+Atendendo ainda a que é indispensável fixar uma gratificação a um médico leprólogo de Moçambique, de harmonia com o princípio estabelecido pela Portaria n.º 13 058, de 28 de Janeiro de 1950, e criar alguns lugares não previstos no Decreto n.º 39 455, de 3 de Dezembro de 1953;
+
+Considerando, também, que é necessário dotar a missão geográfica de Moçambique de forma a poder executar, com a maior brevidade, os trabalhos que lhe estão cometidos ;
+
+Com o parecer do Conselho Ultramarino, nos termos do n.º 1v da base x da Lei Orgânica do Ultramar Português, aprovada pela Lei n.º 2066, de 27 de Junho de 1953;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar deereta e eu promulgo o seguinte :
+
+Artigo 1.º Fica o governador da Guiné autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial de 398.389$77, com contrapartida nos saldos das contas de exercícios findos, destinado ao encerramento, da conta de operações de tesouraria «Colocação de géneros da produção da província noutras províncias ultramarinas é na metrópole».
+
+Art. 2.º Fica o governador de 8. Tomé e Príncipe autorizado a abrir, observadas as disposições legais aplicáveis, um erédito especial de 5, 134502 2, destinado a contabilizar as despesas respeitantes à deslocação efectuada em 1945 à ilha do Príncipe pelo condutor de máquinas e electricidade dos correios, telégratos e telefones de A... H... A... L..., para reparar a estação rádio, servindo de contr apartida disponibilidades ou recursos orçamentais.
+
+Art. 3.º O chefe da 4.º Repartição da Direcção dos Serviços de Fazenda e Contabilidade da Província de Angola será escolhido pelo Ministro do Ultramar de entre os licenciados em Ciências Económicas e Financeiras com a classificação final de bom ou superior e directores de Fazenda de 3.º classe do quadro comum de Pazenda do ultramar.
+
+Art. 4º Para satisfação do disposto na Portaria n.º 13 058, de 28 de Janeiro de 1950, é tixada a gratificação mensal de prémio de risco de 3.000$ à um médico leprólogo do quadro médico complementar de cirurgiões e especialistas dos serviços de saúde de Mocambique.
+
+Art. 5.º No quadro do pessoal assalariado dos serviços de justiça (comarcas e julgados) de Moçambique são criados três lugares de servente, com o salário anual de 2.400$ cada.
+
+Art. 6.º Fica o governador-geral de Moçambique autorizado a abrir, observadas as disposições legais aplicáveis, o crédito especial necessário para suportar o encargo criado pelo artigo anterior, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Art. 7.º Fica o governador-geral de Moçambique - autorizado a abrir, “observadas as disposições legais aplicáveis, um crédito especial de 180.000$, com contrapartida nos saldos das contas de exercícios findos, destinado a reforçar a verba do capítulo 10.º, artigo 1293.º, n.º 8.º, alínea 6), da tabela de despesa ordinária do orcamento geral em vigor.
+
+Art. 8. S É substituída a redacção da observação 13 ao mapa n.º 10 anexo à Portaria n.º 14 044, de 7 de Dezembro de 1953, pela forma seguinte:
+
+Inscrever a gratificação especial anual a mais um lugar de encarregado de posto meteorológico. Art. 9.º Fica o governador de Timor autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial de 1.860$, com contrapartida nos saldos das contas de exercícios findos, destinado a completar ajustamento das contas entre a metrópole e aquela província em relação a 1949.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Agosto de 1954. — Francisco Higino Craveiro Lopes — António de Oliveira Salazar — Manuel Maria Surmento Rodrigues.
+
+Para ser publicada no Boletim Oficial da Ciuiné,
+
+8. Tomé e Príncipe, Angola, Mocambique e Timor. — M. M. Sarmento Rodrigues.

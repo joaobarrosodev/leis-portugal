@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2956-1917-263485
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2956-1917-263485
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a64ed7c6a7424be0f651fd7f9e68b8079264909db19b782d0352b57aacf7bf29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:34Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf)
+
+Convindo estabelecer o emblema que deve ser usado nos barretes pelos oficiais e praças de pré dos batalhões de cbuses de campanha, criados pelo decreto n.º 2:863, de 30 de Novembro de 1916: hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Todos es oficiais e praças de pré em serviço nos batalhões de obuses de campanha usarão nes harretes e nos chapéus-capacetes o emblema com a forma e dimensões da figura junta, devendo ao 1.º batalhão corresponder o n.º 1 e ao segundo o n.º 2.
+
+- 8 1.º O emblema dos primeiros barrates dos oficiais será bordado a ouro; e o das praças de pré de metal amarelo, tanto no primeiro como no segundo barrete.
+
+& 2.º Nos barretes de campanha e nos chapéus-capacetes os emblemas serão de metal oxidado, tanto para os oficiais como para as pragas de pré.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Pagos do Govêrno da República, 25 de Janeiro de 1917. — BegxaRDINO MAcHADO — J... - M... K... N... de Alatos.
+
+Modêlo do emblema a que se refere o decreto supra
+
+Uns,
+
+(me O mma
+
+Per ter saido com inexactidões, novamente se publica o seguinte

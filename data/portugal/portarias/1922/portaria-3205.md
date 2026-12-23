@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3205-1922-173522
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3205-1922-173522
+  content_url: https://files.diariodarepublica.pt/1s/1922/06/10800/05340534.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0409633266105ddfe79a819da6c63a4ce352713c7b75d50bc8d0defaf5f0bc41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:37Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3205
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/10800/05340534.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/10800/05340534.pdf)
+
+A... J... C... foi un grande patriota e um ferveroso amigo da província de Trás-os-Montes, de onde era natural.
+
+Cria ardentemente no bom futuro de Portugal e sempre se encontrava pronto a colaborar com quem quer que tfôsse para dar realização a qualquer tentativa de omento ou engrandecimento do seu país, pelo qual não duvidon combater, arriscando por vezes a vida, nos campos da Flandres, durante a Grande Guerra.
+
+Éle, como bom português que foi, tem o diroito a que o seu nome, por todas as formas, seja sempre lembrado e preferentemente no norte do distrito de Vila Real, pelo que:
+
+Manda o Govêrno da República Portuguesa, pelo Miuistro da Agricultura, que o Pôsto Zootécnico de B... passe a ser designado P... Z... A... G....
+
+P... do Govérno da República, 1 de Junho de 1922. O Ministro da Agricultura, Arnesto Júlio Navarro.
+
+es MALI PIS I... L... NA P... +

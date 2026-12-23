@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37411-1949-259456
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37411-1949-259456
+  content_url: https://files.diariodarepublica.pt/1s/1949/05/10100/03420342.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f1615bd01be9b30c6c91e2e4005546eed6964a1310f6ba50fad88697a9dbded
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:47Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37411
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/10100/03420342.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/10100/03420342.pdf)
+
+O artigo 5.º do Decreto-Lei n.º 36:863, de 10 de Maio de 1948, atribuiu ao Ministro da Educação Nacional competência para determinar por despacho a data a partir da qual devem ser feitos os provimentos dos lugares dos quadros do pessoal docente, de secretaria e menor do Liceu Rainha D. Leonor.
+
+O provimento, porém, de alguns desses lugares não “ pode tornar-se efectivo enquanto não existir reitora que outorgue nos contratos e informe acerca da idoneidade dos requerentes, e, por outro lado, não sendo possível constituir-se o conselho administrativo, visto deverem dele fazer parte professores que só no dia 1 de Outubro próximo transitam para o novo liceu, não pode prover-se à sua administração até essa data.
+
+Nestes termos :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Enquanto não for feita a nomeação de reitora para o Liceu Rainha D. Leonor e não se encontrar constituído o respectivo conselho administrativo, as funções que são atribuídas pelo Decreto n.º 36:508, de 17 de. Setembro de 1947, a essas entidades serão exercidas em regime de acumulação por um dos inspectores do ensino liceal que for designado por despacho do Ministro da Educação Nacional.
+
+Art. 2.º Enquanto durar a situação transitória referida no artigo anterior à inspector designado perceberá a gratificação atribuída aos reitores.
+
+Art. 3.º Os exames de admissão ao Liceu Rainha D. Leonor no corrente ano poderão ter lugar em qualquer dos liceus de Lisboa, designado pelo Ministro da Educação Nacional.
+
+Art. 4.º Os alunos do sexo feminino que frequentarem à data da publicação deste decreto os Liceus Pedro Nunes e D. João de Castro poderão ser autorizados pelo Ministro a prosseguir os seus estudos naqueles estabelecimentos, se se verificar não haver prejuizo para a boa distribuição dos serviços pelos liceus de Lisboa.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Maio de 1949. — ANTÓNIO ÓscaR DE FRAgoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando Andrade Pires de Lima.

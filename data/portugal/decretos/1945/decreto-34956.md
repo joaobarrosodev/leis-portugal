@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34956-1945-467033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34956-1945-467033
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/21800/07830784.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:16:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 366549ef3e375284a75b660ff6f5228733ca85e32d335087308572a846faeb64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:16:06Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21800/07830784.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21800/07830784.pdf)
+
+Nos termos do disposto no artigo 24.º do decreto n.º 13:642, do 7 de Maio do 1927, e tendo em vista o pedido formulado por J... F... F...;
+
+Ouvidos: o Conselho Superior de Minas e Serviços Goológicos (Secção de Minas e Pedreiras) e a Cireunserição Mineira do Norte; .
+
+Usando da faculdade conferida pelo n.º 3.º do ar-“ tigo 109.º da Constituição, o Guvêrno decreta e eu promulgo o seguinte:
+
+Artigo. único. É aprovado o plano do lavra subterrãnea da pedreira de mica denominada Campo da Vinha, situada no lugar da Cónega, freguesia e concelho de Gondomar, distrito do Pórto, com a condição seguinte:
+
+«Devem ser tomadas especiais precauções nos locais onde o enchimento do filão se encontre alterado».
+
+A exploração fica condicionada à observância das leis em vigor e especialmente ao disposto na parte aplicável do decreto-lei n.º 18:713, de 1 do Agosto de 1930.
+
+Publique-se e cumpra-se como nêôle se contém.
+
+Paços do Govêrno da República, 29 de Setembro de 1945. — ANTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Clotário Luiz Supico Ribeiro Pinto.

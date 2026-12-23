@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7464-1932-596768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7464-1932-596768
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/26800/22162216.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16fe999086aac5575ee26915c0a7e87a374cd409bdcec5b4127fb079086cd6b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:36Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7464
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/26800/22162216.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/26800/22162216.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefónicos, semafóricos e da fiscalização das indústrias eléctricas em vigor, seja criado e aberto à exploração o pôsto telefónico público de Caniçal, concelho de Machico, distrito do Funchal, e que às suas conversações sejam aplicadas as seguintes taxas:
+
+Para Machico ....cccccc cs. 1800 Para P... C... S... C.... . .... 2800 Para Funchal, Santana e Santo António da
+
+Serra. . ..c.ccclcc. cc... 2850. Para Arco de S. Jorge, Camacha, Caniço,
+
+Faial, Santo António (Funchal) e S. Jorge 3800 Para Boaventura, Câmara de Lobos, Es-
+
+.treito e Ponta Delgada. . . ...... 3825 Para Campanário, Canhas, Ponta do Sol, Ribeira Brava, S. Vicente e Seixal . +... 3850 Para C... M... M... . . +... 3815 Para Estreito (Calheta), Pôrto Moniz e Pra-
+
+Zeres . ....c.lcccr co - 4800 “Para Fajã da Ovelha, Ponta do P... P... doMar . .... cc 4525 Paços do Govêrno da República, 10 de Novembro de 1932. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+Para o engenheiro administrador geral dos correios e telógrafos.

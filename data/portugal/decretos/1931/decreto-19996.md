@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19996-1931-530425
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19996-1931-530425
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:16:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e21252cb4722f360c980581e9bc072151ce2bf50d8fb2fc320738a1c0241f7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:16:47Z'
+  checked_at: '2026-12-23T19:05:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19996
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf)
+
+Tornando-se necessário regular as nomeações que devom seguir-so para a nomeação dos oficiais que na aeronáutica naval tenham do exercer funções de direcção, - visto o artigo 8.º do decreto n.º 3:815, de 2 de Fevereiro de 1918, não estar de harmonia com as dispostções gerais de orgânica dos serviços da marinha de guerra;
+
+Usando da faculdade que me confere o n.º 2.º do arso 2.º do decreto n.º 12:740, de 26 do Novembro de neo por fôrça do disposto no artigo 1.º do decreto º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Marinha:
+
+Hei por bem decretar:
+
+Artigo 1.º À nomeação para o cargo de director da aeronáutica naval será feita por decr eto, sob proposta do comandante geral da armada c da confiança do Ministro da Marinha. . -
+
+Art. 2.º As nomeações para os cargos de sub-dircetor da acronáutica naval, comandantes dos centros de avia-São naval, chefes de repartição e secretário da Direcção da Aeronáutica Naval e director da J... A... N... A... G... C... serão feitas por portarias.
+
+Art. 3.º O cargo de sub-director da aeronáutica naval, a quem compete o de chefe da 1.º Repartição da mesma acronáutica, poderá ser exercido cumulativamente com o targo de: comandanto da Jscola de Aviação Naval de Lisboa, quando as necessidades de serviço o aconselhem.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrmo da República, 3 de Julho de 1931. — Axtónio Oscar DE I'Ragoso CARMONA — Luiz António de Magalhâis Correia.

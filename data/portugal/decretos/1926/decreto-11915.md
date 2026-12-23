@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11915-1926-163862
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11915-1926-163862
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15500/08290829.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9440a2cd225fa7c351460fb2eeab3fdee1dc7b5a8cd8a51740ab0b0c6a9c2f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:57Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11915
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08290829.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08290829.pdf)
+
+Tendo o conselho escolar da Faculdade de Sciências da Universidade do Pórto, nos termos do artigo 60.º do decreto com fôrça de lei n.º 4:554, de 6 de Julho de 1918, proposto a criação de um Instituto de Investigação Scientífica de História da Matemática Portuguesa ;
+
+Atendendo aos trabalhos de investigação original publicados pelo ilustre professor Dr. F... G... T..., à sua comprovada competência e aos altos titulos scientíficos com que tem sido premiado por corporações portuguesas e estrangeiras ;
+
+Atendendo a que a proposta foi aprovada pelo respec-, tivo Senado Universitário:
+
+O Governo da República Portuguesa, sob proposta do Ministro da Instrução Pública, decreta que seja criado o Instituto de Investigação Scientífica de História da Matemática Portuguesa na Faculdade de Seiências da Universidade do Pôrto, e nomeado seu director o reitor honorário da mesma Universidade, Dr. F... G... T..., ao qual, porém, só será abonada a respectiva gratificação a partir do ano económico em que fôr inscrita na tabela de despesa do Ministério da Instrução Pública.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 16 de Julho de 1926. — António Oscar de Fragoso Carmona — Artur Ricardo Jorge.

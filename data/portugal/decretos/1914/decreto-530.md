@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/530-1914-666082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/530-1914-666082
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/08900/03290330.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:10:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 323da899c3e818ad16e8e830d6f4be0eb5e6b8917e08638e573896132409a11e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:10:29Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 530
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/08900/03290330.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/08900/03290330.pdf)
+
+Sendo-me presente à consulta do Supremo Tribunal Adwinistrativo, acêrea do recurso n.º 1411, em que é recorrente o capitão-de fragata J... J... L... S... J..., recorridos o Ministro dã Marinha e D. M... A... M... S..., e relator o vogal efectivo, Dr. João Marques Vidal:
+
+Mostra-se que o capitão de fragata reformado, J... J... L... S... J..., requerera, em 28 de Abril de 1913; ao Ministro ir Marinha que, não tendo já de pagar alimentos a D. M... A... M... S..., de quem estava divorciado, fôsse suspenso o desconto mensal "de 308000 réis no scu ordenado, desconto até então feito para aquele fim;
+
+Estes alimentos, alega o recorrente, foram arbitrados na acção de separação de pessoa c bens que contra ele requereu em 1901 sua cspõsa, a qual, mais tarde propusera tambêm a acção de divórcio ;
+
+arbitrados cm 203000 réis mensais na sentença da 1.º instância e da qual o recorrente apelou;
+
+- E já na 2.º instância, a recorrida desistiu da acção, sendo a desistência julgada por acórdão de 12 de Abril de 1913, que passou em julgado;
+
+O Ministro da Marinha, como se vê da resposta de fl. ..., conformando-se com a. consulta do auditor de marinha, que mandou ouvir, indeferiu o pedido do recorrente, sendo dêste despacho que vem interposto o presento recurso;
+
+O Tribunal, para melhor se esclarecer, solicitou do Ministro da Marinha, acórdão de fl. 29, a cópia do despacho que mandou abonar os alimentos e bem assim a dos, documentos em- que se fundamentou o mesmo des-. pacho; e, assim, satisfeita a requisição, foram-lhe enviados os documentos que decorrem de fl. 31 a 40;
+
+Ora, dêsses documentos vê-se que a acção de separação de pessoa e bens, proposta pela recorrida contra seu marido, o recorrente, fôra julgada improcedente em 6 do Fevereiro de 1902 por deliberação unânime do conselho de família que, todavia, reconhecendo a impossibilidade da continuação da vida com intimidade entre os cônjuges, autorizou a separação temporária, por dez anos; uv deliberara, quanto a alimentos, que fôssem de DO por cento do ordenado do marido, depois de deduzidos todos os descontos; e em 10 de Março do mesmo amo foi antorizado êssu desconto;
+
+JE tudo visto, as alegações das partes e do Ministério -Público:
+
+Considerando que o recurso foi interposto em tempo e competentemente pelo recorrento, não se tendo .suseitado dúvidas sôbre a legitimidade das partes;
+
+Considerando que os alimentos, cuja cessação o requerente pediu ao Ministro da Marinha, tinham sido autori-. “gados apenas por dez anos, isto 6, pelo inesmo prazo porque fôra decretada a separação temporária dos côn-Juges;
+
+Considerando que, assim, os alimentos autorizados por sentença de 6 de Fevereiro de 1902 e mandados descontar no ordenado do recorrente om 10 de Marco do mesmo ano deviam ter cessado passados dez amos, a não ser que a recorrida produzissc novo título do seu direito nos mesmos alimentos; ora
+
+Considerando que a recorrida, divorciada posteriormente do recorrente, desistin da acção de alimentos definitivos, como se vê do acórdio da Relação, com trânsito em julgado, de 12 de Abril de 1913, depois de passados os dez anos, prazo por que fôra decretada a separação temporária, e lhe fôra, ao mesmo tempo, reconhecido o direito a alimentos; e
+
+Considerando que, não tendo a acção de divórcio sido requerida nos termos do artigo 46.º do decreto de 3 de Novembro de 1910, até porque só o podia ter sido nos termos do artigo 66.º, não tem aqui lugar a aplicação do § único do artigo 47.º do mesmo decreto que manda observar, quanto a alimentos, o que houver sido determinado" na. acção de separação de pessoa c bens, para que dêsse modo, a recorrida pudesse legalmente continuar a receber os alimentos que lhe haviam sido arbitrados na referida acção; portanto,
+
+Considerando que, não sendo o despacho que mandou fazer o descohto. para alimentos.no sôldo do-recorrente mais do que a execução da sentença quo os arbitrou à recorrida, c tendo caducado os efeitos da mesma, já porque se mostra decorrido o prazo por que foram autorizados, já porque com o divórcio a situação jurídica dos cônjuges, separados temporáriamente se modificou, resulta- claro quo o despacho recorrido, .indeferindo o pedido da cessação do desconto no sôldo do recorrento para alimentos que não está obrigado a prestar, carece de base e fundamento legal:
+
+Hei por bem, sob proposta do Ministro da Marinha, e conformando-me com a presente consulta, decretar a concessão de provimento no recurso, para que o despacho recorrido seja substituído por outro cm que, deferindo-se a petição do recorrente, se mande cessar o desconto cm seu sôldo ordenado por despacho ministerial de 10 de Março de 1902.
+
+O Ministro da Marinha assim o faça imprimir, publicar o correr. Dado nos Paços do Govêrno da República, e publicado em 3 .de Junho de 1914. = Manuel de Arriaga == Eduardo Augusto Neuparth.
+
+Rectificação
+
+No decreto n.º 520, que introduz várias alterações no regulamento de saúde naval, publicado no Diário do Govêrno n.º 84, 1.º série, do 28 de Maio último, deve proceder-se às seguintes rectificações :
+
+No artigo 106.º, onde se 18: «15 horas e 30 minutos, distribuição da ceia, feita pelo pessoal de serviço de dia e do segundo quarto de vela», deve ler-se: «15 horas e
+
+Da O LN EDS A A a a PAPA 30 minutos, segunda distribuição de medicamentos ; 17.horas e 30 minutos, distribuição da ceia, feita. pelo pessoal de serviço de dia e do segundo quarto de vela»..
+
+Na terceira linha do mesmo artigo, onde .se lê: «escaradores», deve ler-se: «escarradores».
+
+Majoria Gencral da Armada, em 2 de Junho de, 1914.==O0 Major General da Armada, J. M. T... G....

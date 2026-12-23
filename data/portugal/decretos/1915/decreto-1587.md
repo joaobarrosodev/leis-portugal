@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1587-1915-277617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1587-1915-277617
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/09700/04600460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9af1f11befeca5be925d8e9ad0c273ffd9e16656b4e6c26a62e71604567e7440
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:35Z'
+  checked_at: '2026-12-23T19:04:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1587
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09700/04600460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09700/04600460.pdf)
+
+Sendo-me presente 'a consulta do Supremo Tribunal | Administrativo acêrca do recurso n.º 14:864, interposto pelo chefe de distrito “do corpo de fiscalização dos im; postos, M...: F... C... V..., do acórdão do Conselho da Direcção Greral das Contribuições e Impostos, que confirmou o despacho do inspector de finanças do Funchal, pelo qual foi julgada insubsistente à transgressão de imposto do selo de que era argiido o secretário de finanças do referido concelho, J... V... A... P... Câmara; e Vo
+
+Mostrando-se' que em 3 de-Setembro de 1913; o recorrente levantou contra o menciónado secretário de finanças auto de transgressão da lei do sêlo, porque êste funcionário, dando oxecução a um acórdiuv da junta dos ropartidores que anulou à contribuição industrial, roforente ao 1.º semestre de 1912, lançada à firma reclamante Leça Gomes & C.!, com agência de emigração e Dassaportos, incluíu no titulo de anulação metade. da importância do sêlo da licença, on sejam 1003, o que, no entender do autuante, contraria o disposto na verba 33.2 do artigo 101.” da lei, do selo de 24 de Maio de 1902, pelo que incorrera na multa respectiva ;- “
+
+Tendo o secretário de finanças juntado, para sua defesa, à licença do govêrno civil, que habilitava a, firma L... Cromes & C.º para o exercício da agência de emigração e passaportes, na qual, por virtude da anulação da contribuição referente ao 1.º semestre, o mesmo fun-, cionário colara e inutilizara estampilhas no valor de 100%. Sendo ouvido o Ministério Público e tudo visto e devidamente ponderado: 1,
+
+- Considerando que as taxas do sêlo da licença relativa ao exercício da indústria de agência de emigração 'ou passaportes oram, ao tempo da anulação de que se trata, “cobradas juntamente com a contribuição industrial, nos precisos termos do decreto de 27 de Abril de 1908 o portaria de 24 de Agosto do mesmo ano; e assim se procedeu até que por portaria de 3 de Março. de 1914 foi determinado que o sêlo dessas licenças fôsse pago por meio de estampilhas; e, portanto, na vigência daqueles diplomas, o sêlo da licença de agência de emigracão ou passaportes, passou a ser cobrado nos mesmos termos e pela mesma forma que já se usava para a cobrança: do sêlo doutras licenças, ou sejam -os. termos prescritos no regulamento de 16 de Julho de 1896, artigo 250.º e outros;
+
+Considerando que, nestas condições o àrgúido procedeu, na forma por que os autos constatam, em execução do acórdão.da junta dos repartidores, que anulou a contribuição industrial lançada à firma Leça Gomes & C.º refe- rente ao 1.º semestre de 1912, e não.é ao recorrente, na sua qualidade de. chefe de distrito do corpo, da fiscalização dos impostos, mas aos superiores hierárquicos do arglido que compete verificar se houve ou não excesso de " execução, não podendo, por outro lado, atribuir-se-lhe qualquer rosponsabilidade por ter colado e inutilizado na licença do govêrno civil passada à-firma em. questão selos que não eram devidos: .
+
+Hei por bem, sob proposta do Ministro das Finanças, conformando-me com a presente consulta do Supremo “Tribunal Administrativo, decrétar a denegação de provimento no recurso, confirmando o acórdão recorrido.
+
+-O Ministro das Finanças assim o faça imprimir, publicar e -correr. Dado nos Paços do Govêrno da Repú-" blica, e publicado em 25 de Maio de 1915.— Mkmuel de
+
+Arriaga — Tomé José de Barros Queiroz.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24304-1934-458267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24304-1934-458267
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/18200/14521452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae911c7988a7ce4e361d6b1ee68c2dedbcc690a9799127b5692df36e0b1efb76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:01Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24304
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18200/14521452.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18200/14521452.pdf)
+
+Devendo ser colocado na situação de disponibilidade o alferes da administração de saúde das colónias A... R... V..., em consegiiência de não ter vaga no respectivo quadro;
+
+Atendendo à urgência de providenciar sôbre os seus vencimentos;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial; .
+
+Usando da faculdade conferida nos n.º 3.º e 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo 1.º Os vencimentos a que tem direito o alferes da administração de saúde das colónias, na situação de disponibilidade, A... R... V..., desde 1 de Janeiro do corrente ano até entrar no quadro a que pertence, serão pagos pelas colónias, na seguinte proporção:
+
+1938-1984. 1934-1935 Cabo Verde E 180800 360800 Guiné. ...ccc.c. 1658400 330800 S. Tomó e Principe . +. ..... 95300 190800 Angola. Cr 1.345$00 2.690$00 Moçambique .. ....... 2.020$00 4.040$00 Índia cnc cc. 250800 500800 Macau. +... cc. .. 110550 221800 Timor. .... . . 68810 136420
+
+4283860 8.467$20 Art. 2.º O processo de vencimentos será feito num só título por conta da colónia de Moçambique, que, haverá das outras colónias a parte que a cada uma compete, nos termos do artigo 1.º
+
+Art. 3.º Os vencimentos referidos no artigo 1.º dêste decreto serão pagos por fôrça das disponibilidades existentes nas verbas inscritas nos orçamentos gerais da receita o despesa das colónias, para os anos econômicos de 1933-1984 e 1934-1935, para pessoal do quadro de saúde.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colônias.
+
+Paços do CGovêrno da República, 4 de Agosto de 1984. — Axróxio Oscar DE Fragoso CARMONA — Armindo Rodrigues Monteiro.

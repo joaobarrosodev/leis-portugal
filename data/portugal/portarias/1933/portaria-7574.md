@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7574-1933-320770
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7574-1933-320770
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/10100/07150715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:54:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 313fb469176f3b0c13c65c10d7ceed6431df3d622013d1e4e03909afb585177e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:54:51Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10100/07150715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10100/07150715.pdf)
+
+Tendo a Emprêsa Minero-Metalúrgica, Limitada, com sede em Lisboa, comunicado ao Govêrno a presunção, fundamentada em estudos a que-procedeu, da existência de um jazigo ou depósito mineral importante relacionado com parte da bacia hidrográfica do Tejo, e considerando que o aproveitamento dêste jazigo representaria um factor considerável da prosperidade nacional, que o Gevêrno não pode desprezar, e atendendo a que as pesquisas a efectuar se não compadecem com o sistema normal dos registos e a exploração do jazigo deve fazer-se, para maior vantagem: da economia nacional, obedecendo a um plano único que permita resolver de conjunto o problema da regularização dos cursos de água e o aproveitamento máximo das terras vegetais cultiváveis, sua irrigação e drenagem: manda o Govêrno da República Portuguesa, pelo Ministro do Comércio, Indústria e Agricultura, nos termos do artigo 5.º do decreto n.º 18:713, de 11 do Julho de- 1930, e ressalvando os direitos adquiridos na data desta portaria, declarar cativa a área do polígono limitado por uma linha que, partindo da foz do rio Sever, passa pelas pirâmides geodésicas F... e Ouro, compreendidas na fôlha 17 da carta corográfica de Portugal, na escala de 1/100:000; com esta linha na fôlha 21, passando pelas pirâmides Somade, S. Miguel, S. Pedro, Atalaia, Gavião, Cabeça Gorda e Pedregulho; na fôlha 20 pelas pirâmides Cabeça Alta e Braçal; novamente na fôlha 21 pelas pirâmides 8. Gião, Mascarada, Boa Vista, C... E...; novamente na fólha 17 pelas pirâmides S. Pedro de Esteval, Pedra de Altar, Ripanço, C... G..., C..., A..., Alvaiade, P... G..., Senhora do Castelo, Monte Fidalgo, S. Martinho, Vale de Colmeias e Ginelas; na folha 18 pelas pirâmides M... Redondas, T... S... J...; na fôlha 15 pelas pirâmides Dongalinho, Falcaperna, Conce-' lhos 2.º e Malhada 2.º até à fronteira, e seguindo esta pelas margens direitas dos rios Torto, E... o Tejo, êste último pela margem direita na parte compreendida entre a foz do E... e a foz do Sever.
+
+Ministério do Comércio, Indústria e Agricultura, 9 de Maio de 1933. — O Ministro do Comércio, Indústria e Agricultura, Sebastião Garcia Ramires.

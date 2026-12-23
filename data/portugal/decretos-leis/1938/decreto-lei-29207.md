@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29207-1938-350155
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29207-1938-350155
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28100/15661567.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c900696f94ec2b7d38a8f272b0a5c4806cf36eda9bb961d9225b7c8d3c0f1257
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +95,88 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:16Z'
+  checked_at: '2026-12-23T19:04:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29207
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28100/15661567.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28100/15661567.pdf)
+
+Ao Estado Novo interessa o desenvolvimento dos desportos náuticos, pelo que convém criar novas facilidades aos entusiastas dêsse desporto e codificar e actualizar a legislação respectiva, visto que se encontra dispersa por vários diplomas e não corresponde bem às necessidades actuais.
+
+Ao mesmo tempo verifica-se à vantazem de colocar os desportos náuticos da vela sob a acção estimulante e “coordenadora de um organismo (ue lhes assegure a protecção necessária e os indispensáveis meios de desensolvimento.
+
+Ésse organismo não pode deixar de ser a Brigada Naval da Legião Portuguesa, que, em momento oportuno, será integrada na Reserva Naval.
+
+E só da vela se trata, porque, embora o remo seja uma valiosa forma de cultura física, é a vela que representa o meio ideal para a preparação de futuros maárinheiros e constitue à melhor das escolas para adestramento dos filiados na Brigada Naval tendo em vista o seu aproveitamento nas horas mais graves da vida da Nação.
+
+O Govêrno da Revolução Nacional procura facilitar e impulsionar essa preparação e aproveitamento com a publicação do presente diploma, que codifica toda a legislação sóbre barcos de recreio, concede facilidades aos seus proprietários, dá ao desporto náutico da vela uma coordenação indispensável e atende às necessidades, tanto dos estrangeiros possuidores de barcos de recreio domiciliados em Portugal, como daqueles que nos visitem por simples curiosidade turística.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado pelo presente diploma o serviço de registo dos barcos de recreio portugueses, tanto de vela, como de motor ou mixtos.
+
+Éste serviço é confiado à Brigada Naval da Legião Portuguesa.
+
+& único. O comando da Brigada elaborará os regulamentos e tomará as providências necessárias para a rá pida execução do determinado neste diploma.
+
+Art. 2.º Consideram-se barcos de recreio os utilizados pelos seus proprietários na prática do desporto náutieo, pelo que lhes é expressamente proibida a exploração, por qualquer meio ou forma, das indústrias de pesca ou de transporte, permanente ou acidental, de passageiros ou carga, realizadas com fins lucrativos.
+
+Art. 3.º O registo de barcos de recreio na Brigada Naval da Legião Portuguesa é facultativo.
+
+S§ 1.º O proprietário ou entidade proprietária de um ou mais barcos de recreio que pretenda usar dessa faculdade requererá a respectiva inscrição no registo da Brigada Naval, indicando todas as características do seu barco, ou barcos, acomodações interiores, pôrto de amarração e número de tripulantes profissionais.
+
+§ 2.º Poderão ser imediatamente admitidos a registo todos os barcos de recreio cujos proprietários façam parte da Legião Portuguesa e assim o requeiram.
+
+Art. 4.º À concessão de cartas de patrão, em qualquer das suas categorias, passa a ser privativa da Brigada Naval.
+
+S§ 1.º No prazo de noventa dias, a contar da publicação dêste diploma, elaborará o comando da Brigada Naval o regulamento dêsses exames, nêle devendo mencionar as matérias em que os candidatos terão de prestar as suas provas, organização e funcionamento dos júris de exames, modelos das cartas de patrão e mais indicações que entenda necessárias.
+
+S§ 2.º Nos locais onde não existam delegações da Brigada Naval poderão as provas a que se refere o parágrafo anterior ser efectuadas na capitania respectiva, a pedido do comando da Brigada Naval.
+
+§ 3.º As cartas de patrão conferidas pela Brigada Naval serão registadas nas capitanias do pôrto mais próximo da residência do respectivo titular.
+
+S§ 4.º Estas cartas serão reconhecidas e produzirão todos os efeitos junto das respectivas autoridades mariítimas sempre que os seus titulares se encontrem tripulando barcos registados na Brigada Naval.
+
+S 5.º Para efeito da fiscalização, os titulares das ditas cartas são obrigados a apresentá-las às autoridades marítimas competentes, ou seus delegados ou representantes, sempre que por elas forem reclamadas. =
+
+S§ 6.º À infracção do disposto no parágrafo anterior será imediatamente comunicada ao comandante da Brigada Naval, o qual aplicará ao infractor ou infractores as competentes sanções. |
+
+§ 7.º Os titulares de cartas de patrão passadas por qualquer dos clubes náuticos existentes, nos termos e para os efeitos dos artigos 69.º e 70.º do decreto n.º 23:764, de 13 de Abril de 1934, deverão requerer a sua revalidação ao comandante da Brigada Naval.
+
+§ 8.º As cartas relativas ao desporto de vela passadas por quwuisquer clubes náuticos existentes deixarão, decorridos cento e vinte dias após a publicação dêste decreto-lei, de gozar das regalias que lhe eram conferidas pela legislação em vigor, quanto à sua validade perante as autoridades marítimas, podendo, porém, subsistir para efeitos associativos.
+
+Art. 5.º O título do registo da Brigada Naval de qualquer barco de recreio supre o do registo ou matrícula nas capitanias e é documento bastante para cumprimento das formalidades de despacho, concessão de passes ou outras de idêntica natureza.
+
+Art. 6.º Pelo registo da Brigada Naval os barcos de recreio ficam equiparados aos navios de guerra para os efeitos, e na parte aplicável, do disposto no regulamento dos serviços aduaneiros e mais legislação posterior, ficando subordinados às regras estabelecidas para aqueles navios.
+
+A.... 7.º Para os barcos registados nos termos do presente decreto é mantido o benefício estabelecido pelo artigo 157.º do regulamento geral das capitanias, e, assim, gozarão dos privilégios dos navios de guerra e, como tais, serão dispensados de tirar matrícula e terão lugar reservado para seu ancoradouro; quando, porém, estas embarcações empreendam viagem para fora dos portos nacionais, deverão prover-se de um passe ou licença da capitania do pôrto, e enviar a esta repartição a lista dos tripulantes.
+
+§ único. Nos primeiros trinta dias de cada ano a Brigada Naval remeterá ao Ministério da Marinha, para conhecimento dos capitãis de portos, uma relação dos barcos de recreio inscritos no seu registo, com a menção dos nomes dos seus proprietários e dos individuos dêles encarregados.
+
+Artº8.º Aos barcos de recreio adquiridos pela Brigada Naval ou pelos seus filiados aplica-se, como às associações náuticas legalmente constituídas e como aos seus sócios, o disposto no artigo 751 da pauta dos direitos de importação.
+
+Art. 9.º Os barcos de recreio registados de conformidade com o presente decreto poderão abrigar-se ou recolher durante o tempo em que se encontrem desarmados, ou quando em regime de utilização efectiva, nas docas, portos de abrigo, estaleiros ou armazéns que forem indicados pelo comando da Brigada Naval, mas sempre nos termos e sob as condições pelo mesmo comando fixadas e a todo o tempo modificáveis.
+
+Art. 10.º Os barcos propriedade da Mocidade Portuguesa são registados no respectivo Comissariado Nacional e êste registo comunicado à Brigada Naval, sendolhes aplicável o disposto no artigo 8.º
+
+Art. 11.º Os súbditos estrangeiros com residência permanente em Portugal que sejam proprietários ou possuidores de barcos de recreio poderão gozar dos benefícios e garantias concedidos pelo presente diploma, desde que o requeiram ao comando da Brigada Naval, em petição justificada.
+
+O comando da Brigada Naval, quando defira o pedido, fixará, para cada caso, as respectivas condições, que poderá modificar a todo o tempo.
+
+Art. 12.º Para os barcos de recreio pertencentes a súbditos estrangeiros que se encontrem de passagem em Portugal poderá o comando da Brigada Naval estabelecer todas as facilidades que julgar convenientes, dando conhecimento delas aos clubes náuticos e à Federação Portuguesa de Vela, a fim de serem transmitidas aos clubes e federações estrangeiros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Dezembro de 1938. — ANTÓNIO ÓscAR DE FrAGOSO CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

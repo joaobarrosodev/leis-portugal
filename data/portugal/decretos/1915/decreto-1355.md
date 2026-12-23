@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1355-1915-285112
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1355-1915-285112
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/03500/01940194.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09c160c0a5e23460361de9478d03468dfc97d3b80413bcbe6f393a4f1a5a1157
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:34Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1355
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03500/01940194.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03500/01940194.pdf)
+
+Convindo coordenar os objectos artísticos e arqueológicos existeites em exposição na Biblioteca Pública e na Sé de Evora; '
+
+” Tendo o Conselho de Arte e Arqueologia da 1? Circunscrição proposto a criação de um Museu regional em Evora;
+
+Tendo sido cumpridas as disposições constantes do decreto de 26 de Maio de 1911; .
+
+* Usando da faculdade que me confere a Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, decretar o seguinte: ,
+
+Artigo 1.º E criado na cidade de Evora um Museu regional de obras de arte e peças arqueológicas.
+
+, § único. Anexo a êsse Museu é organizada na Sé de Évora uma secção de arte sacra, constituída pelo tesouro dessa igreja com todas as obras de ourivesaria, paramentos e indumentária de que se compõe actualmente,
+
+Art. 2:º O pessoal do Museu é constituído por:
+
+1 director; o
+
+1 conservador da secção sacra; é
+
+1 guarda.
+
+Art. 3.º A verba de 4008 constante do artigo 78.º da lei orçamental de 30 de Junho último, é aplicada da seguinte maneira quanto a pessoal, material e despesas di. versas: .
+
+Director, interino — gratificação . . .... 1608 Conservador da secção sacra . . . . ... .. + 1603 Guarda — gratificação . .!. 2. 02 cc 04. 1503 Material e despesas diversas . . ... 904
+
+Art. 4.º Para desempenhar êsses cargos são nomeados os seguintes empregados:
+
+Director, interino — A... J... L... S...; Conservador da secção sacra — J... J... F... . de F... S...;
+
+Guarda — L... M... S... F....
+
+Art. 5.º Os serviços do Museu e sua secção sacra farão parte do regulamento especial.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da -República em 16 de Janeiro, e publicado em 24 de Fevereiro de 1915. — Manuel 'de A... — Frederico António Ferreira de Simas.
+
+(Tem o visto do Conselho Superior da Administração Financeira do Estado, de 13 de Fevereiro corrente).
+
+PPS L... LL SSD LL DLL SSL SID DL LSD e O a

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17109-1959-585995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17109-1959-585995
+  content_url: https://files.diariodarepublica.pt/1s/1959/04/08100/03710371.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:56:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a345f2677d5ed130c0e63a589a181b731fd9def10ef5b2eae84b96825a04b532
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:56:38Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08100/03710371.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08100/03710371.pdf)
+
+Considerando que a época tardia em que os alunos dos cursos de D. L... A... foram admitidos na Escola Naval e o desfasamento com que o seu alistamento se realizou aconselham que -seja facilitada a sua admissão aos exames finais, nos dois primeiros periodos lectivos dos seus cursos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, ao abrigo do disposto no artigo 159.º do Decreto n.º 41 894, de 7 de Outubro de 1958, o seguinte:
+
+1.º Os alunos dos cursos de D. L... A..., nos dois primeiros períodos lectivos, serão admitidos a exames finais desde que a média das cotas de frequência das cadeiras e aulas práticas que constituem cada um dos referidos períodos seja igual ou superior a 10 | valores. Os que tiverem média inferior a 10 valores repetem a frequência do respectivo período nas condições fixadas no artigo 130.º do Decreto n.º 41 894.
+
+2.º Aos alunos dos cursos de D. L... A..., durante os dois primeiros períodos lectivos, não é aplicável, a título excepcional, o disposto no § 2.º do artigo 130.º do citado decreto.
+
+Ministério da Marinha, 10 de Abril de 1959. — O Ministro da Marinha, Fernando Quintanilha Mendonça Dias.

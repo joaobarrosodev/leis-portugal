@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4454-1918-172326
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4454-1918-172326
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13800/09580958.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f92d94b375ebaca7cb62a469c0fec1ce652a0e838e32e10762857d8018afb14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:56Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4454
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13800/09580958.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13800/09580958.pdf)
+
+. Tendo o decreto n.º 3:699, de 22 de Dezembro de 1917, permitido que o pessoal dos Caminhos de Ferro do Estado pudesse levantar adiantamentos pela Caixa Geral de Depósitos e Instituições de Previdência, nos termos da lei n.º 770, de 17 de Agosto do mesmo ano, e sendo-lhe imposta, porôêm, a restrição de que não podiam ser-lhes feitos novos adiantamentos pela sua Caixa de Reformas e Pensões sem terem saldado os que tivessem levantado na Caixa Geral de Depósitos, representou o referido pessoal que aquela prescrição restringia as garantias que até então lhes tinham sido sempre facultadas pela sua Caixa de Reformas;
+
+Tendo o assunto sido submetido à apreciação da comissão administrativa da mencionada Caixa de Reformas considerou ela quanto necessário era na presente conjectura, em que são grandes as dificuldades da vida, atender o pessoal; e por isso manifestou-se no sentido de se pedir aos Poderes Públicos que fôssem mantidas integralmente as garantias que a Caixa de Reformas e Pensões concedia;
+
+E porque se torna conveniente deferir as pretensões que são solicitadas com o fim de facilitar as condições de vida no momento actual:
+
+Manda o Govêrno da República Portuguesa que sejam restabelecidas as regalias suspensas pelo decreto n.º 3:699, de 22 de Dezembro de 1917, podendo os empregados administrativos dos Caminhos de Ferro do Estado levantar novos adiantamentos pela Caixa de Reformas e Pensões, com a condição, porêm, de ficarem integralmente saldados os empréstimos, à data do desconto da primeira prestação dos adiantamentos concedidos pela Caixa Geral de Depositos e Instituições de Previdência.
+
+Pagos do Governo: da República, 22 de Junho de 1918.— S... Pars — E... F... O....

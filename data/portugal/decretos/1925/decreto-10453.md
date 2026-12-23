@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10453-1925-246800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10453-1925-246800
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/00900/00470047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c6ca3bf34d5eb6364a295e5653c6ff06034874c2f31e07783ae04c93ad1243c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:45Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10453
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00900/00470047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00900/00470047.pdf)
+
+Considerando que as disposições do artigo 4.º do deereto n.º 4:650, de 14 de Julho de 1918, dão aos corpos administrativos o direito de manter à expensas suas 98 cursos complementares dos liceus;
+
+Considerando que tais cursos podem ser novamente estabelecidos sem que seja forçoso o aumento dos actuais quadros docentes;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º Os cursos complementares que foram su-Priridos pelos artigos 1.º é 2.º do decreto n.º 9:677, de 13 de Maio de 1924, poderão de novo ser estabelecidos nos liceus que foram reduzidos, desde que os corpos administrativos das respectivas sedes custeiem directamente a totalidade do excasen da Aneraao une O
+
+AR CTT SD M... V... LAS RAM T... dêsses cursos.
+
+e. de Janaire an i095 4º dO Movério da República, cv o catrtStédada LELALIRA TTOMES — A... J... S... J....
+
+PESSOAS eee .

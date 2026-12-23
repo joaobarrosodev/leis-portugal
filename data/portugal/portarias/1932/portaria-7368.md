@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7368-1932-561221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7368-1932-561221
+  content_url: https://files.diariodarepublica.pt/1s/1932/06/14700/12931293.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b25bf82f0d52ba5b04a05e6e62dde29a6daf0b31392c8f8e22b6b8dea02ec66
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:16Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7368
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/14700/12931293.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/14700/12931293.pdf)
+
+Tendo a comissão"administrativa da Junta de Freguesia de Santiago de Besteiros, do concelho de Tondela, representado no sentido de ser autorizada a alienar cer- . alionação e de aplicar o respectivo rendimento a fins de beneficência: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, 'autorizar a Júnta de Freguesia de Santiago de Besteiros a vender em hasta pública, em cumprimento das cláusulas impostas pelo testador, as propriedades que recebeu por virtude do testamento com que faleceu J... J... S... J..., dando ao produto da venda a aplicação por ôlo imposta, mas sempre respeitando os preceitos legais em vigor aplicáveis.
+
+Paços do Govêrno da República, 25 de Junho de 1982. — O Ministro do Interior, Mário Pais de Sousa, moaemaratç ESC Nem mem

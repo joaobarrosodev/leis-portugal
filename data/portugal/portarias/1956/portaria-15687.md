@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15687-1956-405675
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15687-1956-405675
+  content_url: https://files.diariodarepublica.pt/1s/1956/01/00200/00040004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 066eacc69587a3d494b4ee55a80fc47a0ff6dae185622b4c802bb4e0e2c38422
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:06Z'
+  checked_at: '2026-12-23T19:05:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15687
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/01/00200/00040004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/01/00200/00040004.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, que, em conformidade com o preceituado no artigo 7.º do Decreto-Lei n.º 30 361, de 6 de Abril de 1940, os preços de venda, por quilograma, das variedades de arroz aprovadas para semente sejam fixados como segue:
+
+R... B... +... ccccc. cc... 8590 Precoce 6. ....cccc cc. 8890 S... 136. .. 35890 Allório . .. cc... 3890 Ponta Rubra. +... Cr 3870 M... . ..cccccc cc. 3570 Muga. ...ccccc cc BIO Chinês originário. +... cc. 3865 Ministério da Economia, 3 de Janeiro de 1956. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.
+
+Direcção-Geral dos Serviços Florestais e Aquicolas

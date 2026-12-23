@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5038-1927-677206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5038-1927-677206
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/21000/18851885.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e4a41afbba4a4788f81c63070df9bf632bf35da69e24aba530d14bb3eb799a0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:18Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5038
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21000/18851885.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21000/18851885.pdf)
+
+Dispondo o artigo 12.º do decreto n.º 13:832, de 27 de Junho último, que um júri especial de artistas e bibifófilos classificará as seis melhores colecções, nacio-" nais 6. estrangeiras, três em cada categoria, que concorrerem à 1.º Exposição de E... L... em Portugal, e a qual se realizará de 4 a 10 de Outubro próximo nas salas da Imprensa Nacional de Lisboa ;
+
+E tendo em consideração o que expôs a Comissão Organizadora da Exposição sôbre a conveniência de serem desde já escolhidos os artistas e bibliófilos que devem proceder às referidas classificações, e que oportunamente serão publicadas no Diário do Govêrno: .
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que o júri a que se refere o artigo 12.º do decreto n.º 13:832, de 27 de Junho último, seja constituído pelos cidadãos Dr. J... F..., Dr. J... B..., C... R..., C... A... M... L..., ... e Sola, Dr. L... X... C..., A... S..., J... S..., G... M... S..., T... L... M... A... D.... .
+
+Paços do Govêrno da República, 22 de Setembro de 1927. — O Ministro do Interior, José Vicente de Freitas.

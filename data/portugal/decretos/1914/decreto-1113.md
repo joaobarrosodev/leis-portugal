@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1113-1914-485259
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1113-1914-485259
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/22300/13251325.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 987ddc79474b4842301f43d083c6d63e8b8951678374fa19b5cc480be8bd4251
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:06Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22300/13251325.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22300/13251325.pdf)
+
+Sob proposta do Ministro do Interior, usando da faculdade ao Govêrno concedida no n.º 1.º do artigo 34.º da terceira das cartas de lei de 9 de Setembro de 1908, guardadas todas as prescrições consignadas no § 3.º + do mencionado artigo e no artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, com fundamento nos ar tigos 3.º, 6.º e n.º 5.º do artigo 12.º do decreto n.º 905 de 23 de Outubro de 1914, que reorganizou 0 corpo de polícia cívica de Bragança, ao abrigo da lei n.º 275 de 8 de Agosto último: hei por bem determinar, ouvido o Conselho de Ministros, que no Ministério das Finanças seja aberto, a favor do Ministério do Interior, um crédito especial, devidamente registado na Direeção Geral da Contabilidade Pública, da quantia de 880582, importância indispensável para ocorrer durante o actnal ano económico ao completo pagamento dos vencimentos do pessoal de que ficou composto o corpo de polícia civica de Bragança, O do subsídio pelo mesmo decreto concedido para o cofre de pensões do citado corpo, devendo, para êsso eleito, ser adicionadas aos artigos 7.º e 10.º do capitulo 8.º do orçamento do Ministório do Interior pará o ano cconômico corrente, às quantias de 542350 e 3414332, respectivamente, há parte subordinada à rubrica «Polícias dos demais distritos — B.... Nos termos da alinea q) do n.º 2.º do mrtigo 6.º do decreto-lei de 11 de Abril de 1911, o Conselho Superior da Administração Financeira do Estado declarou êste crédito nas condições legais de ser decretado.
+
+O Presidente do Ministério o Ministro do Interior € os Ministros das demais Repartições assim o tenham entendido c façam executar. Dado nos Paços do Govêrno da República, e publicado em 2" do Noyembro o o = PTN PA E o QENSN o . o am D... FD X
+
+18.706$76 A e ML DD LisTA Delta trmoa de 191t.== M... A...== B... M... = E... A... S... M...==António dos Santos Lucas== António Júlio da Costa Pereira de Eça== A... E... Neuparth== A. F... A... == J... M... A... L... A... A... L... de L...== José de Matos Sobral Cid.
+
+= eDeCe———
+
+MINISTÉRIO DAS FINANÇAS É
+
+Secretaria Geral
+
+«+. DECRETO N.º J:lI4
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da, Constituição Política da República Portuguosa: hoi por bem, sob proposta dos Ministros de todas as. Repartições, com fundamento no artigo 40.” e seus parágrafos da lei orçamental do Ministério das Finanças, para o ano econômico de 1914-1015, e tendo ouvido a Procuradoria Geral da República, decrotar que a verba de 30.000$, inscrita no artigo 29-B do capítulo 6.º da tabela da distribuição das despesas do referido Ministério, em vigor no mesmo ano cconóômico, juntamente com as verbas das respectivas tabelas designadas para cada Ministério no mapa n.º 2, seja repartida pelos diversos Ministérios conforme o mapa n.º 1, ambos anexos ao presente decreto, e que dêle fazem parte integrante, para ter a aplicação indicada no citado artigo 40.º da lei orgamental do Ministério das Finanças.
+
+Os Ministros de todas -as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 21 e publicado em 27 de Novembro de 1914.== Munuel de Arriaga = Bernardino Machado == A...: dos Santos Lucas = António Júlio da Costa Pereira de Jiça== Augusto Eduardo Neuparth = À. F... de «Indrade = João Maria de Almeida Lima = Alfredo Augusto Lisboa de Lima== José de Matos Sobral Cid.

@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8061-1922-569479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8061-1922-569479
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/04900/02010201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13cc4550250a453e8b9b5d6828c84a25eb4a48dba7f97427d911514fecb647e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:05Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8061
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04900/02010201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04900/02010201.pdf)
+
+Tendo a 2.º Comissão de Verificação de Poderes do Senado da República, examinado o processo da eleição de Senadores pelo distrito de Leiria, bom como os protestos e contra-protestos apresentados pelos candidatos, acordado (em conferência) considerar elegíveis o candidato J... D... D... A..., mandado proceder à eleição da assemblea de Pôrto de Mós, tnicamente para aquele candidato e J... D...: hei por bem, no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, fixar o dia 23 de Abril próximo para a mencionada eleição de Senadores na assemblea eleitoral de Pórto de Mós, unicamente para os aludidos candidatos J... D... D... A... J... D....
+
+. O Presidente do Ministério e Ministro do Interior assm o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Março de 1922. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva.

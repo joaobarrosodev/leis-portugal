@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/981-1917-269050
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/981-1917-269050
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/08900/04500450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 950678e5d0872fa247c8f5dafb237f3be44b48cf7b72494deb9594e88cfb7ab5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:14Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 981
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08900/04500450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08900/04500450.pdf)
+
+Manda o Govérno da República Portuguesa, pelo Ministro da Marinha, passar ao estado de meio armamento o contra-torpedeiro Tejo, com a lotação que faz parte desta portaria e baixa assinada pelo contra-almirante Major C... A.... ,
+
+Paços do Governo da República, 4 de Junho de 1917. —
+
+O Ministro da Marinha, José António Arântes Pedroso.
+
+Lotação para o contra-torpedelro Tejo, no estado de meio armamento, a que se rofere a portaria desta data
+
+Estado maior
+
+Capitão-tenente, encarregado do comando. . ...
+
+Primeiro tenente ...ccclcclclc.s.
+
+Primeiro ou segundo tenente maquinista . +...
+
+P... RP ADDED DDD Sa
+
+Corpo de marinheiros
+
+1.º brigada
+
+Primeiro sargento artilheiro . 1 Primeiros artilheiros. . .... 2
+
+2.º brigada
+
+Sargento ajudante condutor de máquinas . 1 Primeiro sargento condutor de máquinas . 1 Segundos sargentos condutores de máquinas 2 Cabo fogueiro PA 1 Primeirus fogueiros . . .....c.s..., 6 Segundos foguciros . Cerca ca. 4 Chegadores ....cccccclcculicvi. B
+
+3.º Brigada
+
+Primeiro ou segundo sargento de manobra . 1 Primeiro marinheiro T. S.. ........ 1 Primeiro ou segundo marinheiro ........ a Primeiros grumetes. .......... 2 o. 4.º Brigada
+
+Primeiros torpedeiros ... . 2
+
+5.* Brigada
+
+Primeiro ou segundo sargento artífice electricista . 1 Despensciro . .....ccclclccc.. ! Cozinheiro de 2.º classe. . ........ 1 Criado de câmara. . 1
+
+Total. 3d Majoria General da Armada, 4 de Junho de 1917.— Á... C... F..., contra-almirante.

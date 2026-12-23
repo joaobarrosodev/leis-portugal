@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13509-1927-466651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13509-1927-466651
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/08200/05980598.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af3ce954c42f43dd3159693966345520e1ee91e4945b1118e106846db565b58c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:48Z'
+  checked_at: '2026-12-23T19:04:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13509
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08200/05980598.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08200/05980598.pdf)
+
+Estando concluído o original para a continuação da impressão do 3.º volume da memória O Terremoto do 1.º de Novembro de 1755 em Portugal, pelo engenheiro F. L. P... S..., em serviço nos Serviços Geológicos. e sendo conveniente providenciar para que tam importante trabalho não sofra interrupção:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações. tendo ouvido o Conselho de Ministros é usando da faculdade que me confere o n.º 2.º do artigo 2." do decreto n.º 12:740, de 26 de Novembro de 1926, decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do do Comércio e Comunicações, um crédito especial de 5.000$, a inscrever no orçamento do segundo dos referidos Ministérios em vigor para o actual ano económico, no capitulo 15.º, artigo 139.º, a fim de, com as disponibilidades existentes na referida dotação. ocorrer ao pagamento da impressão das publicações a cargo dos Serviços Geológicos.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros do todas as Repartições o façam imprimir, publicar e correr. Dado uos Paços do Govêrno da República, em 16 de Abril de 1927... António ÓsCaB DE Fragoso CarMONA — Ádriono da Costa Macedo — Meunuel Rodrigues Júnior — Juão José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvulho Teixeira - João Belo — José Alfredo Mendes de Mugalhôes — Felisberto Alves Pe-

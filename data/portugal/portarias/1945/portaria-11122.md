@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11122-1945-467014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11122-1945-467014
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/21600/07780778.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0891794176d92b3171298d2ec314ddd24d9d9e3e2a591a6344f59389b8471f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:19Z'
+  checked_at: '2026-12-23T19:05:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21600/07780778.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21600/07780778.pdf)
+
+Manda o Gorêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 6.º do decreto n.º 84:177, do 6 do Dezembro de 1944, abrir um crédito especial de 30.000$, com contrapartida no saldo positivo das contas de exercício anterioros, destinado a reforçar a verba do capítulo 5.º, artigo 140.º, n.º 1), da tabela de despesa do urçamento geral da colónia de S. Tomé e Príncipe em vigor.
+
+Pora ser publicada no «Boletim Oficial» da colónia de 5. Tumé e Principe.
+
+Ministério das Colônias, 27 de Setembro de 1945. — O Ministro das Colónias, interino, Américo Deus Rudriques Tomaz.

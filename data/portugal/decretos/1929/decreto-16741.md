@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16741-1929-355547
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16741-1929-355547
+  content_url: https://files.diariodarepublica.pt/1s/1929/04/08600/09680969.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96bddc533e4884f6fda267f764881f0a679d1791ba08a6cdc43db27ba6235ee2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:41Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08600/09680969.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08600/09680969.pdf)
+
+Atendendo ao que representou a Associação de Be-“neficência da Misericórdia de Setúbal;
+
+Vistas as informações oficiais e o voto favorável da da assemblea geral dos seus associados ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórga do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928: hei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo de 1896, aprovar o quadro do pessoal e respectivos vencimentos mensais da mesma associação, o qual fica constituído da forma seguinte :
+
+Hospital
+
+) Secretaria: «
+
+1 Cartorário. +... cc. 75800 1 Amanuenso ....ccccrccs. 50400 1 Praticanto . cc. clc. cc. 40500 1 Continuo. ....csllc cc. 15400
+
+Serviços clínicos:
+
+1 Médico director do Banco . +. «+... 20800 1 Médico (cirurgia de homens) . . . +. 20500 1 Médico (cirurgia de mulheres). . . .. 20500 1 Médico (medicina de mulheres) . . . . 20500 1 Médico (medicina de homens). . +... 20800 1 Médico (assistência infantil). +. +... 20500
+
+Farmácia:
+
+1 Farmacêutico. . +. ... cc 0... 50500 1 Ajudante ...c.cc cc... 40500 1 Criado... .... rc... 15800
+
+Serviços de enfermagem:
+
+1 Enfermeiro no Banco ........ 40500 1 Ajudante +... cccccc a. 30800
+
+Serviços de enfermagem :
+
+1 Enfermeiro (cirurgia de homens) . .. 40500 1 Ajudante (cirurgia de homens) . . . . 30800 1 Enfermeira (cirurgia de mulheres). . . 20800 1 Ajudante (cirurgia de mulheres). . . . 15500 1 Enfermeiro (medicina de homens) . . . 40500 1 Ajudante (medicina de homens). . .. 30500 1 Enfermeira (medicina de mulheres) . . 20800 1 Ajudante (medicina de mulheres) . . . 15500 5 Criados, cada uma. ... cv... 12800
+
+Serviços internos:
+
+1 Regentoou fiscal. . ........ 50800 1 Enearregada da rouparia. . +. .... 15200 1 Encarregado do balneário . . .... 155400 5 Costureiras, cada uma à. + +. cc» 10200 1 Cozinheira. . ....ccccc... 15500 1 Ajudante +... ...c.lc cc... 10500 7 Criados, cada um a. . +... .. 10800 4 Lavadeiras, cada uma à. . o 15800 1 Porteiro. . ......0.. ... 20800 1 Ajudante ......... 0.0... 18500
+
+Asilo Bocage
+
+1 Regente. .....ccclc.c.c.. 50800 1 Encarregada da rouparia. . ..... 15500 8 Costureiras, cada uma a. +... .... 10500 1 Cozinheira. ....cccccc. cs. “e 12500 1 Ajudante . ..ccccc. cc... 10800 4 Criadas, cada uma a ........ 10800
+
+Asilo Acácio Barradas
+
+1 Regente. ......c.ccc o. 20500 1 Cozinheira. ...... cc... 9500 4 Criadas, cada uma & +. cc cvo.. 8800
+
+Assistência infantil
+
+1 Encarregada do lactário, creche e hospício «cc lrccsscs 50800 1 Ajudante . cc. cc... 2. 20890 4 Criadas, cada uma a +... . 15800 O Ministro do Interior assim o tenha entendido e faça executar. Paços do Guvêrno da República, 12 de Abril de 1929, — Axroxio Óscar DE Fragoso CARMONA — José Vicente de Freitas.
