@@ -520,7 +520,7 @@ A cobertura é medida a partir dos próprios dados por `leis-portugal reports`, 
 
 Na 1.ª Série não faltava nenhum. São dias inteiros e não atos soltos, e a amostra não cobre os anos antes de 1911: não prova que não falte nada. Na 2.ª Série, as portarias em falta são quase todas de 2015 a 2019 (faltam 47 de 49).
 
-Face aos sitemaps, o acervo tinha 268.444 dos 268.476 documentos listados nos tipos principais (27/10/2026, `collect dre --missing`, em `reports/dre_sitemap_coverage.json`) e 116.876 dos 810.091 listados nos dez tipos sobretudo da 2.ª Série. A segunda conta está muito abaixo do que falta: na amostra, os sitemaps listam cerca de 1 em cada 14 avisos de 2000 a 2019 (ver [`reports/serie-ii-por-recolher.md`](reports/serie-ii-por-recolher.md)). O total verdadeiro da 2.ª Série está a ser contado, número a número.
+Face aos sitemaps, o acervo tinha 268.444 dos 268.476 documentos listados nos tipos principais (27/10/2026, `collect dre --missing`, em `reports/dre_sitemap_coverage.json`) e 116.876 dos 810.091 listados nos dez tipos sobretudo da 2.ª Série. A segunda conta está muito abaixo do que falta: na amostra, os sitemaps listam cerca de 1 em cada 14 avisos de 2000 a 2019 (ver [`reports/serie-ii-por-recolher.md`](reports/serie-ii-por-recolher.md)). O total da 2.ª Série está a ser contado, número a número. De 2015 a 2021 já está: em 1.827 dias úteis, faltam 5.428 das 5.477 portarias, 7.291 das 7.299 declarações de retificação e cerca de 230 mil avisos e despachos.
 
 Desde 13/11/2026 o acervo tem quase todos os regulamentos, editais, deliberações, declarações e acordos coletivos de trabalho que os sitemaps listam (109.596 de 109.603). Na amostra dos números do Diário estavam os 135 regulamentos, as 42 declarações e os 4 acordos, mas só 200 de 208 editais e 178 de 255 deliberações. Dos despachos e avisos, só há os que um diploma do acervo cita ou altera, e os regulamentos que os municípios de Ourém, Pombal e Vila de Rei publicam como avisos: 107 dos 177 atos destes três municípios encontrados na pesquisa do DR não estavam nos sitemaps.
 
@@ -704,7 +704,7 @@ Os sitemaps deixam de fora muitos atos da 2.ª Série. O índice da 2.ª Série 
 ```bash
 leis-portugal collect dre-serie2 indice --from 2000-01-01   # retoma onde parou; --fins-de-semana lê os sábados e domingos
 leis-portugal collect dre-serie2 contar                      # quantos atos por classe, no acervo e em falta
-leis-portugal collect dre-serie2 textos --classes regras     # o texto dos atos em falta dessa classe
+leis-portugal collect dre-serie2 textos --classes regras     # o texto dos atos em falta dessa classe; --tipos portaria limita aos tipos indicados
 ```
 
 Recolher os diplomas que outros documentos do acervo referem (por id do DRE, ELI ou número) e que ainda não têm registo — encontrados nos mesmos sitemaps:

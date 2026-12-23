@@ -1,6 +1,25 @@
 # 2.ª Série do Diário da República: o que falta recolher
 
-Estado a 23/12/2026. O índice completo está a ser lido; os números abaixo vêm de uma amostra e mudam quando ele acabar.
+Estado a 23/12/2026. O índice de 2015 a 2021 está lido (contagem). Os outros anos vêm de uma amostra e mudam quando o índice acabar.
+
+## Contagem de 2015 a 2021
+
+Leram-se os 1.827 dias úteis, sem falhas: 396.482 atos. Faltam os sábados e domingos.
+
+| Tipo | No Diário | No acervo | Em falta |
+|---|--:|--:|--:|
+| Avisos (com extratos) | 135.440 | 628 | 134.812 |
+| Despachos (com extratos) | 95.770 | 578 | 95.192 |
+| Declarações de retificação | 7.299 | 8 | 7.291 |
+| Portarias | 5.477 | 49 | 5.428 |
+| Deliberações | 3.844 | 14 | 3.830 |
+| Editais | 8.914 | 8.614 | 300 |
+| Diretivas | 121 | 18 | 103 |
+| Regulamentos | 6.673 | 6.581 | 92 |
+
+Os despachos normativos, os regulamentos da CMVM e os avisos do Banco de Portugal estão no acervo, com uma exceção (um despacho normativo). Faltam também 3 resoluções e 13 declarações. As deliberações em extrato (7.074), os louvores, os acórdãos e os contratos não são tipos do vocabulário e ficam fora desta conta, tal como os anúncios de contratação pública.
+
+Dos avisos, despachos, deliberações e restantes tipos sobretudo da 2.ª Série em falta, a triagem pelo sumário põe 11.914 em «regras», 3.862 em «consulta pública» e 172.703 em «pessoas». Das portarias em falta, 1.482 ficam em «pessoas».
 
 ## Os sitemaps do DRE não servem de total
 
@@ -38,8 +57,17 @@ Das 49 portarias de 2015 a 2019 faltam 47. Das deliberações da amostra faltam 
 O sumário de cada número do Diário traz, num só pedido, o tipo, o emissor, o sumário e o caminho de cada ato. A triagem (`leis_portugal.sources.dre.serie2.classify`) lê só o sumário e dá uma de sete classes: regras, consulta pública, competências (delegações), ensino (planos de estudos), pessoas, outros e sem sumário.
 
 - **Avisos e despachos com sumário, na amostra (n = 5.829):** cerca de 4 % ficam em «regras» e cerca de 78 % em «pessoas».
-- **Por confirmar.** As expressões foram afinadas a ler atos desta mesma amostra. A medição tem de se fazer em atos do índice que não foram lidos ao desenhar a triagem.
-- **O que se viu ao ler:** na classe «outros» há regras gerais que o sumário não mostra (por exemplo, a prorrogação de medidas para o tráfego aéreo). Por isso «outros» não se deve deitar fora.
+- **Medida em atos que não serviram para a desenhar:** 200 avisos e despachos ao acaso por classe, de 2020, 2021 e 2026, de dias fora da amostra, lidos sem ver a classe. Só leu um leitor (o Claude), e só o sumário.
+
+  | Classe dada | Lidos | Com regras gerais |
+  |---|--:|--:|
+  | regras | 50 | 42 |
+  | outros | 50 | 7 |
+  | pessoas | 60 | 0 |
+  | competências e ensino | 20 | 0 |
+
+  Os 20 de «consulta pública» eram todos consultas públicas. Zero em 60 não prova que não haja nenhum: a taxa real pode ir até cerca de 5 %. Falta medir os anos anteriores a 2020.
+- **«Outros» não se deve deitar fora:** 7 em 50 traziam regras gerais que o sumário não mostra bem (por exemplo, uma declaração de situação de alerta).
 - **Sem sumário:** nos dias da amostra até 2004 nenhum aviso ou despacho tem sumário, e em 2005-2009 falta em cerca de 30 %. Aqui o índice só dá o emissor e o título, e é preciso outro critério.
 
 ## Ordem proposta

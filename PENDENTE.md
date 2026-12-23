@@ -196,7 +196,8 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 
 - **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
 - **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
-- **Por fazer:** acabar o índice; medir a triagem pelo sumário em atos que não serviram para a desenhar; recolher os textos pela ordem do relatório, depois de acabar a descarga da 1.ª Série; limpar e medir os nomes antes de publicar.
+- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2021 (1.827 dias, 396.482 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a começar pelas portarias; limpar e medir os nomes antes de publicar.
 - **Por decidir (João):** o que fazer aos atos sobre pessoas.
 
 ## Numeração dos artigos
