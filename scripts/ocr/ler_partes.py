@@ -206,8 +206,12 @@ def main() -> None:
         total = args.pasta / "total.txt"
         parts = sorted(path.stem[6:] for path in args.pasta.glob("parte-*.ok"))
         mine = [n for n in parts if int(n) % machines == machine and not (args.pasta / f"lido-{n}.json.gz").exists()]
-        if args.ajuda:
-            helper, helpers = map(int, args.ajuda.split("/"))
+        started = {path.name[6:] for path in args.pasta.glob("a-ler-*")}
+        # Uma parte que outra máquina começou não se repete (se essa máquina morrer, apaga-se o `a-ler-NNN`); a que esta
+        # deixou a meio tem a cache no disco. Acabadas as suas, a máquina ajuda as outras.
+        mine = [n for n in mine if n not in started or (WORK / f"cache-{n}").exists()]
+        if args.ajuda or (not mine and total.exists()):
+            helper, helpers = map(int, (args.ajuda or "0/1").split("/"))
             missing = [n for n in reversed(parts) if not (args.pasta / f"lido-{n}.json.gz").exists()]
             missing = [n for n in missing if not (args.pasta / f"a-ler-{n}").exists()]
             mine = [n for n in missing if int(n) // 6 % helpers == helper] or missing[helper:]
