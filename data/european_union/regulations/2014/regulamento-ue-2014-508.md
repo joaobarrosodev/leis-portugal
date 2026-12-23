@@ -449,7 +449,19 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:117383984:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:117506445:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:122145263:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:123183008:por
   label: null
   source: null
 - type: cited_by
@@ -461,11 +473,19 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:127442504:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:128071724:por
   label: null
   source: null
 - type: cited_by
   target: pt:dre:128515583:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:129113793:por
   label: null
   source: null
 - type: cited_by
