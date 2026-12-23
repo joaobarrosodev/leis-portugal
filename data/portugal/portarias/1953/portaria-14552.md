@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14552-1953-653974
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14552-1953-653974
+  content_url: https://files.diariodarepublica.pt/1s/1953/09/21200/12651265.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:09:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f4bc134eb5f89d9cd02313f6a1930e0010715ef93e2d52584b9193e2cdcac6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:09:40Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14552
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/21200/12651265.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/21200/12651265.pdf)
+
+Atendendo ao -que representou o Governo-Geral do Estado da Índia: manda o Governo da República Portuguesa, pelo Ministro do Ultramar, que seja extensivo àquele Governo-Geral, relativamente aos distritos de Damão e Diu, o disposto na regra do n.º 7.º da Portaria n.º 14 395, de 21 de Maio de 1953, que aplicou ao ultramar o Decreto-Lei n.º 38 964, de 27 de Outubro de 1952, sobre a regulamentação de assistência de menores a espectáculos públicos.
+
+Ministério do Ultramar, 26 de Setembro de 1953. — O Ministro 'do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial do Estado da Índia. — M. M. Sarmento Kodrigues.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54609
 title: Autorização da CNPD n.º 4254/2013
 short_title: null
-summary: HERDEIROS DE CARLOS GUEDES CORREIA (DISCOTECA "A LONTRA") — Videovigilância
+summary: HERDEIROS DE [nome] (DISCOTECA "A LONTRA") — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HERDEIROS DE CARLOS GUEDES CORREIA (DISCOTECA "A LONTRA")'
+- 'Entidade: HERDEIROS DE [nome] (DISCOTECA "A LONTRA")'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO n.º 42 J'4/2013
 I - Pedido
-Herdeiros de Carlos Guedes Correia (Discoteca «A Lontra») veio notificar, junto da
+[nome] (Discoteca «A Lontra») veio notificar, junto da
 Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento sito na Rua de S. Bento, 157,
 R/C, Lisboa.
 Pretende-se a colocação de 9 câmaras nos pontos de acesso ao exterior, área de serviço de bar e espaço dançante.
@@ -141,7 +141,7 @@ Não se autoriza a recolha de imagens no espaço dançante uma vez que tal permi
 No que diz respeito à área de serviço de bar apenas se autoriza a colocação de câmara nas zonas de pagamento (balcão de atendimento).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - pretende a CNPD autorizar, parcialmente, a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da LPD e Decreto-Lei n.° 101/2008, de 16 de junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - Herdeiros de Carlos Guedes Correia (Discoteca «A Lontra»).
+A. Responsável pelo tratamento - [nome] (Discoteca «A Lontra»).
 B. Finalidade - Proteção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação -enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

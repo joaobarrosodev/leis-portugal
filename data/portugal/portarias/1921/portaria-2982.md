@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2982-1921-578932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2982-1921-578932
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d81e40b568102b21bca1063cf0b3e7fac6046929b5ed4e0c9057d28f8ca90383
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:10Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf)
+
+Tendo. em consideração a carestia da vida 6 a neces sidade de proteger a vida da família: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que aos cabos e soldados da guarda nacional republicana, casados ou com familia legalmente constituida ou reconhecida, a seu exclusivo cargo, seja modificada a ajuda do custo por motivo das marchas ou residência eventual, aque se refere a tabela n.º 2' do decreto n.º 5:568, de 10 de Maio de 1919, no sentido de a mesma ajuda de custo a abonar de futuro com carácter temporário àquelas praças em tais situações seja de 1990 em vez de 850. ,
+
+Paços do Govêrno da República, 7 de Dezembro de 1921. O Presidente do Ministério e Ministro do Interior, Carlos Henrique da Silva Maia Pinto.
+
+ELVELDGODODCO COOK LST

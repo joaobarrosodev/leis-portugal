@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/928-1917-270246
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/928-1917-270246
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05200/02200220.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c9862d15009348ec0f2989030f45a09359449750084b9980f5f2fc7959e8b4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:15Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05200/02200220.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05200/02200220.pdf)
+
+Tendo chegado ao conhecimento do Govêrno da Repáblica Portuguesa que as pontes sôbre o Tejo na estrada nacional n.º 16, Barreiro à Fronteira por Salvaterra do Extremo e junto a Santarêm na estrada nacional n.º 65, Santarêm a Evora, foram adjudicadas para a sua construção, aquela em Abril de 1868 o esta em 1875, por meio de concurso público, em que os adjudicatários assumiram a obrigação de as construir e o direito a serem pagos, pelo Govêrno, com o proódato da portagem que nos termos da lei de 22 de Julho de 1850 e tabela n.º 2, anexa à mesma lei, os adjudicatários cobrem por espaço de setenta e cinco anos, a contar do dia em que cada uma fôsse aberta à circulação pública alêm da quantia que» resultasse: da licitação, contanto que não execedesse a soma de 170.000$ para a primeira e de 234.000$ para à segunda; parece resultar de tais elementos de informação que entre os adjudicatários daquelas concessões, ou serf's actuais representantes, e o Estado existe um contrato de pagamento das referidas pontes num prazo certo e por uma cota anual definida, a qual será a importân-, cia resultante da portagem estabelecida na tabela anexa sob o n.º 2 à lei de 22 de Julho de 1850.
+
+Sendo assim, encontram-se perfeitamente definidos, quanto ao modo de pagamento, os direitos dos adjudicatários ou seus representantes e as correspondentes obrigações do Estado.
+
+Alterar os direitos ou impostos de portagem, para mais ou para menos da fixação estabelecida no contrato de adjudicação, seria ou dar aos concessionários vantagens indevidas ou causar-lhes prejuízos ilegítimos desde quo | se mantivesse o mesmo prazo de pagamento.
+
+Nestes termos considerando que é legítima a suspensão do disposto nas portarias deste Ministério do Fomento, de 2 de Dezembro de 1914, publicadas em o n.º 234, 1.º série, do Diário do Govêrno, de 12 do mesmo mês, e em o n.º 26 da 1.º série do Diário do Govêrno de 19 de Fevereiro de 1917, respectivamente sob os n.ºº 275 e 882, até que se estudem e apurem as condições dos contratos de concessão e adjudicação e se estabeleçam as bases equitativas do novo contrato, se os actuais representantes dos concessionários estiverem de acôrdo com esta resolução ;
+
+Manda o Govêrno da República Portuguesa:
+
+1.º Que seja suspenso o disposto nas portarias n.º 275 e 882 supramencionadas ;
+
+2.º Que seja nomeada uma comissão constituída pelo Director dos Serviços Fluviais e Marítimos (3.º Direcção), Director das Obras Públicas do distrito de Santa-. rêm, e o engenheiro subalterno, secretário da Comissão de Verificação da Resistência das Pontes e Construções Metálicas, sob a presidência do primeiro e secretariada pelo último, a qual no mais curto prazo de tempo possível apresente um relatório sôbre os direitos que, em presença dos respectivos contratos de adjudicação, assistam aos actuais representantes dos concessionários das aludidas pontes quanto aos direitos de portagem, e proponha as bases para um novo contrato de exploração ou o resgate das concessões pelo Estado.
+
+- Paços do Govêrno da República, 4 de Abril de 1917 —. O Ministro do Fomento, Francisco José Fernandes Costa.
+
+Para o Director Geral das Obras Públicas e Minas.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29399-1939-425494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29399-1939-425494
+  content_url: https://files.diariodarepublica.pt/1s/1939/01/01400/00370037.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b6f26caeb58e17fb65e3b20a75f285e75d9da819e32958226df195260c78bc2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:00Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29399
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01400/00370037.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01400/00370037.pdf)
+
+Considerando que, pelo decreto n.º 1:686, de 29 de
+
+Junho de 1915, foi cedido, a título de arrendamento, à
+
+Câmara Municipal do concelho de Vila Nova de Gaia o presbitério da freguesia de Sandim, para nêle 'se instalar a escola de eusino primário da freguesia ;
+
+Considerando que a cessionária resolveu prescindir do dito presbitério, em virtude da transferência da referida escola para edifício próprio; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É declarado nulo e de nenhum efeito o decreto n.º 1:686, de 29 de Junho de 1915, na parte em que foi cedido à Câmara Municipal do concelho de Vila Nova de Gaia o edifício do antigo presbitério da freguesia de Sandim, daquele concelho, revertendo
+
+IsprENSA NACIONAL DE LISBOA o mesmo para a posse do Estado, por intermédio da . Comissão Jurisdicional dos Bens Cultuais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Janeiro de 1939. — Antóxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior. DEDDCDIDIDD DDD DA

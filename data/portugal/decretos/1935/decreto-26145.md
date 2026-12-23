@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26145-1935-538978
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26145-1935-538978
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/28800/18791879.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:30:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 367d233099313d09ca77bdc55c1d4e309c94d4c4066f0edff61a09e3714a5e50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:30:33Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26145
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18791879.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18791879.pdf)
+
+Em Março de 1931 roconheceu o Ministério da Agricultura que o problema do abastecimento de água ao Grande Hotel do Buçaco, propriedade do Estado, sob a jurisdição dos serviços florestais, que há muito o preocupava, só podia sor resolvido eficientemente reeorrendo-so à água existente na vizinha povoação du Luso.
+
+Para tal, logo tratou de levar a efeito as obras necessárias, depois de ter acordado com a Junta de Freguesia do Luso u utilização da água da Fonte de 8. João, sita uaquela localidade, pela anuidade de 8008.
+
+Agora há que reduzir a escrito êsse acôrdo, e como êle dá lugar a encargo orçamental em mais de um ano económico ;
+
+Tendo em vista o disposto nos artigos 30.º e 31.º do decreto n.º 22:257, de 25 de Fevereiro de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo -o seguinte:
+
+Artigo único. É autorizada a Direcção Geral dos Serviços Florestais e Aquícolas a celebrar contrato escrito com a Junta de Ireguesia do Luso para à aquisição do direito de utilização da água da Fonte de S. João, na quantidade necessária, sem qualquer limite, ao abastecimento do Grande Hotel do Buçaco, pela anuidade de 8005:
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Dezembro de 1935. .- Axróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Rafael da Silva Neves Duque.

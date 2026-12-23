@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:16186
 title: Autorização da CNPD n.º 2130/2009
 short_title: null
-summary: FERNANDA LEOPOLDINA PARENTE VIANA — ESTUDO SOBRE A AVALIAÇÃO E DESEMPENHO EM LEITURA NO FINAL DO 1º ANO DE ESCOLARIDADE
-  E COMPARAÇÃO COM OS DADOS OBTIDOS SOBRE A MESMA POPULAÇÃO 10 ANOS ANTES…
+summary: '[nome] — ESTUDO SOBRE A AVALIAÇÃO E DESEMPENHO EM LEITURA NO FINAL DO 1º ANO DE ESCOLARIDADE E COMPARAÇÃO COM OS
+  DADOS OBTIDOS SOBRE A MESMA POPULAÇÃO 10 ANOS ANTES…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDA LEOPOLDINA PARENTE VIANA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc° 117/2005 2130
 AUTORIZAÇÃO N°
 /09 1) Pedido
-Fernanda Leopoldina Parente Viana notifica um tratamento de dados consubstanciado num estudo sobre a avaliação do desempenho em leitura no final do 1° ano de escolaridade e comparação com os dados obtidos sobre a mesma população há 10 anos.
+[nome] notifica um tratamento de dados consubstanciado num estudo sobre a avaliação do desempenho em leitura no final do 1° ano de escolaridade e comparação com os dados obtidos sobre a mesma população há 10 anos.
 Ao dados a tratar são: nome, data de nascimento, dados de saúde e de desenvolvimento, hábitos de leitura.
 Como fundamento de legitimidade, aponta-se o consentimento dos titulares (através dos seus representantes legais).
 Não há comunicação de dados, nem interconexão, nem fluxos transfronteiras.
@@ -109,7 +109,7 @@ Como prazo de conservação de dados, fixa-se o de um ano após a conclusão do 
 Face ao exposto, e nos termos dos artigos 7°, n° 2, 28°, n° 1, al a) e 29° da Lei n° 67/98, a CNPD emite a seguinte autorizaçao:
 a)
 Responsável
-Prof. Assoc. Fernanda Leopoldina Parente Viana.
+Prof. Assoc. [nome].
 b) Finalidade
 Elaboração de estudo sobre a avaliação do desempenho em leitura no final do 1° ano de escolaridade e comparação com os dados obtidos sobre a mesma população 10 anos antes.
 c) Dados pessoais tratados

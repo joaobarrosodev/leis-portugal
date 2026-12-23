@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/840-1916-261913
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/840-1916-261913
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/25600/11961196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e450f23f9d7fe5f200da9ba539a4643b27f142bc9d8f6edf6d756020e97f90f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:17Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 840
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25600/11961196.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25600/11961196.pdf)
+
+Tendo sido apresentado pela Companhia das Docas e Caminhos de Ferro Peninsulares o pedido de liquidação da garantia de juro do segundo semestre de 1916 da Hnha de Salamanca à fronteira de Portugal: manda o Govêrpo da República Portuguesa, conformando-se com q parecer do Conselho Superior de Obras Públicas e Minas, que seja paga a garantia de juro deste semestre na importância de 135.000$, devendo esta liquidação considerar-se provisória emquanto a Companhia não apresentar as respectivas contas, para então ser feita a liquidação definitiva.
+
+Paços do Govêrno da República, 28 de Dezembro de 1916. — O Ministro do Trabalho e Previdência Social, Antóúnio Maria da Silva.
+
+e scr
+
+Administração Geral dos Correios e Telégrafos

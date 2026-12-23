@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20413-1931-504731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20413-1931-504731
+  content_url: https://files.diariodarepublica.pt/1s/1931/10/24300/22842284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:45:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e3a2be631ada7a2067e692d18a1030433d5706c0a2fe7d3dca6887a2df598bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:45:24Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20413
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24300/22842284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24300/22842284.pdf)
+
+Considerando que o decreto n.º 8:634, de 10 de Fevereiro de 1924, em seu artigo 1.º, 8 2.º, garantia às acções da Companhia das Aguas do Lisboa o dividendo fixo de 325:000$, visto determinar que as receitas previstas no mesmo artigo fôssem elevadas convenientemente logo que so tórnassem insuficientes para as despesas do custeio, | administração, encargos financeiros, melhoria de salários, vencimentos a cargo da Companhia e dividendo acima referido; .
+
+Considerando que o decreto n.º 16:565, de 28 de Fevereiro de 1929, veio alterar pelo seu artigo 1.º, 8 1.º, alínea b), êsta doutrina, convertendo o dividendo fixo em máximo;
+
+- Considerando também que êsse decreto se refere ao preço de 1430, ao passo que o anterior decreto n.º 8:634 fixava para a água vendida a particulares o preço de 1820; Í ,
+
+Considerando pois dever concluir-se que se êste último decreto deixou de garantir o dividendo fixo de 325.000$ foi por prever que o aumento de 810 havia de ser suficiente para suprir os deficits que se tenham manifestado na vigência do decreto n.º 8:694 e que o Govêrno resolvera suprir; .
+
+Considerando finalmente que o decreto n.º 17:464, do 10 de Outubro de 1929, determinou para os citados 210 aplicação diversa, pois ficaram destinados à cobertura dos levantamentos já feitos na Caixa Geral de Depósitos para suprimento dos deficits apresentados e aprovados pelo Govêrno; A
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º dó decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro do Interior : a
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É fixado para os devidos efeitos o deficit do exercício de 1980 da Companhia das Águas de Lisboa em 187.807$91, conforme consta do exame da sua escrituração. À ,
+
+Art. 2.º E autorizada a Companhia das Águas de Lisboa a retirar da receita para obras novas destinadas ao melhoramento do abastecimento de águas à cidade de Lisboa, nos termos do decreto n.º 16:565, do 28 de Fevereiro de 1929, a quantia de 187.807$91, devendo esta ser reposta pela verba de 810, nas condições do artigo 2.º do decreto n.º 17:464, de 10 de Outubro de 1929.
+
+- Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de Outubro. de 1931. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Antônio Lopes Mateus,
+
+4
+
+Pato ap meat

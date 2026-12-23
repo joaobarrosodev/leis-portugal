@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24216-1934-467869
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24216-1934-467869
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:18:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0210b9a571c271f137376e0301975259d22bf08c0868f3f99242f6dfc6285674
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:18:47Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24216
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf)
+
+Com fundamento no disposto no artigo 15.º do decreto-lei n.º 24:174, de 13 do corrente;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo” 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Os quadros docentes das zonas escolaros da cidade do Pórto ficam assim constituídos :
+
+1.º zona: 51 lugares, sendo 28 do sexo masculino e 23 do sexo feminino.
+
+2.º zona: 42 lugares, sendo 22 do sexo masculino e 20 do sexo feminino.
+
+8.º zona: 27 lugares, sendo 13 do sexo masculino e 14 do sexo feminino.
+
+4.º zona: 39 lugares, sendo 20 do sexo masculino e 19 do sexo feminino.
+
+5.2 zona: 52 lugares, sendo 26 do sexo masculino e 26 do sexo feminino.
+
+6.º zona: 25 lugares, sendo 20 do sexo masculino e 5 do sexo feminino.
+
+7.º zona: 85 lugares, sendo 19 do sexo masculino e 16 do sexo feminino.
+
+8.º zona: 33 lugares, sendo 19 do sexo masculino e 14 do sexo feminino.
+
+9.2 zona: 40 lugares, sendo 22 do sexo masculino e 18 do sexo feminino.
+
+10.º zona: 23 lugares, sendo 11 do sexo masculino e 12 do soxo feminino.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Julho de 1984. — ANTÓNIO OSCAR DE FRAGOSO CARMONA — Manuel Rodrigues Júnior,

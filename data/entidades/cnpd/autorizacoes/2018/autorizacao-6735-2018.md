@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:121199
 title: Autorização da CNPD n.º 6735/2018
 short_title: null
-summary: Catarina Filipe Louro — Investigação Clinica
+summary: '[nome] — Investigação Clinica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Filipe Louro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6735/2018
 I. Pedido
-Catarina Filipe Louro, no âmbito de Doutoramento em Serviço Social pelo ISCTE-IUL, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intituladoiServiço Social &
+[nome], no âmbito de Doutoramento em Serviço Social pelo ISCTE-IUL, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intituladoiServiço Social &
 Educação: Uma prática interdisciplinar no Sistema Educativo Português".
 O estudo tem como objetivo geral sistematizar a prática do serviço social no contexto escolar, contemplando os diferentes níveis de intervenção (escola, família e comunidade) e compreender as dinâmicas de articulação na intervenção social escolar e o impacto da mesma nas relações interprofissionais.
 A população em estudo será constituída por Assistentes Sociais e Diretores de escola, técnicos especializados (Psicólogos; e alunos, de ambos os sexos, entre os 12 anos e os 15 anos, que foram/são alvo de intervenção social escolar de escolas /Agrupamentos de
@@ -108,7 +108,7 @@ DE PROTECÇAO DE DADOS
 II. Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados
 Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Catarina Filipe Louro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado iServiço Social&Educação: Uma prática interdisciplinar no
 Sistema Educativo Português";
 Categoria de dados pessoais tratados: Idade, género, profissão, habilitação académica, n.° de anos de experiência profissional e voz;

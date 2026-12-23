@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3246-1917-499976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3246-1917-499976
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11400/05270527.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f0486b588018fbb1408c7115181079bb623a8c46406ce810c9b7786133eee191
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:13Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11400/05270527.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11400/05270527.pdf)
+
+Atendendo ao que me representaram os Ministros de todas as Repartições, com o fim do simplificar em certos casos o processo de entrega das mercadorias encontradas à bordo dos navios requisitados, usando das autorizações concedidas pelas leis n.º 373, de-2 de Setembro doe 1915, e n.º 491, de 12 de Março de 1916: hei por bem, ouvido o Conselho de Ministros, decretar o seguinte: .
+
+Ártigo 1.º E dispensada qualquer prestação de fiança para a entrega das mercadorias à que se refere o artigo 32.º do decreto de 20 de Abril de 1916, a respeito das quais os reclamantes apresentem ordem de entrega passada pelos armadores dos navios (delivery orders).
+
+Art. 2.º Às mercadorias à que se refere o mesmo artigo 32.º do decreto de 20 de Abril de 1916, que tenham sido já reclamadas e a respeito das quais seja apresentado, áté 31 de Agosto de 1917, um certificado da Lemanta, atestando que o respectivo Govêrno garante, até a expiração do prazo de um ano a contar da u»ssinatura do tratado de paz, o Govêrno Português contra todas as reclamações do armador, do capitão ou de terceiros, relativas às ditas mercadorias até o valor delas e mais um têrço dêsse valor, poderão ser entregues mediante despacho do Ministro das Finanças, desde que os interessados satisfaçam as despesas de descarga, armazenagem e conservação das mercadorias e as do despacho aduaneiro de reexportação, no momento de se proceder a êsse desacho.
+
+? Art. 3.º É concedida uma prorrogação do prazo para a apresentação de quaisquer reclamações ou documentos relativos às mercadorias provenientes da mesma origem, à findar em 31 de Agosto de 1917.
+
+§ único. Finda esta prorrogação nenhuma reclamação .ou documento poderá ser admitido, seguindo os processos pendentes os seus trâmites legais. |
+
+Art. 4.º As decisões a que se referem os artigos 34.º e 35.º e seus parágrafos do decreto de 20 de Ábril de 1916 pertencem ao "Tribunal do Comércio do Mormugão para as questões, ainda pendentes, relativas às cargas dos navios Pangim, Damão e India, requisitados naquele ôrto. :
+
+, Artigo 5.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Pacos do Govêrno da República, 13 de Julho do 1917.— BERNARDINO MACHADO — Afonso Costa — Artur R. de Almeida Ribeiro — Alexandre Braga-— José Mendes Ribeiro Norton de Mutos— José António Arantes Pedroso — Augusto Luis Vieira Soares — Ilerculano Jorge Galhardu — Ernesto Jurdim de Vilhena— José Maria Vilhena Barbosa de Mugalhães — Eduardo Alberto Lima Basto.

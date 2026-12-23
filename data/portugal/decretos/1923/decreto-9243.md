@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9243-1923-372447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9243-1923-372447
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/24300/13491350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 34b260ae47efb57cd676d93571e868b399efc8e5f21c762ac0554ea2c3c610c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:03Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9243
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/24300/13491350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/24300/13491350.pdf)
+
+Atendendo ao que expôs o director geral da Imprensa Nacional de Lisboa sôbre a conveniência, para 08 interêsses do Estado, de modificar algumas disposições regulamentares, aprovadas por decreto de 20 de Outubro de 1913; ,
+
+Considerando que de nenhuma das modificações propostas resulta o menor encargo para o Tesouro, que as mais instantes circanstâncias aconselham cada vez mais a defender; . o
+
+E ponderando que, emquanto se não torna possivel. refundir a legislação referente à Imprensa Nacional de ' Lisboa, conforme já propôs o respectivo director geral, nenhum inconveniente resulta de atender o que, a bem dos serviços, se suscita mais urgente:
+
+Hei por bem, sob proposta do Presidente do Ministé- ' rio e Ministro do Interior, decretar o seguinte:
+
+Artigo 1.º O artigo 251.º do decreto n.º 174, de 20 de Outubro de 1913, passa.a ter a seguinte redacção:
+
+- Artigo 251.º Salvo as prescrições especiais, o dia... normal para todo o possoal, jornaleiro ou emprei-.. teiro, é de oito horas efectivas de trabalho, sendo o primeiro sinal da entrada às oito horas e quinze minutos precisas, o segundo às oito horas e vinte é ,. cinco minutos para o efeito do artigo 255.º, e o da, cessação de, trabalho às dezassete horas e meia, havendo um intervalo para descanso das doze horas e meia às treze horas e meia.
+
+Art. 2.º São substituídos am lngar.de maunfaetor de sobrescritos na oficina do alçado e um de recebedor de papel na oficina litográfica por dois lugares de serventes, um na Biblioteca p outro na serralharia.
+
+Art. 3.º São clevadas ao décuplo a tasa e a rasa por passagem de certidões, a que se refere o artigo 423.º do decreto n.º 174, de 20 de Outubro de 1913, é cujo. produto reverte a favor da Caixa de Socorros da Im-. prensa Nacional.
+
+Art. 4.º O artigo 340.º do decreto n.º 174, de 20 de Outubro de 1913, passa a ter a seguinte redacção:
+
+... Artigo 840.º O preço de cada banho no balneá-. rio do pessoal é de 850, sem distinção de qualidade ou de eategoria de empregado, continuando a receita daí proveniente a reverter 'para a Caixa de . Socorros. o
+
+§ único. O pessoal das oficinas de electricidade e de serralharia, já isento de pagamento de banho, continua a gozar dessa regalia, que passa a abranger os serventes da oficina de fundição.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Paços do Govêrno da República, 15 de Novembro de 1923. —- ManteL TEIXEIRA GoxEs — António Maria da

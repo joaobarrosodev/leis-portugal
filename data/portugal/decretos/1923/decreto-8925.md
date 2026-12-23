@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8925-1923-319092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8925-1923-319092
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/12900/06790679.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1bccdafa899be6c03f3627a8d112c3f068de3bfeaad7bb01be9c1deca72f3ad9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:52Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8925
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12900/06790679.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12900/06790679.pdf)
+
+Tendo o governador geral da Índia, independentemente do voto do Conselho Legislativo, exposto a necessidade de aplicação de medidas de defesa sanitária que permitam a intervenção imediata no saneamento de focos de infecção perigosos pura a saúde pública, de maneira a melhorar as condições de insalubridade e endemicidade a que pelas suas condições especiais tam sujeita está a referida colónia;
+
+Sendo manifesta a urgência em providenciar eficazmente sôbre a higiene e salubridade habitacional duma região em relações constantes com um país onde reinam epidémica e endêmicamente variadas pestilências, ameacando a todo o momento a integridade sanitária do território português ;
+
+eres atas tas DR O AO de
+
+Ponderando a circunstância de o Conselho do Govêrno da Índia já em tempo se ter pronunciado desfavorávelmente sôbre o assunto; mas tendo em vista a conveniência de o regularizar, sem contudo deixar de atender aos legitimos interêsses dos cidadãos ;
+
+Conformando-me com os pareceres do governador geral da Índia, do chefe dos serviços de saúde, do Conselho de Saúde e Higiene e da Procuradoria da República «da mesma colónia; e
+
+Usando da faculdade que me confere a base 7.º do deereto n:º 7:008, de 9 de Outubro de 1920:
+
+Hei por bem decretar, sob proposta do Ministro das Colônias, o seguinte: .
+
+Artigo 1.º Serão demolidas, sem perda de tempo, como perigosas para a saúde pública, todas as casas ou habitações que forem reconhecidas como focos de infecção e insusceptíveis de beneficiação. pelo Conselho de Saúde é Higiene, sob proposta fundamentada do delegado ou subdelegado de saúde, ou ainda de qualquer outro médico que para êsse fim especial seja delegado pelo referido Conselho e que a êle poderá ou não pertencer.
+
+Art. 2.º Aos pródias cuja demolição se julgar indispensável será foita previamente uma vistoria, intervindo nela o administrador do concelho, um médico, delegado especial do Conselho de Saúde e Iigiene, e três peritos, dos qhuis um será requisitado à Direcção Geral das Obras Públicas ou sua secção, outro nomeado pelo proprivtário do prédio, que poderá assistir ao acto, e outro, para desempate, escolhido pelo mesmo administrador, que mandará lavrar o auto onde se declare o valor que os peritos atribuíram ao prédio a demolir e, pelo delegado do Conselho de Saúde e fligiene, se especifiquem os mótivos que tornaram perigosa a conservação do edifício.
+
+Art. 3.º As disposições deste creto são de execução permanente e estendem se a toda a provincia.
+
+“Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias o faça publicar.
+
+Para ser publicado no «Boletim Oficial» do Eatado: da. Índia.
+
+Paços do (Govêrno da República, 18 de Junho de 1923. — Axtróxio Josk DE ALMEIDA — Alfredo Rodrigues Gaspar.

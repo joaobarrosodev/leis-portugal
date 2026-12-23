@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:104815
 title: Autorização da CNPD n.º 4932/2017
 short_title: null
-summary: ANA CLÁUDIA BORTOLOZZI MAIA — Investigação sobre as concepções de professores sobre a sexualidade e a educação sexual
-  de alunos e alunas com deficiências no contexto escolar.
+summary: '[nome] — Investigação sobre as concepções de professores sobre a sexualidade e a educação sexual de alunos e alunas
+  com deficiências no contexto escolar.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA CLÁUDIA BORTOLOZZI MAIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo n.° 5995/017| 1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4932 12017 1. Pedido
-Ana Cláudia Bortolozzi Maia, no âmbito de projeto de Pós - Doutoramento pela Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo subordinado ao tema "Concepções de Professores sobre Sexualidade e Educação Sexual para Pessoas com
+[nome], no âmbito de projeto de Pós - Doutoramento pela Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo subordinado ao tema "Concepções de Professores sobre Sexualidade e Educação Sexual para Pessoas com
 Deficiência".
 O estudo terá como participantes professores de todos os níveis de ensino e disciplinas e professores do ensino especial de escolas do Concelho de Braga. Os professores serão convidados a participar pelo Diretor do Agrupamento de Escolas que enviará o link para um questionário aos docentes.
 A participação no estudo consistirá na resposta a esse questionário anónimo disponibilizado online com duração aproximada de 30 minutos. A segunda amostra será selecionada de entre os professores que enviem um email à investigadora responsável a demonstrar a sua disponibilidade para participar numa oficina de formação creditada (15 horas presenciais)
@@ -111,7 +111,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Cláudia Bortolozzi Maia;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo subordinado ao tema iConcepções de Professores sobre Sexualidade e
 Educação Sexual para Pessoas com Deficiência";
 Categoria de Dados pessoais tratados: código postal do Agrupamento de escolas/ escola;

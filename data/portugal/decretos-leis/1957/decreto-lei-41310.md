@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41310-1957-253629
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41310-1957-253629
+  content_url: https://files.diariodarepublica.pt/1s/1957/10/22700/09650965.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd8d9f769a7fd9bdc414032af3649feea1efc43772b800e94b5eac3e803c46ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +92,56 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:13Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41310
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/10/22700/09650965.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/10/22700/09650965.pdf)
+
+Tornando-se necessário providenciar no sentido de facilitar o funcionamento do Conselho Superior da Aeronáutica;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º . do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O corpo do artigo 18.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, passa a ter a seguinte redacção:
+
+Art. 18.º O Conselho Superior da Aeronáutica tem a seguinte constituição:
+
+Presidente — Chefe do Estado-Maior General das Forças Armadas.
+
+Vogais permanentes :
+
+Chefe do Estado-Maior da Força Aérea.
+
+rea.
+
+Comandante da 1.º região aérea.
+
+Vogais eventuais:
+
+Comandantes das 2.º e 3.º regiões aéreas, quando generais ou brigadeiros.
+
+Chefe do Estado-Maior do Exército.
+
+Chefe do Estado-Maior da Armada.
+
+Director-geral da Aeronáutica Civil.
+
+Director do Instituto de Altos Estudos
+
+Militares.
+
+Secretário e arquivista — Chefe da 1.º Repartição do Estado-Maior da Força Aérea. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Outubro de 1957. — Francisco HrGINO CrRAVEIRO LOPES — A ntónio de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa— Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

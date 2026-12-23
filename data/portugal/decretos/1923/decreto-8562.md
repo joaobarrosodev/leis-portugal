@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8562-1923-240185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8562-1923-240185
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/00300/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b17ccdb90f76b17738298d346c53d8188143aa530876f967982d31caea2aaab0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:04Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8562
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00300/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00300/00130013.pdf)
+
+Considerando que pelo decreto n.º 8:478, de 11 de Novembro, foi adiado para 3 de Dezembro último o acto eleitoral dos corpos administrativos no concelho de Barcelos, distrito de Braga, por se achar viciado o respectivo rocenseamento eleitoral naquele concelho ;
+
+Considerando que a referida eleição toi depois, pelo decreto n.º 8:500, adiada para 7 de Janeiro corrente ;
+
+Considerando que se mandava naquele primeiro deereto procuder à respectiva eleição pelas cópias autênticas do recenseamento, enviadas oportuna 6 legalmente ao respectivo govêrno civil e,ao juízo de direito da comarca, visto se ter oficialmente informado ôste Ministério não existirem nessas cópias os viciamentos de que enfermava o original arquivado na secretaria da Câmara;
+
+Considerando, porém, que, conforme so verifica de dócuruentos agora presentos neste Ministério, os alndidos viciamentos afectam por igual as referidas cópias ;
+
+Considerando que não 6 legítimo impedir que cidadãos com a respectiva capacidade eleitoral intervenham na vida administrativa, tanto da sua freguesia como do seu concelho e distrito: .
+
+Hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguosa, decretar o seguinte:
+
+Artigo 1.º () acto eleitoral para os corpos pdministrativos, fixado pelo decreto n.º 8:500, de 23 de Novembro último, para o concelho de Barcelos, distrito de Braga, fica adiado para dia que será oportunamente fixado após as operações do recenseamento eleitoral que se iniciam no corrente mês de Janeiro.
+
+Tt. 2.º Por &sse recenseamento se procederá ao acto eleitoral referido no artigo 1.º
+
+Art. 3.º Emquanto os respectivos corpos administrativos não estiverem legalmente substituídos, continuarho funcionando, nos termos do artigo 15.º da lei do 7 do Agosto do 1913, a actual vereação da Camara Municipal do concelho de Barcolos e as juntas de freguesia das respectivas freguesias. '
+
+- § único. Pelo que respeita à junta geral do distrito, não impedirá o presente decreto que ela se constitua o funcione com os delegados eleitos pelos ontros concelhos do distrito, se porvontura as respectivas eleições houverem sido devidamente validadas. R
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Janeiro de 1923. — AnTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva.

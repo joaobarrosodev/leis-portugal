@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6782-1920-347125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6782-1920-347125
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/14900/09350935.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67ccb5219ad1593ad755c2c01ab196d666f4fb5f0af237a17914cdd33413273c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:41Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6782
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09350935.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09350935.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no $ úrico do artigo 3.º do decreto com força de lei n.º 5:510 de 8 de Maio de 1919: Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: E” aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 30.000$00, destinado ao pagamento do subsídio que durante o ano económico de 1919-1920 competiu à Junta Autonoma das Instalações Maritimas do Porto (Douro-Leixões). A referida quantia de 30.000$00 será adicionada à verba de 94.000$00, inscrito no capítulo 5.º, artigo 22.º da proposta orçamental da despesa para 1919-1920, devendo igual importância ser tambem adicionada à verba descrita, para a Junta Autonoma das Instalações Maritimas do Porto (Lei de 23 de Abril de 1913, base 3.º), no capítulo 9.º, artigo 166.º da proposta orçamental da receita para o referido no económico.
+
+Êste crédito, foi registado na Direcção Geral da Contabilidade Pública nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894 e examinado e visado pelo Conselho Superior de Finanças nos da alinea a) do n.º 2 do artigo 10.º do decreto com fôrça de lei, n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. — Paços do Govêrno da República, 30 de Julho de 1920. — ANTONIO JOSÉ DE ALMEIDA — António Joaquim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto —Franeisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Artur Octávio do Régo Chagas, Júlio Ernesto de Lima Duque.

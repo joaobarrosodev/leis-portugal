@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62209
 title: Autorização da CNPD n.º 1963/2014
 short_title: null
-summary: HENRIQUE MARIA LOURENÇO BRAZUNA — Videovigilância - Instalações - Largo Terreiro do Bispo - Faro
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HENRIQUE MARIA LOURENÇO BRAZUNA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. n.º 2488/2009 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.º 1963 12014
-Henrique Maria Lourenço Brazuna veio notificar um tratamento de videovigilância a realizar nas suas instalações (Largo Terreiro do Bispo, 15, 8000-156 Faro).
+[nome] veio notificar um tratamento de videovigilância a realizar nas suas instalações ([morada]).
 O responsável declara que não existe comissão de trabalhadores.
 Pretende o responsável a colocação de 8 câmaras que abrangem a sala principal, sala dos fundos e esplanada (incluindo zona de mesas), zona de frio (arcas frigoríficas), cozinha e balcão de atendimento.
 Foi elaborado o Projeto de Autorização n.º 524/2013, no qual se comunicou que se pretende autorizar parcialmente o tratamento, com o limite da recolha de imagens na sala principal, na sala dos fundos e na esplanada (zonas de mesas).
@@ -99,7 +99,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Como as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho, não se autoriza a recolha de imagens no interior da cozinha.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alinea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Henrique Maria Lourenço Brazuna.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -121,7 +121,7 @@ DE PROTECÇÃO DE DADOS 9. As imagens não podem servir para controlo do desempe
 12. Não é autorizada a recolha de imagens na sala principal, sala dos fundos, esplanada (zonas de mesas) e cozinha, pois essa captação mostra-se desnecessária e excessiva para os direitos dos titulares, face à finalidade prosseguida pelo presente tratamento. Contudo ressalva-se a possibilidade de captação de imagens no balcão de atendimento da cafetaria sem que se recolham imagens das zonas de mesas.
 Lisboa, 18 de fevereiro de 2014
 Luís Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Carlos de Campos Lobo,
-Helena Delgado António, Maria Cândida Guedes de Oliveira.
+Helena Delgado António, [nome] Cândida Guedes de Oliveira.
 Filipa Calvão (Presidente).
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

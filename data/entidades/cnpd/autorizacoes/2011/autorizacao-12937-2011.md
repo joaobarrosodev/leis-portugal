@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39752
 title: Autorização da CNPD n.º 12937/2011
 short_title: null
-summary: Maria Helena Lopes Estêvão — estudo observacional sobre o Sindrome de Hipoventilação Central Idiopática ( ICHS)
+summary: '[nome] — estudo observacional sobre o Sindrome de Hipoventilação Central Idiopática ( ICHS)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Helena Lopes Estêvão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 11189/2011
 AUTORIZAÇÃON: / 293712011
 I. Do Pedido
-Maria Helena Lopes Estevão notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o Síndrome de Hipoventilação Central
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o Síndrome de Hipoventilação Central
 Idiopática (ICHS).
 Este estudo será integrado num Registo Europeu do Síndrome de Hipoventilação Central
 Idiopática, sendo a EU-CHS (European Network of CHS Centers - França) a entidade encarregue do processamento da informação, com a qual a responsável pelo tratamento celebrará o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de Outubro.
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS
 Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Maria Helena Lopes Estevão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o Síndrome de Hipoventilação Central Idiopática (ICHS).
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (ano de nascimento, sexo, altura, peso à data do diagnóstico e peso à data do início de cada linha de tratamento), tipo de parto, gravidez, sinais e sintomas clínicos de todos os sistemas, resultados de exames, tipos de tratamento, antecedentes pessoais e familiares e seguimento clínico.
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1130-1917-496367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1130-1917-496367
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/18800/10571057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cca031d0a0af774a5494f764e44c607b029015e1a14103bc768e7838b1d17c1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:23Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1130
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/18800/10571057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/18800/10571057.pdf)
+
+Tendo a comissão organizadora da Companhia de Seguros Africana, com sede em Lisboa, pedido autorização para se constituir definitivamente e para poder realizar as suas operações: manda o Govêrno da República Portuguesa, pelo Prosidente do Ministério e Ministro das Finanças, de harmonia com a consulta favorável do Conselho de Seguros, autorizar a Companhia de Seguros Africana, com sede cm Lisboa, a constituir-so definitivamento e a explorar os seguros terrestres, agrícolas e marítimos, e bem assim os seguros contra os riscos de guerra, greves e tamultos, não incluindo a sabotage a favor dos sogurados, tudo em conformidade com os documentos que apresentou e ficam arquivados na Secretaria do referido Conselho ão Seguros, devendo oportunamente enviar à mesma Secretaria um traslado da escritura da sua constituição definitiva.
+
+Paços do Govêrno da República, 1 de Novembro do 1917. Pelo Ministro das Finanças, o Sub-Secretário de Estado, Albino Vieira du Rocha.

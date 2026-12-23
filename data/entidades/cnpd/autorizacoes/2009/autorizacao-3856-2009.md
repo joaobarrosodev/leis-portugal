@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18662
 title: Autorização da CNPD n.º 3856/2009
 short_title: null
-summary: EMANUEL CORREIA — Hipertrofia Ventricular Esquerda- Doença de Fabry
+summary: '[nome] — Hipertrofia Ventricular Esquerda- Doença de Fabry'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMANUEL CORREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 4201/09
 AUTORIZAÇÃO N.°3856 12009
-Emanuel Correia, médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Hipertrofia Ventricular
+[nome], médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Hipertrofia Ventricular
 Esquerda (HVE).
 Serão incluídos no estudo os doentes com diagnóstico da doença, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Hospital, iniciais do doente, sexo, idade, data de preenchimento do formulário, patologias existentes, diagnóstico da doença de Fabry e resultados laboratoriais.
@@ -95,7 +95,7 @@ Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Emanuel Correia
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com Hipertrofia Ventricular
 Esquerda (HVE)
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, idade, data de preenchimento do formulário, patologias existentes, diagnóstico da doença de Fabry e resultados laboratoriais.

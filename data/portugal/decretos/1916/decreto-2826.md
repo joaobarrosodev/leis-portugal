@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2826-1916-261348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2826-1916-261348
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ec0e07a1121997a367dfc4a578fc498a6c94806014c055e3723a538e68e909a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:56Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf)
+
+Atendendo 20 que representou o govêrno da colónia de S. Tomé e Principe sôbre a exigiidade dos vencimentos dos magistrados e empregados de justiça daquela colónia; é
+
+Considerando que de facto à situação do pessoal dos “serviços de justiça não se coaduna com a que distrutam outros funcionários de categorias semelhantes servindo o Estado na mesma colónia;
+
+Ouvido o Conselho de Ministros e usando da faculdade “conferida ao Govêrno pelo artigo 87.º da Constituição - Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º Os vencimentos dos magistrados e empregados de justiça da colónia de S. Tomé e Príncipe são os constantes da tabela anexa a êste decreto que dele faz parte integrante e baixa assinada pelo Ministro das "Colônias. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Novembro de 1916. — BERNARDINO MACHADO — António José de Almeida.
+
+Tabela dos vencimentos dos magistrados e empregados de justiça, anexa ao decreto desta data
+
+Juizes de direito:
+
+Categoria. . cc. celtas 1.000$00
+
+Exercício. «cc cc ces - 2800800 3.600$00 Delegados do Procurador da República :
+
+Categoria. . ..ccuclre aa TODF00
+
+Exercício. . +... vaca. 2 300800 8.000$00 Conservador do registo predial:
+
+Categoria. +... .... Cera a 700500
+
+Exercício. . cc cccccccr. 1100300 1.800$00 Escrivães de direito:
+
+Categuria. . ecc creci. 500300
+
+Exercício. . ....... + 1.020$00 1.520$00 Oficiais de diligências:
+
+Categoria. «vv... RA 220800
+
+Exercício. . cc. cc cc. o. 280300 500500 1 Intórprete—gratificação. e... cc cc cc. 240400
+
+Ministério das Colónias, 28 de Novembro de 1916. — O Ministro das Colónias, António José de Almeida.

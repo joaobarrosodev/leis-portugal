@@ -90,7 +90,7 @@ DECISÃO SUMÁRIA
 
 1. Interpõe o presente recurso a Exma Magistrada do Ministério Público (a ora recorrente), com base na alínea a) do n.º 1 do artigo 70.º da Lei do Tribunal Constitucional (LTC), confrontado que foi com a decisão de recusa cujo dispositivo será transcrito no item 1.2. São, pois, as incidências processuais conducentes a esse recurso que seguidamente relataremos.
 
-1.1. A A., S.A., intentou, no Juízo de Execução de Oeiras (Juiz 1) do Tribunal Judicial da Comarca de Lisboa Oeste, uma ação executiva (que ali correu os seus termos com o número 1648/22.8T8OER) contra Sérgio Nuno Teixeira Soeiro, juntando como título executivo um documento particular elaborado nos termos do artigo 9.º, n.º 4, do Decreto-lei 287/93, de 20 de agosto (contrato de mútuo celebrado num balcão da exequente).
+1.1. A A., S.A., intentou, no Juízo de Execução de Oeiras (Juiz 1) do Tribunal Judicial da Comarca de Lisboa Oeste, uma ação executiva (que ali correu os seus termos com o número 1648/22.8T8OER) contra [nome], juntando como título executivo um documento particular elaborado nos termos do artigo 9.º, n.º 4, do Decreto-lei 287/93, de 20 de agosto (contrato de mútuo celebrado num balcão da exequente).
 
 Neste processo, em 09/05/2022, foi proferido despacho de indeferimento liminar do requerimento executivo, ao abrigo do artigo 726.º, n.º 2, alínea a), do Código de Processo Civil (CPC), por se considerar que o contrato em referência não constitui título executivo, nos termos e para os efeitos do artigo 703.º, n.º 1, alíneas b) e d), do CPC.
 

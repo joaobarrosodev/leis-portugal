@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22660
 title: Autorização da CNPD n.º 1517/2010
 short_title: null
-summary: GRAÇA MARIA PEREIRA BARBEIRO FABIÃO — gestão de utentes
+summary: '[nome] — gestão de utentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GRAÇA MARIA PEREIRA BARBEIRO FABIÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n° 2265/2010
-AUTORIZAÇÃON I517 2010 1 - Graça Maria Pereira Barbeiro Fabião, médica, vem notificar a Comissão
+AUTORIZAÇÃON I517 2010 1 [nome], médica, vem notificar a Comissão
 Nacional de Protecção de Dados (CNPD) de um tratamento que tem como finalidade a gestão de utentes.
 Os dados pessoais objecto de tratamento são os seguintes - Nome, sexo, data de nascimento, nacionalidade, naturalidade, NIF, profissão, morada, contactos, dados sobre a condição social e dados clínicos.
 Os dados são recolhidos e actualizados de forma directa, mediante contacto pessoal.
@@ -116,7 +116,7 @@ b) A separação lógica entre dados administrativos e dados de saúde (cf. arti
 c) Devem ser adoptadas medidas de segurança que impeçam o acesso à informação a pessoas não autorizadas. A informação de saúde deverá ser de acesso restrito aos médicos ou, sob a sua direcção e controlo, a outros profissionais de saúde obrigados a segredo profissional (cf. artigo 7° n°º4 da Lei n° 67/98).
 Alerta-se a responsável para a circunstância de as comunicações de dados para terceiras entidades, quando não decorram de disposição legal, carecerem de autorização da CNPD.
 4 - Nestes termos, e ao abrigo do disposto nos artigos 7.º n.º 4 e 30.º da Lei n° 67/98, de 26.10, a CNPD autoriza o tratamento automatizado, consignando o seguinte:
-Responsável: Graça Maria Pereira Barbeiro Fabião
+Responsável: [nome]
 Finalidade: gestão de utentes
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

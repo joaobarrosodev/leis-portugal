@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7163
 title: Autorização da CNPD n.º 499/2005
 short_title: null
-summary: SUCESSORES JOSÉ PAZ RODRIGUES PEREIRA — Videovigilância
+summary: SUCESSORES [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SUCESSORES JOSÉ PAZ RODRIGUES PEREIRA'
+- 'Entidade: SUCESSORES [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc.° n.º 12841/1566/04
 AUTORIZAÇÃO N.° 449/2005
-Sucessores José Paz Rodrigues Pereira vem notificar à CNPD a recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
+[nome] vem notificar à CNPD a recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
 I - Apreciando e Decidindo:
 Através da Deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir caso a caso os pressupostos aludidos na citada Deliberação da CNPD.
@@ -109,7 +109,7 @@ E em termos de proporcionalidade justifica-se a utilização destes meios de vid
 No entanto, o tratamento das imagens deve obedecer a certas condições, que adiante serão explicitadas, nomeadamente, as seguintes: as imagens captadas não podem ser utilizadas infringindo o artigo 20.°, n.º 1 do Código do Trabalho, que prevê que o empregador não pode utilizar meios de vigilância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador..
 Em Conclusão:
 Face ao que antecede, decide-se considerar como legítimo o tratamento, autorizando-se, por consequência, a recolha de dados (art's 8°, n° 2 e 28°, n° 1, al a), da Lei 67/98), devendo ser observadas, ainda, as seguintes condições:
-1. Responsável: Sucessores José Paz Rodrigues Pereira..
+1. Responsável: [nome].
 2. Finalidade: Protecção de pessoas e bens: as imagens captadas não podem ser utilizadas infringindo o artigo 20.°, n.º 1 do Código do Trabalho, que prevê que o empregador não pode utilizar meios de vigilância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador.
 3. Destinatários dos dados: Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

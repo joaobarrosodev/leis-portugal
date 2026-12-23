@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12367-1948-151346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12367-1948-151346
+  content_url: https://files.diariodarepublica.pt/1s/1948/04/09600/03430344.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8228f4791f58735c487317a9499ea282f226c667c544db4c5a759f03ed78c263
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:18Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12367
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/09600/03430344.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/09600/03430344.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do 8 1.º do artigo 17.º do decreto n.º 20:260, de 31 de Agosto de 1931, incluir, para os devidos efeitos, nas classes x, XIL e XV da tabela anexa ao referido decreto, as categorias, respectivamente, de observadores meteorológicos de 1.º, 2.º e 3.º classes dos serviços meteorológicos da colónia Julho de 1946 a 31 de Dezembro de 1947, no total de de Moçambique.
+
+Para ser publicada no « Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 26 de Abril de 1948. — O Ministro das Colônias, Teófilo Duarte.

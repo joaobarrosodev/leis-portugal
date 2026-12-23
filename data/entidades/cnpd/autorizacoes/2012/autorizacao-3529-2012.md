@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43647
 title: Autorização da CNPD n.º 3529/2012
 short_title: null
-summary: FERNANDO JESUS CATARINO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO JESUS CATARINO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 4434/ 2012
 AUTORIZAÇÃO N.º 3529/ 2012
-FERNANDO JESUS CATARINO, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação OURIVESARIA/RELOJOARIA-uNIVERSAL e endereço RUA DA CORREDOURA,79-RCH 4910-133 CAMINHA
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação OURIVESARIA/RELOJOARIA-uNIVERSAL e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Balcão/ Zonas de exposição de artigos/
 Há visualização das imagens em tempo real.
@@ -93,7 +93,7 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável FERNANDO JESUS CATARINO
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

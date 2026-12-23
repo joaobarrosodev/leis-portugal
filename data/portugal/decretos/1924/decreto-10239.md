@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10239-1924-558872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10239-1924-558872
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/24500/15851585.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:53:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b00ced24de048d4f41cc34a32f0cfa04ca27da858bdb89772c1bdbd31531f2e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:53:55Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24500/15851585.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24500/15851585.pdf)
+
+Usando da faculdade concedida ao Govêrno pela disposição da alínea q). do artigo 2.º da lei n.º 1:663, de 30 de Agosto último, e em vista do disposto no artigo 1.º da mesma lei, sob proposta do Ministro da Instru-"ção Pública e tondo onvido o Conselho de Ministros:
+
+hei por bem decretar que seja adicionada a quantia do 45.000$ à verba inscrita no capitulo 5.º, artigo 39.º, da proposta orçamental do Ministério da Instrução Pública para o ano económico de 1924-1925, sob à rubrica de «Material e despesas diversas do Instituto de Oftalmologia de Lisboa».
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar, Paços do Govêrno da República, 31 de Outubro do 1924, — ManueL TeIxeIRA Gomes — Alfredo Rodrigues Gaspar — João Catanho de Me. neses — Daniel José Radrigues — Ernesto Maria Pieira da Rocha — Fernando Augusto Pereira da Silva — Vitorino Itenriques Godinho — Ilenrique Sátiro Lopes Pires Monteiro— Álvaro António de Bulhão Pato — António de Abranches Femrão — Rodoifo Xavier da Silva — António Alberta Tôrres. Goncia: ,

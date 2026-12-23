@@ -1,0 +1,163 @@
+---
+schema_version: '1.0'
+id: eu:celex:31996R0445:por
+title: REGULAMENTO (CE) Nº 445/96 DA COMISSÃO de 11 de Março de 1996
+short_title: null
+summary: REGULAMENTO (CE) Nº 445/96 DA COMISSÃO de 11 de Março de 1996 que determina a quantidade disponível de determinados
+  queijos, para o segundo trimestre de 1996, no âmbito do regime previsto nos acordos provisórios concluídos entre a Comunidade
+  e a Bulgária e a Roménia
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1996/445
+official_date: null
+publication_date: '1996-03-12'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 61 de 12.3.1996
+  number: '61'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/3411b589-c8fa-4681-a9ee-256e8dcd9aff.0002.01/DOC_1
+entry_into_force_dates:
+- '1996-03-12'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31996R0445
+  eli: http://data.europa.eu/eli/reg/1996/445/oj
+  oj: oj:JOL_1996_061_R_0022_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:31996R0445:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31996R0445
+  metadata_url: http://publications.europa.eu/resource/cellar/3411b589-c8fa-4681-a9ee-256e8dcd9aff.0002
+  content_url: http://publications.europa.eu/resource/cellar/3411b589-c8fa-4681-a9ee-256e8dcd9aff.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:02Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-06T11:38:37.567+02:00'
+integrity:
+  source_sha256: 743e003bd477d298beeb0c7d0829e71b4c245fe02c86176cf026ac6cac12b75f
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:02Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Bulgária
+- Roménia
+- direitos aduaneiros
+- licença de importação
+- queijo
+relationships:
+- type: based_on
+  target: celex:31994R1588
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4ece2bd7-d7aa-4c8a-ba18-aea9596cd6c6
+  date: '1994-07-01'
+- type: cites
+  target: celex:31996R0264
+  label: null
+  source: http://publications.europa.eu/resource/cellar/ddab5716-30f3-4966-8f57-969642a12ee8
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:02Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 445/96 DA COMISSÃO de 11 de Março de 1996
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/3411b589-c8fa-4681-a9ee-256e8dcd9aff.0002.01/DOC_1).
+
+REGULAMENTO (CE) N.º 445/96 DA COMISSÃO de 11 de Março de 1996 que determina a quantidade disponível de determinados queijos, para o segundo trimestre de 1996, no âmbito do regime previsto nos acordos provisórios concluídos entre a Comunidade e a Bulgária e a Roménia
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CE) n.º 1588/94 da Comissão, de 30 de Junho de 1994, que estabelece as normas de execução, no sector do leite e dos produtos lácteos, do regime previsto nos acordos provisórios entre a Comunidade, por um lado, e a Bulgária e a Roménia, por outro ('), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 412/96 (2), e, nomeadamente, o n.º 4 do seu artigo 4
+
+Considerando que, em aplicação do Regulamento (CE) n.º 264/96 (3), que determina a medida em que podem ser aceites os pedidos de certificados de importação, apresentados em Janeiro de 1996, para os produtos em causa, os pedidos de certificados de importação apresentados incidiram em quantidades de produtos inferiores as disponíveis; que, por conseguinte, é conveniente determinar, para cada produto, a quantidade disponível para o período compreendido entre 1 de Abril e 30 de Junho de 1996,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+A quantidade disponível, nos termos do Regulamento
+
+(CE) n.º 1588/94, para o período compreendido entre 1 de Abril e 30 de Junho de 1996 é indicada em anexo.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 12 de Março de 1996 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicavel em todos os Estados-membros .
+
+Feito em Bruxelas, em 11 de Março de 1996.
+
+C) JO n.º L 167 de 1 . 7. 1994, p. 8 .
+
+h) JO n.º L 57 de 7. 3. 1996, p. 15.
+
+3 JO n.º L 34 de 13. 2. 1996, p. 30.
+
+Pela Comissão Franz FISCHLER Membro da Comissão
+
+ANEXO
+
+1 . Quantidade total disponível para o período compreendido entre 1 de Abril e 30 de Junho de 1996 Redução da taxa do direito aduaneiro: 80 % (em toneladas)
+
+| País | Códigos NC e produtos | Quantidade disponível |
+| --- | --- | --- |
+| Roménia | ex 0406 90 29(0 | 1 533,300 |
+
+ex 0406 90 86 (') ex 0406 90 87 (') ex 0406 90 88 (')
+
+Bulgária | ex 0406 90 (2) | 1 643,198
+
+ex 0406 90 (3) (') Fabricado com leite de vaca.
+
+(2) Queijos brancos salgados à base de leite de vaca.
+
+(3) Kashkaval Vitosha à base de leite de vaca.
+
+2. Quantidade total disponível para o período compreendido entre 1 de Abril e 30 de Junho de 1996 Insençao da taxa do direito aduaneiro (em toneladas)
+
+| País | Códigos NC e produtos | Quantidade disponível |
+| --- | --- | --- |
+| Bulgária | ex 0406 90 (') | 200 |
+
+(') Outros queijos que não os queijos a base de leite de vaca.

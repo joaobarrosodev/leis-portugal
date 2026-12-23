@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40260
 title: Autorização da CNPD n.º 116/2012
 short_title: null
-summary: Ana Sofia Ferreira de Castro Oliveira — estudo observacional para caracterizar a percepção dos jovens sobre o risco
-  de violência juvenil
+summary: '[nome] — estudo observacional para caracterizar a percepção dos jovens sobre o risco de violência juvenil'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Ferreira de Castro Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 14903/2011
 AUTORIZAÇÃON.° / 16 12012
 I. Do Pedido
-Ana Sofia Ferreira de Castro Oliveira, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar a percepção dos jovens sobre o risco de violência juvenil.
 O estudo é composto por uma entrevista e por um questionário de auto-resposta.
 Serão incluídos no estudo 300 jovens da zona do Grande Porto, selecionados aleatoriamente, com idades compreendidas entre os 12 e os 18 anos, dos quais 150 estão internados em
@@ -127,7 +126,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 Nos termos do artigo 10° da Lei n° 67/98, a declaração de consentimento tem de conter a identificação do responsável pelo tratamento e a finalidade do tratamento, devendo ainda conter informação sobre a existência e as condições do direito de acesso e de rectificação por parte do respectivo titular.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Sofia Ferreira de Castro Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar a percepção dos jovens sobre o risco de violência juvenil.
 Categoria de Dados pessoais tratados: sexo, idade, data de nascimento, ano escolar, localidade, percurso escolar, experiência sexual, relação com os pais, relação entre os pais, problemas de saúde, história de saúde mental, história de comportamento violento, historia de comportamento desviante não violento.
 Entidades a quem podem ser comunicados: Não há.

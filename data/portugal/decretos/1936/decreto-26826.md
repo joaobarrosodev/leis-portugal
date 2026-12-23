@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26826-1936-360134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26826-1936-360134
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/17300/08560856.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:19:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 379770dfb20a2b515e574eccd0d23a815efa8331b7e0b4432e7a2c6363d86429
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:19:09Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17300/08560856.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17300/08560856.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Gtovêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O artigo 4.º, o corpo do artigo 28.º e o S§ 4.º do artigo 29.º do decreto n.º 26:341, de 7 de Fevereiro de 19356, são substituídos pelos seguintes:
+
+Artigo 4.º Os diplomas para provimento de cargos eu lugares remetidos ao Tribunal para efeitos de visto deverão ser acempanhados dos documentos seguintes: "o a) Declaração feita pelo interessado de que não exerce qualquer outro cargo ou função nos serviços do Estado ou dos corpos e corporações administrativas, nem fica abrangido por quaisquer disposições legais relativas a incompatibilidades, ou declaração do cargo ou função que porventura exerça em qualquer das condições mencionadas; .
+
+b) Declaração feita pelo interessado de que pedirá a demissão do cargo ou função que exercia anteriormente, nos casos em que se dê incompatibilidade ou acumulação não permitida; !
+
+c) Declaração feita pelo chefe do serviço a que pertence o lugar a prover de que o provido reúne todas as condições legais para o provimento e de que se cumpriram todas as formalidades que as leis exigiam para ôle, e bem assim de que o nomeado não está abrangido pelo disposto no artigo 32.º da lei de 14 de Junho de 1913 se se tratar de nomeação referida no artigo 2.º dêste decreto;
+
+d) E, quando se trate de nomeação de indivíduo que à data do diploma não .seja funcionário do Estado, certidão de registo de nascimento on bilhete de identidade, certificados dos registos policial.e criminal, boletim da inspecção médica a que se refere o artigo 21.º do decreto n.º 19:478, de 18:de Março de 1931, on os atestados a que se-refere o decreto n.º 15:518, de 29 de Maio de 1928, passados com antecedência não superior a três meses, e os documentos comprovativos das habilitações literárias ou científicas. “— :
+
+§ 1.º Do disposto neste artigo exceptuam-se os diplomas de promoções e transferências, que ànicamente deverão ser acompanhados da declaração a que se refere a alínea c). !
+
+§ 2.º Aos funcionários que, em virtude da declaração a que se refere a alínea 5), devam ser demitidos de qualquer eargo ou função não poderá ser dada posse sem que mostrem ter apresentado o pedido de demissão a que a mesma declaração diz respeito, considerando-se vago o respectivo lugar desde à data da posse do novo cargo.
+
+S 3.º Em caso de falsidade de documentos ou declarações, e bem assim no de inobservância do disposto no parágrafo anterior, o Tribunal anulará o visto do diploma por meio de acórdão. À publicação dêste importará a imediata suspensão do pagamento de quaisquer abonos e vacatura do cargo, sem prejuízo das responsabilidades disciplinares ou criminais que no caso houver. |
+
+§ 4.º O disposto no artigo 2.º do decreto de 28 de Junho de 1911 é aplicável' a todos os cargos para cujo provimento tenha havido diploma visado pelo Tribunal de Contas. Oo
+
+S 5.º Os documentos exigidos na alínea d) dêste artigo existentes nos serviços por onde correr o processo de nomeação, quando ainda dentro do prazo da sua validade, serão oficiosamente desintegrados dos respectivos processos e enviados com o diploma de nomeação ao Tribunal de Contas.
+
+Art. 23.º Salvo no caso de se tornar necessária qualquer investigação especial, as contas apresentadas no prazo legal e na devida forma deverão estar julgadas até 31 de Maio do ano seguinte ao da sua apresentação.
+
+Art. 29.º . . AAA es e e o e. e &§ 4.º Só poderão ser admitidos aos concursos para terceiros contadores e nomeados para estes lugares indivíduos do sexo masculino que possuam, pelo menos, o-curso complementar dos liceus ou outro equivalente de escolas comerciais e que não tenham menos de dezóito ou mais de vinte e cinco anos de idade.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Julho de 1936.— AnTÓNIO OSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar. :

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7423-1932-600563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7423-1932-600563
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/21400/18811881.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:18:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a08190f78bbd705568083c4cf0bb6fb34e9f7b9518212f159089af39236a9134
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:18:06Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7423
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/21400/18811881.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/21400/18811881.pdf)
+
+'A fim de evitar quanto possível a perturbação orçamental que tem resultado do saque, da Fazenda Nacional, das quantias a abonar para fardamento a oficiais, aspirantes a oficial e sargentos: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, aprovar e pôr em execução as seguintes disposições:
+
+Artigo 1.º As quantias máximas a abonar para fardamento a oficiais, aspirantes a oficial e sargentos passam a ser das seguintes importâncias:
+
+1.500$ para oficiais.
+
+1.000$ para aspirantes a oficial.
+
+5008 para sargentos.
+
+Art. 2.º Estes abonos substituem os que estavam autorizados e destinam-se unicamente ao pagamento de artigos de uniforme, os quais serão fornecidos somente pelas Oficinas Gerais de Fardamento e Calçado ou pela Fábrica de Equipamentos e Arreios.
+
+Art. 3.º As quantias de que se trata devem ser pagas integralmente em prestações mensais pelos oficiais é aspirantes a oficial, e quinzenais pelos sargentos, dentro do ano económico em que foram abonadas, variando consequentemente o número e importância de cada prestação.
+
+Art. 4.º No caso de os sargentos terminarem o tempo de serviço, com vencimentos, antes de findar o ano económico, os descontos serão efectuados por forma a que o débito esteja liquidado dentro do referido tempo de serviço.
+
+Art. 5.º Os conselhos administrativos nas requisições de artigos de uniforme para oficiais, aspirantes a oficial e sargentos às Oficinas Gerais de Fardamento e Calcado e Fábrica de Equipamentos e Arreios devem declarar sempre, a tinta vermelha, o prazo da sua validade, o qual não poderá ir além de um mês à contar da data da requisição,
+
+Art. 6.º As Oficinas Gerais de Fardamento e Calçado e a Fábrica de Equipamentos e Arreios, dentro do mês seguinte àquele em que terminar o prazo de validade, devem comunicar aos conselhos administrativos requisitantes a importância dos fornecimentos, sob pena de não lhes serem pagos.
+
+Art. 7.º Quando algum oficial, aspirante a oficial ou sargento tenha passagem a outro Ministério e não tenha sido recebida, por não terem ainda decorrido os prazos a que aludem os artigos 5.º e 6.º, a nota da importância de artigos fornecidos, deverá o conselho administrativo solicitar urgentemente a remessa dessa nota de fornecimento, a fim de que o débito seja pago e incluído nos documentos de transferência.
+
+Art. 8.º Se algum oficial, aspirante a oficial ou sargento falecer antes do recebimento da nota dos fornecimentos, deverá do mesmo modo o conselho administrativo solicitá-la imediatamente para que seja abonada é aga.
+
+Ê Árt. 9.º Se as Oficinas Gerais de Fardamento e Calcado e a Fábrica de Equipamentos e Arreios não enviarem prontamente as notas dos débitos pedidas nas condições desta determinação, perderão o direito ao montante dêsses débitos se já tiverem, à data, satisfeito a requisição; e, caso não a tenham satisfeito, assim o comunicarão, e a respectiva requisição será considerada nula.
+
+Art. 10.º Ficam por esta portaria substituídas todas as disposições em contrário.
+
+Paços do Govêrno da República, 12 de Setembro de 1932.— O Ministro da Guerra, Daniel Rodrigues de Sousa.

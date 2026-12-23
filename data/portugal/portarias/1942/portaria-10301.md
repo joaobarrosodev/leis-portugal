@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10301-1942-344919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10301-1942-344919
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/29700/16101610.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59f7f8843b2d3fd3d8e0c59df1a04b268b1ad56b747da257776e2cae7a4a4318
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:59Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10301
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29700/16101610.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29700/16101610.pdf)
+
+Considerando que com a publicação da portaria que tornou obrigatório para as emprêsas o estabelecimento do «aviso» telegráfico aos consignatários das remessas chegadas às estações deixou de ter aplicação a excepção prevista no último período do artigo 99.º da tarifa peral: manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 2.º do decreto-lei n.º 27:665, de 24 de Abril de 1987, que a actual redacção do artigo 99.º da tarifa geral, aprovada pelo decreto n.º 12:868$, de 7 de Demembro de 1926, seja substituída pela seguinte:
+
+ARTIGO 99.º
+
+As remessas devem ser apresentadas a despacho com declaração de expedição em duplicado e do modêlo adoptado pela emprêsa que inicia o transporte. Essa declaração deve ser datada e assinada pelo expedidor, devendo também conter: o nome e morada do expedidor, o nome do consignatário +» ea sua morada na localidade servida pela estação de destino, ou a do seu representante nessa mesma localidade; número, natureza, marcas e sinais dos volumes; estação de destino; se o transporte é em grande ou em pequena velocidade; se é pago à partida ou à chegada; se as operações de carga e de descarga são feitas pelos donos da mercadoria ou pelas emprêsas, no caso de se tratar de expedição de vagão completo, e indicação do número da requisição do vagão, se a houver.
+
+Nas remessas de animais deve o expedidor indijcar, em vez de número, natureza, marcas e sinais dos volumes, a quantidade e a espécie dos animais a expedir.
+
+Nas remessas de mercadorias a granel prescinde-se da indicação do número, marcas e sinais dos volumes, ,
+
+Continuam em vigor os $$ 1.º, 2º e 3.º dêste artigo.
+
+Ministério das Obras Públicas e Comunicações, 24 de Dezembro de 1942. — Pelo Ministro das Obras Públicas e Comunicações, Roberto Espregueira Mendes, Sub- Secretário de Estado das Obras Públicas e Comunicações.
+
+PPODOPLODOGOOGOGGGOGOGGG000000000C00000000090000

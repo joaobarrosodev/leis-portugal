@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32944-1943-398811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32944-1943-398811
+  content_url: https://files.diariodarepublica.pt/1s/1943/08/16100/04870488.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:56:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7973c4383babe2342cafd953112a2e4a47afa7710f72600ecf65c99a75bf6ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:56:27Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32944
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/16100/04870488.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/16100/04870488.pdf)
+
+Convindo facilitar o continuo aperfeiçoamento do ensino na Escola Naval; ,
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O regulamento da Escola Naval, que foi mandado aprovar e pôr em execução pelo decreto n.º 27:568, de 13 de Março de 1937, com carácter provisório, segundo dispõe o seu artigo 223.º, será oportunamente substituído por outro"aprovado em portaria do Ministro da Marinha..
+
+§ único. Emquanto não fôr substituído, nos termos dêste decreto, pode o Ministro da Marinha introduzir no regulamento, por portaria ou até por despacho, conforme as circunstâncias aconselharem, as alterações que a experiência ou as necessidades do serviço forem indicando.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Agosto de 1943. — ANTÓNIO OÓscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel Ortins de Bettencourt.
+
+meme DC meme
+
+Superintendência dos Serviços da Armada

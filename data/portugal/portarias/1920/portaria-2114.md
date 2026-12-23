@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2114-1920-632967
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2114-1920-632967
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/01100/00450045.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ce32a04a57be0edd39e8cd047a727fc55145ba22e3dbc461cb5edefb7494d3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:14Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2114
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01100/00450045.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01100/00450045.pdf)
+
+Reconhecendo-se da máxima conveniência, para o bom desempenho das funções que incumbem à Escola Industrial de Reforma de S. Fiel e Escola Agrícola de Reforma de Izeda, quê a todo o seu pessoal seja ministrada educação e preparação apropriadas, visto tratar-se de estabelecimentos criados de novo;
+
+Tendo em atenção que o decreto n.º 6:117, de 20 de Setembro último, no & 1.º do artigo 35.º, e no artigo 90.º, só provê à preparação de parte dêsse pessoal:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que os funcionários da Escola Industrial de Reforma de S. Fiel o da Escolã Agricola de Reforma de Izeda comecem por prestar serviço no edifício da 1.º Secção da Escola Central de Reforma de Lisboa, em S. Domingos de Bemfica, a fim de se prepararem e especializarem nas funções que terão de exercer nas mencionadas escolas, devendo seguir para as respectivas sedes logo que o Inspector Geral dos Serviços de Protecção a Menores o ache conveniente. Tanto as despesas de pessoal como as de material serão satisfeitas pelas verbas consignadas no orçamento para pagamento dos encargos concernentes à Escola Industrial de Reforma de S. Fiel e à Escola Agrícola de Reforma de Izeda. i
+
+Paços do Govêrno da República, 14 de Janeiro de 1920.— O Ministro da Justiça e dos Cultos, Artur Al. berto Camacho Lopes Cardoso.

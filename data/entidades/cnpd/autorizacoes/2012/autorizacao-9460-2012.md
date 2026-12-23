@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49588
 title: Autorização da CNPD n.º 9460/2012
 short_title: null
-summary: 'Andreia Machado — Estudo Observacional sobre "Violência na Intimidade contra o masculino: vitimação sofrida e vivenciada…'
+summary: '[nome] — Estudo Observacional sobre "Violência na Intimidade contra o masculino: vitimação sofrida e vivenciada…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Machado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 9460 12012
 I. Do Pedido
-Andreia Machado notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre Violência na Intimidade contra o masculino: vitimação sofrida e vivenciada".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre Violência na Intimidade contra o masculino: vitimação sofrida e vivenciada".
 O estudo pretende identificar o tipo, natureza e extensão da violência contra os homens no contexto das relações íntimas em Portugal, identificar o impacto e os custos associados da violência contra os homens, reconhecer os fatores que mantêm os homens nas relações violentas, conhecer os motivos pelos quais os homens raramente procuram ajuda e caracterizar o tipo de respostas que têm disponíveis, aceder aos significados e à vivência experiencial dos homens vítimas, aumentar a consciência da sociedade para esta problemática e consciencializar para a importância de serviços e profissionais especializados nesta área.
 Para o efeito, o estudo terá três fases:
 1. Estudo quantitativo para caracterizar o tipo, natureza e extensão da violência contra os homens no contexto das relações íntimas em Portugal;
@@ -118,7 +118,7 @@ O fundamento de legitimidade é o consentimento dos titulares dos dados.
 A informação tratada é recolhida de forma lícita (artigo 5°, n.º1 alínea a) da Lei n° 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Andreia Machado
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Violência na Intimidade contra o masculino:
 vitimação sofrida e vivenciada".
 Categoria de Dados pessoais tratados:

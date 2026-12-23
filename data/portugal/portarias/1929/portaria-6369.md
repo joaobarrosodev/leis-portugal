@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6369-1929-293134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6369-1929-293134
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19600/19131913.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8228cf9d06cd2281236f6a7ad31b354451936654f5bd3e2013fa2613184e29b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:06Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6369
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19600/19131913.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19600/19131913.pdf)
+
+- Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos . 10.º e 11.º do décreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada de promover e sustentar o culto na freguesia de Penamacor, concelho do mesmo nome, distrito de Castelo Branco, sejam entregues, em uso c administração, a igreja paroquial e as capelas da Senhora do Incenso, 8. Pedro e Senhora do Bom Sacesso, com seus adros, dependências e objectos do culto, compreendendo entre as dependências da capela' da Senhora do Incenso os terrenos que a circundam, telheiros, casa -da hospedaria, poço e cruzeiro, bens estes oportunamente arrolados por efeito da lei de 20 de Abril “de 1911, cuja entrega será. feita, mediante inventário, pelo administrador do concelho e com intervenção das “ entidades a: quem a sua guarda ou administração está actualmente confiada.
+
+A corporação cultual declarará, no competente auto “- de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto de, entrega, no prazo de três meses.,
+
+Esta entroga caducará caso ge dê a hipótese do ar-“tigo 18.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que. começam a decorrer desde a publicação dêste diploma. No
+
+Paços do Govêrno da República, 21 de Agosto de 1929. — O Ministro da Justiça e dos Cultos, Luis Maria Lopes da Fonseca.

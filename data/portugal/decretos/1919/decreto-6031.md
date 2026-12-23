@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6031-1919-360923
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6031-1919-360923
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/16300/18881888.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:21:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a177a706e0e6c2a5af50ecca33049cfce8285cd95448addd967bf06a81aa689
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:21:07Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16300/18881888.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16300/18881888.pdf)
+
+Tendo os decretos de nomeação de professores ce demais pessoal das escolas primárias superiores preceituado que todos êsses funcionários começassem a receber os respectivos vencimentos desde 1 de Julho do corrente ano; mas ,
+
+Considerando que o Conselho Superior de Finanças foi de parecer que não podia justificar-se a percepção de vencimentos senão depois de tornar-se efectivo 0 exercieio das respectivas funções;
+
+Atendendo, porêm, a que muitos professores c outros funcionários das referidas escolas já se encontram prestando o serviço que lhes compete e para que foram reclamados, não sendo justo que alguêm trabalhe sem vencer o que de direito lhe pertence;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portu- guesa:
+
+' Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º Que são mantidas todas as nomeações feitas para as escolas primárias superiores.
+
+Art. 2.º Que tanto os professores como os demais funcionários comecem a receber os seus vencimentos desde que tenham entrado no exercício das respectivas funções.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha enten-. dido e faça executar. Paços do Govêrno da República, 16 de Agosto de 1919.— João po Canto E CasrtRO SILVA Antuxes — Joaquim José de Oliveira.

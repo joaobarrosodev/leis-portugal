@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4780-1926-143113
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4780-1926-143113
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/27800/21782178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25f1493027236558ff72f43bf1698d40ce6c6b2327c1916cd425b9d9d3bb69bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,112 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:47Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27800/21782178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27800/21782178.pdf)
+
+Manda o Govôrno da República Portuguesa, pelo Ministro da Marinha, aprovar a seguinte lotação para o navio-escola Sagres, para o estado de completo armamento:
+
+Oficiais
+
+Oficial superior, comandante . .. . +...
+
+Oficial superior ou subalterno.
+
+Oficiais subalternos . . ungue
+
+Oficial subalterno médico naval . +. +...
+
+Oficial subalterno da administração naval. . . (e)
+
+Sargentos e praças
+
+Brigada de marinheiros:
+
+Sargento ajudante de manobra . .
+
+Primeiro sargento de manobra . ......
+
+Primeiros ou segundos sargentos de manobra
+
+Primeiro sargento de manobra (sinaleiro). . .
+
+Primeiro sargento artífice carpinteiro .
+
+Primeiro sargento enfermeiro. . ..
+
+Cabos de. manobra . . ...
+
+Marinheiros de manobra. . . .. <<...
+
+Grumetes de manobra. . . ... cc. NnSBannpHH Amo pi
+
+Cabo sinaleiro . ...cccccc cc.
+
+Marinheiros sinaleiros . . . cc cce cv.
+
+Despenseiros de 1.º classe . . . . .....
+
+Despenseiro de 2.º ou 3.º classe. . . ..
+
+Criados de câmara . +... cc cce.
+
+Cozinheiros de 1.º classe. . +... .. 0.
+
+Cozinheiros de 2.º glasse, . . . ..
+
+Padeiros.
+
+Clarins o... . a... o. ss. 133
+
+Brigada de artilheiros:
+
+Primeiros sargentos artilheiros +. « «2...
+
+Cabo artilheiro. . cc. ccccc. cc.
+
+Marinheiros artilheiros. +... . «o. .... 1 15
+
+Brigada de mecânicos :
+
+Sargento ajudante ou primeiro sargento condutor de máquinas . ...ccccc cc. [a
+
+Primeiro ou segundo sargento condutor de máquinas. JL. clic.
+
+Primeiro ou segundo sargento telegrafista. .
+
+Primeiro sargentó artífice serralheiro. .
+
+Primeiro sargento artifice torpedeiro .
+
+Cabo fogueiro . ... . sv sundna
+
+Marinheiros fogueiros . . . ....
+
+Grumeteos fogueiros . . . ..... .s. 0. 1. o.
+
+Marinheiros telegrafistas . . ..
+
+Marinheiros torpedeiros 21
+
+Total. + cc... 178
+
+" Paços do Govêrno da República, 13 de Dezembro de
+
+1926. — O Ministro da Marinha, Jaime Afreixo.
+
+N Iuenassa Nacionar pu Lissos MINISTÉRIO DO COMERCIO E COMUNICAÇÕES

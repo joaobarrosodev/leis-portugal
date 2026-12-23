@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2235-1916-612779
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2235-1916-612779
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/03500/01800180.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:10:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54388ac1fe125af0d4950cfb9b0c2d43fa6f8aebc7b3df142b499f8a0f48d777
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:10:42Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2235
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/03500/01800180.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/03500/01800180.pdf)
+
+Sendo indispensável fixar os honerários com que devem ser retribuidos os ajudantes de farmácia civis que em virtude de necessidade urgente são chamados a prestar serviço na farmácia do Hospital Militar de Lisboa, serviço que tem tomado nos últimos tempos um desenvolvimento extraordinário; em conformidade com o disposto no artigo 21.º das bases para a reforma da contabilidade pública, aprovadas pela carta de lei de 20 de Março de 1907, hei por bem decretar o seguinte:
+
+Artigo único. Emquanto o Hospital Militar de Lisboa não fôr dotado com o pessoal farmacêutico auxiliar indispensável para a execução do serviço, poderão ser contratados até dois praticantes de farmácia da classe civil, percebendo cada um, por tal serviço extraordinário, remuneração nunca superior a 255800 mensais, pagos pela verba de 6.260$00 consignada no artigo 8.º do capitulo 1 do desenvolvimento do orçamento da despesa para o ano ceondmico de 1915-1916, fixado por lei de 31 de Agosto e .
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do (Govêrno da República, 24 de Fevereiro de 1916. — Bernardino Machado — José Mendes Ribeiro Norton de Matos.

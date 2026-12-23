@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23340-1933-326488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23340-1933-326488
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/28300/21412142.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 659944e5e2cf166acd632d492cfa6b1cfeccf9926c12e0194211f44748c82a03
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:34Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28300/21412142.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28300/21412142.pdf)
+
+O decreto-lei n.º 23:050, que criou os sindicatos nacionais, determina, no sou artigo 15.º, 8 1.º, que só podem ser sócios daqueles organismos corporativos ou das respectivas secções os indivíduos de ambos os sexos, portugueses ou estrangeiros, maiores de dezóito anos, que exerçam a profissão representada pelo sindicato e que estejam no pleno gôzo dos seus direitos civis e políticos.
+
+Encontra-se assim expressamento definido que deter- minada profissão, mesmo quando exercida por indivíduos de ambos os sexos, não pode ter, sogundo os princípios da organização corporativa nacional, senão um único sindicato nacional a representá-la. Ao Instituto Nacional do Trabalho e Previdência cabe, como é óbvio, determinar o grau de diferenciação de cada profissão e também os casos em que pode ser declaradamente atribuído o seu exercício a ambos os sexos ou só a um.
+
+Aconselham porém os usos é costumes que só permita certa separação na sindicalização dos indivíduos dos dois sexos dentro das profissões que contam número muito avultado de um e outro.
+
+Com êste objectivo o sem prejuízo da unidade corporativa, que é mester respeitar ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Sempre que uma determinada profissão seja exercida por indivíduos de ambos os sexos e que no sindicato nacional que a represente so contem pelo menos vinto mulheres, podem estas organizar-se como secção do respectivo sindicato.
+
+Art. 2.º Estas secções acrescentarão à denominação do sindicato o sub-título «Secção feminina», poderão ter sede própria o regular-se-ão pelo disposto no corpo do artigo 5.º, parte final, e seu § 1.º, na alínea e) 0 8 3.º do artigo 15.º o no § 2.º do artigo 16.º do decreto-lei n.º 23:050, de 23 de Setembro de 19883.
+
+Art. 3.º À secção feminina é abrangida pelo disposto 21492 e no 8 4.º do artigo 15.º do mesmo decreto-lei quanto à intervenção das secções na eleição da direcção dos sindicatos nacionais.
+
+Art. 4.º A secção fomiúina sorá sempre ouvida pela direcção do sindicato em tudo quanto se relacione com a protecção à mulher na respectiva profissão, cumprindo lhe por forma especial ocupar-se da matéria contida no artigo 31.º do Estatuto do Trabalho Nacional.
+
+Publique-se e cumpra-se como nêle se contém.
+
+“Paços do Govêrno da República, 12 de Dezembro de 1933. — AntÓxIO Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar.
+
+EGO DCEOICAOD IO DEDOS

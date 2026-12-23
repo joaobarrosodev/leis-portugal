@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:83523
 title: Autorização da CNPD n.º 10367/2015
 short_title: null
-summary: Olga Esmeralda Padrão Azevedo da Silva — Estudo intitulado "Rastreio de Doença de Fabry em Doentes com Angioqueratomas".
+summary: '[nome] — Estudo intitulado "Rastreio de Doença de Fabry em Doentes com Angioqueratomas".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Olga Esmeralda Padrão Azevedo da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 10367 12015
 I. Pedido
-Olga Esmeralda Padrão Azevedo da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Rastreio de Doença de Fabry em Doentes com Angioqueratomas".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Rastreio de Doença de Fabry em Doentes com Angioqueratomas".
 O objetivo do estudo consiste em determinar a prevalência da Doença de Fabry em doentes que apresentam angioqueratomas, determinar quais os diagnósticos normalmente atribuídos e o período de tempo entre o aparecimento de angioqueratomas e a Doença de Fabry.
 Trata-se de estudo retrospetivo e prospetivo que recrutará todos os doentes (com um mínimo de 100) com registo clínico de diagnóstico de angioqueratoma(s) efetuado na consulta de Dermatologia do Centro Hospitalar do Alto Ave.
 A participação no estudo consistirá na recolha dos dados pelo médico assistente, investigador no estudo. O rastreio da Doença de Fabry será feito através do teste de gota seca, cujo cartão será enviado para um laboratório na Alemanha.
@@ -146,7 +146,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.° 10947/2015
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Olga Esmeralda Padrão Azevedo da Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Rastreio de Doença de Fabry em Doentes com
 Angioqueratomas*;
 Categoria de Dados pessoais tratados: dados demográficos (sexo, data de nascimento), antecedentes médicos pessoais, número e localização dos angioqueratomas, modo de diagnóstico dos angioqueratomas, dados da biópsia cutanea, presença de outras manifestações clínicas de doença de Fabry (acidente vascular cerebral, hipertrofia ventricular, alterações de eletrocardiograma, pacemaker, insuficiência renal, surdez, córnea verticillata, cataratas), dados de análises (microalbuminuria, proteinuria, clearance da creatinina), dados de eletrocardiograma, dados de ecocardiograma, dados de Holter 24h, resultado do teste de rastreio de doença de Fabry (doseamento da atividade enzimática e teste genético.

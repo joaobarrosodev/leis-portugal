@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/848-1914-490753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/848-1914-490753
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16300/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6c91f91050a0db21dc5197c507683fc48cb5d24f599356207398c11a8395462
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:04Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16300/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16300/08220822.pdf)
+
+Tendo-se tornado frisante, por vezes, a bem do serviço público, a necessidade de nomear na metrópole, para comissões temporárias, funcionários dos quadros das províncias ultramarinas que se encontram com licença no continente;
+
+Considerando quo no momento actual, em face das circunstâncias especiais em que se encontra o Govêrno, essa necessidade sobe de ponto para que possa haver a mais ampla liberdade na escolha dos individuos que hão-de exercer as comissões públicas ;
+
+Tendo ouvido o Conselho de Ministros:
+
+"Hei por bem, sob proposta do Ministro das Colónias; e Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política. da República Portuguesa, decretar o seguinte :
+
+Artigo 1.º É permitido aos funcionários civis e milita-. res dos quadros das províncias ultramariuas, até 31 de Dezembro do corrente ano, o desempenho de comissões. temporárias de serviço público no continente.
+
+§ único. Se qualquer funcionário dos quadros referidos, nomeado para exercer alguma comissão à que alude êste artigo, terminar o prazo legal de estada na metrópole antes daquela data, só será obrigado a regressar ao sen lugar no ultramar depois de 31 de Dezembro de 1914.
+
+Art. 2.º Ficam assim alterados, a título provisório, o artigo 19.º do decreto de 24 de Dezembro de 1885 e o decreto de 21 de Setembro de 1907. .
+
+Dado nos Paços do Govêrno da República. e publicado em 9 de Setembro de 1914. - Manuel de .Irriaga= «Ufredo lugusto Lisboa de Limu.
+
+-. “eme imaçeom “ana atum

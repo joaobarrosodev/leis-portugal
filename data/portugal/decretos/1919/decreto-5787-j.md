@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-j-1919-275175
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-j-1919-275175
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09819/1346MM1346MM.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e053136c86fcd21c1691cb88c3cb44f28af0e673c2559b2856c14d98c4282c74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:30Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-J
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09819/1346MM1346MM.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09819/1346MM1346MM.pdf)
+
+Sendo necessário facultar ao Govêrno os recursos indispensáveis para ocorrer, no actual ano económico, aos encargos rosultuntes da criação do juizo criminal de Setúbal, do aumonto de vancimento nos escrivães, ajudantes e oficiais do diligências dos tribunais criminais e de transgressões o da criação do lugar de conservador do registo comercial da comarca de Lisboa, nos tormos dos decretos com fôrça do lei n.º 5:581, 5:554 e 5:555 de 5 o 10 do actual mês de Maio:
+
+Em nomo da Nução, o (tovêruo da República Portuguesa decreta, para valer como lei, o seguinte :
+
+Artigo 1.º Ei aborto no Ministério das Finanças, à favur do Ministério da Justiça o dos Cultos, um crédito especial da quantia de 4.057$11, destinado ao pagamento, no actual ano económico, de vencimentos ao pessoal do juizo criminal de Setúbal, da diferença de vencimentos aos escrivios, ajudantos o oficiais de diligências dos tribunais criminais e de transgressões, e do ordenado do conservador do registo comercial da comarca de Lisboa, nos termos dos decretos com fórça de lei n.ºº-5:581, 5:5b4 e 5:555, do 5 e 10 do corrente mês de Maio. .
+
+Art. 2.º À importância a que se refere o artigo 1.º sorú inscrita no orçamento do Ministério da Justiça e dos Cultos, para o actual ano cconómico, pela seguinte formas .
+
+CAPÍTULO 5.º
+
+Serviços de Justiça
+
+Artigo 2.º
+
+- Pessoal dos quadros
+
+Registo criminal. ......ccccsc.. o. 109364 Juizos criminais e de invostigação criminal de Lisboa 1.206$08 Juízos criminais e do investigação criminal do Pôrto. . T53880 Juizo criminal de Braga ......ccc.c.. 109364 Juizo criminal de Coimbra ......icccc.. * 109364. Juízo criminal de Setúbal .....ccccccc.. 822353 Juizos de transgressões de Lisboa. .'. ........ d48524 Juízos de transgrossões do Pórto .........., 95394 Tribunal do (uméreio de Lisboa .......... 123338 Delegados dos Procuradores da República — Delegado do juizo criminal de Setúbal ....... Co 178892
+
+4.057$11 Art: 8.º Fica revogada a legislação em contrário.
+
+Determina-se portanto quo todas as autoridades, a quem o conhecimento e execução do presente decreto com força de loi pertencer, o cumpram e façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam cxecutar. Paços do Govêrno da República, 10 do Maio de 1919. — Joto no Canto E CAs-TRO SILVA ANTUNES — Domingos Leite Pereira — António Jouguim Orunjo— Amilcar da Silva Ramada Curto — António Maria Baptista — Fitor José de Deus de Macedo Pinto — Xuvier da Silva Júnior — Júlio do Patrocinio Martins— João Lopes Soares— Leonardo José “Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50572
 title: Autorização da CNPD n.º 357/2013
 short_title: null
-summary: Rui Carlos Rodrigues Alves Loureiro — estudo observacional sobre disfunção exual nas mulheres com esclerose múltipla
+summary: '[nome] — estudo observacional sobre disfunção exual nas mulheres com esclerose múltipla'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Carlos Rodrigues Alves Loureiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 3S7 12013
 I. Do Pedido
-Rui Carlos Rodrigues Alves Loureiro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre disfunção sexual nas mulheres com esclerose múltipla.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre disfunção sexual nas mulheres com esclerose múltipla.
 Serão incluídas no estudo cem mulheres diagnosticadas com a patologia, com idades compreendidas entre os dezoito e os cinquenta anos, que recebam acompanhamento médico na consulta de Neurologia dos centros participantes.
 A participação no estudo implica a autorresposta a alguns questionários, assim como a recolha de informações do processo clínico, a realização de um exame objetivo e a avaliação do estado funcional, a realizar pelo médico assistente.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico do doente.
@@ -106,7 +106,7 @@ m.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.°1 do artigo 27.°, al. a) do n.º 1 do artigo 28.° e art. 30.° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Rui Carlos Rodrigues Alves Loureiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre disfunção sexual nas mulheres com esclerose múltipla.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (mês e ano de nascimento, idade, sexo, estado civil e escolaridade), idade de início dos sintomas, forma de esclerose múltipla, ano do último
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -126,7 +126,7 @@ Prazo de conservação: A chave de codificação dos dados do titular deve ser d
 Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 15 de janeiro de 2013
-Ana Roque, Helena Delgado António, Carlos Campos Lobo, Luís Barroso (Relator),
+Ana Roque, Helena Delgado António, [nome] Campos Lobo, Luís Barroso (Relator),
 Luís Paiva de Andrade, Vasco Almeida
 File
 Filipa Calvão (a Presidente)

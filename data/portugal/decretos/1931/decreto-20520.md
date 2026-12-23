@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20520-1931-505831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20520-1931-505831
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26500/25152515.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73f80d2b31cd196afe27d02249963f5471e2cbc9d5dd605216ca2ae640f32bf0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:04Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20520
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26500/25152515.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26500/25152515.pdf)
+
+Existem na Repartição Técnica da Direcção da Marinha Mercante aparelhos de reprodução de desenhos e de manuscritos ou impressos, alguns exigindo conhecimentos fotográficos, para os quais se torna necessário o.trabalho de pessoal habilitado, a fim de com tais aparelhos se alcançar o indispensável rendimento o so velar pela sua conservação.
+
+" Estudada a solução mais económica, verifica-se que o trabalho de:um reformado pode satisfazer, bastando para isso uma pequena gratificação de 508 mensais, despesa perfeitamente justificada no valor dos aparelhos e da sua produção.
+
+. Usando. da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o se guinte:
+
+Artigo 1.º É arbitrada a gratificação mensal de 508 a um reformado para serviço do Lucigraph e outros aparelhos existentes na Direcção da Marinha Mercante.
+
+§ único. É inscrita no artigo 73.º do orçamento de despesa do Ministério da Marinha a verba:
+
+3) Gratificação ao reformado em serviço na sala do Lucigraph . +. 600800. Art. 2.º É deminuída de 6008 a verba da alínea 2) do artigo 75.º do orçamento de despesa do Ministério da Marinha, que ficará:
+
+2) Material para o aparelho Lucigraph e para a máquina dos Marions +. cc + o 17.400$00 Art. 3.º Fica revogada a legislação em contrário. ' Determina-se portanto a todas as autoridades a quem “o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. , o
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 6 de Novembro de 1931. — AntÓNIO Os-CAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Muteus— Luiz António de Magalháis Correia— Fernando Augusto Branco — João Antunes Quimarâis — Armindo Rodrigues Monteiro— Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

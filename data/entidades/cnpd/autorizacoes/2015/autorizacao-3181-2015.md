@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75870
 title: Autorização da CNPD n.º 3181/2015
 short_title: null
-summary: Elisabete Camila Pereira Macedo — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elisabete Camila Pereira Macedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 3181/1
 I - O Pedido
-Elisabete Camila Pereira Macedo, com domicílio em Parque Residencial Fonte Seca, Bloco 4-B, 1° esquerdo - Braga notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], com domicílio em [morada] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 A requerente presta serviços de saúde.
 Como dados pessoais registados apenas vêm referidos dados pessoais, dados clínicos e medicação, os quais são recolhidos de forma direta e presencial.
 Aos titulares dos dados e assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Elisabete Camila Pereira Macedo.
+Responsável: [nome].
 Finalidade: Prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio, alterada pela Portaria n.º 46/2012, de 13 de fevereiro.
 Comunicação de dados: Para a ACSS, I.P.

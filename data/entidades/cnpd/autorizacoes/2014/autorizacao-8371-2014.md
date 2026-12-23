@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68693
 title: Autorização da CNPD n.º 8371/2014
 short_title: null
-summary: Filomena Araújo de Almeida Mendes Pinto — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filomena Araújo de Almeida Mendes Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 8371 12014 1. Pedido
-Filomena Araújo de Almeida Mendes Pinto, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "Redução da Incidência da Hemorragia Intra-Periventricular (HIPV) em
+[nome], notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "Redução da Incidência da Hemorragia Intra-Periventricular (HIPV) em
 Recém Nascidos Prematuros: Estudo da Aplicação de uma Estratégia numa
 População de Recém-Nascidos de Muito Baixo Peso".
 Os objetivos do estudo são os seguintes:
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Filomena Araújo de Almeida Mendes Pinto;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre a Redução da Incidência da Hemorragia Intra-Periventricular (HIPV) em Recém Nascidos Prematuros: Estudo da Aplicação de uma Estratégia numa População de Recém-Nascidos de Muito Baixo Peso";
 Categoria de Dados pessoais tratados: código do doente; data de nascimento; idade materna; número de gravidezes anteriores; número de consultas durante gravidez;
 Patologia Obst. Diagnosticada; Antibioterapia materna intraparto; Indução maturativa pulmonar; Parto :24h CC 14 dias; Tipo de corticoide administrado; número de ciclos corticoide administrado; Tocólise materna pré-parto; Duração de tocólise (dias);

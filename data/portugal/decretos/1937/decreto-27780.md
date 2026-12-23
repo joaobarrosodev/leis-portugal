@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27780-1937-428784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27780-1937-428784
+  content_url: https://files.diariodarepublica.pt/1s/1937/06/14600/06100610.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b03aeeded403c14d513b4da240b6227016a57aa7d58ba0c91ed60ca3250f2df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:01Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/14600/06100610.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/14600/06100610.pdf)
+
+Com fundamento no disposto no artigo 3.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Fica a 2.º Repartição da Direcção-Geral da Contabilidade Páblica autorizada a mandar satisfazer, em conta da verba inscrita no n.º 1) do artigo 415.º, capítulo 22.º, do orçamento do Ministério das Finanças respeitante ao actual ano económico, a importância de 112.518$35, respeitante às despesas abaixo discriminadas: º
+
+Despesas com o pessoal:
+
+Ajudas de custo do Instituto Nacional do
+
+Trabalho e Previdência do mês de Dezembro de 1986. ...... aa 900800
+
+Despesas com o material e pagamento de serviços:
+
+Publicidade e propaganda — Impressão da obra Comptes publiques de Vannée financitre de 1934, do mês de Julho de 1936 5.392$00 Publicidade e propaganda e impressos do
+
+Instituto Nacional de Estatística dos meses de Julho a Dezembro de 1936. .. 98.248$00 Conservação de móveis da Assemblea Nacional do mês de Dezembro de 1936 . . 2.995$00 Transportes do Instituto Nacional do Trabalho e Previdência do mês de Setembro de 1936 .....cccc.. cc... 990840 Salários aos membros das comissões permanentes de avaliação do distrito de Braga do mês de Novembro de 1935. ..... 58800 Salários aos membros das comissões permanentes de avaliação do distrito de
+
+Braga do mês de Dezembro de 1935 . . 116500 Impressos para o serviço de fiscalização da indústria corticeira na circunscrição de
+
+Faro do mês de Novembro de 1936 15480 Impressos para o serviço de fiscalização da indústria corticeira na circunscrição de
+
+Faro do mês de Novembro: de 1936 30800 Impressos para o serviço de fiscalização da indústria corticeira na circunscrição de
+
+Faro do mês de Dezembro de 1936 - 80800 Transportes da Direcção de Finanças do distrito de Santarém do mês de Junho del9B5 ....clcll cc... . 186880 Transportes da Direcção de Finanças do distrito de Portalegre do mês de Junho de 195 .....c.c.c..... 222800 Impressos para o serviço de fiscalização da indústria corticeira na circunscrição de
+
+Setúbal do mês de Novembro de 1936 8840 Impressos para o serviço de fiscalização da indústria corticeira na circunscrição de
+
+Setúbal do mês de Dezembro de 1936. . 9800 Salários aos membros das comissões permanentes de avaliação do distrito de Viseu do mês de Outubro de 1935. ... 1.690$95 Transportes da Direcção de Finanças do distrito de Angra do Heroismo do mês de Setembro de 1935. . ....... 500800 Salários aos membros das comissões permanentes de avaliação do distrito do Funchal do mês de Novembro de 1935. . . 1.126$00
+
+112.518$35 Publique-se e cumpra-se como nêle se contém.
+
+Paços do (Govêrno da República, 25 de Junho de 1987. — António Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

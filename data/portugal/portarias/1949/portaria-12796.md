@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12796-1949-385580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12796-1949-385580
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/08900/02970297.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71c5b93be455de19cc3f8ae63879027fd98b20bbdd9fcea3eef8ef830629abe2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:33Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12796
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08900/02970297.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08900/02970297.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar, a partir de 1 de Janeiro de 1949, à Legação de Portugal na China, pela verba da alinea a) do n.º 4) do artigo 22.º do capítulo 3.º do orçamento em vigor, as importâncias mensais abaixo designadas para ocorrer ao pagamento de salários ao pessoal assalariado da Legação, ficando assim alterada a Portaria n.º 12:721, de 24 de Janeiro de 1949, na parte respeitante a essa Legação :
+
+Fra. suíços Dactilógrafo . . .. cc cc. 420 Tradutor ..cccccclc rc 850 Continuo . Ce 340 Guarda da casa de Pequim ....... 205 Servente ....ccccc cc 45 Porteiro. . ....cccc.. 250
+
+2:010 Ministério dos Negócios Estrangeiros, 28 de Abril de 1949. — O Ministro dos Negócios, Estrangeiros, José Caeiro da Matta.
+
+(Não carece de visto ou anotação do Tribunal de Contas).

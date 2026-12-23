@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17054-1959-590535
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17054-1959-590535
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/05100/02450246.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cee4b31ea091a8854a2dea8394e72bab9dc98d6ef592efa4ba526fdf4a190c9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:13Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05100/02450246.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05100/02450246.pdf)
+
+O. navio-motor Niassa vai ser fretado pelo Ministério do Exército para. executar duas viagens ao Estado da Índia, para rendição de contingentes militares ali destacados.
+
+Considerando que em quase todas as viagens realizadas por navios hacionais armados em transporte de. tropas se têm verificado incidentes, mesmo com entidades nacionais, que é mister evitar que se voltem a repetir;
+
+Considerando que as providências já tomadas pelo Estado-Maior da Armada não têm sido suficientes para conseguir aquele objectivo, por falta de um texto legal que qualifique o navio fretado, especificando que durante o período de fretamento aquele adquire as prer-“rogativas de um navio público empregado em transporte de tropas e material;
+
+Nestes termos:
+
+Manda o Governo da República, Portuguesa, pelo Ministro da Marinha, declarar que o navio-motor Niassa foi fretado a partir do dia: 14 de Março do ano de 1959 pelo Ministério do Exército para transporte de tropas e material de guerra.
+
+Enquanto durar o fretamento o navio-motor Niassa só poderá ser utilizado em serviço do Estado, e não " comercial, dispondo a bordo de capitão-de-bandeira, pelo que terá direito ao uso de bandeira e fâmula e gozará das imunidades inerentes a navio público empregado nestas condições.
+
+— Ministério da Marinha, 6 de Março de 1959. —
+
+O Ministro da Marinha, Fernando Quintanilha Mendonça Dias. -

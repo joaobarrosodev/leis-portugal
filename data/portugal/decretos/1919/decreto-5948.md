@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5948-1919-367580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5948-1919-367580
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/13400/17731773.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17f89f15c25a55eab697dfb2cb14f7af927784e85d7582dd649b4241bafcdf1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:10Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5948
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13400/17731773.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13400/17731773.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 10+.º da loi de 20 de Abril dé 1911: hei por bem decretar que sejam cedidos, q título difinitivo, à Junta de Freguesia de Ribeira do Frades, concelho e distrito do Coimbra, os materiais das capelas de Santa Eufêmia e 8. Sebastião, que se acham em ruinas, à fm de, com os referidos materiais, se proceder à reparação dos muros da capela do cemitério da mesma, freguesia, mediante à importância ou indemnização total, para os efeitos do citado artigo, de bÃ, que deverão ser pagos à Comissão Central de Execução da Lei da Separação, por intermédio da comissão concelhia sua delegada em Coimbra, reservando-se contudo para o Estado, depois de devidamente demarcado, o terreno em que assentam as aludidas capelas.
+
+Paços do Govêrno da República, 9 de Julho de 1919. João po Caxto E Castro SiLva ANTUNES — Artur Alberto Camacho Lopes Cardoso.

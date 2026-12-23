@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31195-1941-416861
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31195-1941-416861
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/07100/02970297.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:15:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6215da8c0707b8fb874981d46ada3822c6ac42f2e5d142fd55783941feae67a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:15:26Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31195
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/07100/02970297.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/07100/02970297.pdf)
+
+Com fundamento nas disposições do artigo 35.º o sua alínca «) do decreto n.º 18:381, de 24 de Maio de 1920, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933; -
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério das Culónias, para a execução da roforma aduaneira do Império Colonial, um crédito especial da quantia de 123.725, importância que se acrescenta à dotação do capítulo 6.º do urçamento do ano corrente do segundo dos referidos Ministérios e discriminadamente pela forma seguinte:
+
+.Ao n.º 1) do artigo 43.º 1083.0753, correspondendo aos vencimentos que poderão ser abonados, até ao final do ano económico, ao pessoal que fôr chamado a preencher os lugares criados pelo decreto-lei n.º 31:104, de 15 de Janeiro de 1941, a saber:
+
+1 inspector superior das alfândegas coloniais. . . 38.000$00
+
+1 chefe de repartição. . 26.125$00
+
+À primeiro oficial - 14.250$00 lterceiro oficial. . . ... 8.550$00
+
+2 dactilógrafos . ..... 11.400$00
+
+1 continuo de 2: classe. . . 4.750$00 103.075$00 Ao artigo 47.º:
+
+AonºI).. cc cc... 4.000$00
+
+Ão n.º 2) nc... a. 5.000$00 9 000300 Ao artigo 48.º:
+
+Aon'D. cc... 10.450$00
+
+AonSB).. cc... 1.200$00 11.650$00
+
+123.725$00 Art. 2.º | anulada a quantia de 123.725$ na dotação do n.º 1) do artigo 7.º do capítulo 1.º do referido orçamento do Ministério das Colónias.
+
+Este crédito foi registado na Direcção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como néêle se contém.
+
+Paços do Governo da República, 27 de Março de 1941. — Axrônxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Francisco José Vieira Machado.

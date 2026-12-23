@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:72601
 title: Autorização da CNPD n.º 65/2015
 short_title: null
-summary: Maria José Lisboa Brites de Azeredo — Estudo intitulado "A notícia como elemento educativo junto de jovens. O que
-  podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico.mediática?".
+summary: '[nome] — Estudo intitulado "A notícia como elemento educativo junto de jovens. O que podem propor as comunidades
+  juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico.mediática?".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria José Lisboa Brites de Azeredo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,11 +80,11 @@ Processo N.: 9273/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° ý 12015
-Maria José Lisboa Brites de Azeredo, após ter sido notificada da Autorização n.° 11920/2014, de 16 de dezembro, concedida no âmbito do processo n.º 9273/2014, solicitou a retificação da mesma por não contemplar na população do estudo os professores e professores bibliotecários.
+[nome], após ter sido notificada da Autorização n.° 11920/2014, de 16 de dezembro, concedida no âmbito do processo n.º 9273/2014, solicitou a retificação da mesma por não contemplar na população do estudo os professores e professores bibliotecários.
 Assim, com fundamento em erro, nos termos do artigo 141.° do Código do
 Procedimento Administrativo delibera-se revogar a Autorização n.° 11920/2014 e conceder nova autorização, que segue:
 I. Pedido
-Maria José Lisboa Brites de Azeredo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "A Notícia como Elemento Educativo Junto de Jovens. O que podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?"
 Trata-se de estudo inserido em investigação pós-doutoramento financiada pela
 Fundação para a Ciência e a Tecnologia, no Centro de Estudos de comunicação e
@@ -125,7 +125,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria José Lisboa Brites de Azeredo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "A Notícia como Elemento Educativo Junto de Jovens. O que podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?";
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -143,7 +143,7 @@ Formas de exercício do direito de acesso e retificação: Junto da responsável
 Interconexões de tratamentos: Não há.
 Transferência de dados para países terceiros: Não há.
 Prazo de conservação dos dados: A chave da codificação deve ser destruída um mês após o fim do estudo.
-Lisboa, 6 de janeiro de 2015
+[nome], 6 de janeiro de 2015
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

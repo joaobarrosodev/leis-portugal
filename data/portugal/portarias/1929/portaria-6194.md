@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6194-1929-295836
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6194-1929-295836
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/12800/13111311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a5df99626deb042173bb5f52b215fd8b75ed3493c5cd39438a34aeb1ffec3cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:35Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6194
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12800/13111311.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12800/13111311.pdf)
+
+Tendo a prática demonstrado que no concelho de Beja é impraticável o uso de travão nos carros agrícolas, dado o ser uma região de barros, em que aqueles, uma vez presos ao solo, dificilmente são arrancados, para o que muito contribui o uso do travão, ao qual o barro adere em quantidade;
+
+Tendo em consideração o exposto pelo Sindicato. Agricola de Beja, por intermédio do intendente geral da segurança pública, para que o uso do travão fôsse abolido, mostrando largamente os graves transtornos que advêm para a agricultura; e
+
+Sendo o intendente geral de parecer que tal pedido deve ser deferido, e atendendo ao disposto no artigo 14.º do Código da Estrada:
+
+Manda o Govêrno da República Portuguesa, pelo Presidente do Ministério, Ministro do Interior e interino do Comércio e Comunicações, que no concelho de Beja, por se reconhecer ser impraticável, deixe de ser obrigatório o uso de travão nos carros agrícolas, a que alude o artigo 14.º do Código da Estrada, atrás citado.
+
+. 0) .Presidente” do Ministério, Ministro do Interior e - nterino do Comércio e Comunicações assim o tenha en:
+
+tendido e faça executar. Paços do Govêrno da Repú-Ministro do Interior e interino do Comércio e Comuunicações, José Vicente de Freitas.

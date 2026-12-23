@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (8 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28794-1938-364937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28794-1938-364937
+  content_url: https://files.diariodarepublica.pt/1s/1938/07/15000/10331040.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:29:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f96699b436d731cd976492eeebfca79414de47eaf8a336136c3219b156e8c0df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:29:18Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28794
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15000/10331040.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15000/10331040.pdf)
+
+Com fundamento no artigo 15.º do decreto-lei n.º 26:115, de 28 de Novembro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Gotêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os quadros do pessoal los Hospitais Civis de Lisboa, incluindo os do Manicónio Bombarda e os dos serviços de hospitalização anti-míbica e anti-diftérica do Instituto Bacteriológico Cânara Pestana, são, a partir de 1 de Julho de 1938, os constantes do mapa 1 anexo ao presente decreto.
+
+Art. 2.º A distribuição das várias categorias de funcionários pelos grupos fixados no artigo 12.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935, modificado pelo decreto-lei n.º 26:174, de 31 de Dezembro do mesmo ano, é a constante do mapa 11 tambérm anexo a êste decreto.
+
+Art. 3.º São fixados, nos termos do mapa 11 igualmente anexo a êste diploma, os abonos para falhas e as gratificações mensais do pessoal de que trata o artigo 1.º
+
+Art. 4.º Os funcionários constantes do mapa 1v são contratados ou assalariados de conformidade com o que dispõe o decreto-lei n.º 26:334, de 4 de Fevereiro de 1986, não podendo em caso algum atribuir-se-lhes vencimentos superiores aos que, para cada um, vão fixados no aludido mapa.
+
+Art. 5.º Na colocação dos funcionários nos novos quadros observar-se-ão as regras estabelecidas no decreto-lei n.º 26:115, de 23 de Novembro de 1935, tendo porém em atenção o que se dispõe nas alíneas seguintes:
+
+a) Os lugares vagos mos quadros do serviço de enfermagem serão preenchidos pelos empregados das categorias imediatamente inferiores que tenham as condições legais de promoção, considerando-se para tal efeito válidos, até à colocação nos termos dêste decreto, os concursos cujos prazos de validade tenham terminado depois de 380 de Junho do ano findo;
+
+b) Nos quadros de fisioterapia do Manicómio Bombarda e dos serviços de hospitalização anti-rábica e anti-diftérica do Instituto Bacteriológico Câmara Pestana, os actuais funcionários que não tenham as condições necessárias para o preenchimento de lugares das eategorias superiores serão colocados em igual número de lugares das categorias inferiores, custeando-se os respectivos vencimentos pelas verbas disponíveis daqueles lugares;
+
+c) O fiscal das cozinhas (antigo chefe da secção privativa de contabilidade das mesmas cozinhas) e o ajudante do escrivão de tomada de contas de encargos pios não cumpridos serão colocados, respectivamente, nos lugares de primeiro oficial e aspirante dos serviços administrativos;
+
+d) O escriturário-fiscal, que desempenha actualmente funções na secretaria da Direcção Geral, é colocado como terceiro oficial dos serviços administrativos;
+
+e) As actuais parteiras assistentes, efectivas e substitutas, são colocadas nos lugares de praticantes de enfermagem;
+
+f) O ajudante de fiscal do Manicómio Bombarda é colocado como primeiro escriturário no mesmo Manicómio; :
+
+q) Feitas as colocações nos termos dêste artigo, serão colocados nos restantes lugares dos novos quadros os indivíduos que actualmente desempenham as correspondentes funções.
+
+Art. 6.º Os funcionários que forem promovidos ou nomendos para os novos lugares constantes desta Teforma, depois das colocações feitas nos termos do artigo anterior e suas alíneas, serão abonados no corrente ano económico de conta das disponibilidades de pessoal. .
+
+Art. 7.º Para os efeitos do cálculo das pensões de aposentação, pagamento de cotas e indemnização à Caixa Geral de Aposentações dos funcionários de que trata êste decreto, são aplicáveis as disposições dos artigos 31.º e 32.º do decreto-lei n.º 26:115. de 23 de Novyembro de 1935, considerando-se modificadas, respectivamente, para 30 de Junho e 1 de Julho de 1938 as datas de 31 de Dezembro de 1935 e 1 de Janeiro de 1936. "o.
+
+% único. Os funcionários mandados aposentar obriratôóriamente até 15 de Julho de 1938 e os que tenham Tequerido a sua aposentação ou a reyueiram até à mesma data permanecerão sujeitos, para o cômputo da pensão, aos vencimentos que percebiam até 30 de Junho de 1938.
+
+Art. 8.º Os empregados dos Hospitais Civis de Lisboa que se encontrem na situação de disponibilidade e tenham direito à aposentação serão obrigatôriamente aposentados com a pensão correspondlente ao número de anos de serviço que lhes forem contados até à publicação dêste diploma, calculada em função dos seus vencimentos anteriores, que continuarão a perceber pelos Hospitais até serem aposentados.
+
+Art. 9.º Ao inspector chefe compete, além dos serviços próprios da sua categoria, fazer parte do conselho administrativo, substituir o enfermeiro-mor nos seus impedimentos e, por delegação dêste, presidir aos concursos e praças que se realizem em hasta pública, bem como à comissão de fornecimentos. =
+
+Art. 10.º Os serviços administrativos ficam a cargo de duas repartições, denominadas «Central» e «de Contabilidade», com as seguintes secções:

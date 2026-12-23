@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59961
 title: Autorização da CNPD n.º 9269/2013
 short_title: null
-summary: FONSECA BOCAR DJALÓ (PUB MUSICAL BAR) — videovig
+summary: '[nome] (PUB MUSICAL BAR) — videovig'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FONSECA BOCAR DJALÓ (PUB MUSICAL BAR)'
+- 'Entidade: [nome] (PUB MUSICAL BAR)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Processos n° 1898/09
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 9269/2013
-Fonseca Bocar Djaló (Pub Musical Bar) veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Engenheiro Lobão Vital, CC Zona | Loja 11, 2835-249 Vale da Amoreira).
+[nome] (Pub Musical Bar) veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no balcão, porta de entrada, sala (zona de mesas), hall de entrada do r/c e pontos de acesso ao exterior.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.° 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens no interior da sala (zona de mesas), já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede aqueles locais, envolvendo uma restrição do direito à reserva da intimidade da vida privada nos termos do artigo 26.º da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1.Responsável pelo tratamento - Fonseca Bocar Djaló (Pub Musical Bar)
+1.Responsável pelo tratamento - [nome] (Pub Musical Bar)
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva
 Rua de São Bento, 148-3° • 1200-821 LISBOA

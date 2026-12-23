@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8358
 title: Autorização da CNPD n.º 933/2004
 short_title: null
-summary: ANTÓNIO BELMIRO GOMES PAIS - (FARMÁCIA CONFIANÇA) — Videovigilância
+summary: '[nome] - (FARMÁCIA CONFIANÇA) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO BELMIRO GOMES PAIS - (FARMÁCIA CONFIANÇA)'
+- 'Entidade: [nome] - (FARMÁCIA CONFIANÇA)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

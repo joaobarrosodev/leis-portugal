@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10596-1925-436616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10596-1925-436616
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/04800/02690270.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f0b3aee7bd321b1b51980aebfcf125eb5371b49c045cdfa644da97c0b8fa4d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:01Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/04800/02690270.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/04800/02690270.pdf)
+
+Côm fundamento no artigo 46.º da lei n.º 1:355, de 15 de Setembro de 1922, sob proposta do Ministro da Guerra, tendo ouvido o Conselho de Ministros e com as prescrições da alínea a) do n.º 2.º do artigo 13.º do regimento do Conselho Superior de Finanças: hei por bem decretar que no Ministério das Finanças seja aberto um crédito especial da quantia de 2:000.000$ a favor do Ministório da Guerra, o qual sorá registado na Direcção Geral da Contabilidade Pública e inscrito na despesa extraordinária da proposta orçamental do segundo daqueles Ministérios para o ano económico de 1924-1925, como refôrgo ao capítalo 3.º, para pagamento de melhoria de vencimentos, nos termos da.lei n.º 1:454, de 27 de Julho de 1923, e do decreto n.º 9:221, de 6 de Novembro do mesmo ano, aos-operários dos estabelecimentos fabris do referido Ministério.
+
+ste decreto foi julgado nos termos de ser decretado pelo Conselho Saperior de Finanças.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrio da Repábiica, 4 de Março de 1925. — MaxuzL TErxEIRA GOMES — Vitorino: Máximo de Carvalho Guimardes — Vitorino Henriques Godinho — Adolfo Augusto de Oliveira Coutinho — Ernesto Maria Vieira da Rocha Fernando Augusto Pereira da Silva — Joaquim Pedro Martins — Frederico An. tónio Ferreira de Sinas — Henrique Monteiro Correia da Siva — Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Leis.

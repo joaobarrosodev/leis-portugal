@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34276-1944-569088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34276-1944-569088
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28100/12851286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:10:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: db4a7e49fe02a4e8b2bd0a73147eacf3db17399cbaadc992926581bebb4e6af8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:10:35Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34276
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28100/12851286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28100/12851286.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. No orçamento em vigor do Ministério da Economia é transferida a importância de 58.000$, para ocorrer a várias despesas da Direcção Geral dos aa e rara rn rm rr er roma rm Serviços Agrícolas e da Direcção Geral dos Serviços Florestais e Aqgjiiícolas, como segue:
+
+CAPÍTULO 3.º
+
+Direcção Geral dos Serviços Agrícolas
+
+“Vo artigo 44.º — Encargos administrativos:
+
+1) Publicidade o propaganda:
+
+a) Exposições e concursos agrícolas . cc... 21.500$00
+
+Do artigo 45.º — Outros encargos:
+
+5) Despesas com a comparticipação do listado na construção de silos, nitreiras e estábulos . . 8.500$00 30.000$00 Paura o arligo 45.º — Outros encargos:
+
+11) Despesas à realizar, com o combate ao esen-.
+
+ravelho americano +... cc cc. 230.000$00
+
+CAPÍTULO 5.º
+
+Direcção Geral dos Serviços Florestais e Aqiícolas Arligo 96.º — Despesas de conservação e aproveitamento do materinl:
+
+D De imóveis:
+
+Da alínea c) «Tistradas e caminhos» para a alínea a) «Prédios rústicos» . 28.000$00 Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Dezembro de 1944. — AntóniIO Óscar DE Fragoso ÚarMoNa — Antônio de Oliveira Salazar — João Pinto da Costa Leite — Clotário Tais Supico Ribeiro Pinto.

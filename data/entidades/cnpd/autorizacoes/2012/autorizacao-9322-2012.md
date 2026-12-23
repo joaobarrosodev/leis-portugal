@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49513
 title: Autorização da CNPD n.º 9322/2012
 short_title: null
-summary: ISABEL M. ALMEIDA (ESTILUS) — Videovigilância
+summary: '[nome] (ESTILUS) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL M. ALMEIDA (ESTILUS)'
+- 'Entidade: [nome] (ESTILUS)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 Processo n° 73/09 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-AUTORIZAÇÃO N° 9 3 2 2 12012 1. Estilus - Isabel M. Almeida veio notificar o tratamento de videovigilância a realizar nas suas instalações (Rua Wenceslau de Morais n° 8, 2400-258
+AUTORIZAÇÃO N° 9 3 2 2 12012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações ([morada]
 Leiria)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no balcão de atendimento e montra.
@@ -102,7 +102,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Estilus - Isabel M. Almeida 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, aviso que informem as pessoas sobre a recolha de imagem com os seguintes (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

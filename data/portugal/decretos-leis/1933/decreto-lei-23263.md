@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23263-1933-324513
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23263-1933-324513
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fee9272893ac4be7f54dec7efa6cc9fb17ed97d876c48c92b4ed6165562bd4db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:46Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23263
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf)
+
+Necessitando a Administração Geral do Pôrto de Lisboa de célebrar um contrato de empreitada para reconstrução do molhe oeste da doca de Santos, que dá lugar a encargos orçamentais em mais de um ano económico;
+
+Tendo em vista o disposto na alínea a) do artigo 30.º do decreto-lei n.º 22:257, de 25 de Fevereiro último;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Fica antorizada a Administração Geral do Pôrto de Lisboa, nos termos da alínea a) do artigo 30.º do decreto-lei n.º 22:257, de 25 de Fevereiro de 1933, a celebrar um contrato de empreitada para reconstrução do molhe oeste da doca de Santos, com a faculdade de. os respectivos encargos poderem ser repartidos por mais de um ano económico.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Novembro de 1933. — ANTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira-— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Anibal de Mesquita Guimaràãis — José Caeiro da Mata— Duarte Pacheco — Armindo Rodriques Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa. |

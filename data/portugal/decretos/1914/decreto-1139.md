@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1139-1914-485201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1139-1914-485201
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a4a98e785a9940aecf63a887050a3c1c33ccef2617ad880b22cf7df62eb7181
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:20Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1139
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf)
+
+Em vista das circustâncias ocorrentes e atendendo à - necessidade de assegurar o abastecimento no país, de pncumáticos, protectores para rodas e mais pertences de - veículos automóveis: hei por bem, sob proposta do Ministro das Finanças e de conformidade com o disposto na lei n.º 275, de 8 de Agosto último, decretar o se-“guinte: , .
+
+Artigo 1.º E proibida a exportação c a reexportação de pneumáticos, protectores para rodas e mais pertences de veículos automóveis.
+
+Art. 2.º O presente decreto entrará em execução desde a data em que fôr publicado.
+
+Os Ministros de todas as Repartições assim o tenham entendido c façam exccutar. Dado nos Paços do Govêrno da República, em 28 de Novembro, e publicado em 3 de Dozembro de 1914.= Manuel de Arriaga == Bernardino Machado = Eduardo Augusto de Sousa Monteiro = António dos Santos Lucas== António Júlio da Costa Pereira de Eca== Augusto Eduardo Neuparth==A. Freire de Andrade == João Maria de Almeida Lima == Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36923-1948-386411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36923-1948-386411
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/14100/05240524.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54587314fb28e4199f6a969f59eca442c1d327a064c1c7b6c695330ffcd58aae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:43Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36923
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14100/05240524.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14100/05240524.pdf)
+
+De conformidade com uma antiga tradição, usam algumas classes sociais da Índia Portuguesa contrair o matrimónio depois de completarem os noivos 1t anos de idade e as noivas 12, costume que o decreto n.º 15:197, de 7 de Março de 1928, permitiu aos indo-portugueses cristãos das classes de curumbins ou gaudis, farazes ou mares, oleiros ou cumares.
+
+Posteriormente o decreto n.º 35:461, de 22 de Janeiro de 1946, pelo qual se regula o casamento no Império Colonial Português, veio estabelecer no artigo 3.º que têm capacidade para o casamento os indivíduos de mais de 16 anos, quando do sexo masculino, e de mais de 14, quando do feminino. , .
+
+Mas o governo geral do Estado da Índia, de acordo com a autoridade eclesiástica, representou no sentido de se manter o regime anterior, que aliás não contraria os intuitos de ordem geral a que visou o referido decreto n.º 35:461.
+
+Nestes termos:
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o (ioverno decreta e eu promulgo o seguinte :
+
+Artigo único. Continua em vigor no Estado da Índia, para os indo-portugueses cristãos das classes nele mencionadas, o decreto n.º 15:127, de 7 de Março de 1928.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no « Buletim Oficial» do Estado da tudia,
+
+Paços do Governo da República, 19 de Junho de 1948. — António Óscar DE Fragoso CARMONA — Antônio de Oliveira Sulazar — Manuel Gonçalves Cavaleiro de Ferreira — Teófilo Duarte.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/198-1914-487118
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/198-1914-487118
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/12900/05970597.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50d0fa45a928e41a2380689e2e8293270a6c7ad9390293e288ec6a8c92d8c507
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:04Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 198
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12900/05970597.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12900/05970597.pdf)
+
+Estabelecendo o artigo 25.º do decreto de 20 de Setembro de 1906, sôbre aposentação dos funcionários civis. do ultramar, que ficam salvos e garantidos os direitos adquiridos por virtude da lei de 2t de Junho de 1864, regulamento de 26 de Outubro de 1866 ou quaisquer outros diplomas especiais, a todos os empregados que estejam nas condições de obter a aposentação nos termos dos artigos 1.º e 14.º do mencionado decreto de 20 de Setembro de 1906; tendo sido diversamente interpretado o texto do referido artigo, donde resultam desigualdades na resolução de processos de tal natureza, que devem scr orientados pelo espírito de justiça, obedecendo todos a um mesmo critério.
+
+Convindo sanar essas anormalidades c tendo em consideração os pareceres das estações consultivas do Ministório das Colônias e da Procuradoria Geral da Repú-
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, esclarecer o seguinte:
+
+Ao funcionário que na data da publicação do decreto de 20 de Setembro de 1906 tinha direito a qualquer das pensões de aposentação segundo a lei de 28 de Junho de 1864, é garantido 8ssc direito, embora a nova lei exija maiores prazos para conceder pensões idênticas. Se, porêm, tendo direito a aposentar-so com determinado vencimento, quis, servindo por mais tempo, adquirir pensão maior, a aposentação será regulada pela nova lei.
+
+Dada nos Paços do Govêrno da República e publicada em 30 de Julho de 1914.==0 Ministro das Colónias, Alfredo «lugusto Lisboa de Lima.

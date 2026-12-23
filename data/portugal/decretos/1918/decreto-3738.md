@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3738-1918-240440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3738-1918-240440
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00800/00210021.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7861feceb4c203d2c9585e365c85228b6e88fd993fb97c9892ccbe6097bbd264
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:48Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3738
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00800/00210021.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00800/00210021.pdf)
+
+Considerando que muitos corpos administrativos têm assumido uma atitude hostil contra o Govêrno da República Portuguesa, agravada com incitamentos à revolta;
+
+Considerando que muitos corpos administrativos se não encontram ainda eleitos; que outros, apesar de eleitos, se têm recusado a tomar posse; e que sôbre outros ainda existem muitas reclamações que estão pendentes de decisão dos tribunais;
+
+Convindo regularizar rápidamente a vida administrativa do país;
+
+O Govêrno da -República Portuguesa decreta, para valer como lei, o seguinte: |
+
+Artigo 1.º São dissolvidos todos os corpos administrativos. |
+
+Art. 2.º Os governadores civis dos diferentes distritos nomearão comissões administrativas em substituição das respectivas juntas gerais, câmaras municipais e juntas de freguesia. :
+
+§ único. Às comissões para as juntas gerais compor-se hão de cinco membros; as comissões para as câmaras tivas comissões executivas e às das juntas de freguesia terão apenas três membros.
+
+Art. 3.º Às comissões de que trata o artigo anterior terão as mesmas atribuições executivas e deliberativas que por lei competem aos corpos administrativos e funcionarão até que estes, depois de eleitos, tomem posse.
+
+S único. Os corpos administrativos actuais deverão fazer entrega dos serviços a seu cargo às comissões nomeadas assim que estas forem tomando posse. |
+
+Art. 4.º Fica revogada a legislação em contrário e o presente decreto entra imediatamente em vigor.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Interior o faça publicar. Paços do Govêrno da Repúbltcea, 10 de Janeiro de 1918.— Sidónio Pais — António Maria de Azevedo Machado Santos -— ' Alberto de Moura Pinto — sintónio dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

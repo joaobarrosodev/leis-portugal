@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-1917-495283
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1109-1917-495283
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:55:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e5e5f27a7a4b70cbfd39bdf5fa4453af9ee83bd7a8bc9ab328f3515210535dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:55:33Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17300/09780978.pdf)
+
+Atendendo ao pedido feito pela Compagnie Française pour la Construction et la Exploitation de Chemins de Fer à !'Ktranger para pagamento do saldo de garantia de juro de 1916-1917 na importância de 68.026$60: manda o Governo da República Portuguesa seja paga provisóriamerte . à. referida Companhia a quantia de 48.233$55, que a Direcção Fiscal de Exploração. de Caminhos de Ferro confirma ser devida pelo Estado, ficando a diforença entre as verbas referidas dependonte de resolução ulterior, que será definitivamente tomada sob consulta às estações oficiais competentes mandadas ouvir sôbre a mencionada divergência.
+
+Paços do Govêrno da República, 8 de Outubro de 1917. — O Ministro do Fomento, Eduardo Alberto Lima Basto.
+
+p Para o Director Fiscal de Exploração de Caminhos de erro.

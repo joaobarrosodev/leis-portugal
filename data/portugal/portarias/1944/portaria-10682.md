@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10682-1944-547816
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10682-1944-547816
+  content_url: https://files.diariodarepublica.pt/1s/1944/06/12600/05100510.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a66f19f2563b4909632066458926219d24fd2bec79e5324d47ddb80445c6122b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:52Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/12600/05100510.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/12600/05100510.pdf)
+
+Ao abrigo do disposto no decreto-lei n.º 29:904, de 7 de Setembro de 1939: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º As licenças de exportação de óleo de peixe serão passadas, para os efeitos do disposto no n.º 3.º e seu § 1.º da portaria n.º 10:292, de 17 de Dezembro de 19492, pelo Instituto Português de Conservas de Peixe.
+
+2.º Só poderão exportar óleo de peixe:
+
+a) Às fábricas produtoras de óleo de peixe; b) As fábricas de conservas de peixe.
+
+§ 1.º Para os efeitos do disposto no Presente número, as entidades referidas nas alíneas a) e b) deverão reque-Ter no prazo de quinze dias a sua inscrição no Instituto Português de Conservas de Peixe, em registo especial.
+
+§ 2.º Além das quantidades presentemente em seu poder, as entidades Teferidas nas alíneas a) e b) só poderão exportar em cada ano a quantidade de óleo de peixe que tenham sido autorizadas a produzir pelo Instituto Português de Conservas de Peixe, de harmonia-com os seus elementos de produção.
+
+3.º As entidades que presentemente sejam possuidoras de óleo de peixe e não estejam compreendidas nas alíneas a) e b) do n.º 2.º só poderão eventualmente beneficiar de licenças para exportação de óleo de peixe quando, no prazo de quinze dias a contar da data da presente portaria, depositem nos armazéns que o Instituto Português de Conservas de Peixe designará para êsse efeito o óleo devidamente envasilhado para a exportação.
+
+4.º As entidades referidas nas alíneas a)eb) don. 2.º não poderão vender óleo de peixe a qualquer intermediário, ou mesmo para consumo interno, sem autorização do Instituto Português de Conservas de Peixe, sob pena de perderem o direito à inscrição referida no § 1.º do n.º 2.º
+
+Ministério da Economia, 14 de Junho de 1944, — O Ministro da Economia, Rafael da Silva Neves Duque.

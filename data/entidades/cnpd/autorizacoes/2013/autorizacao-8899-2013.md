@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59439
 title: Autorização da CNPD n.º 8899/2013
 short_title: null
-summary: YE JIAO Hua (bazar loja chineza) — video - Estabelecimento - Largo Gago Coutinho - Vila Viçosa
+summary: '[nome] (bazar loja chineza) — video - Estabelecimento - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: YE JIAO Hua (bazar loja chineza)'
+- 'Entidade: [nome] (bazar loja chineza)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ Processo 11° 2223/09 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 8899/2013
-Ye Xiao En (Bazar Loja Chinesa) veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Largo Gago Coutinho n.º 2-4, 7160-214 Vila
-Viçosa).
+Ye Xiao En (Bazar Loja Chinesa) veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 12 câmaras na área comercial.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2900-1916-261758
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2900-1916-261758
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/25200/11591159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6789a44f82d64ab28980f145dc581f54e021b94c007fcf5b2b051335c3e92e4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:12Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2900
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25200/11591159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25200/11591159.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º. do decreto com fórga de lei, Coimbra, seja cedido, a título de arrendamento, o edificio da antiga residência paroquial da freguesia de Vilarinho, é uma parte rústica que pertence à dita residência, a fim de ali so estabelecer uma escola de ensino primário, mediante a renda anual de 308, que será paga à Comissão Central de execução da citada lei, por intermédio da sua delegada no concelho da Lousã, obrigando-se a cessionária a fazer de sua conta todas as despesas de adaptação, conservação, contribuições e seguro do prédio cedido.
+
+Paços do Govêrno da República, 18 de Dezembro de 1916. — BesNaRDINO MACHADO — Luis de Alesquita Carvalho. -— ser

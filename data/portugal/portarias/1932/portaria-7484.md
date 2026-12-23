@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7484-1932-597748
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7484-1932-597748
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/29100/24562456.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:15:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf3ea68b3f5172678e21ff9be7ceac583c1868b8ff95683021a96b21aabbf01b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:15:08Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7484
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29100/24562456.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29100/24562456.pdf)
+
+Sendo indispensável adoptar as resoluções convenientes à realização dos Exames de Estado do magistério primário elementar requeridos no prazo estabelecido pelo artigo 4.º do decreto n.º 20:297, de 1 de Setembro de 1931, e na sua vigência;
+
+Tendo em consideração as atribuições definidas ao Ministro da Instrução Pública pelo artigo 95.º do decreto n.º 21:695, de 19 de Setembro de 1932:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública :
+
+1.º Que as provas dos referidos exames se iniciem no dia 9 de Janeiro de 1983 e sejam reguladas pelas disposições do acima mencionado decreto n.º 20:297, guardado o disposto no artigo 92.º do decreto n.º 21:695, também acima mencionado ;
+
+2.º Que os júris sejam constituídos segundo as determinações do artigo 5.º do decreto n.º 20:297, acima referido, podendo também ser para 8les nomeados como vogais professores do ensino primário elementar.
+
+Paços do Govêrno da República, 9 de Dezembro de 1932. — O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.

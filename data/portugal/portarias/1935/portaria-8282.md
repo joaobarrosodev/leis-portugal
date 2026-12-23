@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8282-1935-538455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8282-1935-538455
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/27000/17051705.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59dd0dfc986e0c79666ec466325ba6f616f0e960c72386abba4c114ca4cc12a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:00Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8282
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27000/17051705.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27000/17051705.pdf)
+
+Tendo algumas eâmaras municipais exposto ao Govêrno a dificuldado de se exercer fiscalização sôbre as licenças de ecâis de caça quando estas respeitem a dois ou três canídios; e ainda consultado sâbre a aplicação do imposto do sêlo na hipótese de o caçador, munido de licença para um ou dois cãis, adquirir outra dentro do mesmo ano: manda o Govêrno da República Portugnesa, pelos Ministros do Interior e das Finanças, que se observe o seguinte:
+
+1.º As licenças de ckis de caça sômente serão passadas às pessoas que estejam munidas de licença de caça e pelo tempo cerrespondente à validado destas;
+
+2.º Quando essas liconças abranjam até três cais é devida a taxa de 105 referida na verba xxv do artigo 105.º da tabela geral do imposto do sêlo, anexa ao decreto 21:916, de 28 de Novembro de 1932, desde que sejam todos declarados no mesmo acto, colocando-se a estampilha correspondente à parte do Estado no primeiro talão da caderneta modêlo 5-A, como dispõe o $& 2.º do artigo 9.º do decreto n.º 22:521, de 13 de Maio de 1933, Pelos cãis posteriormente adquiridos pelo mesmo caçador serão devidas as taxas correspondentes a cada licença ;
+
+“3.º Com a licença concedida, nos termos da primeira parte do número anterior, será entregue ao interessado "ma ou duas notas saplementares (modêlo n.º 5-AA), con-
+
+TT ——— eum mem am remar at, forme se trato de dois ou três câis, para sere.n patenteadas à fiscalização em qualquer parte onde aqueles se encontrem. '
+
+Ministério das Finanças, 21 de Novembro do 1985.—.-O Ministro do Interior, Ilenrigue Linhares de Lima. O Ministro das Finanças, António de Oliveira Salazar.
+
+MODÊLO N.º 5-AA (nº 2.º da portária n.º 8:989)

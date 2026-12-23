@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25559
 title: Autorização da CNPD n.º 4377/2010
 short_title: null
-summary: PATRICIA MANUELA LOPES FONSECA AGANTE LANÇA (GRÃO MÁGICO) — Videovigilância - Restauração - Restauração - Rua Poeta
-  Bicage - Lisboa
+summary: '[nome] (GRÃO MÁGICO) — Videovigilância - Restauração - Restauração - Rua Poeta Bicage - Lisboa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PATRICIA MANUELA LOPES FONSECA AGANTE LANÇA (GRÃO MÁGICO)'
+- 'Entidade: [nome] (GRÃO MÁGICO)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 3782/08
-AUTORIZAÇÃO N.º 4377 12010 1. Patrícia Manuela Lopes Fonseca Agante Lança veio notificar os tratamentos de videovigilância. (Rua Poeta Bocage n°20 C)
+AUTORIZAÇÃO N.º 4377 12010 1. [nome] veio notificar os tratamentos de videovigilância. (Rua Poeta Bocage n°20 C)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no balcão e cozinha.
 Através da deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (), pelo que não se autoriza a recolha de imagens no interior da copa nem no interior da cozinha.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos à cozinha. Possibilita-se, ainda, a captação de imagens no interior da cozinha fora do horário normal de funcionamento.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Patrícia Manuela Lopes Fonseca Agante Lança.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9748-1924-544655
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9748-1924-544655
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/12000/07740774.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5123df0bcefa45e71f202934d663a400184c08dd694ee470f9ea7dc3a6d21b16
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:45Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9748
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/12000/07740774.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/12000/07740774.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos dos artigos 104.º da. lei de 20 de Abril de 1911 e artigo 6.º da lei n.º 420, de 11 de Setembro de 1915: hei por bem decretar que à Câmara Municipal do concelho da Madalena, distrito da Horta, seja cedida, à título de arrendamento, para instalação da escola de ensino primário geral do sexo feminino 6 habitação da respectiva professora na freguesia de S. Mateus, do mesmo concelho, a antiga residência paroquial da referida freguesia, com seu tanque e quintal anexo, com a área de 1:425 metros quadrados. À entidade cessionária obriga-se: ao pagamento adiantado, para os efeitos do citado artigo 104.º, à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho da Madalena, da renda anual de 1508 (moeda do continente); a tomar a seu cargo todas as despesas de adaptação, conservação e seguro, em nome do Estado, dos prédios cedidos e a iniciar as obras de adaptação do edifício, dentro de seis meses, contados da publicação dêste decreto, que será declarado sem efeito, sem que a cessionária tenha direito a qualquer restituição ou indemnização, se alguma das condições expostas deixar de ser integralmente cumprida, ou se aos bens cedidos fôr dada aplicação diversa da que aqui se consigna.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Maio de 1924. — ManvEL TEIXEIRA GOMES — José Domingues dos Santos.
+
+LOGDSDSOSDSDCSSDSS CISSA 0

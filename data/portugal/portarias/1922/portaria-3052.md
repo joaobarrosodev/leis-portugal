@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3052-1922-570285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3052-1922-570285
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/01000/00350035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8b831aab094ba90805513ee12d1e70d1a52693d5aceab3af0e2c31b89e37495
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:44Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3052
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/01000/00350035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/01000/00350035.pdf)
+
+Tendo sido indeferidos no ano findo. todos os requerimentos em que se pedia permissão para a exportação de cebola, visto o elevado preço que êsse produto atingiu no mercado, interno e o fundado receio de que ainda se exagerasse êsse preço quando se permitisse a sua exportação; ,
+
+Mas sendo certo que aquele produto constitui uma mercadoria que concorria com vantagens nos mercados exterivres, que convém conservar:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que se faça público, para quo os luvradores possam fazer as suas sementeiras, que no próximo ano agrícola serão concedidas licenças de exportação de cebola, logo que so verifique que a colheita excede as necessidades do consumo interno.
+
+Paços do Govêrno da República, 16 de Janeiro de 1922. O Ministro do Comércio .e Comunicações, Nuno Simões.
+
+e Industrial
+
+Por haver saído com inexactidões, novamente se publica o seguinte artigo do decreto n.º 7:913, de 13 do corrente:
+
+Art. 2.º O pessoal da Escola Industrial de Campos Melo será o seguinte:
+
+Pessoal docente

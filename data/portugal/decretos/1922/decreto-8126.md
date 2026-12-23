@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8126-1922-543754
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8126-1922-543754
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/08500/04370437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 708d79a83f61c7c2536844fb67d9bdeb79443ccee4cbdc51250be3100732a599
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:14Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8126
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04370437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04370437.pdf)
+
+Tendo sido concedida aos tenentes farmacéuticos dos quadros de saúde das colónias a diuturnidade para a promoção ao pôsto de capitão ao fim do oito anos, como princípio de equidade e de justiça, visto a demora das referidas promoções ;
+
+Considerando que os médicos dos mesmos quadros são promovidos ao pôsto do capitão, por diuturnidade, ao tim de cinco anos;
+
+Considerando que os oficiais de administração de saúdo das colónias podem ser promovidos a capitães «com quatro anos de serviço nos postos de subaltorno, como últiinamente tem sucedido;
+
+Sendo necessário manter o direito a diuturnidade, mas reduzir o tempo de permanência no pôsto do tenente, em virtude das desigualdades apontadas; .
+
+Usando da faculdade que me confere o artigo 67-B da Constituição Política da República Portuguesa e nós termos do § 1.º do artigo 3.º da lei n.º 1:022, de 20 de Agosto de 1920: E .
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte: :
+
+Artigo 1.º Os tenentes farmacêuticos dos quadros coloniais serão promovidos a capitães quando tenham completado cinco anos de tenente e satisfaçam as demais condições gerais de promoção.
+
+Art. 2.º Fica revogada a legislação em contrário. “O Presidente do Ministério e Ministro do Interior o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Góvêrno da República, 4 de Maio de 1922. — AxTÓNIO JosÉ DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Albano Augusto de Portugal Durão — António Xavier Correa Barreto - Vitor Hugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Mugalhães — Eduardo «Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+E DDD IDH CMT DCI e

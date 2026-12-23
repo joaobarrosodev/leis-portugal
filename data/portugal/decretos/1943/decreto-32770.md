@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32770-1943-595917
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32770-1943-595917
+  content_url: https://files.diariodarepublica.pt/1s/1943/04/08600/02620262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:47:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb6bd35b59a89908c98dd2f61524aa1d53455c830aa6585b8b86e138abb5f686
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:47:59Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32770
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/08600/02620262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/08600/02620262.pdf)
+
+Atendendo ao que foi exposto pelo Ministério das Obras Públicas e Comunicações acêrca da necessidade de serem isentas de direitos de exportação as sucatas a enviar como compensação do fornecimento de artefactos indispensáveis à conservação e desenvolvimento dos seus serviços;
+
+Considerando que, devido a serem muito elevados os direitos de exportação de sucatas de metais, a saída de tais mercadorias não se efectivaria, não se realizando em contrapartida a importação dos artefactos aludidos;
+
+Tendo em vista o disposto no § único do artigo 3.º eno n.º 10.º do artigo 4.º da Reforma Aduaneira, aprovada pelo decreto-lei n.º 31:665, de 22 de Novembro de 1941;
+
+Ouvido o Conselho Superior Aduaneiro;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica autorizado o Ministro das Finanças a conceder até 31 de Dezembro de 1943 isenção de direitos de exportação às sucatas de metais enviadas por organismos do Estado como compensação de fornecimento de artefactos indispensáveis a êsses organismos.
+
+Art. 2.º A isenção de direitos a que alude o artigo “anterior só será concedida mediante pedido fundamentado que haja mererido aprovação ão respectivo Ministro.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do. Govêrno da República, 30 de Abril de 1943. — Axtóxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Duarte Pacheco.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:93515
 title: Autorização da CNPD n.º 7436/2016
 short_title: null
-summary: PEDRO DE MATOS PETRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO DE MATOS PETRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 11139/ 2016
 AUTORIZAÇÃO N.º 7436/ 2016
-PEDRO DE MATOS PETRA, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação e lotação de 199 lugares, localiza-se no seguinte endereço ALAMEDA 25 DE ABRIL Nº 4 6010-130 GAVIÃO
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação e lotação de 199 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Locais de pagamento.
 Há visualização das imagens em tempo real.
@@ -96,7 +96,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável PEDRO DE MATOS PETRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

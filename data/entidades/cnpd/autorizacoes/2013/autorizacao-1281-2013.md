@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51528
 title: Autorização da CNPD n.º 1281/2013
 short_title: null
-summary: Carla Alexandra Gomes Afonso — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Alexandra Gomes Afonso'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO | 281 12013
 I. Do Pedido
-Carla Alexandra Gomes Afonso, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre excesso de peso, ingestão nutricional e atividade física num estabelecimento prisional.
 A investigadora pretende analisar a associação do excesso de peso em meio prisional com a inadequação nutricional e a atividade física.
 O estudo consiste na recolha de informação demográfica, de dados antropométricos e de consumo alimentar, através de questionários, e na medicação da atividade física -pela utilização de acelerómetros - registando-se os dias de aulas de educação física.
@@ -117,7 +117,7 @@ Proc. N.: 62/2013 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7.°, da alínea a) do nº1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Alexandra Gomes Afonso
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre excesso de peso, ingestão nutricional e atividade física num estabelecimento prisional.
 Categoria de Dados pessoais tratados: dados demográficos (sexo, idade, número de filhos e escolaridade), dados antropométricos (peso, altura e índice de massa corporal), hábitos tabágicos, situação jurídico-penal (preventiva/condenada), atividades laborais dentro do estabelecimento prisional, questionário semi-quantitativo de frequência de consumo alimentar e dados dos acelerómetros.
 Entidades a quem podem ser comunicados: Não há.

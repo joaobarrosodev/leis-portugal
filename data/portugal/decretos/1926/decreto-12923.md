@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12923-1926-143516
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12923-1926-143516
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29100/23842385.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da6f245a197a51774eb93a5b2c9cba8749e918b37b1fec01c9915ba0f4150949
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:11Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12923
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23842385.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23842385.pdf)
+
+Considerando que o § único do artigo 1.º do decreto n.º 12:173, do 23 de Agosto último, mandou aplicar aos. juízes dos tribunais de 2.º instância do Contencioso das Contribuições e Impostos as disposições do § 1.º do ar: '29 DE DEZEMBRO DE 1926 tigo 1.º da lei n.º 1:001, de 29 de Junho de 1920, a alinea c) do 8 3.º do artigo 1.º da lei n.º 1:631, de 16 de Julho de 1924, e artigo 18.º da lei n.º 1:668, de 19 de Setembro de 1994;
+
+Considerando que para fazer face à despesa resultante da aplicação das disposições do decreto n.º 12:173, acima referido, se torna necessário descrever no orçamento do Ministério das Finanças decretado para 0 corrente ano económico as. respectivas verbas:
+
+Em nome da Nação, o CGovêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º 1 aberto no Ministério das Finanças, o a seu favor, um crédito especial da importância de 16.000$, para fazer face às despesas resultantes da aplicação das disposições do decreto n.º 12:173, de 23 de Agosto último, desde a data da sua publicação até 30 de Junho de 1927, a inscrever no orçamento do Ministério das Financas decretado para o corrente ano ceonômico de 1926-1927, com a seguinte discriminação:
+
+«) No capítulo 12.º «Serviço do Contribuições — Direcção Geral das Contribuições e Impostos — Tribunais de Contencioso», artigo 59.º «Vencimentos», em nova rubrica «Para pagamento do têrço do vencimento aos juízes dos tribunais do Contencioso das Contribuições e Impostos, 7.000$, a adicionar à de 19.932$» ;
+
+b) No artigo 60.º do mesmo capitulo «Abonos variáveis», cm nova rubrica «Para pagamento das gratificações a que se refere o decreto n.º 13:173, de 23 de Agosto de 1926», 3.000$, a adicionar à de 604.680$;
+
+c) No capitulo 25.º, artigo 108.º «Melhorias de vencimentos, ajudas de custo de vida e quaisquer outros abonos extraordinários», 6.000$, a adicionar à verba de 120:000.000$.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros do todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Dezembro de 1926. — Ax:TósIO Óscar DE Fragoso CarMoNA — José Ribeiro Custanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Sjreixo — «ntónio Maria de Bettencourt Rodrigues — úlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Mugalhães — Felisberto Alves Pedrosa.

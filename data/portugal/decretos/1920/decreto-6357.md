@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6357-1920-633122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6357-1920-633122
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/01500/00990099.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa2d346e22609c8b59ded0e328b9189e03481aaf1ca7f3f0ffb8c508fe9ed65f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:34Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6357
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01500/00990099.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01500/00990099.pdf)
+
+Para exccução da lei n.º 898, de 27 de Setembro de 1919: hei por bem, tendo ouvido o Conselho de Ministros, e sob proposta do Ministro das Colónias, com fundamento no artigo 1.º da citada lei o ao abrigo das disposições do n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908, decrotar o seguinte:
+
+“ aberto no Ministério das Finanças, a favor do Ministório das Colónias, um crédito especial da quantia de 250.000$, a inscrever na despesa extraordinária do orça-' mento do segundo dos referidos Ministérios proposto para o actual ano económico de 1919-1920, em artigo adicional 3.º-B, capítulo único, sob a rubrica de «Material de telegrafia sem fios para a colônia de Cabo Verde».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínca q) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 do Maio do 1919.
+
+O Presidento do Ministério e os Ministros do todas as Repartições assim o tenham entendido o façam executar. Paços do -Govêrno da República, 19 do Janeiro de 1920. — António José DE ALMEIDA — Alfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso— Antônio Maria da Silva — Ilelder Armando dos Santos Ribeiro — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Álvaro de Castro— Joaquim José de Oliveira — José Domingues dos Santos.

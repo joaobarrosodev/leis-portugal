@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23886-1934-463846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23886-1934-463846
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11800/06500651.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c08a29ccd976aaf7a39f75b1045d007d54c11383a64a96435c3a1b5deab70618
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:59Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23886
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11800/06500651.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11800/06500651.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e en promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o pagamento pela dotação inscrita no artigo 845.º do orçamento do Ministério da, Instrução Pública para o ano económico de 1933-1934, destinada ao pagamento de despesas de anos económicos findos, da importância de 22.800$ das rendas da casa onde está instalada a escola n.º 90 da cidade de Lisboa, respeitantes aos anos económicos de 1928-1929 a 1932-1933 e o das rendas em divida respeitantes ao ano económico de 1933-1934, pela dotação inscrita no artigo 828.º, n.º 1), alínea a), no mesmo orçamento.
+
+Art. 2.º O Ministério da Instrução Pública providenciará para que se efectne o contrato de arrendamento do referido edifício,
+
+Art. 3.º As rendas de que trata o artigo 1.º dêste decreto serão pagas, independentemente do visto do Tribanal de Contas, até à entrada em vigor do contrato a renlizar, depois de visado, e constituem encargo da Câmara Municipal de Lisboa.
+
+Publique-se e ceumpra:se como nôle se contém.
+
+Paços do Govêrno da República, 22 de Maio do 1934. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Árnitónto de Oliveira Salazar — Antonino Ráúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luis Alberto de Oliveira — Anibal de Mesquita Guimarãis — Josê Caeiro da Mata — Duarte Pacheco — Avmindo Rodriques Monteiro — Alexundre Alberto de Sousa Pinto— Sebastião Gareia Ramires — Leovigildo Queimado Franco de Sousa.

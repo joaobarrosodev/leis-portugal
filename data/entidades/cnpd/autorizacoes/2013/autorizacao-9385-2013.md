@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59916
 title: Autorização da CNPD n.º 9385/2013
 short_title: null
-summary: Catarina Caldas de Figueiredo Mendes Mourão — Tese de Doutoramento
+summary: '[nome] — Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Caldas de Figueiredo Mendes Mourão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 9385 12013
 I. Do Pedido
-Catarina Caldas de Figueiredo Mendes Mourão, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o papel e representação da memória e do sonho no cinema documental.
 Trata-se de uma investigação no âmbito da realização de um documentário cinematográfico.
 Com esse propósito, pretende a investigadora aceder aos processos clínicos do escritor Tomaz de Xavier Cardoso de Figueiredo, seu avô, com vista a verificar as datas de internamento e de alta no Hospital do Telhal e na Casa de Saúde da Luz, quem assinou o termo de responsabilidade para a sua entrada e qual o seu diagnóstico.
@@ -116,7 +116,7 @@ Proc. N.º: 5742/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Catarina Caldas de Figueiredo Mendes Mourão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o papel e representação da memória e do sonho no cinema documental.
 Categoria de Dados pessoais tratados: datas de internamento e de alta no Hospital do
 Telhal e na Casa de Saúde da Luz, quem assinou o termo de responsabilidade para a sua entrada e qual o seu diagnóstico e filmagem dos documentos físicos.

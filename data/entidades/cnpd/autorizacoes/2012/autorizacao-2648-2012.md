@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42866
 title: Autorização da CNPD n.º 2648/2012
 short_title: null
-summary: Antonio Carlos Barbosa Pinto — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Antonio Carlos Barbosa Pinto'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 3434/ 2012
 AUTORIZAÇÃO N.º 2648/ 2012
-Antonio Carlos Barbosa Pinto, proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens. O estabelecimento, com a designação Sabor Latino e lotação de 350 lugares, localiza-se no seguinte endereço rua Lameiro do Cabo 229 4585-045 Baltar
+[nome], proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens. O estabelecimento, com a designação Sabor Latino e lotação de 350 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 16 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -93,11 +93,11 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 
 de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O n.º3 do artigo 4.º e artigo 13.º do Decreto-Lei n.º 35/2004, de 21 de Fevereiro, e a al. b) do artigo 1º do Decreto-Lei n.º 101/2008, de 16 de Junho, constituem o fundamento que legitima a instalação deste sistema.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Antonio Carlos Barbosa Pinto
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens e som captados pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto:Rua Vale de Varzea 130 4585-031 Baltar
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efectuadas.
@@ -114,7 +114,7 @@ O responsável deve adoptar as medidas de segurança previstas nos artigos 14º 
 67/98, de 26 de Outubro. Independentemente das medidas de segurança adoptadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efectiva segurança das gravações.
 O responsável pelo tratamento deve, também, manter sempre actualizadas a data e hora das gravações.
 Lisboa, 27-03-2012
-Ana Roque, Luís Barroso, Helena Delgado António, Carlos Campos Lobo, Vasco Almeida, Luís
+Ana Roque, Luís Barroso, Helena Delgado [nome] Campos Lobo, Vasco Almeida, Luís
 Paiva de Andrade.
 Luís Lingnau da Silveira (Presidente)
 ￼

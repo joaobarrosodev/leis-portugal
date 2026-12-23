@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/797-1914-486733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/797-1914-486733
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/15100/07600760.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 56b22c8854033a5873ff9f7074fa971a9a7be2a8baec89277e336e6ebae4eb43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:29Z'
+  checked_at: '2026-12-23T14:46:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 797
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15100/07600760.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15100/07600760.pdf)
+
+Usando da faculdade que me confere a lei n.º 275 de 8 do corrente mês, e sob proposta dos Ministros das diferentos Repartições, hei por bem decretar O seguinte: . Artigo 1.º Consideram-se suspensas as operações nas Bôlsas Comerciais de Lisboa e Pôrto, a contar de 4 do corrente mês. . .
+
+Art. 2.º Fica o Ministro dó Fomento autorizado a permitir as operações nas mesmas Bôlsas quando o entender necessário ou conveniento, com ou sem restrições quanto à sua natureza e quanto aos papéis de crédito sôbre que hajam de recair, ouvidas as respectivas asso- Ciações comêrciais.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Dado nos Paços do Govêrng da República, e publicado em 25 de Agosto de 1914. == Manuel de Arriaga — Bernardino Machado == Eduardo Augusto de Sousa Monteiro= António dos Santos Lucas= António Júlio da Costa Pereira de Eça == Augusto Eduardo Neuparth — A. Freire de Andrade = João Maria de Almeida Lima Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid, o TN it NE a Cha PRA O O TR CA MO a Dn 4 O A

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1946-340002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1946-340002
+  content_url: https://files.diariodarepublica.pt/1s/1946/04/07400/02170217.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:30:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05cada6cd90f31761c8d6045388488ef1cb3882f6534827be382a7d0fd40a48e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:30:00Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução da Assembleia Nacional
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/07400/02170217.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/07400/02170217.pdf)
+
+Secretaria
+
+Resolução da Assembleia Nacional Em nome da Nação, a Assembleia Nacional decreta e eu promulgo a resolução seguinte:
+
+À Assembleia Nacional:
+
+Considerando que o aumento da dívida pública durante a gerência de 1944 não resultou de quaisquer necessidades orçamentais ou de tesouraria, mas apenas do prosseguimento da política do Governo no sentido da gua intervenção no mercado de capitais, para absorver e fixar excesso de meio circulante, em nada tendo sido afectados nem o crédito do Estado nem o equilíbrio das contas públicas; . i
+
+Considerando que as conversões feitas durante a gerência de 1944 respeitaram inteiramente os direitos dos portadores dos respectivos títulos, corresponderam às novas condições do mercado de capitais e traduziram-se numa apreciável economia de juros, consagrando a política do Governo como mais conveniente aos interesses da economia nacional e do Tesouro Público:
+
+Resolve dar a sua plena aprovação às contas da Junta do Crédito Público referentes ao ano económico de 1944.
+
+Publique-se e cumpra-se como nela se contém.
+
+Paços do Governo da República, 2 de Abril de 1946.— ANTÓNIO ÓscaR DE FRAGOSO CARMONA António de Oliveira Salazar.

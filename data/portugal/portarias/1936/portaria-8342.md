@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8342-1936-687861
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8342-1936-687861
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/01400/00760076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c27f03544308fff43c698197d702aecc743266bf3670e8e92e61e83acdb0eb90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:18Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8342
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01400/00760076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01400/00760076.pdf)
+
+Pelo artigo 12.º do decreto n.º 13:309, de 23 de Março de 1927, foi concedido aos oficiais do exército metropolitano em serviço de comissão militar nas colónias o direito a uma ajuda de custo de embarque, em harmonia com o que fôra estabelecido para os funcionários civis pelo diploma legislativo colonial (decreto) n.º 115, de 14 de Agosto de 1926.
+
+Desde então passaram os oficiais a ser abonados da respectiva ajuda de custo de embarque tanto na sua partida para as colónias como no seu regresso, depois de findas as comissões militares que tinham ido exercer.
+
+Posteriormente foi publicado o decreto n.º 17:674, do 25 de Novembro de 1929, que, regulando o período e as condições em que iriam prestar serviço na marinha privativa das colónias os oficiais, sargentos e mais pragas de pré da armada, estabeleceu que o pessoal da armada que fôsse prestar o referido serviço teria direito às ajudas de custo de embarque constantes do artigo 9.º e suas alíneas, tornando-se intuitivo que aos oficiais da armada seria aplicável a mesma doutrina que o decreto n.º 13:309 estabelecera para os oficiais do exército metropolitano, pois que assim o mandava a própria equidade. ' NE
+
+Demais, bastaria uma simples leitura do artigo 17.º do diploma legislativo colonial (decreto) n.º 115, de 14 de Agosto de 1926, para imediatamente se ver que a lei não distinguia entre oficiais do exército ou da armada, apenas se referindo a militares, que é designação extensiva a todos êles. .
+
+E tanto assim que houve colónias onde nenhuma dúvida suscitou a rigorosa aplicação do decreto. Mas deu-se a anomalia de não ser igualmente interpretado em todas elas, o que impõe a necessidade de se dar à lei a justa interpretação que ela deve ter.
+
+E, além de tudo, porque também nos cumpre atender ' à circunstância de que os oficiais da armada podem ser chamados a desempenhar algumas fanções de natureza idêntica às que são desempenhadas pelos oficiais do exército, como são, designadamente, as de intendente militar, nos termos do artigo 56.º da Reforma Administrativa Ultramarina.
+
+E assim, de harmonia com o disposto no n.º 17.º do artigo 11.º da Carta Orgânica do Império Colonial Português, aprovada pelo decreto-lei n.º 23:228, de 15 de Novembro de 1933:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, que a alínea a) do artigo 9.º do decreto n.º 17:674, de 25 de Novembro de 1929, deve ser interpretada de harmonia com o disposto no n.º 2.º do artigo 12.º do decreto n.º 13:309, de 23 de Março de 1927, em que se preceituou para os oficiais do exército metropolitano.
+
+Para ser publicada nos « Boletins Oficiais» de todas as colônias.
+
+Ministério das Colónias, 17 de Janeiro de 1936. — O Ministro das Colónias, José Silvestre Ferreira Bossa.

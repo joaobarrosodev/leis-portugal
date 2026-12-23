@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8893-1923-318764
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8893-1923-318764
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/11900/06000602.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 56afa112275bee158f85c9df7d49675b8609b1d92ea98c8309a4c93bd5995475
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:08Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/11900/06000602.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/11900/06000602.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portamesa: -
+
+8 Hei por bem decretar o seguinte:
+
+Artigo 1.º São aprovadas, nos termos do artigo 1.º do decreto n.º 6:867, de 23 de Agosto de 1920, para vigorar no 2.º trimestre do corrente ano, as tabelas anexas das ajudas de custo e despesas de transportes fixadas para os diferentes Ministérios e que fazem parte integrante deste decreto.
+
+Art. 2.º Emquanto não forem expressamente alteradas as mesmas tabelas, considerar-se hão em vigor para os trimestres seguintes. .
+
+Art. 8.º As ajudas de custo que são pagas pelos cofros especiais continuarão a sê-lo.
+
+Art. 4.º Em casos excepcionais de urgência inadiável de serviço será pago, se assim fôr préviamente autorizado, o transporte em automóvel ou trem directo, segundo o que se gastar.
+
+Art. 5.º As entidades a quem compete, pela legislação em vigor, ordenar a realização de serviços, fora da residência oficial do fancionário ou magistrado, que dêem kugar ao pagamento de ajudas de custo nos termos do referido decreto, deverão limitar ôêsses serviços aos absolutamente inadiáveis e indispensáveis, coibindo-se ' todos os possíveis abusos.
+
+Art. 6.º As ajudas de custo que importem deslocação do continente para as ilhas adjacentes são as constantes das tabelas anexas a éste decreto aumentadas de um têrço das respectivas importâncias.
+
+Art. 7.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e os Ministros da demais Ropartições assim o tenham entendido e faça executar. Paços do Govêrno da República, 5 de Junho de 1923. — ANTÓNIO JOBÉ DE ÁALMEDA — António Maria da Silva — Antônio Abranches Ferrão — Pitorino Máximo de Carvalho Guimardes — Fernando Augusto Freiria — Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Coneeição Camoesas — Alderto da Cunha Rocha Saraiva — Abel Fontoura da

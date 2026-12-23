@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:61725
 title: Autorização da CNPD n.º 1468/2014
 short_title: null
-summary: 'Jorge Manuel Magalhães Pereira — Finalidade Prescrição medicamentosa electrónica Instalado em: Formulário de Notificação
-  Geral: Notificação Geral…'
+summary: '[nome] — Finalidade Prescrição medicamentosa electrónica Instalado em: Formulário de Notificação Geral: Notificação
+  Geral…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jorge Manuel Magalhães Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 1 468 12014
 Pedido de autorização
-Jorge Manuel Magalhães Pereira notificou um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos. Decorrente do registo da informação no processo clínico eletrónico e do acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, a presente autorização abrange também as seguintes finalidades interligadas:
+[nome] notificou um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos. Decorrente do registo da informação no processo clínico eletrónico e do acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, a presente autorização abrange também as seguintes finalidades interligadas:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas;
@@ -143,14 +143,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 759/2014 | 4
 Termos do tratamento:
-1. Responsável: Jorge Manuel Magalhães Pereira.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, NIF, n.º de BI/Passaporte/Carta de Condução, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Medicos do prescritor, código do local de prescrição e dados da receita -número da receita, data da prescrição, tipo de receita - renovável/não renovável - pareceres médicos). São ainda registados os dados de marcação de atos clínicos e de faturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa eletrónica.
 4. Entidades a quem podem ser transmitidos:
 - ACSS, no âmbito do Sistema de Conferência de Faturas de Medicamentos, sem transmissão de dados pessoais dos utentes;
 - Subsistemas de saúde, no âmbito da faturação.
-5. Forma de exercício do direito de acesso e retificação: Por solicitação escrita ou pessoal no seguinte endereço: Rua D. Carlos I, N.º 4 A/B, 2810-189 Almada. A informação de saúde é revelada por «intermediação médica» (cf. n.° 5 do artigo 11° da LPD).
+5. Forma de exercício do direito de acesso e retificação: Por solicitação escrita ou pessoal no seguinte endereço: [morada]. A informação de saúde é revelada por «intermediação médica» (cf. n.° 5 do artigo 11° da LPD).
 6. Interconexões: Não há.
 7. Fluxos de dados para países terceiros: Não há.
 8. Tempo de conservação:

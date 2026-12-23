@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1680-1915-410102
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1680-1915-410102
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/12100/05730573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4525854159a91dd44cc42cf0ba6dfc5ec97d8a2d05c6d18a1e0e7f932bbea3b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:34Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12100/05730573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12100/05730573.pdf)
+
+Sendo insuficientes, para ocorrer aos respectivos encargos, as verbas inscritas no artigo 23.º. capitulo 2,º, do orçamento da despesa do Ministério do Fomento para o ano econômico de 1914-1915, com destino a construção, reparação, melhoramento e conservação de edifícios públicos e construção de dependências da Escola de Machado de Castro ;
+
+Tornando-se, pois, necessário e urgente reforçar essas verbas :
+
+Hei por bem, sob proposta do Ministro do Fomento, com fundamento na lei n.º 275, de 8 de Agosto de 1914, cujas disposições foram mantidas pela lei n.º 292, de 1) de Janeiro do corrente ano, ratificada pela n.º 317, de 5 de Junho corrente, e tendo ouvido o Conselho de Ministros, decretar que a favor do citado Ministério seja aberto no das Finanças um crédito extraordinário de 100.000$ a consignar no referido artigo 23.º, sendo 90.000 para edifícios públicos e 10.000$ para construção de dependências da Escola de Machado de Castro. '
+
+O Presidente do Ministério, Ministro da Guerra e, interino, da Marinha e os Ministros das demais Repartições assim o tenham entendido c façam exccutar. Dado nos Paços do Govêrno da República, em 19, e publicado em 25 de Junho de 1915. — Joaquim Teófilo Braga. — José de Castro — José Augusto Ferreira da Silva — João Catanho de Menezes — Vitorino Marques de Carvalho Guimarães — Augusto Luis Vieira Soares — Manuel Joaquim Rodrigues Monteiro — José Mendes Ribeiro Norton de Matos — João Lopes da Silva Martins Júnior.

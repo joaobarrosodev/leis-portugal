@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58537
 title: Autorização da CNPD n.º 7990/2013
 short_title: null
-summary: Filipa Valente Teixeira — estudo observacional sobre crenças, atitudes e práticas dos profissionais de saúde face
-  à obesidade…
+summary: '[nome] — estudo observacional sobre crenças, atitudes e práticas dos profissionais de saúde face à obesidade…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filipa Valente Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 7990 12013
 I. Do Pedido
-Filipa Valente Teixeira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as crenças, atitudes e práticas dos profissionais de saúde face à obesidade.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as crenças, atitudes e práticas dos profissionais de saúde face à obesidade.
 O estudo integra métodos quantitativos e qualitativos e pretende incluir três grupos amostrais: médicos de clínica geral e familiar, nutricionistas e enfermeiros. Será realizado um levantamento de todos os ACES da zona norte do país e os seus respetivos contactos.
 Na fase qualitativa, será selecionada aleatoriamente uma instituição, na qual será pedido aos potenciais participantes que sejam entrevistados pela investigadora. A entrevista será gravada em formato áudio.
 Já na fase quantitativa, serão aplicados dois questionários anónimos, num único momento, sobre a perceção da obesidade e as estratégias utilizadas.
@@ -117,7 +116,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.9: 8685/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Filipa Valente Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre as crenças, atitudes e práticas dos profissionais de saúde face à obesidade.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género e idade), descrição do fenómeno da obesidade, descrição da experiência profissional, contacto e relação com doentes obesos e estratégias utilizadas junto deste grupo.
 Entidades a quem podem ser comunicados: Não há.
@@ -128,7 +127,7 @@ Prazo de conservação dos dados: Os dados pessoais devem ser destruídos um mê
 Lisboa, 12 de novembro de 2013
 Ana Roque (Relatora), Luís Barroso, Carlos Campos Lobo, Vasco Almeida, Luís Paiva de Andrade
 Feliplel
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

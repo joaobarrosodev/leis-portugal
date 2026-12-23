@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8737
 title: Autorização da CNPD n.º 2104/2008
 short_title: null
-summary: SIMAR CAROLINA DIAS BARRADAS — gestão de processo de utentes das consultas de reeducação alimentar
+summary: '[nome] — gestão de processo de utentes das consultas de reeducação alimentar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SIMAR CAROLINA DIAS BARRADAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 5999/08 2104
 AUTORIZAÇÃO N.° /2008
-Simar Carolina Dias Barradas, nutricionista, veio notificar o tratamento relativo à gestão de processo de utentes do seu consultório, no âmbito da realização de consultas de reeducação alimentar, complementadas pelo aconselhamento de suplementos alimentares.
+[nome], nutricionista, veio notificar o tratamento relativo à gestão de processo de utentes do seu consultório, no âmbito da realização de consultas de reeducação alimentar, complementadas pelo aconselhamento de suplementos alimentares.
 1. Os dados contidos em cada registo são dados de identificação, dados de contacto, e dados de saúde, os quais se reportam aos seguintes pontos:
 antecedentes familiares, doenças que o titular tenha tido ou tenha no momento da consulta, análises clínicas, hábitos alimentares, fármacos que esteja a tomar, alergias, hábitos de vida (desporto, consumo de tabaco, etc.).
 2. De acordo com a informação constante do quadro 11, foram adoptadas as seguintes medidas de segurança: o acesso à aplicação depende da inserção de um «nome de utilizador» e de uma «password». Existe ainda um acesso restrito de pessoas.
@@ -94,7 +94,7 @@ E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável: Simar Carolina Dias Barradas 2. Categorias de dados pessoais tratados: identificação de utente das consultas de reeducação alimentar; antecedentes familiares, doenças que o titular tenha tido ou tenha no momento da consulta, análises clínicas, hábitos alimentares, fármacos que esteja a tomar, alergias, hábitos de vida (desporto, consumo de tabaco, etc.).
+DE PROTECÇAO DE DADOS 1. Responsável: [nome] 2. Categorias de dados pessoais tratados: identificação de utente das consultas de reeducação alimentar; antecedentes familiares, doenças que o titular tenha tido ou tenha no momento da consulta, análises clínicas, hábitos alimentares, fármacos que esteja a tomar, alergias, hábitos de vida (desporto, consumo de tabaco, etc.).
 3. Finalidade: gestão de processo de utentes das consultas de reeducação alimentar 5. Forma de exercício do direito de acesso e rectificação: Por solicitação escrita do utente junto da responsável.
 6. Eventuais interconexões : Não há.
 7. Transferências de dados para países terceiros : Não há.

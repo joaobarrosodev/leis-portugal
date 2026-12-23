@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8926-1938-230507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8926-1938-230507
+  content_url: https://files.diariodarepublica.pt/1s/1938/02/03500/04540454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:43:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3e42c96bdc401c596f33746dd34b6e0fc5a2d4a99a8c079ee3cf218fbb9bdf1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:43:57Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8926
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/03500/04540454.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/03500/04540454.pdf)
+
+Considerando a necessidade exposta por alguns governadores coloniais de reinirem os conselhos do govêrno em sessões extraordinárias, nos termos previstos no artigo 72.º da Carta Orgânica do Império Colonial Português, mas atendendo à situação excepcional, verificada no corrente ano, proveniente do disposto no artigo 1.º do decreto n.º 25:206, de 9 de Maio de 1935, pelo qual passaram a coincidir os anos econômicos com os. anos civis, e considerando ainda que a sessão ordinária anual em que o conselho do govêrro se deve considerar constituído e instalado deve preceder por isso, e na conformidade do § 1.º do referido artigo 72.º, as sessões extraordinárias na mesma disposição, é que o prazo de três anos a que se refere o artigo 65.º da mesma Carta Orgânica deve ser contado desde a próxima sessão ordinária anual do Conselho do Govêrno das Colónias, a realizar em Julho do corrente ano, para o efeito do que determina o artigo 161.º da mesma Carta e por virtude do disposto no artigo 1.º do decreto n.º 25:306, de 9 de Maio de 1935: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do: disposto na alínea b) do artigo 11.º da Carta Orgânica do Império Colonial Portnguês, declarar prorrogados até à abertura da referida sessão ordinária os mandatos dos vogais não oficiais dos conselhos do governo cujo triénio começou em 1935.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Ministério das Colónias, 12 de Fevereiro de 1938. — O Ministro das Colónias, Francisco José Vieira Machado. ELES OCDE LO DEDO CMEDTL, CDCILT DOT

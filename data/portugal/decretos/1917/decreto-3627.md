@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3627-1917-512408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3627-1917-512408
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20900/12511252.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:55:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43b25700df0292b4558b1fde3629fcf112592efaf0a1ddb6c7b667222bf94110
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:55:10Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3627
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20900/12511252.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20900/12511252.pdf)
+
+Tendo o decreto com fôrça de lei n.º 3:365, de 15 de Setembro de 1917, reformado a divisão administrativa da província de Angola, aumentando o número dos distritos, e sendo necessário fixar as ajudas de custo que devem ser abonadas aos governadores pela deslocação da sede dos respectivos governos por motivo de serviço oficial;
+
+Atendendo a que o decreto com fôrça de lei, de 17 de Agosto de 1912 limitou a noventa o número de dias para o abono de ajuda do custo em cada ano aos governado- res dos antigos distritos do Congo, Quanza, Benguela, Huila, Lunda e Mossâmedes, e fisou o mesmo abono em 45 diários para cada'um dales;
+
+Ouvido o Conselho de Ministros; e
+
+Usande da faculdade concedida ao Govêrno pelo ar-. tigo 87.º da Constituição Política da República Portaguesa :
+
+* Wei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º É aplicável aos governadores de todos os distritos administrativos da província de Angola o disposto no decreto com fórça de lei de 17 de Agosto de 1912 sobre ajudas de custo.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim vu tenha entendido e faça executar. Paços do Govêrno da República, 28 de Novembro de 1917.— BeexarDINO MAacHADO — Ernesto Jardim de Vilhenet, t

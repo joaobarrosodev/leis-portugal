@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57738
 title: Autorização da CNPD n.º 7212/2013
 short_title: null
-summary: José Luís Gomes de Pinho da Costa — Estudo Clínico
+summary: '[nome] — Estudo Clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Luís Gomes de Pinho da Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 9248/2013 1 K
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 7212 12013 1. Do Pedido
-José Luís Gomes de Pinho da Costa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a existência e quantificar a associação entre o declínio cognitivo e o tempo em alvo terapêutico em pacientes com fibrilhação auricular sob hipocoagulantes clássicos (varfarina ou acenocumarol).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a existência e quantificar a associação entre o declínio cognitivo e o tempo em alvo terapêutico em pacientes com fibrilhação auricular sob hipocoagulantes clássicos (varfarina ou acenocumarol).
 A amostra do estudo, constituída por conveniência, será composta por 570 doentes com a patologia, a receber acompanhamento médico nos centros participantes.
 A participação no estudo consiste na compilação de dados de saúde do processo clinico, na entrevista presencial, na resposta a um questionário sobre dados demográficos e de saúde, numa avaliação cognitiva dos participantes, na sua repetição vinte e quatro meses após a inclusão no estudo e no seguimento semestral pelo médico assistente, por via telefónica ou presencial.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado na respetiva unidade de saúde.
@@ -105,7 +105,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: José Luís Gomes de Pinho da Costa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinar a existência e quantificar a associação entre o declínio cognitivo e o tempo em alvo terapêutico em pacientes com fibrilhação auricular sob hipocoagulantes clássicos (varfarina ou acenocumarol).
 Categoria de Dados pessoais tratados:
 - dos doentes: código de participante, dados sociodemográficos (mês e ano de nascimento, género, escolaridade), duração da fibrilhação auricular, AVC prévio ou
@@ -126,7 +126,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação: A chave de codificação dos dados deve ser destruída um mês após o fim do estudo.
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 15 de outubro de 2013
-Luís Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Vasco Almeida,
+[nome] Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Vasco Almeida,
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

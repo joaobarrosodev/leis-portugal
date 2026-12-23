@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17383
 title: Autorização da CNPD n.º 2815/2009
 short_title: null
-summary: MARIA DA CONCEIÇÃO MARQUES BORRALHO REGO CABRAL - FARMÁCIA BORRALHO — Videovigilância - Loja
+summary: '[nome] - FARMÁCIA [nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO MARQUES BORRALHO REGO CABRAL - FARMÁCIA BORRALHO'
+- 'Entidade: [nome] - FARMÁCIA [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 849/08
 AUTORIZAÇÃO N.° 28IS /2009
 I. O Pedido
-Farmácia Borralho veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. Fernão de Magalhães, 692, no Porto.
+Farmácia [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada], no Porto.
 A responsável pelo tratamento declara que não existe Comissão de Trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem a zona de atendimento ao público/interior e entrada da farmácia.
 II. Análise
@@ -105,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Farmácia Borralho 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/
+1. Responsável pelo tratamento - Farmácia [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/
 Reis de São sos, indicato p 200-821 LISBOA 21 393 00 39
 Tel: 213 928 400
 Fax: 213976832

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16331
 title: Autorização da CNPD n.º 2208/2009
 short_title: null
-summary: HELENA MARIA FERNANDES BARATA DE ABREU (FARMÁCIA CENTRAL) — Videovigilância - Instalações
+summary: '[nome] (FARMÁCIA CENTRAL) — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA MARIA FERNANDES BARATA DE ABREU (FARMÁCIA CENTRAL)'
+- 'Entidade: [nome] (FARMÁCIA CENTRAL)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 6991/08
 AUTORIZAÇÃO N.° 2208 12009
-Helena Maria Fernandes Barata de Abreu veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua 5 de Outubro, n.º 69, em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Montemor-o-Novo ("Farmácia Central").
 A responsável pelo tratamento declara que não existe Comissão de Trabalhadores, no entanto, consta do processo a informação de que todos os trabalhadores da farmácia tomaram conhecimento e autorizaram a instalação do sistema.
 Pretende-se colocar 6 câmaras que captam as seguintes áreas: balcão de atendimento, expositores laterais, zona de conferência/escritório (janela que dá acesso ao terraço) e porta de entrada.
@@ -102,7 +102,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do
 Código do Trabalho ().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Helena Maria Fernandes Barata de Abreu 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -128,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Lisboa, 1 Junho 2009
-Ana Roque, Carlos Lobo, Helena Delgado António, Luís Barroso (Relator), Luís Paiva de Andrade, Vasco Almeida.
+Ana Roque, Carlos Lobo, [nome] Delgado António, Luís Barroso (Relator), Luís Paiva de Andrade, Vasco Almeida.
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

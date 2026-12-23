@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7053-1931-211822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7053-1931-211822
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/06600/04760476.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd8bca67c09a90ccdd04b6a1ac7951847cb98f507c6be9463422dd27362ab79c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:08Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7053
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/06600/04760476.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/06600/04760476.pdf)
+
+Tendo sido publicado no Boletim Oficial de Angola n.º 47, 1.º sério, de 6 do Dezembro de 1930, sem a prévia aprovação do Ministro das Colónias, exigida pelo artigo 33.º, n.º 6.º, da Carta Orgânica daquela colónia, aprovada por decreto n.º 15:917, de 1 de Setembro de 1928, e em contrário das instruções expedidas pelo mesmo Ministro, o diploma legislativo do respectivo govêrno n.º 162, de 29 de Novembro de 1930, sôbre serviços de assistência médica aos indígenas: manda o Govêrno da Repáblica Portuguesa, pelo Ministro das Colónias, e nos termos do disposto no n.º 9.º da alínea d) da x das bases orgânicas da administração colonial, aprovadas por decreto n.º 15:241, de 4 de Outubro de 1926, anular o referido diploma legislativo do govêrno geral de Angola n.º 162, de 29 de Novembro de 1980. -
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 20 de Março de 1931. — O Ministro das Colónias, Armindo Podrigues Monteiro.

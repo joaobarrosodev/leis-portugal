@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30179
 title: Autorização da CNPD n.º 3468/2011
 short_title: null
-summary: JOSÉ DA COSTA LINHARES — Videovigilância - Instalações - Lugar Paredes - Barcelos
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ DA COSTA LINHARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1795/03
 AUTORIZAÇÃO N.° 3468/2011
-I - O Pedido 1. José da Costa Linhares veio notificar os tratamentos de videovigilância. (Lugar
+[nome] veio notificar os tratamentos de videovigilância. (Lugar
 Paredes - Lijó - Barcelos)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 05 câmaras na entrada principal, sala de jogos e sala principal (zona de mesas).
@@ -119,7 +119,7 @@ No entanto, a entidade requerente veio aos autos esclarecer que as câmaras apen
 Assim sendo, e porque as não há captação nas horas de trabalho a CNPD admite a instalação de câmaras desde que ligadas apenas nas horas referidas pela entidade requerente.
 III - Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento -. José da Costa Linhares.
+1. Responsável pelo tratamento -. [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva
 Rua de São Bento, 148-3° • 1200-821 LISBOA

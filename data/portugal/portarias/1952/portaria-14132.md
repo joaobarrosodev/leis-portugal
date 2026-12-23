@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14132-1952-671407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14132-1952-671407
+  content_url: https://files.diariodarepublica.pt/1s/1952/10/23500/10391040.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:22:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa373a53be767e39508a2bcfda49b06c97c68f87b6e56e9590e0a18a44ceccd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:22:06Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14132
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/23500/10391040.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/23500/10391040.pdf)
+
+Tornando-se necessário dar imediata execução a alguns dos princípios contidos na Lei n.º 2 057, de 11 de Junho último, para se conseguir mais criteriosa utilização das viaturas automóveis oficiais;
+
+E a fim de facilitar os trabalhos de inventariação em curso, os quais pressupõem a colocação dum sinal exterior uniforme que ateste a característica oficial das viaturas e a sua afectação legal àqueles fins, ressalvadas, recômendivelmente, as que se destinam a uma representação oficial permanente:
+
+Manda o Governo da República Portuguesa, pelo Ainistro das Finanças, Direcção-Geral da Fazenda Pública, para execução do disposto na base 11 da Lei n.º 2007, de 11 de Junho do corrente ano, que pelos respectivos serviços e organismos seja determinada a colocação de letreiros «Estado» ou «Organização corporativa», conforme os casos, no prazo de noventa dias, a contar da data da publicação desta poxtavia, nas viaturas mencionadas.
+
+Os letreiros, a colocar na frente e na retaguarda de cada veículo, terão as dimensões e características indicadas nos modelos juntos a esta portaria, que dela fazem parte integrante.
+
+Ficam dispensados desta obrigatoriedade os automóveis afectos às seguintes entidades ou serviços:
+
+Serviços da Presidência da República; S. Ex.º o
+
+Presidente do Conselho; os Presidentes da Assembleia Nacional, da Câmara Corporativa e do Supremo Tribunal de Justiça; os Ministros é Subsecretários de Estado; os altos comandos do Exército, Marinha e Aviação; os comandantes-gerais da Guarda Nacional Republicana, Guarda Fiscal e Policia de Segurança Pública; o secretário-geral do Ministério dos Negócios Estrangeiros e entidades do protocolo oficial; as direcções da Polícia Internacional e de Defesa do Estado e Policia Judiciária, e ainda as viaturas do tipo .Jeep afectas à Direcção do Serviço de Fiscalização da Entendência-Geral dos Abastecimentos.
+
+Ministério das Finanças, 20 de Outubro de 1952. — O Ministro das Finanças, Artur Águedo de Olireira,
+
+, 25 mm 4 toma lo TADI Fundo branco e letras pretas Fundao branco e ietras pretas
+
+Imprensa NacrosaL DE LisBOA

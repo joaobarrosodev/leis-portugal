@@ -109,7 +109,7 @@ Sucede, porém, que, em conformidade com o disposto na al. b), do art. 431º, do
 
 Discutindo o acerto da factualidade dada como provada na sentença recorrida não deram os recorrentes cumprimento às exigências enunciadas, visto não terem efectuado referência aos suportes técnicos no sentido de dizer concretamente em que se baseia a sua discordância da decisão do Tribunal – não basta dizer em termos genéricos:
 
-'Como se pode ver pelos depoimentos prestados pelas testemunhas Ruben Filipe Cordeiro (desde as voltas n.º 144 às voltas n.º 749 do Lado B)… tal decisão não tem base na prova produzida…' para justificar que os arguidos agiram sozinhos.
+'Como se pode ver pelos depoimentos prestados pelas testemunhas [nome] (desde as voltas n.º 144 às voltas n.º 749 do Lado B)… tal decisão não tem base na prova produzida…' para justificar que os arguidos agiram sozinhos.
 
 Também não especificam nas conclusões as provas que impõem decisão diversa da recorrida.
 

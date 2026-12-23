@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:54593
 title: Autorização da CNPD n.º 4244/2013
 short_title: null
-summary: Ana María Sacau Fontenla — Estudo Observacional intitulado " As crianças e a justiça - análise da compreensão das
-  crianças da terminologia legal e os processos judiciais…
+summary: '[nome] — Estudo Observacional intitulado " As crianças e a justiça - análise da compreensão das crianças da terminologia
+  legal e os processos judiciais…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana María Sacau Fontenla'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 4244/2013
 I. Do Pedido
-Ana Maria Sacau Fontenla notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional intitulado "As crianças e a justiça:
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional intitulado "As crianças e a justiça:
 Análise da compreensão das crianças da terminologia legal e os processos judiciais".
 De acordo com a investigadora, o estudo será dividido em várias fases: a primeira será composta pela assistência a audiências de julgamento e outros atos judiciais, nos quais participem menores; a segunda implica a recolha de informações sobre o grau de conhecimento de terminologia jurídica por crianças; e a terceira pretende analisar a definição da mesma terminologia por adultos.
 Na primeira fase do estudo, a investigadora irá consultar processos judiciais arquivados, para verificar qual a terminologia utilizada pelos magistrados. A responsável pelo tratamento informou que também pretende assistir a entrevistas realizadas a menores em sede de tribunal para melhor compreender a dinâmica entre o juiz e a criança, para recolher informações sobre a entoação em que as questões são colocadas, o posicionamento físico-espacial entre criança e juiz ou o comportamento não-verbal do juiz.
@@ -136,7 +136,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Maria Sacau Fontenla
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional intitulado "As crianças e a justiça: Análise da compreensão das crianças da terminologia legal e os processos judiciais.
 Categoria de Dados pessoais tratados:
 - dos participantes menores: código de participante, idade, sexo, ano de escolaridade, contacto com a justiça (sim/não), familiares com profissões relacionadas com a justiça (sim/não), visionamento de séries de televisão relacionadas com a justiça, teste cognitivo de avaliação da aptidão verbal e linguagem, definição de termos jurídicos, questões sobre a compreensão de situações de conflito e o correto uso da terminologia juridica e voz;

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1123-1917-496325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1123-1917-496325
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/18600/10511051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b47bb2aad4c00b5bdafb5039519ab57165667eb1f90e59bb9eab0cf3d6380089
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:20Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1123
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18600/10511051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18600/10511051.pdf)
+
+Tendo a comissão organizadora da Companhia Geral de Seguros Minerva, com séde em Coimbra, pedido autorização para se constituir definitivamento e explorar vários ramos de seguros:
+
+: Manda o Govêrno da República Portuguesa, pelo Ministro das Finangas, de conformidade com O parecer favorável do Conselho de Seguros, autorizar a Companhia Geral de Seguros Minerva, com sede em Coimbra, a “constituir-se definitivamente e a explorar os seguros terrestres, marítimos, agrícolas, postais, pecuários, contra roubo 6 quebra de vidros, contra os riscos de guerra, nos ramos terrestres e marítimos, e os de greves e tumultos, com exclusão dos riscos de sábotage, tudo de harmonia com os documentos que apresentou e ficam arquivados na secretaria do referido Conselho, devendo a mesma companhia enviar à mencionada secretaria um traslado da escritura de constituição definitiva. ,
+
+Paços do Govêrno da República, 27 de Outubro de 1917. — Pelo Ministro das Finanças, o Sub-Secretário de Estado, Albino Vieira da Rocha. '

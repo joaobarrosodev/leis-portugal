@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:113400
 title: Autorização da CNPD n.º 13604/2017
 short_title: null
-summary: Luís Miguel Afonso Pires Lavado — Finalidade Gestão de Processos Clínicos
+summary: '[nome] — Finalidade Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luís Miguel Afonso Pires Lavado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,14 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º / 3€0U 12017
 I - Pedido
-Luís Miguel Afonso Pires Lavado, titular do NIF [número], notificou à Comissão Nacional de
+[nome], titular do NIF [número], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
 Os dados pessoais objeto de registo são os seguintes: NIF, nome, morada, telefone fixo, telemóvel, email, profissão, seguro de saúde, número da apólice do seguro de saúde, data de cada consulta, sintomas do paciente por cada consulta, diagnóstico por cada consulta, tratamento realizado por consulta.
 Os dados são recolhidos de forma direta, presencialmente.
 Não há comunicações de dados a terceiros.
 Não há interconexão.
 Não há fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada Rua Beatriz Costa, lote 312, Vale Pequeno, 1675 - 288
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada [morada]
 Pontinha.
 São apenas indicadas medidas de segurança lógicas.
 Pretende-se a conservação dos dados pessoais eternamente.
@@ -124,12 +124,11 @@ artigo 7.° n.° 4 da LPDP).
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Decisão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Luís Miguel Afonso Pires Lavado;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: NIF, nome, morada, telefone fixo, telemóvel, email, profissão, seguro de saúde, número da apólice do seguro de saúde, data de cada consulta, sintomas do paciente por cada consulta, diagnóstico por cada consulta, tratamento realizado por consulta;
 Comunicação de dados: não há;
-Forma de exercício do direito de acesso e retificação: por escrito na morada: Largo de S.
-Paulo, n.º 13, 2.° Esq., 4700 - 042 Braga;
+Forma de exercício do direito de acesso e retificação: por escrito na morada: [morada];
 Interconexão de dados: não há;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados: Dados de saúde - pelo prazo previsto na Portaria n.º 247/2000, de 8 de maio com as alterações introduzidas pela Portaria n.º 157/2014, de 19 de agosto.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3194-1917-269211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3194-1917-269211
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/09700/04730473.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 346a62ac19939ce772e00e21a5f96c6b5449fd7fb021943372b234b6cc6dfe2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:42Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3194
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09700/04730473.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09700/04730473.pdf)
+
+Sob proposta do Ministro do Fomento, com fundamento na alínea b) do artigo 3.º da lei de 29 de Abril de 1913, guardadas as prescrições do § 3.º do artigo 34.º da lei de 9 de Setembro de 1908 e as do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e tendo ouvido o Conselho de Ministros: hei por bem decretar que no Ministério das Finanças seja aberto, a favor do Ministério do Fomento e devidamente registado na Direcção Geral da Contabilidade Pública, um crédito especial da quantia de. 3003, destinado a reforçar a verba consignada a aquisição de impressos no artigo 50.º, capítulo d.º, do orçamento do segundo dos mencionados Ministérios para O corrente ano econômico de 1916-1917, devendo ser anulada igual quantia no artigo 53.º do mesmo orçamento, de conformidade com o artigo 4.º da citada lei de 29 de Abril de 1913.
+
+O Conselho Superior da Administração Financeira do Estado visou a minuta deste decreto em 31 de Maio úlo.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar.
+
+DO GOVERNO Bdemstro +... 0. 9550 O preço dos anúnalos é de 910 a luha, acreseldo de 501 de sêlo por cada am, devendo vir acompanhados das respectivas importâncias. As publicações literárias do que se recebam 2 cxom-Avulso: até 4 pág., 504; cada fl. de 9 pág. a mais, 609 plaros anunciam-se gratuitamente.
+
+Paços do Govêrno da República, 19 de Junho de 1917. — BERNARDINO MacuaDo — Afonso Costa — Artur k. de Almeida Ribeiro — Alexandre Braga — José Antônio Arantes Pedroso — Augusto Luis Vieira Snares — Eerculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto. — sea '

@@ -30,6 +30,9 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28708-1938-366216
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28708-1938-366216
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/12000/08980898.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:16:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f7257bc09cd619bbee4338bb4b2530a301c7f648f04a2223eb6a9cca172c521
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +92,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:16:04Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/08980898.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/08980898.pdf)
+
+Em conseqiência do princípio consignado no artigo 35.º da Constituição, que atribue à propriedade uma função social e permite à lei determinar as condições da sua exploração, de modo que esta seja conforme com a finalidade colectiva, são numerosas no direito actual as limitações impostas ao interêsse particular dos proprietários em benefício do interêsse geral.
+
+Nesta orientação, o artigo 1.º do decreto n.º 27:679, de 4 de Maio de 1937, proibiu a construção de qualquer edifício ou vedação à margem das estradas nacionais a distância do eixo da estrada menor que 67,50 e 5 metros, respectivamente nas estradas nacionais de 1.º e 2.º classes, procurando-se assegurar a necessária largura à plataforma das estradas, de modo a aten-. der-se às exigências, sempre crescentes, do trânsito.
+
+São porém com frequência requeridas licenças para ampliação ou modificação de prédios e de vedações marginais às estradas que se encontram a distâncias inferiores às que estão fixadas no mencionado decreto, e não há inconveniente em as conceder desde que as obras não prejudiquem a visibilidade nem se preveja a necessidade da sua demolição imediata para beneficiação da plataforma da estrada. É indispensável todavia acautelar os interêsses do Estado, e para isso torna-se necessário evitar que, mais tarde, êste fique obrigado a pagar a indemnização correspondente ao aumento de valor daê obras autorizadas, por motivo de qualquer alargamento que venha a impor-se para melhorar as condições de trânsito.
+
+E como êste objectivo só pode atingir-se desde que, para os efeitos da sua inscrição no registo predial, se considere como ónus real a renúncia dos proprietários à respectiva indemnização;
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Nos prédios ou vedações marginais das estradas nacionais que se encontrem situados a distâncias do respectivo eixo inferiores às fixadas no artigo 1.º do decreto n.º 27:679, de 4 de Maio de 1937, as obras que não sejam destinadas à sua conservação só são permitidas se os proprietários se obrigarem a não exigir qualquer indemnização pelo aumento de valor que delas resultar.
+
+§ único. À obrigação assumida pelos proprietários nos termos dêste artigo é considerada como ónus real para os efeitos do n.º 2.º do artigo 180.º do Código do Registo Predial.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Maio de 1938. — AnTÓNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manud Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

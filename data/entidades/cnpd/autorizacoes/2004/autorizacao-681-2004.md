@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8865
 title: Autorização da CNPD n.º 681/2004
 short_title: null
-summary: TELES E PEREIRA, CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO — Videovigilância
+summary: '[nome], CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TELES E PEREIRA, CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO'
+- 'Entidade: [nome], CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 822/04
 AUTORIZAÇÃO N. 681/2004
-I.1. Teles e Pereira, Consultadoria em Tecnologias de Informação,
+[nome], Consultadoria em Tecnologias de Informação,
 Lda veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações, nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.

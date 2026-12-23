@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2657-1916-269622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2657-1916-269622
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/19900/09210921.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2747d7703d6e7682eb6d578a8aabd36176f4dea765d5b41b0f488faf77408de7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:49Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2657
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19900/09210921.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19900/09210921.pdf)
+
+Tendo a experiência demonstrado que alguns sargentos ficam em grande desigualdade relativamente a cabos e soldados para admissão à frequência das Escolas Preparatórias de Oficiais Milicianos, e havendo o estado maior do exército, ponderado essa circunstância, assim como a de haver falta de praças para se obter o efectivo em oficiais necessário à mobilização de oito divisões, e proposto para se providenciar convenientemente; atendendo ao que neste sentido me representou o Ministro da Guerra e usando das autorizações concedidas pelas leis que fundamentaram o deereto n.º 2:367, de 4 de Maio do corrente ano: hei por bem, ouvido o Conselho de Ministros, dêcretar o seguinte:
+
+Artigo 1.º Que no final da alínea a) do artigo 11.º do decreto n.º 2:367, de 4 de Maio do corrente ano, se acrescente: «ou que tenham obtido aprovação no 1.º ano dos cursos dos Institutos Industriais, Comerciais e de Agronomia, que não exijam para a respectiva matrícula o curso dos liceus».
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Setembro de 1916. — BeexaxDINO MACHADO —- José ' Mendes Ribeiro Norton de Matos.

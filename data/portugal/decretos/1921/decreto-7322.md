@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7322-1921-361714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7322-1921-361714
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03400/01260126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f01d87dbf498ccfd89fbdc0fd8bb95ddcaf91356a15962a732a77b19a875af5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:33Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7322
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01260126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01260126.pdf)
+
+Havendo ainda algumas entidades exploradoras de rêdes de distribuição do energia eléetrica que não cumpriram o disposto no artigo 5.º do decreto n.º 6:986, de 29 de Setembro de 19020; ' : |
+
+E tornando-se necessário o urgente concluir o recebimento das taxas de fiscalização relativas ao ano findo:
+
+Hei por bem, dentro da faculdade concedida pelo ar: tigo 474.º da organização dos serviços postais, telegráficos, telefónicos, sematóricos e da fiscalização de indústrias eléctricas, aprovada pelo decreto com fôrça do lei n.º 5:786, do 10 de Maio de 1919, decretar o seguinte:
+
+Artigo 1.º As entidades concessionárias, proprietárias ou exploradoras de rêdes cléctricas do primeira, segunda ou terceira crtegoria, às quais cumpre, nos ter: mos do artigo 5.º do decreto n.º 6:986, de 29 de Setembro de 1920, enviar à Direcção dos Serviços Electrotécnicos e do Muterial da Administração Geral dos Correios e Telégrafos as listas dos consumidores de energia eléctrica das respectivas rêdes, deverão remeter as listas referentes ao ano findo, de forma a darem entrada naquela Direcção dentro de quarenta dias, à contar da data do presente decreto.
+
+Art. 2.º As mesmas entidades procederão em conformidade com o artigo 5.º do citado decreto n.º 6:986, relativamente ao ano de 1921, enviando até 30 de Abril as listas referidas a 1 de Janeiro do mesmo ano.
+
+Art. 3.º À cobrança das taxas de fiscalização relativas a 190291 será efectuada nos termos do 8 2.º do ar- tigo 5.º do citado decreto n.º 6:986.
+
+Art. 4.º Aquele que deixar de cumprir o disposto no presente decreto ou no docreto n.º 6:178$, de 29 de Setembro de 1920, os quais modificam algumas disposições do regulamento das concessões do licenças para o estabelecimento e explorações de instalações eléctricas, aprovado por docreto de 30 de Novembro de 1912, incorrerá na pena de multa cominada no artigo 96.º do referido regulamento, seguida de intimação para satisfazer à prescrição respectiva. :
+
+§ único. À multa minima só será aplicada na primeira infracção.
+
+Os Ministros do Interior, Justiça e des Cultos, Finanças e Comércio e Comunicações assim o tenham centendido e fuçam executar. Paços do Govêrno da República, 417 do Fevereiro do 1921.- ANTÓNIO JOSÉ DE ALMEIDA—-Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Cardoso — Francisco Pinto da Cunha Leal — António Joaquim Ferreira da Fonseca. |

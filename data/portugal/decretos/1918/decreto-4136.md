@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4136-1918-404325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4136-1918-404325
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08600/04490449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 78c59fb2a46de066432e80a4d429eaa23fc310065fcdfe73cb3c364ee5a0d207
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:00Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4136
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08600/04490449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08600/04490449.pdf)
+
+Atendendo a que o decreto n.º 3:307 criou as enfermeiras militares e
+
+Considerando a necessidade de regulamentar o seu uniforme;
+
+Hei por bem decretar, sob proposta do Ministro da
+
+Guerra, o seguinte:
+
+Artigo 1.º As enfermeiras militares terão dois unifor-
+
+Uniformes a que se refere o decreto supra mes, um para serviço hospitalar, n.º-1, e outro para passeio e serviço exterior, n.º 2.
+
+Art. 2.º O uniforme n.º 1 compor-se há de saia, blusa, avental e toncado de tecido branco (fig. 1).
+
+Art. 3.º O uniforme n.º 2 será constituido por chapéu, saia,. chemisette e casaco, sendo a 1.º, 2.º e última peças de tecido einzento idêntico ao regulamentado. para os oficiais, sendo permitido o use da gabarbine da mesma côr, é a: chemisette em tecido branco de algodão ou lã (fig. 2). “8 único. À saia terá 'o comprimento necessário para que o seu bordo inferior não diste do. solo mais de 0,20.
+
+Art. 4.º Como abafo usarão um casaco bem forrado, em tecido impermeabilizado da mesma côr, ou kaki se não houver a côr regulamentada (fig. 3).
+
+Art. 5.º O calçado será, para o uniforme n.º 1, sapatos abotinados brancos sem salto ou com salto o máximo de 0,01, e para o n.º 2, botas atacadas de cabedal de côr natural ou amarela tendo e cano de altura 07,25 e q salto o máximo 07,03, devendo o seu formato ser direito.
+
+Art. 6.º O único distintivo das enfermeiras será a cruz de Genebra sôbre fundo branco, devendo para q uniforme n.º 1 ser em pano e para o n.º 2 em esmalte sôbre metal, de 0",03, formando broche, que será colocado no chapéu e no rebuço do casaco do lado esquerdo.
+
+Art. 7.º As enfermeiras admitidas terão, quando chamadas ao serviço, direito, por uma só vez, ao abono para tardamento estipulado para os aspirantes a oficiais médicos milicianos pelo decreto n.º 2:618, de 13 de Setembro de 1916, publicado em Ordem do Exército n.º 18, 1.º série, do mesmo ano.
+
+O Ministro da Guerrá o faça publicar. Paços do Govêrno da República, 13 de Abril de1918.— Sidónio Pais:

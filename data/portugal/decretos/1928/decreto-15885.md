@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15885-1928-585589
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15885-1928-585589
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/19400/17551755.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:24:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab384c87c9e89317e7022cd90aff59143022bcf22e5ca64ea2b149463fda488f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:24:08Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15885
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/19400/17551755.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/19400/17551755.pdf)
+
+Sendo necessário, para execução do disposto no artigo 4.º do decreto n.º 15:809, de 23 de Julho de 1928, estabelecer as normas a que tem de obedecer a eleição dos dois vogais do Conselho de Inspecção das Miséricórdias, a que se refere a última parte do referido artigo ; |
+
+“Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, e sob proposta do Ministro do Interior :
+
+Hei por bem decretar o seguinte:
+
+- Artigo 1.º À eleição dos dois representantes das Misericórdias, de que trata a última parte do artigo 4.º do decreto n.º 15:809, obedecerá aos seguintes preceitos:
+
+a) Os provedores das Misericórdias que, ao abrigo da disposição 8.º, queiram usar do sea direito de voto enviarão ao director geral de Assistôncia até as quinze horas do dia 31 de Agosto do corrente ano, em sobrescritos fechados e lacrados, com a competente indicação exterior do fim a que o mesmo se destina, uma lista contendo os nomes dos dois provedores ou funcionários superiores das Misericórdias por êles escolhidos; ' b) No dia 1 de Setembro próximo, pelas quinze ho-Tas,.perante o director geral de Assistência, que será o Vresidente do Conselho de Inspecção das Misericórdias, . e os dois representantes destas corporações nomeados pelo Ministro do Interior nos termos do disposto no citado artigo 4.º do decreto n.º 15:809, proceder-se há à abertura dos sobrescritos referidos na alínea anterior, realizando-se em seguida a contagem dos votos, de que se lavrará a competente acta, que, para conhecimento dos interessados, será publicada no Diário do Govêrno;
+
+c) O presidente do Conselho de Inspecção das Misericórdias nomeará dois funcionários da Direcção Geral de Assistôncia a fim de servirem de escrutinadores; .
+
+“ d) A posse dos membros do Conselho de Inspecção das Misericórdias será conferida pelo Ministro do Inte-, rior.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 18 de Agosto de 1928. — ANTÓNIO Óscar DE FRAGOsO CARMONA — José Vicente de Freitas.

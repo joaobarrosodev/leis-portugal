@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4016-1924-545213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4016-1924-545213
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10300/06360636.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f218afb84d384ed57c92726f9984b02838787d20c7a71496b04ff48934e8fdaf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:38Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4016
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10300/06360636.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10300/06360636.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das águas minero-medicinais, aprovado por decreto de 5 de Julho de ' 1894, e em conformidade com o parecer do Conselho Superior de Minas e Serviços Geológicos (Secção de Águas), seja aprovado o aumento de preçário para aplicações terapêuticas o bigiénicas das nascentes das águas minero-medicinais Caldas de Aregos, situadas na freguesia de Anreade, concelho de Resende, distrito de Viseu, como foi requerido pela concessionária Companhia das Aguas das Caldas de Aregos, e conforme a tabela junta:
+
+Tabela de preços
+
+Inscrição para uso de águas. . . ....cccc.. 2850 Banhos de imersão de Li classe. .... ... cc... 2800 Banhos de imersão de 2.º classe. . .......... 1850 Banhos de imersão de 3.º classe. . . . cc... 1500 Duche, 1.º classe +... .lccccccvcc 2800 Duche, 2º classe .....cccclclcccc 1850 Imersão de 1.º classe (série de 10 banhos) . . ..... 18300 Imersão de 2.º classe (série de 10 banhos) +... .... 13300 Duche de 1.º classe (série de 10 banhos). +... ..... IS8gUO Duche de 2.º classe (série de 10 banhos). +... ..... 13800 Irrigações ...ccccccclciccarcva 280 Pulverizações. , cc ccccl a 880 Inalações. . ....cccscsocs rr. g80 Banhor delodo . ....cclcclccccl rs 3300 Banhos de vapor totais. . ... toc. 2800 Banhos de vapor parciais. . . ...ccccccc. 2800
+
+Paços do (Govêrno da República, 10 de Maio de 1924. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque. —— Deca

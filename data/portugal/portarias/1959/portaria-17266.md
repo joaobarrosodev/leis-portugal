@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17266-1959-432836
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17266-1959-432836
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:25:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85e58c1f4cee7f487304843b6a8d76c0bba0f3f2b1e7e9f2ccbc34b2a6f6ea1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:25:41Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17266
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf)
+
+Considerando que o artigo 6.º, alínea c), do Decreto-Lei n.º 41 957, de 13 de Novembro de 1958, fixou em 40:000.000$% a participação das províncias ultramarinas de Angola e Moçambique no capital inicial do Banco de Fomento Nacional;
+
+“Tornando-se necessário habilitar aquelas províncias com os recursos financeiros indispensáveis à satisfação do encargo indicado: '
+
+Manda o Governo da República Portuguesa, pelo - Ministro do Ultramar, nos termos dos artigos 11.º, alí-* nea h), 13.º e 16.º do Decreto n.º 35 770, de 29 de Tulho de 1946, conjugados com o artigo 5.º do Decreto º 40 712, de 1 de Agosto de 1956, o seguinte:
+
+AL º Que o Governo-Geral de Angola abra um crédito especial da importância de 20:000. 0008, tomando como contrapartida os saldos das contas de exercícios findos, destinado a «Outras despesas extraordinárias — Parti- i eipação no capital de Banco de Fomento Nacional».
+
+2.º Que o Governo-Geral-de Moçambique abra um crédito especial da importância de 20:000.000$8, tomando "como contrapartida os saldos. das. contas de exercícios: findos, -destinado a «Outras despesas extraordinárias — Participação no > capital do Banco de Fomento Nacional». :
+
+Ministério. do Ultramar, 14 de Julho ,de- 1959. — Pelo Ministro do Ultramar, Carlos Krus A becastis, Sub-« secretário de listado do Fomento Ultramarino.
+
+Para ser publicada no: Boletim Oficial de Angola e Moçambique. — Carlos À becasts:

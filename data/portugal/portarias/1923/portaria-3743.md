@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3743-1923-320568
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3743-1923-320568
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/19400/10321032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:54:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c982b2616ba796e99f5b0a322be93cd1434d0ee38bce7021f9db27b9550b45f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:54:36Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3743
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19400/10321032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19400/10321032.pdf)
+
+Suscitando-se dúvidas, por parte de alguns governadores das províncias ultramarinas, quanto às regalias a conceder aos funcionários de nomeação provisória ou interina;
+
+Considerando o disposto na secção 1.º da base 99.º da orgavização aprovada pelo decreto n.º 7:008, de 9 de
+
+Outubro de 1920, que muito expressamente determina que as nomeações de todos os funcionários coloniais que não tenham sido precedidas de concursos são de carácter provisório durante dois anos;
+
+E, assim, não podendo a estes funcionários ser concedida a regalia de, antes de terminado Este período, virem
+
+TEIA AGRADA AADAAMAMARA MNA RARA à metrópole, seja a que pretexto fôr, sem perda de direitos que lhes assistem e exonerados dos respectivos lugares;
+
+Considerando ainda o que a tal respeito se acha preceituado: .
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, chamar a atenção dos Altos Comissários e governadores das províncias ultramaripas para a rigorusa observância do que se acha estabelecido na portaria ministerial de 13 de Outubro de 1900, ficando na inteligência de que nenhum funcionário de nomeação provisória ou interina poderá vir à metrópole, sob que pretexto fôr, sem que tenha completado dois anos de serviço efectivo no cargo que esteja ocupando.
+
+Paços do Govêrno da República, 8 de Setembro de 1923. —O Ministro das Colónias, Alfredo Rodrigues Gaspar.
+
+DESSE SECA VOSO SOS covas ce coco soco

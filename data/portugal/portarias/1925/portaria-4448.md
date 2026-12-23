@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4448-1925-213988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4448-1925-213988
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/14700/07510751.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:35:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6286349f270d068d28e60875cd8e8c05372e0f2c1805b63629f9822a43a7009a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:35:17Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4448
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/14700/07510751.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/14700/07510751.pdf)
+
+Convindo esclarecer algumas disposições regulamentares sôbre serviços de exames, a fim de que em todos os liceus sejam interpretadas pela mesma forma; é
+
+Atendendo ao disposto no artigo 4.º da lei n.º 1:369, de 21 de Setembro de 1922:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que na organização dos júris e serviços de exames dos liceus sejam observadas as normas seguintes: .
+
+a) Os júris de exame de admissão a classes e de exames singulares serão constituídos, de preferência, pelos professores efectivos que no presente ano escolar “não tenham regido classes de exames, cumprindo a estes professores prestar serviço nesses ou noutros júris duranto o mês de Julho, salvo se estiverem impedidos por virtude de qualquer disposição legal;
+
+b) Os professores que, como delegados dos reitores, nos termos da lei n.º 1:369, de 21 de Setembro de 1922, presidam a júris de exames terão sempre a seu cargo o interrogatório de uma ou mais disciplinas nos respectivos júris;
+
+c) Aos professores de desenho e de inglês que façam parte dos júris de exame de passagem à 2.º secção do curso geral só serão abonadas, respectivamente, as gratificações correspondentes aos serviços prestados até a votação das provas escritas ou aos dias em que nos respectivos turnos entrem alunos estranhos ao liceu;
+
+d) Aos professores que designados pelos reitores, nos termos do § único do artigo 187.º db regulamento em vigor, tenham a seu cargo os interrogatórios de geografia ou matemática, português ou filosofia nos cursos complementares serão abonadas, qnando nesses júris não tenham outros interrogatórios, as gratificações correspondentes aos dias em que os alunos prestem aquelas provas.
+
+Paços do Govêrno da República, 30 de Junho de 1925.-0 Ministro da Instrução Pública, Rodolfo Xavier da Silva.
+
+DECIDE DOCA TDT O

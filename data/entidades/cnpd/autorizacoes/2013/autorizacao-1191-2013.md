@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51602
 title: Autorização da CNPD n.º 1191/2013
 short_title: null
-summary: ELSA MARIA OLIVEIRA FERREIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELSA MARIA OLIVEIRA FERREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.°
 //9/12013
-Elsa Maria Oliveira Ferreira veio notificar um tratamento de dados de videovigilância.
-(Casais de Almodolim - Ponte do Celeiro, 2005-260 Santarém)
+[nome] veio notificar um tratamento de dados de videovigilância.
+([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na sala (zona de mesas) e entrada.
 Através da deliberação n.º 61/2004, de 19 de abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens na sala (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Elsa Maria Oliveira Ferreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

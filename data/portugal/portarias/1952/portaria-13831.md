@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13831-1952-596909
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13831-1952-596909
+  content_url: https://files.diariodarepublica.pt/1s/1952/02/02500/02740274.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cbf9b27e8be41192f0af99bfe02ecf99c139a08562839c5f6efd534d8708954
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:46Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/02500/02740274.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/02500/02740274.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, nos termos do artigo 12.º do Regulamento de 23 de Março de 1869, e para efeitos do Decreto n.º 30:295, de 22 de Fevereiro de 1940, designar a letra 7 para servir durante o período que decorre de 1 de Maio do corrente ano a 30 de Abril de 1953 no afilamento de todos os pesos, medidas e mais instrumentos de pesar ou medir, executado em todos os concelhos do Pais, à excepção do de Lisboa, onde a mesma letra principiará a ser empregada em 1 de Março, data em que no dito concelho terá início a época de aferição, conforme o que está estabelecido no 8 único do artigo 1.º do citado Decreto n.º 30:295, de 22 de Fevereiro de 1940. .
+
+O que se comunica a todos os governadores civis dos distritos do continente e ilhas adjacentes e a todas as delegações da Inspecção-Geral dos Produtos Agricolas e Industriais, para seu conhecimento e para que o façam constar às câmaras municipais dos respectivos concelhos.
+
+Ministério da Economia, 4 de Fevereiro de 1952. — O Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

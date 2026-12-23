@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30796
 title: Autorização da CNPD n.º 4151/2011
 short_title: null
-summary: LAUDEMIRO DA SILVA CARVALHO — Videovigilância - Residencia
+summary: '[nome] — Videovigilância - Residencia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAUDEMIRO DA SILVA CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 5399/09
 AUTORIZAÇÃO N.° 4151 /2011
-Laudemiro da Silva Carvalho veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita no Lugar Meio do Povo, em Poaires.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita no [morada].
 O sistema é constituído por 2 câmaras que abrangem a frente da moradia. O responsável pelo tratamento declarou que «por inerência de as portas da casa estarem a dar acesso à via pública, as câmaras seriam orientadas para a visualização do acesso a essas portas com o mínimo possível da via pública».
 Mais declarou que as câmaras não captam imagens de 'trabalhadores nem de residências vizinhas.'
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ Em face da finalidade, o tratamento deve apresentar-se como adequado, pertinente
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, as câmaras devem ser recolocadas de forma a não captarem a via pública mas apenas as portas de acesso à residência.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Laudemiro da Silva Carvalho 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74247
 title: Autorização da CNPD n.º 1644/2015
 short_title: null
-summary: 'Fernanda Manuela Loureiro — Estudo intitulado "Satisfação da Criança em Idade Escolar Hospitalizada e dos seus Pais
-  com Cuidados de Enfermagem: Construção de um modelo de Assistência".'
+summary: '[nome] — Estudo intitulado "Satisfação da Criança em Idade Escolar Hospitalizada e dos seus Pais com Cuidados de
+  Enfermagem: Construção de um modelo de Assistência".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernanda Manuela Loureiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ ProceseS N. 164922014 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N. 1644 12015 1. Pedido
-Fernanda Manuela Loureiro, no âmbito da sua Tese de Doutoramento em
+[nome], no âmbito da sua Tese de Doutoramento em
 Enfermagem pelo Instituto de Ciências da Saúde da Universidade católica Portuguesa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado ¿Satisfação da
 Criança em Idade Escolar Hospitalizada e dos seus Pais com Cuidados de
 Enfermagem: Construção de um Modelo de Assistência ".
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Fernanda Manuela Loureiro;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado &Satisfação da Criança em Idade Escolar Hospitalizada e dos seus Pais com Cuidados de Enfermagem: Construção de um Modelo de
 Assistência ";
 Categoria de Dados pessoais tratados:

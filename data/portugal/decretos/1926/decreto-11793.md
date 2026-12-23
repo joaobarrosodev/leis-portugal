@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11793-1926-153943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11793-1926-153943
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13800/06350635.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 74d5241bc48c44d5356f2673ed2ffdf2e3d2076c72f6860371d175aa33a36762
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:18Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13800/06350635.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13800/06350635.pdf)
+
+Em nome da Nação, o Covêrno da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É transferida do capítulo 8.º da despesa extraordinária da proposta orçamental do Ministério da Gnerra para o ano económico de 1925-1936 «Melhorias de vencimentos a operários -dos estabelecimuntos fabris do Ministério da Guerra» para o capítulo 2.º da mesma classe de despesa e da mesma proposta orçamental «Melhorias de vencimentos no pessoal múlitar e civil do Ministério da Guerra» a quantia de 1:500.000$.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a' todas as 'antoridades a quem o conhecimento e execução do presente decreto .com fora de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goxêrno da República, em 29 de Junho de 1926. Manuel de Oliveira Gomes da Costa — António Claro — Manuel Rodrigues Júnior — Filomeno da Câmara Melo Cabral — Jaime Afreixo — António Óscar de Fragoso Curmova — Abilio Augusto Valdes de Passos e Sousa — Armando Humberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

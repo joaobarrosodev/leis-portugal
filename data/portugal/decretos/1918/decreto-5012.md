@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5012-1918-182588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5012-1918-182588
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/25900/20412041.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3257c60f9e18ee8625915dc993bb4212dd42c8eea0a9371ea9cf42d2d150f215
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:48Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5012
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20412041.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20412041.pdf)
+
+Atendendo ao que representou a mesa administrativa da Celestial Ordem Terceira da Santissima Trindade, da cidade do Pôrto;
+
+. Vistas as informações oficiais e o disposto no artigo 438.º do Código Administrativo:
+
+Hei por bem, sob proposta do Secretário de Estado do Trabalho, aprovar o novo quadro e respectivos vencimentos anuais do seu pessoal, que com o presente decreto baixa assinado pelo mesmo Secretário de Estado, que assim o tenha entendido e faça executar, ficando desta forma revogado o quadro fixado por decreto de 21 de Outubro de 1916.
+
+Paços do Govêrno da República, 16 de Novembro de 1918. — Sipónio Pars — Henrique Forbes de Bessa.
+
+Quadro do pessoal da Celestial Ordem Terceira da Santissima Trindade, da freguesia de Santo Ildefonso, bairro oriental da cidade do Pôrto, a que se refere 0 decreto desta data
+
+Chefe da secretaria (0) . . cc cc ces 800800 anuais Oficial(a) .. cc cecilia ces 432800 » Amanuense (a)... ..cccc cera 360800 » Contínuo (4) . . cc. cics ls 240800 » Dois faenltativos, a 3008 cada um (a). +... 600400 » Quatro facultativos substitutos (4) . . . . +... -s
+
+Fiscal do hospital (b) . . . cc cc cc. 300400 » Enfermeiro (D) +... .ccccc cc. 120800 » Ajudante de enfermeiro (5). . . . . cc. 84800 » Enfermeira (b) . ... cc ccrccccres 120400 » Ajudante de enfermeira (b). . . . . «cc. 84800 » Director do Instituto (a). . . . .. cce... 240800 » Professor de instrução primária (a). . . +... 432800 » Três professores de instração primária, a 3304 cadaum (a) ....ccclica cas 990800
+
+Professora de lavores (0). . . . . 2. cc. 180200
+
+Professor de instrução militar preparatória (a). . 121800
+
+Professor de música e canto coral (9). . . ... a
+
+Capelão (D). . . cc cccccccr cena 120500
+
+Sacristão (a). . +... ecc e 216800
+
+Guarda-coveiro (4) +... cc Lrcas 216400 a) Empregados externos.
+
+b) Empregados internos.
+
+Paços do Govêrno da República, 16 de Novembro de 1918. — O Secretário de Estado do Trabalho, Henrique Forbes de Bessa.

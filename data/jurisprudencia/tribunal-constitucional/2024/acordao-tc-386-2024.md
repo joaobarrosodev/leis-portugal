@@ -285,7 +285,7 @@ O que significa que, relativamente ao arguido, o acórdão condenatório da Rela
 
 10.º
 
-Contrariamente, o demandado Gomes Pinho tinha a faculdade de recorrer da matéria cível, como, de resto fez, recurso esse que em nada tem que ver e que em nada se confunde com o recurso interposto pelo aqui arguido para o Tribunal Constitucional, como, aliás, resulta do disposto no artigo 400.º, n.ºs 2 e 3, do CPP.
+Contrariamente, o demandado [nome] tinha a faculdade de recorrer da matéria cível, como, de resto fez, recurso esse que em nada tem que ver e que em nada se confunde com o recurso interposto pelo aqui arguido para o Tribunal Constitucional, como, aliás, resulta do disposto no artigo 400.º, n.ºs 2 e 3, do CPP.
 
 11.°
 
@@ -351,7 +351,7 @@ Em consequência, e atento o disposto no artigo 75.º, n.º 1, da Lei Orgânica 
 
 O recurso foi interposto no dia 03.02.2022, pelas 17:50:30, ou seja, antes do termo do prazo (23:59:59).
 
-O MP labora em manifesto lapso ao confundir a posição processual do arguido com a do demandado cível Fernando Gomes Pinho, o qual interpôs recurso do mencionado acórdão proferido pela Relação de Coimbra, em 19.01.2022, o que fez, apenas e tão só, quanto à matéria cível, faculdade que lhe assistia.
+O MP labora em manifesto lapso ao confundir a posição processual do arguido com a do demandado cível [nome], o qual interpôs recurso do mencionado acórdão proferido pela Relação de Coimbra, em 19.01.2022, o que fez, apenas e tão só, quanto à matéria cível, faculdade que lhe assistia.
 
 Esclarecendo-se, uma vez mais, que, contrariamente ao que vem dito em 6. do parecer do MP, o arguido não interpôs qualquer recurso para o Supremo Tribunal de Justiça, uma vez que a decisão proferida pela Relação não admitia mais recursos, com exceção do que veio a interpor para o Tribunal Constitucional.
 
@@ -397,7 +397,7 @@ II – Fundamentação
 
 11. O Despacho Reclamado (cfr. supra 5), assentou sobre o fundamento de que o acórdão recorrido do TRC admitia recurso para o STJ, interposto e decidido, e que os recursos de constitucionalidade «apenas cabem de decisões que não admitam recurso ordinário». Tal entendimento foi sufragado pelo Ministério Público (cfr. supra 7) que, entre o mais, considerou que «[n]o caso vertente, é evidente que o recurso de constitucionalidade foi interposto em momento em que ainda não fora proferido o aresto do Supremo Tribunal de Justiça e, consequentemente, aquela não constituía, ainda a última palavra possível dentro da ordem jurídica dos tribunais comuns, não se encontrando, pois, esgotados todos os recursos ordinários admissíveis.»
 
-12. Em sede de Reclamação (cfr. supra 6.), o Reclamante invocou que relativamente à posição processual que ocupa, e quanto à matéria penal, lhe estava legalmente vedada a interposição de recurso para o STJ. Mais referiu que «[c]ontrariamente, o demandado Fernando Gomes Pinho tinha a faculdade de recorrer da matéria cível, como, de resto, fez, recurso esse que em nada tem que ver e que em nada se confunde com o recurso interposto pelo aqui arguido para o Tribunal Constitucional, como aliás resulta do disposto no artigo 400.º, n.ºs 2 e 3, do CPP».
+12. Em sede de Reclamação (cfr. supra 6.), o Reclamante invocou que relativamente à posição processual que ocupa, e quanto à matéria penal, lhe estava legalmente vedada a interposição de recurso para o STJ. Mais referiu que «[c]ontrariamente, o demandado [nome] tinha a faculdade de recorrer da matéria cível, como, de resto, fez, recurso esse que em nada tem que ver e que em nada se confunde com o recurso interposto pelo aqui arguido para o Tribunal Constitucional, como aliás resulta do disposto no artigo 400.º, n.ºs 2 e 3, do CPP».
 
 13. Admitindo-se que possa assistir razão ao Reclamante quanto à admissibilidade de recurso para o Tribunal Constitucional, por via da formação de caso julgado relativamente à [sua] responsabilidade criminal, o recurso interposto sempre seria inadmissível, sob o prisma de análise de outros legais pressupostos. A este respeito, pronunciou-se o Ministério Público, no seu parecer, ao referir não terem sido «suscitadas quaisquer questões normativas de inconstitucionalidade respeitantes a normas ou interpretações normativas que tenham constituído “ratio decidendi” da douta decisão impugnada, que impusessem ao Tribunal da Relação de Coimbra que, sobre elas, se pronunciasse». O ora Reclamante pronunciou-se quanto à posição assumida pelo Ministério Público, o que fez, conforme consta nos termos que se transcreveram (cfr. supra 8), aludindo ao expresso conhecimento, por parte do Tribunal a quo, das questões normativas, oportunamente suscitadas por parte do Reclamante.
 

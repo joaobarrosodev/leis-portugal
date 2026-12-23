@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31781-1941-345770
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31781-1941-345770
+  content_url: https://files.diariodarepublica.pt/1s/1941/12/29600/13721372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6c14a6db75890e39d23fbd9d27358d1ec7606a70c8ea358fab487afdc855c45
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:16Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31781
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29600/13721372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29600/13721372.pdf)
+
+Com fundamento no disposto no $& 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. No orçamento em vigor para 0 corrente ano económico do Ministério da Economia são autorizadas as seguintes transferências de verba, a fim de se fazer face às despesas a realizar com serviços clínicos e de hospitalização provenientes dos sinistros sofridos por jornaleiros ao serviço da Direcção Geral dos Serviços Florestais e Aquícolas e ocorrer às despesas com luz e aquecimento :
+
+CAPÍTULO 5.º
+
+Direcção Geral dos Serviços Florestais e Aqiicolas
+
+Dos artigos:
+
+102.º — Despesas de comunicações:
+
+1) Correios etelégrafos +... .... 3.000$00 5) Telefones. . ....cccc cc. 6.000,300 105.º — Outros encargos:
+
+2) Prémios e condecorações :
+
+b) Prémios em exposições e concur-
+
+SOS veccrcrr ea 2.000$00
+
+3) Despesas com serviços prestados na defesa preventiva contra fogos e.extinção de incêndios +... ..... 10.000$00 4) Subsídios a cofres ou organizações metropolitanas, coloniais ou estrangelras:
+
+c) Subsídios para exposições e con-
+
+CUrSOS. Lc cre 1.700$00
+
+22.700$00 Para os artigos:
+
+101.º— Despesas de higiene, saúde e confórto :
+
+1) Serviços clínicos e de hospitalização. . 10.000$00 2) Luz, aquecimento, água, lavagem e limpezã. cce rca mr 6.700$00 104.º — Encargos administrativos :
+
+5) Pensões a sinistrados e suas famílias 6.000$00
+
+22.700$00 Êste decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Dezembro de 1941. — AntóxiO Oscar DE Fragoso CARMONA — Antónto de Oliveira Salazar — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

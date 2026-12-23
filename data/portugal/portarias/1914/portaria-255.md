@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/255-1914-489569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/255-1914-489569
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/19000/10011002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1fca37976e48239247f7ae4b89f2982d9a2ded9c21fa54031b110e42e1ffb96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:27Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19000/10011002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19000/10011002.pdf)
+
+Tendo a firma comercial Viúva Macieira & Filhos requerido a transferência, para a Emprêsa Portuguesa de Navegação no Guadiana, do contrato (renováção) celebrado com o Govêrno da República em 6 de Junho de 1914 (Diário do Govêrno n.º 121, 1.º sério, de 20 de Julho de 1914) para, o serviço de carreiras de navegação a! vapor entre; Mértola: e Vilh Rial de Santo Antônio, com ebenta por Pomarão e Alcoutim, contrato que a dita firma assinou como segundo outorgante com o assentimento dos demais compartes da extinta Emprêsa Portúguesa de Navegação para o Algarve é Guadiana, conforme certidão autêntica da acta da sessão desta última Emprêsa de 1 de Maio de 1914: manda o mesmo (Govêrno, pelo Ministro da Marinha, que seja concedida a transferência do referido contrato para a Emprêsa Portuguesa de Navegação no Guadiana, parçaria marítima organizada por escritura de 26 de Agosto próximo passado, ficando esta sujeita a todas as condições e cláusulas do aludido contrato e às disposições da legislação vigente, muito especialmente às do Acto de Navegação de 8 de Julho de 1863 e da legislação que o substituir; e, consequentemente, que seja igualmente autorizada a transferência do depósito de 6008 feito pela firma requerente na Caixa Geral de Depósitos em 5 de Junho de 1914, averbando-se êste em nome da referida Emprêsa Portuguesa de Navegação no Guadiana.
+
+Dada nos Paços do Govêrno da República, e publicada em 17 de Outubro: de 1914.==0 Ministro da Marinha, Augusto Eduardo Neuparth.
+
+(Foram pagos, em estampilhas fiscais, o sêlo, emolumentos e adicionais devidos, na importância total de

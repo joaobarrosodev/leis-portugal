@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50739
 title: Autorização da CNPD n.º 263/2013
 short_title: null
-summary: EMILIO DUARTE HIPOLITO DE SÁ — Videovigilância - Instalalções - Rua do Paço - Almeirim
+summary: '[nome] — Videovigilância - Instalalções - Rua do Paço - Almeirim'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMILIO DUARTE HIPOLITO DE SÁ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 7693/10
 AUTORIZAÇÃO N.º 263 12013
 I - Pedido
-Emílio Duarte Hipólito de Sá veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar no seu estabelecimento comercial sito na Rua do Paço, 30 em Almeirim.
+[nome] veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar no seu estabelecimento comercial sito na [morada].
 Segundo informações fornecidas pelo requerente, o sistema é composto por duas câmaras fixas, que abrangem a área de exposição de armas, balcão de atendimento e entrada.
 Não existe comissão de trabalhadores.
 II - Análise
@@ -116,7 +116,7 @@ Proc. 7693/10 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6, e 117.°, n.° 2; alínea a), da Lei n.° 5/2006, de 23 de fevereiro, e artigo 12.°, n.º 8, da Portaria n.° 933/2006, de 8 de setembro e, ainda, artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Emílio Duarte Hipólito de Sa.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Proteção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

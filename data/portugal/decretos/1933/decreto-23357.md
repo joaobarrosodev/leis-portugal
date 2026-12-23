@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23357-1933-326689
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23357-1933-326689
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/28500/21502151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf6ca5102786a00d2ef30ce73f5e8cc75a9fe2ffef7af556546da52547e28a7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:48Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23357
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28500/21502151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28500/21502151.pdf)
+
+Tendo sido determinado que os adjuntos dos serviços: de agentes fisicos do Hospital da Marinha fôssem admitidos por concurso de provas públicas, necessário se torna regular essas provas, estabelecendo os preceitos da constituição do júri o programa das provas teóricas e práticas, definindo as matérias sôbre que devem incidir ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta .e eu promulgo o seguinte:
+
+Artigo 1.º O lugar de adjunto dos serviços de agentes fisicos do Hospital da Marinha passa a ser preenchido por concurso de provas públicas entre os médicos. navais primeiros tenentes tirocinados para o pôsto imediato, sendo a aptidão profissional julgada perante um júri nomeado pelo comandante geral da armada, composto pelo director do Hospital da Marinha, pelo encarregado daquele gabinete e por um médico radiologista, militar ou civil.
+
+Art. 2.º Os candidatos admitidos a concurso serão sujeitos a três provas, a saber:
+
+a) Exame radioscópico de um doente escolhido pelo júri;
+
+b) Interpretação de três provas radiográficas indicadas pelo júri, devendo os candidatos escrever o respectivo relatório, para, o que será concedido o período de hora e meia; finda esta prova, o candidato pode ser interrogado no assunto por qualquer dos membros do júri, durante 0 espaço máximo de meia hora para cada um;
+
+c) Prova escrita sôbre a matéria de um do seis pontos, tirado à sorte pelo n.º 1 dos candidatos, para o que será concedido o período de três horas.
+
+§ único. Estes pontos estarão patentes na Repartição de Saúde, por espaço de dez dias, antes das provas do concurso.
+
+Art. 3.º O júri votará separadamente para cada prova o apresentará o resultado, por valores, no Comando Geral da Armada, Repartição de Saúde, acompanhado da respectiva acta e das provas escritas.
+
+Art. 4.º À classificação dos candidatos será feita pela Comissão Técnica do Saúde Naval, sendo desde logo eliminados os candidatos que tiverem obtido uma média inferior a 10 valores.
+
+Art. 5.º O programa dos pontos a que se refere a alinea c) do artigo 2.º versa sôbre:
+
+N.º 1— Origem, natureza o propriedades dos raios catódicos;
+
+N.º 2-— Origem, natureza e propriedades dosraios X; N.º 3 — Qualidade e quantidade de radiações; métodos e aparelhos usados para as medir;
+
+N.º 4— Valor comparado da radiografia e da radioscopia; .
+
+N.º 6— Acção dos raios X sôbre os tegumentos;
+
+medidas de protecção;
+
+N.º 6 — Pesquisa e localização de corpos estranhos e métodos empregados.
+
+Art. 6.º Fica revogada a disposição do artigo 1.º do decreto n.º 16:484, de 9 de Fevereiro de 1929, na parte que se refere à forma de nomeação do adjunto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Dezembro de 1933. — Axtóxio Oscar DE Fragoso CARMONA — Aníbal de Mesquita Guimarãis.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65634
 title: Autorização da CNPD n.º 5336/2014
 short_title: null
-summary: Ana Sofia Narciso dos Santos — Consulta do proceso clínico de Ângelo de Lima.
+summary: '[nome] — Consulta do proceso clínico de Ângelo de Lima.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Narciso dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5336 12014
 Pedido
-Ana Sofia Narciso dos Santos notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de consultar o processo clínico de Ângelo de Lima (1872-1921), com vista à edição internacional de uma antologia científico-literária a propósito da comemoração dos 100 anos da Revista
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de consultar o processo clínico de Ângelo de Lima (1872-1921), com vista à edição internacional de uma antologia científico-literária a propósito da comemoração dos 100 anos da Revista
 Orpheu.
 Com essa finalidade, pretende a investigadora aceder ao processo clínico do poeta
 Ângelo de Lima, que esteve internado no Hospital Miguel Bombarda entre 1901 e 1921, arquivo que atualmente se encontra na posse do Hospital Júlio de Matos.
@@ -114,13 +114,13 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.º 7277/2014 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Sublinha-se que os direitos de personalidade, como seja o direito à honra e ao bom nome, não cessam com a morte, pelo que terá de ser balanceado o interesse desta investigação com a proteção dos interesses do titular dos dados (cf. n.º 1 do artigo 71.° do Código Civil). Assim, a investigadora Ana Sofia Narciso dos Santos apenas devera ter acesso à informação clínica pertinente para a realização da supra citada antologia literária relativa a Ângelo de Lima e desde que aquela informação tenha passado pelo crivo do profissional de saúde destacado para essa avaliação pelo Centro Hospitalar
+Sublinha-se que os direitos de personalidade, como seja o direito à honra e ao bom nome, não cessam com a morte, pelo que terá de ser balanceado o interesse desta investigação com a proteção dos interesses do titular dos dados (cf. n.º 1 do artigo 71.° do Código Civil). Assim, a investigadora [nome] apenas devera ter acesso à informação clínica pertinente para a realização da supra citada antologia literária relativa a Ângelo de Lima e desde que aquela informação tenha passado pelo crivo do profissional de saúde destacado para essa avaliação pelo Centro Hospitalar
 Psiquiátrico de Lisboa ou pela Comissão de Ética hospitalar.
 O fundamento de legitimidade indicado para o tratamento reside, nos termos das alíneas a) e c) do n.º 3 do artigo 7.° da LPD, na proteção de interesses vitais do titular dos dados incapaz de dar o seu consentimento e o tratamento de dados sensíveis manifestamente tornados públicos.
 Os dados pretendidos são adequados à prossecução da finalidade visada, e necessários e proporcionais a essa finalidade.
 Conclusão
 Assim, em conformidade com as disposições conjugadas das alíneas a) e c) do n.º 3 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.° da LPD, com a condição supra referida de prévia verificação dos dados a disponibilizar à investigadora pelo Centro Hospitalar Psiquiátrico de Lisboa, autoriza-se o tratamento de dados supra referido para a elaboração do estudo científico, nos termos seguintes:
-Responsável pelo tratamento: Ana Sofia Narciso dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: Consulta do processo clínico de Ângelo de Lima com vista à edição internacional de uma antologia científico-literária a propósito da comemoração dos 100 anos da Revista Orpheu.
 Categorias de dados pessoais tratados: Dados do processo clínico de Ângelo de Lima na posse do Hospital Júlio de Matos.
 Entidades a quem podem ser comunicados: Não há.

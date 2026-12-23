@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12693-1926-160881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12693-1926-160881
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8f16e9d05f85cfd17a081182c8789f2166127f53089c7b48b70d65b66509dfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:20Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf)
+
+Acontecendo por vezes que, por falta de pagamento, na época própria, de taxas pela renovação de registos de marcas ou prorrogação de depósitos de desenhos e modelos e de patentes de invenção, é declarada a caducidade dêsses diversos títulos da propriedade industrial;
+
+E parecendo justo conceder-se um período razoável para a regularização dêstes processos, quando não sejam prejudicados direitos de terceiros, exigindo-se porém o pagamento de taxas mais avultadas, para que os interessados não percam trabalhos e inutilizem despesas feitas em virtude dum simples descuido :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para, valer como lei, o seguinte:
+
+Artigo 1.º Té concedido aos proprietários de patentes do invenção, depósitos de desenhos ou modelos é registos de marcas que tenham caducado ou vierem a caducar por falta de pagamento de taxa o direito de revalidarem os respectivos títulos de patentes e depósitos, dentro do prazo de um ano, contanto que assim o requeiram, satisfaçam ao triplo da taxa cuja falta determinou a caducidade e se prove que não são prejudicados direitos de terceiros.
+
+§ 1.º Este prazo conta-se da data em que terminar a tolerância para o pagamento da taxa, mas a-prorrogação da validade é referida à data da concessão do título primitivo.
+
+8 2.º Os despachos sôbre as revalidações são dados pelo Ministro do Comércio e Comunicações, sob informação da Direcção Geral do Comércio e Indústria, e publicados no Boletim da Propriedade Industrial.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e,guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Novembro de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo— Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+ESCISOCICICDSDOS SESC SSD SOCOS Soa

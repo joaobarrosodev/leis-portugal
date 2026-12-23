@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:113923
 title: Autorização da CNPD n.º 14133/2017
 short_title: null
-summary: Maria Teresa Meneses Rebelo Antunes Sarmento — Finalidade Prescrição medicamentosa eletrónica
+summary: '[nome] — Finalidade Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Teresa Meneses Rebelo Antunes Sarmento'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 14133/2017
 I - Pedido
-Maria Teresa Meneses Rebelo Antunes Sarmento notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição medicamentosa eletrónica.
 Os dados pessoais objeto de registo são os seguintes: nome, morada, telefone, telemóvel, email, fotografia, n.º de beneficiário, e data de validade, n.º do SNS, n.º NISS, n.º da apólice, n.º CESD, data de nascimento, estado civil, nacionalidade, profissão, NIF, n.° de BI, filiação, sexo, comparticipação de medicação, motivo de isenção de taxa moderadora, nome do médico, morada, telefone, telemóvel, email, fotografia, n.° de cédula da ordem dos médicos, e especialidade clínica.
 Há entidade subcontratante: F3M - Information Systems, S.A., com sede no Edifício F3M, Rua de Linhares, 4715 - 435 Braga.
 Os dados são recolhidos de forma direta, presencialmente.
 Há comunicação de dados a terceiros, para a ACSS, no âmbito da prescrição eletrónica de medicamentos, sendo enviada a informação de acordo com as especificações desta entidade.
 Não existem interconexões de tratamentos nem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, na morada Rua Marechal Humberto Delgado, n.° 1458, 4780 -039 Areias.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, na morada [morada].
 Pretende-se a conservação dos dados pelo prazo de 2 anos.
 São indicadas medidas de segurança físicas e lógicas.
 II - Apreciação
@@ -163,7 +163,7 @@ Quanto a conservação dos dados deve a Requerente respeitar o prazo máximo de 
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto no n.º 4 do artigo 7.° e do artigo 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Maria Teresa Meneses Rebelo Antunes Sarmento;
+Responsável: [nome];
 Finalidade: prescrição medicamentosa eletrónica;
 Categorias de dados pessoais tratados: nome, morada, telefone, telemóvel, email, fotografia, n.º de beneficiário, e data de validade, n.º do SNS, n.º NISS, n.º da apólice, n.º CESD, data de nascimento, estado civil (facultativo), nacionalidade, profissão (facultativo), NIF, n.° de BI, filiação (facultativo), sexo, comparticipação de medicação, motivo de isenção de taxa moderadora, nome do médico, morada, telefone, telemóvel, email, fotografia, n.° de cédula da ordem dos médicos, e especialidade clínica, local de prescrição ou respetivo código, identificação do médico prescritor incluindo o número de cédula profissional e, se for o caso, a especialidade, nome e número de utente, Entidade financeira responsável e número de beneficiário, acordo internacional e sigla do país, quando aplicável, regime especial de comparticipação de medicamentos, nos termos previstos nos n.ºs 8 e 9 do artigo 6.°, se aplicável, denominação comum internacional da substância ativa, dosagem, forma farmacêutica, dimensão da embalagem, número de embalagens, e se aplicável, designação comercial do medicamento;
 Entidade subcontratante: F3M - Information Systems, S.A., com sede no Edifício F3M, Rua de Linhares, 4715 - 435 Braga;

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3798-1918-404881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3798-1918-404881
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02200/00690069.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eddcd39bf0128e091ba6fa35284882da17183df0d13134b9000f5ece703140e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:23Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3798
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00690069.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00690069.pdf)
+
+Considerando que a classe dos oficiais médicos milicianos está sendo atingida pela mobilização numa idade muito superior à dos oficiais milicianos de outras armas e serviços;
+
+Considerando que, segundo a legislação em vigor, a chamada por escalões altera de um modo sensível o critório da idade que deve prevalecer na nomeação dos oficiais médicos milicianos para efeito de mobilização e serviço de campanha: o Govêrno da República Portuguesa decreta, para valer com lei, o seguinte:
+
+Artigo 1.º Todos os oficiais médicos milicianos que ainda não tenham atingido o ano civil em que completem 46 anos, e que estejam classificados pelas juntas como prontos para todo o serviço militar, serão nomeados por ordem de idades, a começar pelos mais modernos, quando chamados para mobilização e serviço de campanha, independentemente do escalão a que pertençam pela sua situação militar.
+
+§ único. A escala de idades será organizada nos termos do artigo 6.º, seus números e § único do decreto 2:658, de 30 de Setembro de 1916.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e à. execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro da Gmerra o faça publicar. Paços do Govêrno da República, 26 de Janeiro de 1918. — O Ministro da Guerra, Sidónio Pais.
+
+SEDEGDSISLSLSIDGSSDSDIDS eo

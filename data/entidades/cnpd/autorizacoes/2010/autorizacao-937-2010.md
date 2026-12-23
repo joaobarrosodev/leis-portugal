@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21992
 title: Autorização da CNPD n.º 937/2010
 short_title: null
-summary: JOSÉ MÁRIO PEREIRA MESQUITA — MedicineOne
+summary: '[nome] — MedicineOne'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MÁRIO PEREIRA MESQUITA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n. 5182/2009
 AUTORIZAÇÃO N° 93712010
-I. O pedido 1. José Mário Pereira Mesquita no âmbito do software MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clinico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico.
+[nome] MedicineOne, que possibilita o registo e interligação de toda a informação relacionada com um episódio clinico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, notificou um tratamento de dados pessoais, com a finalidade de gestão do processo clínico.
 O software MedicineOne é composto de vários módulos que permitem as seguintes operações:
 1. Registo dos dados administrativos do utente;
 2. Registo da actividade clínica relacionada com cada episódio;
@@ -129,7 +129,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 27°, n.ºs1 e 4, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: HHP - José Mário Pereira Mesquita 2. Categorias de dados pessoais tratados: Nome, n.° do processo, n.° de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, dados dos MCDT's, dados sobre os medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita - renovável/ não renovável) - regime especial de comparticipação, 3. Finalidade: gestão do processo clínico.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, n.° do processo, n.° de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, dados dos MCDT's, dados sobre os medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita - renovável/ não renovável) - regime especial de comparticipação, 3. Finalidade: gestão do processo clínico.
 4. Entidades a quem podem ser transmitidos: IGIF, no âmbito do Sistema de Conferência de
 Facturas de Medicamentos;
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação escrita ou pessoal.

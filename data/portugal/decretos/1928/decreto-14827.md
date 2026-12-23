@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14827-1928-263927
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14827-1928-263927
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/00400/00290030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c811efb47e26ce951441083d17d19d4bee88936744ec86697b40a4ac61e35357
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:54Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14827
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00400/00290030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00400/00290030.pdf)
+
+“Considerando que ao director geral efectivo da Secretaria da Junta do Crédito: Público são'devidos nesta qualidade os vencimentos de Setembro a Novembro de 1926; “ Considerando que nos mesmos meses foram tais vencimentos abonados a um! chefe de repartição, nomeado por decreto de-5 de Abril de 1924, publicado em 17, para exercer as funções de director geral interino ;
+
+Considerando que. não é justo nem equitativo que o proprietário do cargo fique privado dos-vencimentos respeitantes àqueles meses ; .
+
+Considerando porém que no orçamento respectivo sômento existia verba para pagamento dos vencimentos à um director geral;
+
+Usando da faculdade que me confere o n.º 2.º do ar. tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É inscrita no orçamento do Ministério das Finanças decretado para o ano económico de 1926-1927, cm despesa extraordinária e em novo capítulo e artigo numerados respectivamente d44.º e 127.º, sob à rubrica . «Para pagamento dos vencimentos dos meses de Setembro a Novembro de 1926, do director geral efectivo da Junta do Crédito Público», a verba de 5.554$50, que se considera devidamente liquidada.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Janeiro de 1928. — AxtóxiIO ÓsCAR DE Fragoso CarxoNA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Oordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Jvens Ferraz —José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

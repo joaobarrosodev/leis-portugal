@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16797-1958-351731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16797-1958-351731
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/16800/07320732.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35bfd83fe29793268d4a80c14156f27d2cb49fe9a9bc6fec5d598f2fe189418b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:49Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16797
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16800/07320732.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16800/07320732.pdf)
+
+Reconhecendo-se a vantagem de uniformizar o serviço de matrícula e de registo dos automóveis do Estado e de que todos os actos que lhe dizem respeito, dependentes das Direcções-CGerais de Transportes Terrestres e dos Registos e do Notariado, sejam requeridos pela Direcção-Geral da Fazenda Pública, na sua qualidade de administradora dos bens do domínio privado do Estado e de encarregada da organização e manutenção do respectivo cadastro:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Justiça, das Finanças e das Comunicações:
+
+1.º Atribuir à Direcção-Geral da Fazenda Pública a intervenção no preenchimento das condições técnicas (serviços de viação) e jurídicas (serviços dos registos) dos veículos automóveis do Estado, incluindo os organismos autónomos e os de coordenação económica, Telativas à aquisição, registo e alienação, simples ou por troca, dos mesmos veículos. .
+
+2.º Exceptuar destas regras de competência os organismos que, pela natureza especial da sua função de carácter militar, possuam um serviço privativo de automóveis e tenham conveniência em movimentar directamente o registo dos carros que lhes estão adstritos. Os organismos compreendidos. neste número vêm a ser o Departamento da Defesa Nacional, os Ministérios da Marinha e do Exército, a Guarda Nacional Republicana, a Guarda Fiscal e a Polícia de Segurança Pública.
+
+3.º Que o registo de propriedade dos veículos do Estado seja feito a favor de «Estado Português», com a designação expressa do orgamismo a que o veículo está directamente afecto.
+
+Ministérios da Justiça, das Finanças e das Comunicações, 2 de Agosto de 1958. — O Ministro da Justiça, João de Matos Antunes Varela. — O Mimistro das Finanças, António Manuel Pinto Barbosa. — O Ministro das Comunicações, Manuel Gomes de Araújo.

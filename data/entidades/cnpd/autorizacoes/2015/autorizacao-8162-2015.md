@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81104
 title: Autorização da CNPD n.º 8162/2015
 short_title: null
-summary: Sónia Manuela Rodrigues Moreira — Estudo clinico
+summary: '[nome] — Estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Manuela Rodrigues Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 8162 12015
 I. Do Pedido
-Sónia Manuela Rodrigues Moreira notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional comparativo da prevalência de disfunção sexual feminina em mulheres diabéticas e não diabéticas e fatores associados.
 A amostra do estudo será constituída por 120 mulheres, com idades compreendidas entre os 17 e os 74 anos, em relação estável há pelo menos 1 ano, obtidas através da aleatorização simples a partir dos ficheiros clínicos de médicos de família da USF
 Torrão. Recrutamento será efetuado de forma oportunista em consulta e por contacto telefónico ou por correio postal.
@@ -117,7 +117,7 @@ Proc. n.º 17418/2014 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Sónia Manuela Rodrigues Moreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional comparativo da prevalência de disfunção sexual feminina em mulheres diabéticas e não diabéticas e fatores associados
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, escolaridade, situação profissional, estado civil), dados clínicos relacionados com o estudo, dados sobre a de função sexual, dados sobre estado depressivo e sobre crenças sexuais disfuncionais.
 Entidades a quem podem ser comunicados: Não há.

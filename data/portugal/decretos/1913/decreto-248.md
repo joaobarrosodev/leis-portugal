@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/248-1913-625844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/248-1913-625844
+  content_url: https://files.diariodarepublica.pt/1s/1913/12/28900/46934693.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:23:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1df7d0dc3887dac0fe7fcb76dc6b225001c2a70ec802e2b86526a01de34297f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:23:50Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 248
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/28900/46934693.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/28900/46934693.pdf)
+
+Tendo o regulamento para a fiscalização do ensino primário, de 23 de Agosto de 1911, determinado, no artigo 4.º, n.º 28.º, que compete aos inspectores de circunscrição nomear os serventes das escolas primárias de todos os graus; mas,
+
+Considerando que Este preceito regulamentar está em oposição com o n.º 4.º do artigo 47.º da Constituição Política da República Portuguesa, que determina 'ser da competência do Presidente da República prover, sob proposta dos Ministros, todos os cargos civis ;
+
+Considerando por outro lado que, determinando o artigo 64.º, n.º 5.º, do decreto, com fôrça de lei, de 29 de Março de 1911, ser incumbência das câmaras municipais nomear, transferir e demitir todo o pessoal docente das escolas de instrução primária, por maioria de razão lhes deve ser cometida a incumbência de nomear, transferir e demitir, nos, termos do respectivo regulamento, os serventes das mesmas escolas, não se justificando assim que essas atribuições pertençam ao Govêrno;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, decretar o seguinte:
+
+Artigo 1.º Compete às câmaras municipais nomear, transferir, exonerar e demitir os serventes das escolas de instrução primária.
+
+Art. 2.º Fica revogado o artigo 4º, n.º 23.º, do regulamento de 23 de Agosto de 1911.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República e publicado, em 11 de Dezembro de 1913. == Manuel de Arriaga== António Joaquim de Sousa Júnior.

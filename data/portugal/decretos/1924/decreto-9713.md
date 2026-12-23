@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9713-1924-543937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9713-1924-543937
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11300/07090710.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: edfdf06988d72b5b3a625d3d7f2ac73a0c4fb135c8077616370b9899c4233da9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:29Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11300/07090710.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11300/07090710.pdf)
+
+hei por bem decretar que à Junta da Freguesia de Casével, concelho e distrito, de Santarém, sejam cedidos definitivamente 2:000 metros quadrados de terreno do antigo passal do pároco, para construção das escolas de ensino primário geral, recreio dos alunos .e. residências dos professores, mediante a indemnização única, para os efeitos do citado artigo, de 2.000$, que serão pagos à Comissão Central do Exceução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Santarém, logo após a. publicação, deste decreto; obrigando-se.a cessionária a iniciar as construções no- prazo de um ano e a separar o terreno que lhe é cedido do do Estado por um muro de altura não inferior a metro e meio. fiste diploma será declarado sem efeito, sem que a entidade cessionária tenha direito a qualquer indemnização ou restituição, se ao terreno ou ao edificio fôr dado destino diverso do-indicado ou se qualquer das condições impostas deixar de ser cumprida. Voo
+
+O Ministio da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 22 de Maio de 1924. — ManveL Teixemra GoMEs — José Domingues: dus: Santos:

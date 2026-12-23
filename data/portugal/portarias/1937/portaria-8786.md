@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8786-1937-434435
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8786-1937-434435
+  content_url: https://files.diariodarepublica.pt/1s/1937/09/20800/09350935.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:28:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: babc9c1f9c6c47bb780f7553a98defc202945080d2f0ff0c5914a33cfbd1b7f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:28:03Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8786
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/20800/09350935.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/20800/09350935.pdf)
+
+Atendendo ao incremento que tomaram os serviços do Dispensário de Higiene da Armada, criado pelo decreto n.º 22:823, de 13 de Junho de 1933, para profilaxia e tratamento de doenças venéreas e sifilíticas dos oficiais e praças da armada, pelo que se torna necessário haver mais duas praças, como serventes, para os serviços daquele Dispensário: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que para o serviço do Dispensário de Higiene da Armada, criado pelo decreto n.º 22:823, de 13 de Junho de 1933, o número (le serventes seja elevado a três, recrutados de preterência entre as praças na situação de reforma, devendo as praças do activo recolher ao corpo de marinheiros à medida que forem sendo substituídas por reformadas.
+
+Ministério da Marinha, 6 de Setembro de 1937. — O Ministro da Marinha, Munitel Ortins de Bettencourt.

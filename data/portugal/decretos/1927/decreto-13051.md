@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13051-1927-461198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13051-1927-461198
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/01700/00980098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e8a3d608b45370663ce9fcba0be411ee8e693b9562f0322eb561f321a233470
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:47Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13051
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01700/00980098.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01700/00980098.pdf)
+
+Tendo-se suscitado dúvidas sôbre se os fornos de padaria incluídos na rubrica de fôrno de padaria ou de pastelaria nas aglomerações urbanizadas, da tabela I, que faz parte do decreto n.º 8:364, de 25 de Agosto de 1922, estão ou não sujeitos a licença dada pelo Ministério do Comércio e Comunicações; .
+
+Considerando que o decreto n.º 8:361, de 1 de Setembro de 1922, determina no seu artigo 69.º que as licenças para o estabelecimento de padarias e suas sucursais ou depósitos só serão concedidas depois de os respectivos serviços de fiscalização verificarem que o projecto ou instalação satisfaz às condições técnicas, higiénicas e de produção preceituadas nós regulamentos em vigor;
+
+Considerando que o mesmo decreto, no seu artigo 78.º, determina que, entre outras entidades, sejam agentes técnicos da fiscalização os engenheiros chefes das eircunserições industriais, actualmente dependentes do Ministério do Comércio e Comunicações;
+
+Considerando que até a presente data têm sido dadas licenças de instalação a várias padarias é suas sucursais, sem que às circunscrições industriais tenha sido dado conhecimento dessas licenças, para efeitos do licenciamento a que se refere o artigo 69.º citado; e
+
+Considerando ainda que as chaminés dos fornos de padaria estão sujeitas às disposições do decreto n.º 9:017, de 1 de Agosto de 1923, por serem chaminés industriais :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º As instalações de fornos de padaria nas aglomerações urbanizadas, quer estejam ou não sujeitas a regime especial, são obrigadas a possuir alvará de licença, dado pelo Ministério do Comércio oc Comunicações nos termos do decreto n.º 8:364, de 25 de Agosto de 1922.
+
+Art. 2.º O licenciamento dos fornos a que se refere o artigo anterior só será permitido depois da apresentação da respectiva licença para padaria, dada pelo Ministério da Agricultura.
+
+§ único. Para conveniente execução deste artigo o Ministério da Agricultura, por intermédio da Bolsa Agrícola, enviará sempre à Direcção Geral das Indústrias duplicados das licenças para padaria com forno, na mesma ocasião em que estas licenças forem concedidas.
+
+Art. 8.º À falta de licença para a instalação da chaminó dos fornos das mesmas padarias está sujeita às penalidades do decreto n.º 9:017, de 1 de Agosto de 1923.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto cum fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 18 de Janeiro de 1927. — António Oscar DE Fragoso CARMONA -— José Ribeiro Castanho — Manuel Rodrigues Júnior — Abilio Augusto Valdes de Passos e Sousa -— Jaime Afreixo — António Maria de Betiencouri Rodrigues — Júlio César de Carvalho Teiceira— João Belo-—José Alfredo Mendes de Magalhdes — Felisberto Alves Pedrosa.

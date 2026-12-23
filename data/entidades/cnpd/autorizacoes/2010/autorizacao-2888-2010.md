@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23741
 title: Autorização da CNPD n.º 2888/2010
 short_title: null
-summary: Manuel António Reis de Carvalho - Rua D. Sanho I — Videovigilância - Loja - Edifício Dallas - Vila Nova de Famalicão
+summary: '[nome] - Rua D. Sanho I — Videovigilância - Loja - Edifício Dallas - Vila Nova de Famalicão'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Manuel António Reis de Carvalho - Rua D. Sanho I'
+- 'Entidade: [nome] - Rua D. Sanho I'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.º 1422/07
 AUTORIZAÇÃO N.° 2888 12010
 I. O Pedido
-Manuel António Reis de Carvalho que se dedica ao comércio de alimentos para animais e animais, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua D. Sancho 1, Edifício Dallas, loja 4, Calendário, em Vila Nova de Famalicão.
+[nome] que se dedica ao comércio de alimentos para animais e animais, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem o interior do estabelecimento.
 II. Análise
@@ -101,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (?).
 III.Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel António Reis de Carvalho 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

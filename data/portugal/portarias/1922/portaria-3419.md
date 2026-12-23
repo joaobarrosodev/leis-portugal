@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3419-1922-199777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3419-1922-199777
+  content_url: https://files.diariodarepublica.pt/1s/1922/12/27100/15231524.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f89f633463c9e9695bfb70d056fc59c3c612bdd5e8369bf5ad28076240bc5aac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:29Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3419
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/27100/15231524.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/27100/15231524.pdf)
+
+Tendo sido construido um cais acostável no molho sul do porto de Leixões onde últimamento se têm realizado descargas de mercadorias: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, onvida a Direcção (Geral das Alfindegas, que seja eriado um pôsto fiseul ns referido molhe, que ficará fazendo parto
+
+—.— + —— e o cer era meme o nm da secção de Matozinhos, da 2.º companhia do batalhão n.º 3 da guarda fiscal, e que se .denominará Pasto fiscal do molhe sul do pórto de Leixões.
+
+Paços do Govêrno da República, 30 de Dezembro de de 1922.— O Ministro das Finanças, Vitorino Aláximo "te Carvalho Guimarães.

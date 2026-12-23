@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o emissor não consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3905-1918-403475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3905-1918-403475
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1718615c54c823b656df4f1539ffd0bb851dbe713182d445fedc0d502ad535d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:29Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3905
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+
+Tendo provado a experiência que a disposição do § 1.º do artigo 1.º do decreto de 28 de Setembro de 1917, que manda fixar mensalmente o valor das comedorias a que parte do pessoal dos hospitais civis de Lisboa tem direito, é duplamente nociva ao pessoal, que êste diploma, so propôs beneficiar, pela incerteza que resulta da variação de preços, que constituem função da determinação daquele valor, o aos-serviços da secretaria dos hospitais pelo extremo trabalho a que o referido apuramento obriga, com prejuizo do respectivo expediente ordinário:
+
+Ilei por bem, sob proposta dos Ministros do Interior e Finanças, decretar o seguinte:
+
+Artigo 1.º Para os efeitos do decreto n.º 8:389, de 28 de Setembro de 1917, são fixados em 125 e 63, respectivamente, os valores que mensalmente devem ser atribuídos às comedorias e às sobras das cozinhas de que beneficia parte do pessoal dos hospitais civis de Lisboa.
+
+Art. 2.º Fica revogada a legislação em contrárid. Paços do CGovêrno da República, 1 de Março de 1918. — Sidónio Pais — António Maria de Azevedo Ma chado Santos — António dos Santos Viegas.

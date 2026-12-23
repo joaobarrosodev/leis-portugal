@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1851
 title: Autorização da CNPD n.º 1450/2007
 short_title: null
-summary: LUCIANA MANUELA DE ALMEIDA GRAÇA — Tese de doutoramento; Estudo com professores
+summary: '[nome] — Tese de doutoramento; Estudo com professores'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUCIANA MANUELA DE ALMEIDA GRAÇA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 657/06
-AUTORIZAÇÃO N.º|450/07 1. O pedido a) Luciana Manuela de Almeida Graça, investigadora do Laboratório de Investigação em Educação em Português, integrado no
+AUTORIZAÇÃO N.º|450/07 1. O [nome], investigadora do Laboratório de Investigação em Educação em Português, integrado no
 Departamento de Didáctica e Tecnologia
 Educativa da
 Universidade de Aveiro, veio solicitar autorização para tratamento dos dados respeitantes à investigação necessária para a sua tese de doutoramento, dedicada ao tema "A utilização de materiais didácticos para o ensino da escrita - Um estudo com professores do ensino básico".
@@ -113,7 +113,7 @@ DE PROTECÇAO DE DADOS 3. Autorização
 Pelos fundamentos expostos, a CNPD decide autorizar o tratamento em causa, ao abrigo dos artigos 7°, n° 1 e 2, 15° e 28°, n°1, alínea a)
 da Lei n° 67/98, nos termos seguintes:
 a) Responsável
-Luciana Manuela de Almeida Graça b) Finalidade
+[nome] b) Finalidade
 Investigação para elaboração de tese de doutoramento c) Dados tratados
 Nome, imagem, voz e demais informações resultantes das gravações das aulas relativas quer aos alunos quer aos professores, bem como as opiniões dos professores expressas nas respectivas entrevistas com a doutoranda.
 d) Legitimidade
@@ -138,7 +138,7 @@ Carlos Lobo
 Luís Barroso
 Eduardo Campos (Relator)
 Helena Delgado António
-Vasco Almeida
+Vasco [nome]
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

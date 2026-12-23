@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37773-1950-658756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37773-1950-658756
+  content_url: https://files.diariodarepublica.pt/1s/1950/03/04300/01570157.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:03:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c8741a98c75848eb88848da918ce9451668e416daff6f700ccdbccf1662c33c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:03:27Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/04300/01570157.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/04300/01570157.pdf)
+
+Vistos os n.º 7.º e 12.º do artigo 4º e 0 § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 81:665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º O artigo 106.º das instruções preliminares das pautas é aditado dos seguintes parágrafos :
+
+8 11.º O prazo para os tambores destinados a acondicionar, na exportação, óleos de cetáceos é de um ano. :
+
+§ 12.º O prazo para as caixas de cartão destinadas a acondicionar, na exportação, lâmpadas eléctricas e ampolas de vidro é de um ano.
+
+Art. 2.º É inserido na pauta de importação o seguinte artigo :
+
+Artigo 186-A — Acetato de celulose :
+
+Pauta máxima, quilograma g06.
+
+Pauta minima, quilograma 802.
+
+Art. 3.º 3 suprimida no índice remissivo da pauta de importação a seguinte rubrica e respectiva remissão :'
+
+Pêlos de cabras (compreendendo os de Angora e Cachemira), «le alpaca, camelo, lama, vigonha e iaque. — V. Lã. Art. 4.º São introduzidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões :
+
+Acetato de celulose Artigo 186-A
+
+Pêlos de cabras (compreendendo os de Angora c Cachemira), de alpaca, camelo, iaque, lama c vigonha, em estados semelhantes aos especificados para as lãs. — V. Já. . Art. 5.º À sinopse do índice remissivo da pauta de importação deverá-ser alterada de harmonia com o estabelecido no presente decreto.
+
+Art. 6.º As mercadorias classificadas pelo artigo 186-A ficam sujeitas a despacho por declaração obrigatória, '
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Março de 1950. — Axrônio Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-r-1916-626054
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-r-1916-626054
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/17905/08490849.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:24:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a3e2217ad15727a3aae449c29fa1cd4cfae211a99db5d55e0651b5a2167bfd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:24:22Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2609-R
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17905/08490849.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17905/08490849.pdf)
+
+Dependendo, as mais das-vezes, 0 fornecimento de géneros alimentícios e outros artigos destinados às fórças expedicionárias das colónias, da oportunidade e conveniência dos transportes, e bem assim de conveniências militares, circunstâncias incompatíveis com a execução das disposições regulamentares sôbre contratos em tempo de paz;
+
+Atendendo ao que me representou o Presidente do Ministério o Ministro das Colónias, e usando da autorização concedida pelas leis n.º 373, de 2 de Setembro de 1915 e 491 de 12 de Março de 1916: '
+
+Hei por bem, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Emquanto durar o estado de guerra, os contratos de fornecimentos de géneros e outros artigos destinados às expedições militares coloniais, qualquer que seja o seu valor, poderão começar a produzir os seus efeitos logo depois de celebrados e aprovados pelas autoridades competentes, nos termos do artigo 113.º e seu parágrafo do Regimento do Conselho Superior da Administração Financeira do Estado, de 17 de Agosto de 1915.
+
+Art. 2.º O prazo dos anúncios marcado no artigo 173.º do Regulamento da Contabilidade Pública, poderá ser reduzido, conforme aconselharem Os casos ocorrentes.
+
+Art. 8.º A minuta prévia de que trata o artigo 25.º, da lei do 20 de Março de 1907, poderá ser dispensada pelo respectivo Ministro, atendendo à urgência dos fornecimentos, devendo tal circunstância ficar expressa Do despacho que aprovar o termo de arrematação e no contrato.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Colónias, e os Ministros das demais Repartições, assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Setembro de 1916. — BeRxARDINO MAcHADO — Antônio José de Almeida— Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Hernandes Costa — Augusto Luis Vieira Soares — Joaquim Pedro Martins — António Maria da Silva.

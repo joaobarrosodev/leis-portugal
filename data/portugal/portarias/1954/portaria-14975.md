@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:115730624:por'
     detail: Revogada pelo(a) Portaria n.º 216/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14975-1954-638140
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14975-1954-638140
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/17000/08190820.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c420509bad8923697aee8c0d41ea8eafeb94273359ed4b6759d5e6cb89e2170b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:17Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14975
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17000/08190820.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/17000/08190820.pdf)
+
+Impondo-se a necessidade de facilitar aos funcionários dos serviços prisionais e de assistência social do Ministório da Justiça a prova da sua identidade para reconhecimento das suas funções junto das diversas autoridades, por forma a evitar situações equivocas : manda o Governo da República Portuguesa, pelo Ministro da Justiça :
+
+1.º Criar, conforme os modelos anexos a esta portaria, dois cartões de identidade, um para uso dos funcionários superiores e de assistência social e outro para os restantes funcionários de secretaria.
+
+2.º Os cartões são passados pela Secretaria-Geral do Ministério da Justiça, assinados pelo, secretário-geral sob o selo branco da respectiva secretaria.
+
+3.º Os cartões são substituídos todas as vezes que se verifique transferência, promoção ou qualquer outra alteração na situação dos funcionários e recolhidos pelo secretário-geral do Ministério da Justiça quando os seus portadores deixarem de exercer a função em virtude da qual os mesmos lhes foram concedidos.
+
+Ministério da Justiça, 5 de Agosto de 1954.—-O Ministro da Justiça, Manuel Gonçalves Cavaleiro de Ferreira.
+
+Para funcionários superiores e pessoal da assistência social
+
+(Anverso) REPÚBLICA. PORTUGUESA

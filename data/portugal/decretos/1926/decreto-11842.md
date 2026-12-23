@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11842-1926-154256
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11842-1926-154256
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14300/06910691.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70cd11d875460bb364ffc3b626ddbdeb3fb6e406f52856fc483ab773c8b71162
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:08Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11842
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06910691.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06910691.pdf)
+
+Considerando que se acha vago o lugar de desenha-. dor na Direcção do Matorial de Guerra de Marinha;
+
+Considerando que para êsse lugar não pode a Direeção das Construções Navais dispensar nenhum dos seus desenhadores diplomados ;
+
+, Considerando que para atender, de momento, às necessidades do serviço indicou aquela Direcção um operário que servia na sala de desenho do seu gabinete de estudos e que, pela sua reconhecida competência, bem podia desempenhar o mencionado lugar;
+
+- Considerando que em vista da indicação da Direcção das Construções Navais foi, por despacho ministerial de 21 de Maio último, transferido o referido operário, como. desenhador, para a Direcção do Material de Guerra de Marinha ;
+
+Considerando que se torna necessário e justo regular a situação do citado operário, que, tendo sido abatido ao pessoal do Arsenal da Marinha, foi consequentemente desabonado do seu salário, sem que o tivesse garantido por qualquer outra estação oficial; é
+
+Considerando finalmente que para ocorrer ao encargo resultante da colocação do operário de que se trata, no quadro do pessoal civil do Ministério da Marinha, há disponibilidade de verba, como informa a respectiva Repartição de Contabilidade:
+
+O Govêrno da República Portuguesa, sob proposta do Ministro da Marinha, decreta o seguinte:
+
+- Artigo 1.º O operário da oficina de máquinas que, por despacho ministerial de 27 de Maio próximo findo, foi transferido da Direcção das Construções Navais para o serviço da Direcção do Material de Guerra de Marinha deixa de pertencer ao quadro do pessoal fabril do Arsenal da Marinha, e passa a fazer parte do pessoal civil em serviço no Ministério da Marinha, com a categoria de desenhador e 6 respectivo vencimento, sendo-lhe contado para efeito de reforma o tempo de serviço prestado no referido Arsenal, até a data do presente decreto.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Julho de 1926. — Manuel de Oliveira Gomes da Costa — Jaime

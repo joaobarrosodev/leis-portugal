@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9602-1940-190863
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9602-1940-190863
+  content_url: https://files.diariodarepublica.pt/1s/1940/07/16400/07980799.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f5b5bd040ed42476bd36db7857e03aa58e41140f80a1631c1aa44fc4dcd8386
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:10Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9602
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/16400/07980799.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/16400/07980799.pdf)
+
+Algumas dificuldades surgiram na aplicação do regulamento do Corpo de Marinheiros da, Armada, como era aliás de esperar em documento de tamanha complexidade. . .
+
+Convém, por isso, adoptar neste momento certas medidas, as quais se referem todas a matéria que pode ser meme e er eee eee emma regulada em portaria, conforme prevê o artigo 239.º daquele regulamento. .
+
+Mais concretamente, trata-se de estabelecer determ1nadas normas sôbre tirocínios, destinadas a atender a situações transitórias e a preencher uma lacuna quanto a curso do 2.º grau para cabos instrutores gerais, e de dar nova redacção ao § 1.º do artigo 229.º, que, na forma actual, não traduz a finalidade desejada.
+
+Assim:
+
+Manda o fovêrmmo da República Portuguesa, pelo Ministro da Marinha, ao abrigo do artigo 239.º do deereto n.º 20:261, de 9 de Janeiro de 1940, em relação ao mesmo decreto:
+
+a) Incluir no quadro do artigo 223.º o curso «lo 2.º grau como condição de promoção a segundo sargento instrutor geral;
+
+b) Eliminar no mesmo quadro:
+
+As horas de navegação exigidas aos sargentos fopueiros;
+
+O tempo de embarque exigido aos instrutores gerais.
+
+Adoptar a seguinte redacção para o artigo 226.º:
+
+Não são obrigatórias as seguintes condições de promoção: , a) Até 1 de Janeiro de 1941, o ano de serviço efectivo para a promoção a oficial; durante o ano de 1941, seis meses do tempo de serviço efectivo;
+
+b) Aos sargentos que à data da publicação dêste regulamento tenham efectuado o tirocínio de dois anos de embarque fora dos portos do continente, o ano de embarque em primeiro sargento para a promoção a sargento ajudante;
+
+c) Até 1 de Agosto de 1940, as condições que não vigoravam à data da publicação dêste regulamento para a promoção a sargento ajudante dos primeiros sargentos que naquela data já possuíam o curso geral de sargentos ou que o estavam írequentando e obtiveram aproveitamento nessa frequência.
+
+Adoptar a seguinte redacção para o § 1.º do artigo 229.º:
+
+§ 1.º Os segundos sargentos, os cabos e os segundos marinheiros supranumerários não ocasionam redução nos quadros dos postos imediatamente inferiores.
+
+Emquanto houver supranumerários no conjunto dos quadros dos sargentos, no quadro dos cabos e no conjunto dos quadros dos marinheiros, as vacaturas que nêles se derem, excluído o movimento interno, serão preenchidas, cada duas, uma por supranumerários e a outra por promoção respectivamente de um cabo, um primeiro marinheiro e um primeiro grumete.'
+
+Ministério da Marinha, 17 de Julho de 1940. — O Ministro da Marinha, Manuel Ortins de Bettencoirt. SOS CS CCT CL DT TO CURTOS TOSCO TEC

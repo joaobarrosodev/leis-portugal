@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52574
 title: Autorização da CNPD n.º 2321/2013
 short_title: null
-summary: Vânia Cristina Santos Fachada — Actividade Educativa
+summary: '[nome] — Actividade Educativa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vânia Cristina Santos Fachada'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Pro. N. 9: 916/2013 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 2321 12013 1. Do Pedido
-Vânia Cristina Santos Fachada, no âmbito da sua Dissertação de Mestrado, notificou à
+[nome], no âmbito da sua Dissertação de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as perceções dos estudantes com deficiência visual sobre o contributo das tecnologias de apoio para o seu sucesso escolar.
 O estudo pretende incluir alunos cegos ou com baixa visão, a frequentar o ensino básico e secundário (entre o 5.° e o 12.° anos) em escolas públicas dos distritos de
 Coimbra, Aveiro e Viseu, de acordo com a lista de alunos disponibilizada pela Direção
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alinea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Vânia Cristina Santos Fachada
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre as perceções dos estudantes com deficiência visual sobre o contributo das tecnologias de apoio para o seu sucesso escolar.
 Categoria de Dados pessoais tratados: género, mês e ano de nascimento, ano escolar que frequenta, nome da escola, tipo de deficiência (cego/baixa visão), n.º de reprovações e anos letivos, motivo das reprovações, apreciação da escola (excluindo as aulas), utilização de tecnologias na escola e em casa, n.º de horas de apoio de ensino especial, dificuldades decorrentes do problema de visão, estratégias utilizadas, grau de dificuldade em acompanhar as disciplinas, frequência de serviço de reabilitação extraescolar, tipo de apoio, tempo gasto na deslocação para a escola,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

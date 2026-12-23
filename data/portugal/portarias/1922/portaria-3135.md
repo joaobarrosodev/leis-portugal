@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3135-1922-542583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3135-1922-542583
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/06200/03590359.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b00997a136e15d28647df829a52d73f5457fbb5d9ee22755e527f2efa7d0857
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:32Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3135
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/06200/03590359.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/06200/03590359.pdf)
+
+Atendendo ao quo representou a Misericórdia de Monforte da Beira, distrito do Castelo Branco, pedindo autorização para vondor um palheiro om ruínas quo possui na Rua do Espírito Santo, da freguesia do Monforte, o bom assim seis inscrições de 1.000$ cada uma com os n.ºº 79:892, 80:394, 81:729, 83:110, 83:111 o 83:112, uma de 5008 com o n.º 40:394, três do 1008 com os n.º 149:524, 150:150 e 179:211 e um certificado de 508 com o n.º 9:046, a fim do aplicar o produto das aludidas alicnações às obras de reparação o conservação de quo carece o edifício onde so acha instalada;
+
+Vistas as informações oficiais e o voto favorável da sua assemblea geral:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Trabalho, conceder à impetranto a autorização solicitada para os fins acima designados, sob a condição, poróm, do que os papéis de crédito serio vendidos pela maior cotução do dia em que se fizer a transacção e o imóvel alienado nos termos legais.
+
+Paços do Governo da República, 28 de Março de 1922. — O Ministro do Trabalho, Vasco Borges.

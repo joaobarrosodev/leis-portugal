@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33119-1943-255430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33119-1943-255430
+  content_url: https://files.diariodarepublica.pt/1s/1943/10/21900/06660666.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8678c7079248c68897b7554d64d93350cd950c1b3668d44039598861c52293e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:58Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33119
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21900/06660666.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21900/06660666.pdf)
+
+Tem-se verificado que na classe dos fiscais de trabalhos dos serviços de construção da Junta Autónoma de Estradas alguns há que satisfazem em absoluto às exigências do lugar de chefe de conservação de estradas, tendo mesmo a seu favor a vantagem de larga experiência na execução dos trabalhos de construção e reparação de estradas, factor de considerável valia no desempenho do cargo.
+
+Nestes termos :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Aos concursos para chefes de conservação . da Junta Autónoma de Estradas serão admitidos, além dos indivíduos a que se refere a alínea €) da alinea f) do artigo 1.º do decreto n.º 27:236, de 23 de Novembro de 1936, os fiscais de trabalhos dos serviços de construção da mesma Junta que satisfaçam às seguintes condições : |
+
+1.º Tenham entrado como fiscais para o serviço da Junta Autónoma de Estradas com menos de 35 anos de idade; -
+
+2. Possuam, pelo menos, como habilitações literárias, o exame da 4.º classe de instrução primária ;
+
+3.2 Tenham o mínimo de três anos de serviço como fiscais;
+
+4.2 Possuam boas informações dos serviços onde tenham estado.
+
+Art. 2.º Os fiscais concorrentes e aqueles que satisfizerem às condições estabelecidas na alinea () da alínea f) do artigo 1.º do decreto n.º 27:236, de 23 de Novembro de 1936, serão classificados em listas separadas e o provimento das vagas que houver deverá recair alternadamente em um concorrente da primeira e dois da seganda daquelas listas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Outubro de 1943.— AntTÓxIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Duarte Pacheco.

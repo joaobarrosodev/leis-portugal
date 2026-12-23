@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9727-1941-414861
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9727-1941-414861
+  content_url: https://files.diariodarepublica.pt/1s/1941/01/01700/01150115.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:10:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6bb5119f0e90bb1bb394d9e2a66ccb35270d9066ee287b79afa968c7f50c086d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:10:58Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9727
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/01700/01150115.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/01700/01150115.pdf)
+
+Ao abrigo do disposto no n.º 8.º e § único do artigo 1.º do decreto-lei n.º 29:904, de 7 de Setembro de 1939:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Em aditamento às portarias n.º 9:553 e 9:716, respectivamente de 13 de Junho e 31 de Dezembro de 1940, fica suspensa a importação do açúcar, cacau, feijão, milho e sisal que não sejam originários das colónias portuguesas. Pode porém ser autorizada, mediante licença prévia do Conselho Técnico Corporativo do Comércio e da Indústria, a importação das mercadorias acima referidas quando fôr julgada necessária como elemento de troca comercial.
+
+2.º É aditado o feijão à alínea a) do n.º 1.º da relação anexa à portaria n.º 9:670, de 21 de Outubro de 1940, para efeito do disposto no n.º 1.º do artigo 1.º da referida portaria.
+
+Ministério da Economia, 21 de Janeiro de 1941. — O Ministro da Economia, Rafael da Silva Neves Duque.

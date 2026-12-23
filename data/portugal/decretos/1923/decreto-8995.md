@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8995-1923-317106
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8995-1923-317106
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/15400/07790779.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b90b891ac3bc028ac01066fc515833ee46fba6cd45de78e21d6801272c18782
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:57Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8995
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15400/07790779.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15400/07790779.pdf)
+
+Considerando que, para ocorrer às despesas sucessivamente crescentes com que é sobrecarregado o Conselho Tutelar dos Exércitos de Terra e Mar ccm os alunos sob a sua protecção internados nos estabelecimentos do mesmo dependentes, e a necessidade de melhorar os subsídios que tem concedido e continuará a conceder aos órfãos do militares faltos de recursos, que recorrem à sua protecção, é insuficiente a receita com que tem contado ao presente; .
+
+Considerando que algumas das pensões atribuídas a alunos podem ser modificadas, embora em proporção que não se torne em extremo penosa para os individuos da classe militar ;
+
+Considerando: que é justo que a Fazenda Pública não seja obrigada a concorrer com a importância total gasta com a alimentação de alunos da classe civil que forem admitidos nos diversos estabelecimentos :
+
+Hei por bem, sob proposta do Ministro da Guerra, aprovar e mandar pôr em execução as seguintes alterações que fazem parte integrante dêste decreto :
+
+1.º Que o subsídio em dinheiro, que pode ser concedido pelo Conselho, nos termos do 8 1.º do artigo 29.º do seu regulamento, possa ser elevado a 3605 em cada ano. -
+
+2.º Que as pensões de que trata o decreto n.º 8:063, do 11 de Março de 1922, sejam modificadas da seguinte orma :
+
+2.º grupo — pobres — pensão anual igual a 6 por cento do vencimento. .
+
+3.º grupo — semi-porcionistas — pensão anual igual a 12 por cento do vencimento.
+
+4.º grupo — porcionistas inilitares — pensão anual fixa de 3605.
+
+Todas pagas mensalmente,
+
+3.º Que aos alunos do 6.º grupo — porcionistas civis — de futuro admitidos, além da pensão arbitrada, seja exigida uma verba mensal para a sua alimentação, segundo fôr resolvido pelo conselho, de acôrdo com os directores dos estabelecimentos, o que será indicado nas condições que forem publicadas para o concurso.
+
+4.º Que seja elevado a 1.440$ a pensão anual dos alunos do 6.º grupo, classe civil, do Colégio Militar, já admitidos e que estão pagando importância inferior; ea . 7208 as dos Institutos, nas mesmas condições, que começará a ser paga desde o próximo mês de Outubro..
+
+O Ministro da Guerra assim q tenha entendido e faça executar. Paços do Govêrno da República, 18 de Julhode 1923.-— AnTÓxiO: JosÉ DE ALMEIDA — Fernando Augueto Freiria. DO

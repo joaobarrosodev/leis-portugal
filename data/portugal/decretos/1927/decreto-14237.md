@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14237-1927-682776
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14237-1927-682776
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/19800/18081808.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:27:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cfa8b024a33536b05a25df967cacf80ca8b226c3c2071281c26b1fb251df88dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:27:03Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14237
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19800/18081808.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19800/18081808.pdf)
+
+“Tendo a comissão administrativa da Junta de Freguesia de Maçainhas, do concelho de Belmonte, representado no sentido de lhe ser concedida autorização para alienar os prédios que possui, denominados As Oliveiras dos Baldios, A Poeja, À Rachada e As Hortas, destinando o seu produto à reconstrução de um edifício de ensino primário geral;
+
+Considerando quo a comissão administrativa da Junta de Freguesia. de Maçainhas, tendo em vista o desenvolvimento da instrução, quando porventura pudesse disper dos precisos recursos, sômente os poderia obter com o produto da alionação dos prédios quo possui e aos quais se faz referência; .
+
+Considerando que, para que a referida comissão da moncionada Junta de Freguesia possa levar a efbito a pretendida alienação, tem esta de ser feita em hasta pú-Plica e independentomente das leis do desamortização, aplicando-se assim ao caso o disposto nos artigos 193.º e 23.º das leis n.º 88 e 621, respectivamente de 7 de " Agosto de 1913 e 23 de Junho de 1916;
+
+“Tendo em vista as informações oficiais do competente governador civil;
+
+Usando da faculdado quo me confere o n.º 2.º do artigo 2.º do decreto n.º 13:740, de 26 de Novembro de 1926, sob proposta dos Ministros do todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte: ] ,
+
+Artigo 1.º É autorizada a comissão administrativa da Junta de Freguesia de Maçainhas, do concelho de Belmonte, a alienar em hasta pública, o infependentemente das leis de desamortização, os prédios que possui, denominados As Oliveiras dos Baldios, A Povja, A Rachada e Às Hortas, para com o sou produto poder ocorrer às despesas de reconstrução dum edifício de ensino primário geral.
+
+Art. 2.º Fica revogada a legislação em contrário. Detorminarso portanto a todas as auteridades a: quem o conhecimento e exccução do presonte dvereto com fórça de lei perterrcer o cumpram e façam cumprir tam inteiramente como nêle-se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Setembro de 1927. — AxtTóNIO Ós-CAR DE WFRAGoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Muria de Bettencourt Rodrigues — Artur Jvens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

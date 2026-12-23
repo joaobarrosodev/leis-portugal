@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75253
 title: Autorização da CNPD n.º 2686/2015
 short_title: null
-summary: Carla Manuela Valente da Silva — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Manuela Valente da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 2062/2014| 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 2686/2015 1 - O Pedido
-Carla Manuela Valente da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Os dados pessoais objeto de tratamento são os seguintes: dados de identificação do utente, benefícios do utente, entidade responsável do utente.
 Os dados são recolhidos de forma direta, presencialmente e pela internet htpp//med.com.pt
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -140,7 +140,7 @@ Quanto à conservação dos dados, devem os processos clínicos e demais documen
 artigo 40.° do Código Comercial).
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.° 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Carla Manuela Valente da Silva.
+Responsável: [nome].
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio
 Comunicação de dados: à ACSS, I.P.

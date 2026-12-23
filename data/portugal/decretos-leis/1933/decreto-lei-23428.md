@@ -35,7 +35,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'prova manual: pt:dre:481539:por'
     detail: É revogado o Decreto-Lei n.º 23:428, de 30 de Dezembro de 1933.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -54,13 +57,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23428-1933-325907
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23428-1933-325907
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/29800/22292230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 807bc9677a2d2bdb7d4bd09bfefbb9c24868650a8eee18c503b6fed480024997
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:17Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23428
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29800/22292230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29800/22292230.pdf)
+
+O decreto n.º 20:705, de 4 de Janeiro de 1932, estabeleceu a obrigatoriedade da remessa à Direcção da Marinha Mercante de um exemplar dos manifestos da carga carregada ou descarregada nos portos do continente e das ilhas adjacentes.
+
+Visava tal disposição habilitar a Direcção da Marinha Mercante com os elementos de estudo do tráfego maritimo necessários para destrinçar a importância relativa da navegação nacional e estrangeira, base indispensável para o estabelecimento de providências que conciliem as necessidades do comércio externo com as da protecção da marinha mercante nacional.
+
+Verifica-se porém que, em relação à marinha mer-. cante nacional, interessa conhecer mais de perto as suas condições de exploração, sendo para tal necessário que as emprôêsas armadoras remetam mensalmente à Direcção da Marinha Mercante mapas discriminativos da carga e dos passageiros transportados, dos respectivos fretes e passagens e do consumo de combustível.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Gtovêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As emprôsas nacionais de navegação são obrigadas a remeter à Direcção da Marinha Mercante e ao Instituto Nacional de Estatística mapas estatísticos relativos às viagens dos seus navios, conforme os modelos anexos a êste decreto.
+
+§ único. No caso de a prática assim o aconselhar, pode o Ministro da Marinha, sob proposta da Direcção da Marinha Mercante, modificar os modelos de mapas estatísticos para outros mais adequados ao fim em vista.
+
+Art. 2.º À remessa dos mapas mencionados no artigo 1.º deve fazer-se no prazo de sessenta dias a contar do primeiro dia do mês imediato àquele em que se eqneluírem as viagens, salvo o caso de a Direcção da Marinha Mercante entender prorrogar 6sse prazo, por válidas razões deduzidas em tempo oportuno pelo interessado,
+
+§ único. Quando suceder que nenhum navio de uma emprêsa conclua viagem num dado mês, deve a emprêsa interessada envíar declaração nesse sentido à Direcção da Marinha Mercante,
+
+Art, 3.º A não observância do disposto neste decreto-lei será punida nos termos e pela forma prevista no decreto n.º 16:943, de 7 de Junho de 1929, correndo o processo pela Direcção da Marinha Mercante.
+
+Art. 4.º As informações fornecidas pelas emprêsas são consideradas confidenciais, mas os resultados globais apurados pela coordenação dos elementos fornecidos podem ser publicados.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Dezembro de 1933.— AnTÓNIO OscaR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luiz Al herto de Oliveira — Aníbal da Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Radriques Monteiro — Alexandre Alberto de Sousa Pinto -Sebastião Garcia Ramires — Leovigildo Queimado Franco quêa,
+
+Modãêlo n.º 1 (1.º página)

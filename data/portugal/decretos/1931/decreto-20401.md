@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20401-1931-504706
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20401-1931-504706
+  content_url: https://files.diariodarepublica.pt/1s/1931/10/24100/22722272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:45:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f35a6967f4265e60f5a52ef6e161d2bde13eec8502adf7e3641ed15f25d633c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:45:12Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20401
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24100/22722272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24100/22722272.pdf)
+
+Tendo chegado ao conhecimento do Ministério das Finaúças que houve graves desigualdades na fixação do volume das transacções, base para determinar a contribuição industrial a que deviam ficar sujeitas as classes de mercador de louça de pó de pedra e industriais com oficinas de torneiro de metais, no 1.º bairro fiscal de Lisboa, e que por virtude delas se verificavam injustiças flagrantes na distribuição do imposto ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º. do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Pela Inspecção Geral de Finanças se procederá a um inquérito sôbre o volume das transacções atribuído nos anos de 1930-1931 e 1931-1932 às classes de mercador de louças de pó de pedra e industriais com oficinas de torneiro de metais, colectados na área do 1.º bairro fiscal de Lisboa.
+
+8 único. Em face do inquérito de que trata êste artigo a Inspecção Geral de Finanças proporá ao Ministro as providências adequadas para sanar os erros cometi dos.
+
+Art. 2.º Até que seja feita a revisão prevista no artigo anterior fica suspenso o procedimento executivo de dívidas de contribuição industrial dos anos de 1930-1931 e 1931-1932 relativas às indústrias indicadas no. artigo 1.º colectadas pelo referido bairro fiscal.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Outubro de 1931. — AnTóxIO Oscar. DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira— António Lopes Mateus— José de Al- meida Eusébio — António de Oliveira Salazar — Luiz António" de Magalhãis Correia — Fernando Augusto Branco --- João Antunes Guimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima. , :

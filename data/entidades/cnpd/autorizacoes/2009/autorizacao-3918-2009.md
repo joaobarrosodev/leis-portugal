@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:18714
 title: Autorização da CNPD n.º 3918/2009
 short_title: null
-summary: ISABEL SOUSA (CHEFE DE CLÍNICA DE HEMATOLOGIA CLÍNICA DO HUC) — Estudo Clínico - Caracterização da Síndrome Mielodisplástica
-  (SMD) - Estudo Observacional Em Portugal - SMILE…
+summary: '[nome] (CHEFE DE CLÍNICA DE HEMATOLOGIA CLÍNICA DO HUC) — Estudo Clínico - Caracterização da Síndrome Mielodisplástica
+  (SMD) - Estudo Observacional Em Portugal - SMILE…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL SOUSA (CHEFE DE CLÍNICA DE HEMATOLOGIA CLÍNICA DO HUC)'
+- 'Entidade: [nome] (CHEFE DE CLÍNICA DE HEMATOLOGIA CLÍNICA DO HUC)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 6119/2009
 AUTORIZAÇÃO N.º31|8/2009
-A Isabel Sousa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo "Caracterização da síndrome mielodisplásica (SDM) - estudo observacional em Portugal" (SMILE).
+A [nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo "Caracterização da síndrome mielodisplásica (SDM) - estudo observacional em Portugal" (SMILE).
 Trata-se de um registo epidemiológico, transversal de doentes com Síndrome Mielodisplásica (SDM), multicêntrico com o objectivo de caracterizar o perfil clínico de doentes com diagnóstico confirmado de SDM e de doentes com suspeita de SDM (SMILE).
 A entidade encarregue do processamento é a Keypoint, Ldª.
 Serão incluídos no estudo os doentes com a patologia que frequentam a consulta dos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -102,7 +102,7 @@ DE PROTECÇÃO DE DADOS
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e não é excessiva.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Isabel Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: estudo "Caracterização da síndrome mielodisplásica (SDM) - estudo observacional em Portugal" (SMILE).
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (data de nascimento, sexo, situação profissional, concelho de residência, hábitos tabágicos e hábitos alcoólicos), dados clínicos (história clínica, data do diagnóstico, classificação do SDM no diagnóstico, exames complementares realizados ao diagnóstico, performance status e diagnóstico de situações de citopénia).
 Entidades a quem podem ser comunicados: Não há.

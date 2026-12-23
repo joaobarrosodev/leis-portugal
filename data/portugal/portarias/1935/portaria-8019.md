@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8019-1935-375375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8019-1935-375375
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/04800/03210321.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1e21a28ff8c6958b9f18b30d2ccec7dbaed016bb9f82e1576c8fa0f8ed4b362
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:26Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8019
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04800/03210321.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04800/03210321.pdf)
+
+Atendendo ao que representou a comissão administrativa da Câmara: Municipal do concelho de Marco de Canaveses e tendo em vistá o parecer da comissão de heráldica da Associação dos Arqueólogos Portugueses: manda o Govêrno da República Portuguesas, pelo .Mideira, armas e sêlo daquele Município seja a seguinte:
+
+De negro com um chafariz de ouro repuxando água de prata. Em contra-chefe uma ponte de prata aberta com sete arcus e ameada sôbre um Tio ondado de prata e de azul. Coros mural de quatro tórres. Bandeira branca. Fita branca com a legenda : «Vila do Marco de Canaveses», a preto. Cordões e borlas de prata. Sêlo circular, tendo ao centro as peças das armas, sem indicação das côres. Em volta, deniro de círculos concêntricos, a legenda atrás indicada.
+
+Ministério do Interior. 28 de Fevereiro do 1935. — O Ministro do Interior, Ilenrique Linhares de Lima.

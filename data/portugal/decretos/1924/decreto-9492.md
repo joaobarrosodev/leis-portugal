@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9492-1924-651332
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9492-1924-651332
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/05500/03800380.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:50:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2eb4780d8122cedf22842cd3bf35df40570d6fe58f7a26a2eea684a1b63d27ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:50:09Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9492
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/05500/03800380.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/05500/03800380.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 2.º da lei n.º 1:273, de 27 de Maio de 1922, e n.º 2.º e 3.º do artigo 34.º da lei de 9 de Setembro de 1908 e de harmonia com o § único do artigo 4.º da lei de 29 de Abril de 1913:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É aberto no Ministério .das Finanças, e a seu favor, um crédito especial da quantia de 346.800$, a fim de ocorrer ao pagamento no actual ano económico dos encargos do empréstimo destinado à aquisição do prédio para a Embaixada da República Portuguesa no Rio de Janeiro, devendo a aludida quantia ser descrita no respectivo orçamento, da seguinte forma :
+
+Capítnlo 1.º:
+
+Artigo 1.º— Juros . . . . . . . 23.800$00 Artigo 2.º — Amortização . . . . 34.000$00 Artigo 4.º — Diferenças de câmbios 289.000$00
+
+Total “0... 346.800$00 Êste crédito foi registado na Direcção Geral da Q'ontabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alinea q) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Fevereiro de 1924. MANUEL TEIXEIRA Goxes — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca — Mariano Martins — Antônio Sérgio de Sousa — Júlio Ernesto de Lima Duque — Mário de Azevedo Gomes,

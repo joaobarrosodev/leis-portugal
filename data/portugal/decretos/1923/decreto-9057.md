@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9057-1923-317742
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9057-1923-317742
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/17500/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94c3290011fffedd1c1cf9c98aa2a69f99949d8e9ac6dcb7327c6c3948f0a5b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:29Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9057
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17500/09010901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17500/09010901.pdf)
+
+“Atendendo -dO que me representou a Companhia de Moçambique;
+
+Tendo ouvido a Procuradoria Geral da República e o Conselho Colonial :
+
+Hei por bem, nos termos do decreto de 17 de Maio de 1897, sob proposta do Ministro das Colónias, decretar o seguinte : ? º
+
+Artigo 1.º É aprovada a modificação no artigo 5.º dos estatutos da Companhia de Moçambique: elevando o seu capital a 11:250.000$ ou £ 2.500.000 ou frs. 62.500.000 e autorizado o seu conselho de administração à emissão respectiva por uma só vez ou em várias séries, ficando o Estado, nos termos do § 1.º do artigo 12.º do decreto de 17 de Maio de 1897, com direito a receber em acções liberadas 10 por cento do número das acções de todas as séries que forem emitidas e com os mais direitos derivados.
+
+Art. 2.º A Companhia outorgará por escritura pública a modificação aprovada e encorporá-la há nos seus estatutos no correspondente lagar do artigo por esta forma, modificado.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Para ser publicado no « Boletim Oficial» da província de Moçambique.
+
+O Ministro das Colónias assim o tenha entendido é faça executar. Paços do Govêrno da República, 15 de Agosto de 1928. —AnrónIO JOSÉ DE ALMEIDA — Alfredo Rodrigues Gaspar.

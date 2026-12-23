@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/478-1914-664915
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/478-1914-664915
+  content_url: https://files.diariodarepublica.pt/1s/1914/05/07200/02730273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:08:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2c4aea66a5433732238cf50d4f632c4e7b28fb22e60feddd83d958cb3bf999a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:08:38Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/05/07200/02730273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/05/07200/02730273.pdf)
+
+Tendo sido fixado, por decreto de 25 de Março último, o dia 19 de Abril. seguinte para a eleição da Junta de Paróquia de Aguiar de Sousa, do concelho de Paredes, que por falta de eleitores não pôde ter lugar na época competente e acontecendo que a celebração do citado acto eleitoral não pôde realizar-se no mencionado dia 19 de Abril findo, concorrendo para isso o facto-do chefe da secretaria da Câmara Municipal do-respectivo concelho não ter enviado.ao presidente da mesa da assemblea osrespectivos cadernos dos eleitores, bem como os demais papéis indispensáveis, mas sim por equivoco, a outro cidadão que não havia sido nomeado para presidir ao acto eleitoral: héi por bem, sob proposta do Ministro do Interior e no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, fixar o dia 81 do corrente mês para a realização daquele acto eleitoral. Vo
+
+O Presidente do Ministério ce Ministro do Interior assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, c publicado em 12 de Maio de 1914.= Manuel. de Arriaga == Bernardino Machado.

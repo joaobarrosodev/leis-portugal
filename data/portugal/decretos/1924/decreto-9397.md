@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9397-1924-653709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9397-1924-653709
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/02100/01830184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:54:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c320091eace8ba5f561224c903a64147ae1c51d700720b2cde4bf9045962aca6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:54:51Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9397
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/02100/01830184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/02100/01830184.pdf)
+
+Considerando que, anteriôrmonte a 1918, não eram remunerados pelo Estado os lugares de ajudantes dos escrivãos dos distritos criminais, juízos de investigação criminal, juízos das transgressões e execuções o os dos registo criminal das comarcas de Lisboa e Pôrto;
+
+Considerando que essa inovação não deu os resultados esperados, porque a existência de dois funcionários vitalícios no mesmo cartório, exercendo idênticas funções, pode e dá lugar a divergências que contrariam a disciplina e bom funcionamento, que tam necessários se tornam nos tribunais de justiça, e tiram ao escrivão a autoridade para bem dirigir os serviços a seu cargo;
+
+Considerando que a instituição dos ajudantes pagos pelo Estado representa actualmente, pelas importâncias despendidas nas melhorias do custo de vida, um grande encargo a pesar nas despesas públicas, que o Govêrno pretendo reduzir ao mínimo indispensável ;
+
+a a en e E o apa ma ae ma + Pi Considerando que a faculdade de ter ou não ter ajudantes, dada aos escrivies, abonando-se a estos, contudo, as importáncias dos vencimentos fixos consignados no Orçamento, proporciona-lhes o meio de, com um pouco mais de trabalho, prescindir de ajudantes, assumindo assim, com a sua assiduidade, o sou zêlo é a sua competôncia, a responsabilidade das funções de dirigentes dos cartórios: .
+
+Hei por bem, sob proposta do Ministro da Justiça é dos Cultos, e nos termos do artigo 1.º da lei n.º 1:844, de 26 de Agosto do 1922, decretar o seguinte:
+
+Artigo 1.º Os Ingares de ajudantes dos escrivães de diveito dos distritos criminais, juízos de investigação criminal, juízos de transgressões é execuções e do registo criminal das comareas de Lisboa e Porto deixario de ser remunerados directamente pelo Estado à medida que forom vagando.
+
+& único. As verbas actualmente consignadas no Orçamento para vencimentos fixos do respectivo pessoal serão, quando se derem as vagas, postas, mensalmente, à disposição do respectivo escrivão, para êste ocorrer ao encargo com os seus ajudantes e auxiliares, que, de tutnro, serão nomeados, suspensos e exonúerados nos termos do artigo 68.º e seus parágrafos do decreto de 29 de Novembro de 1901.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Paços do Govêrno da República, 28 de Jaúeiro de 1924, — ManutL TEIXEIRA Gomes — José Domingues dos

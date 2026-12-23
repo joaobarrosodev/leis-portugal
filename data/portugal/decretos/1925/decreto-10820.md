@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10820-1925-213455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10820-1925-213455
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12000/06100611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8ecf62b2442067712792e55fb2e2395e32c1fa89088ba293bbb6130b253b989
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:28Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10820
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12000/06100611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12000/06100611.pdf)
+
+Sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, e com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908: hei por bem decretar que no orcamento do Ministério do Comércio e Comunicações em vigor para o actual ano económico sejam feitas as se-“guintes transferências de verbas:
+
+No capítulo 2.º
+
+Secretaria Geral do Ministério e Serviçes do Obras Públicas Para o artigo 12.º — Ajudas de custo e despesas de transportes. ...... corro a a + +. 106800800 sendo:
+
+Do artigo 6.º — Pessoal técnico dos Serviços de
+
+Obras Públicas . ...ccccl..... €0.000$00 Do artigo 8.º — Arquitectos e engenheiros auzikares emtirocinio. .. cc. tccc. cs 2000800 Do artigo 9.º — Pagadores privativos do Ministório... o cllcll a .. B00800 Do artigo 10.º — Pessoal das obras públicas na disponibilidade . . «cc. cc... 44900500
+
+Total como acima . +... ... 106800500
+
+No capítulo 8.º
+
+Inspecção Geral dos Serviços do Ministério
+
+Para o artigo 20.º— Ajudas de custo é despesas de transportes . . ... rca. cc... 15000800 sendo :
+
+Da artigo 23.º — Estudos de caminho. de ferro 15.000$00
+
+. merecem No capítulo E a ,
+
+Administração Geral das Estradas e Turismo
+
+Para o artigo 29.º— Ajudas de custo e despesas de transportes. ......c circo. - 76.000$00 sendo:
+
+Do artigo 25.º — Pessoal auxiliar +. +... 60.000$00 Do artigo 28.º— Pesscal ha disponibilidade a - 16.000$00
+
+- Total como acima . ... 0... 76000800
+
+No capítulo 6.º
+
+Administração Geral dos Serviços Hidráulicos
+
+Para o artigo 60.º— Ajudas de custo e despesas de transportes. +. cc cce... e... 9.600$00 sendo
+
+Do artigo 58.0 — Pessoal auxiliar . +. .... 400800 Do artigo 57.º — Pessoal do serviça interno .. 600300 Do artigo 59.º— Pessoal na disponibilidada . . 5000700
+
+Total como acima . ....... 9 600800
+
+No capítulo 8.º
+
+Administração Geral dos Serviços Geodésicos é Cadastrais
+
+Para o artigo 79.º— Ajudas de custo e despesas de transportes. « ... - + 10000800
+
+“0. e... os mama, sendo:
+
+Do artigo 75.º — Pessoal do quadro, . ... ... 10000800
+
+O Presidente do Ministério o Ministro das Fihanças é os Ministros das demais Repartições assim o tenham entóndido o façam exechtar. Paços do Govêrno da República, 1 de Junho de 1925. — ManvEL Teixema Gomes — Vitorino Máximo de Carvalho Quimarites — Vitorino Henriques Godinho — Adolfo Augusto de Oliveira Coutinho — António Nogueira Mimoso, Guerra — Fernando Augusto Pereira da Silva — Jóaquim Pedro Martins —Frederico Antônto Ferreira de Simas — Ilenrique Montetra: Correta da Silva — Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampuio Mata — Francisco Coelho do Amaral Reis.

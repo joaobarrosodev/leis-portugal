@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:73626
 title: Autorização da CNPD n.º 1011/2015
 short_title: null
-summary: Fernanda Paula Santos Leal — Estudo intitulado "O Processo de cuidados de enfermagem na saúde escolar".
+summary: '[nome] — Estudo intitulado "O Processo de cuidados de enfermagem na saúde escolar".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernanda Paula Santos Leal'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.O 1011 12015
 Pedido
-Fernanda Paula Santos Leal, no âmbito da sua Tese de Doutoramento em
+[nome], no âmbito da sua Tese de Doutoramento em
 Enfermagem pela Universidade de Lisboa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "O Processo de Cuidados de Enfermagem na Saúde
 Escolar".
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 I. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Fernanda Paula Santos Leal;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado "O Processo de Cuidados de Enfermagem na Saúde
 Escolar";
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4599-1918-171174
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4599-1918-171174
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15600/11881188.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1919911303bedede0a48c4dfb919d4ad8f922292a5a88ffdf61fb4d8a6f4ffd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:31Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4599
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15600/11881188.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15600/11881188.pdf)
+
+Verificando-se a necessidade de dotar convenientemente os serviços de instalação da Biblioteca Popular de Lisboa, provendo ao mesmo tempo à organização dalgumas bibliotecas a distribuir pelo país;
+
+Reconhecendo-se a existência de disponibilidades em algumas dotações inscritas no orçamento de despesa da Secretaria de Estado da Instrução Pública, aprovado para O ano económico ds 1917-1918, que podem ser proveitosamente utilizadas a melhorar aqueles serviços:
+
+Em nome da Nação; o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. A fim de reforçar a dotação das bibliotecas móveis, inscrita no capítulo 9.º do artigo 105.º da tabela da distribuição da despesa da Secretaria de Estado da Instrução Pública, aprovada para o ano económico de 1917-1918, com aplicação especial à instalação. da Biblioteca Popular de Lisboa e de outras bibliotecas a distribuir pelo país, são transferidas para o citado capítulo 9.º, artigo 105.º, as verbas seguintes:
+
+Do capítulo 3.º, artigo 17.º, pessoal das escolas móveis . a + + 4,0005800 Do capítulo 3.º, artigo 19.º, decorações escolares, . ........ 0... 1.880$00
+
+Na importância total de - 5.830$00 Determina-se portanto que todas as autoridades, a quém o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado, interino, das Finanças e o da Instrução Pública o façam publicar. Paços do Govêrno . da República, 29 de Junho de 1918. — Sipónio Pais — * Joaquim Mendes do Amaral —- José Alfredo Mendes de Magalhães.

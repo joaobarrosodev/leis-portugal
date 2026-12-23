@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4394-1918-171881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4394-1918-171881
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12900/08970897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac0dc563d7a86c5e8447ddd88f84cd0258cac65d8ce0b1641a1b536918c06e99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:16Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08970897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08970897.pdf)
+
+* Sendo de urgente necessidade reforçar diversas dotações da tabela orçamental da Secretaria de Estado da Instrução Pública que, por insuficiente previsão, se mostram inferiores aos encargos para que foram consignadas: '
+
+Em nome da Nação, o Govêrno da República Portuguêsa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+É aberto na Secretaria de Estado das Finanças, a favor da da Instrução Pública, um crédito de 7.950$, que será inscrito no orçamento da- segunda das referidas Secretarias de Estado, e distribaído pelos capítulos e artigos em seguida mencionados, sob as epigrafes respectivamente designadas:
+
+Capítulo 2.º — Secretaria Geral e Repartições do Ministério :
+
+Artigo 6.º-— Material e despesas diversas. Artigos de expediente, telegramas, transportes, mobiliário e outras despesas ..... cc... . 5000800 - Capitulo 5.º— Instrução Universitária. — Universidade de Lisboa (Faculdade de Sciên- |
+
+- cias):
+
+Artigo 37.º— Para pagamento do pessoal assalalariado do Jardim Botânico . . . 350800 Capítulo 10.º — Despesas eventuais dos serviços de instrução :
+
+Artigo 113.º — Despesas com o automóvel ao ser- Vo viço do Ministério . ...... 2600800
+
+Ce Total... 7950800 Determina-se portanto quetodas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado interino das Finanças e da Instrução Pública o façam publicar. Paços do Govêrno da República, 6 de Junho de 1918. — Srpóxio Pais — Joaguim Mendes do Amaral — José Alfredo Mendes de Magalhães.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17005-1929-295150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17005-1929-295150
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/13900/15131513.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 969c5f0c1e2db6204c80c335637520e85703f7d61ec5917a97eddc15c28fabc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:38Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13900/15131513.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13900/15131513.pdf)
+
+Considerando que a função essencial dos navios de salvação é socorrer navios em perigo;
+
+Considerando que não é lógico nem justo que a sua intervenção, em portos providos de recursos, se estenda ao ponto de procederem a reparações, ainda que provisórias, em navios não em perigo, a não ser que paguem as contribuições inerentes à indústria de construções é reparações navais;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros do Comércio e Comunicações e da Marinha:
+
+Hei por bem decretar:
+
+Artigo 1.º Aos navios de salvação, nacionais ou estrangeiros, só é permitido executar trabalhos de construção ou de reparação naval, no pôrto de Lisboa, quando hajam satisfeito todos os encargos inerentes ao exercicio desta indústria.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros do Comércio e Comunicações e da Marinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Junho de 1929. - Anrónxio Óscar DE Fragoso CARMONA — José Vicente de Freitas — Antbal de Mesquita Guimarães.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40907
 title: Autorização da CNPD n.º 750/2012
 short_title: null
-summary: Emília de Carvalho Coutinho — estudo observacional para avaliar a qualidade de vida das mulheres com incontinência
-  urinária
+summary: '[nome] — estudo observacional para avaliar a qualidade de vida das mulheres com incontinência urinária'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Emília de Carvalho Coutinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 75/2012
 AUTORIZAÇÃON.º 750 12012
 I. Do Pedido
-Emília de Carvalho Coutinho notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional nacional para avaliar a qualidade de vida das mulheres com incontinência urinária.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional nacional para avaliar a qualidade de vida das mulheres com incontinência urinária.
 Serão incluídas no estudo mulheres com a patologia e com idades compreendidas entre os 25 e os 75 anos, que recorram à consultas de Ginecologia Urológica no Centro Hospitalar
 Universitário de Coimbra, Centro Hospitalar de Tondela Viseu e Centro de Saúde de Vila Nova de Paiva.
 A participação no estudo consiste no preenchimento de vários questionários.
@@ -113,7 +112,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Emília de Carvalho Coutinho
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

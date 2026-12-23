@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32749-1943-596513
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32749-1943-596513
+  content_url: https://files.diariodarepublica.pt/1s/1943/04/07400/02320233.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7985977dedb9af88f357d7bbdcb411b9cf29f10ca509f05872cbedc264859fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -99,18 +102,88 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:50Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32749
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/07400/02320233.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/07400/02320233.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Sub-Secretário de Estado das Corporações e Previdência Social a regular por despacho ou portaria as condições de prestação do trabalho e a sua remuneração, fixando limites aos ordenados o salários, sempre que o exijam os interêsses superiores da economia e da justiça social.
+
+Art. 2.º Na regulamentação dos ordenados e salários tomar-se-á em consideração:
+
+q) As necessidades normais do trabalhador, de harmonia com a idade, sexo, categoria profissional e condições locais de vida;
+
+b) À natureza e o risco do trabalho prestado;
+
+c) O rendimento do trabalho e o tempo de serviço; d) O eusto da produção das mercadorias ou serviços e o valor nêle atribuído à mão de obra;
+
+e) Às possibilidades das emprêsas ;
+
+ST) Às necessidades da economia nacional;
+
+9) Os ordenados ou salários pagos em actividades ou profissões idênticas ou similares, e, na falta dêles, a média geral da remuneração do trabalho;
+
+h) O valor dos materiais e utensílios fornecidos pelo trabalhador, quando os houver;
+
+7) O valor da alimentação, habitação e de quaisquer outros elementos complementares da remuneração em dinheiro; |
+
+7) Outros factores que possam influir no cálculo da justa retribuição dos trabalhadores.
+
+§ 1.º Atendendo ao rendimento do trabalho, à natureza dêste e ao tempo de serviço prestado na emprêsa, poderão ser determinadas ou autorizadas remunerações diferentes das estabelecidas para a generalidade dos trabalhadores.
+
+§ 2.º Os ordenados ou salários dos trabalhadores que recebam indemnizações ou pensões por incapacidade parcial para o trabalho poderão ser reduzidos na proporção do quantitativo das mesmas.
+
+Art. 3.º À remuneração do trabalho prestado por peça ou por tarefa, quando o trabalhador não exerça cumulativamente outra actividade, não deverá, em regra, ser inferior à, remuneração mínima por unidade de tempo auferida por cada trabalhador do mesmo sexo e categoria que tenha profissão idêntica ou similar na mesma região.
+
+Art. 4.º À regulamentação a que se referem os arti- . gos anteriores será, em cada caso, precedida de inquérito realizado pelos serviços competentes do Instituto Nacional do Trabalho e Previdência ou por comissões técnicas, nomeadas pelo Sub-Secretário de Estado das Corporações e Previdência Social, que fixará a composição, competência e regime de trabalho das mesmas comissões.
+
+§ único. Quando a regulamentação respeitar a emprêsas concessionárias de serviços públicos ou a actividades sujeitas por lei a fiscalização especial do Govêrno, ou ainda quando essa regulamentação se reflectir por forma acentuada em serviços do Estado, as comissões técnicas serão nomeadas em portaria do Ministro da respectiva pasta e do Sub-Secretário de Estado das Corporações e Previdência Social.
+
+Art. 5.º A entidade que, em cada caso, fôr encarregada de realizar o inquérito mencionado no artigo anterior poderá requisitar aos serviços competentes do Estado e dos corpos administrativos, aos organismos corporativos e de coordenação económica, às emprêsas e aos trabalhadores todos os elementos de que necessite.
+
+Art. 6.º Na regulamentação de ordenados e salários poderá estabelecer-se a obrigatoriedade da contribuição . das emprêsas e dos trabalhadores para fins de abono de família e de previdência.
+
+Art. 7.º E igoalmente autorizado o Sub-Secretário de Estado das Corporações e Previdência Social a determinar por despacho a aplicação de todas ou parte das cláusulas das convenções colectivas de trabalho em vigor a actividades ou profissões idênticas on similares não abrangidas por aquelas convenções.
+
+Art. 8.º À execução das deliberações dos organismos corporativos que importem alteração dos ordenados ou salários pagos em determinada actividade fica dependente de aprovação do Sub-Secretário de Estado das Corporações e Previdência Social.
+
+Art. 9.º Os despachos ou portarias a que se refere êste diploma serão publicados no Diário do Govêrno e no Boletim do Instituto Nacional do Trabalho e Previdência e poderá ser determinada a sua divulgação por meio de editais ou cópias afixados por forma bem visível nos locais de trabalho ou de recrutamento do pessoal e, em cada freguesia, nos lugares do costume.
+
+8 único. Os referidos despachos entrarão em vigor na data que nêles fôr designada, independentemente da sua publicação no Diário do Govêrno e no Boletim.
+
+Art. 10.º As emprêsas industriais ou comerciais com mais de vinte trabalhadores ao seu serviço serão obrigadas a manter permanentemente actualizado registo do seu pessoal, donde constem, pelo menos, nomes, categoria, tempo de trabalho efectuado e remunerações pagas.
+
+Árt. 11.º As infracções ao disposto nos despachos ou portarias publicados em execução dêste diploma serão punidas, conforme nêles fôr determinado, com multa de 508 a 5008 por cada trabalhador, em relação ao qual se verificar a infracção, ou com multa do triplo da diferença entre a remuneração fixada e a que houver sido efectivamente paga, não podendo neste caso a muita ser inferior a 508.
+
+§ único. Conjuntamente com a multa será cobrada a indemnização devida ao pessoal prejudicado, quando o houver, a qual consistirá na diferença entre as remunerações efectivamente pagas e as estabelecidas.
+
+Art. 12.º A infracção ao disposto no artigo 10.º dêste decreto, ou a recusa de apresentação do registo a que o mesmo artigo se refere, serão punidas com a muita de 508 a 5008.
+
+Art. 13.º À reincidência será punida nos termos da legislação penal de carácter geral, mas em caso algum a multa imposta ao reincidente poderá ser inferior ao dôbro da multa paga pela primeira infracção.
+
+§ único. O pagamento voluntário da multa, em juízo ou fora dêle, equivale à condenação por sentença com trânsito em julgado para efeitos de reincidência.
+
+Art. 14.º Para o efeito da graduação da multa deverá atender-se à natureza e gravidade da infracção, à situação económica do infractor e ao número total dos empregados ou assalariados normalmente ao serviço dêste.
+
+Art. 15.º O produto das multas cobradas nos termos dêste diploma reverterá a favor do Fundo nacional do abono de família ou do Fundo comum das Casas do Povo, conforme se trate de actividades comerciais ou industriais ou de actividades agrícolas.
+
+Art. 16.º Fica revogado o decreto-lei n.º 25:701, de 1 de Agosto de 1935, com a redacção que lhe foi dada pelo decreto-lei n.º 29:006, de 17 de Setembro de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Ábril de 1943. — ANTÓNIO Óscar DE Fr.Goso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

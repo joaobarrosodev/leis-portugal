@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5454-1919-204416
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5454-1919-204416
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08900/07010702.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9a93a54f528893d3d272cd04fb85b3fd4a9c1a371eba247c55d0c3201781c18c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:42Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5454
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07010702.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07010702.pdf)
+
+Em nome da Nação, o Govêrno da Kepública Portuguesa decreta, e ou promulgo, para valer coma lei o seguinte:
+
+Artigo 1.º As confrôntações do Jardim Colonial fixadas no artigo 2.º da lei n.º 286, de 31 de Dezembro de 1914, são rectificadas, pelo lado do “sul, de forma que constituam limite do jardim do palácio de Belêm : pelo oeste a rua que actualmente já delimita os referidos jardins, mas prolongada em linha recta, até encontrar o alihhamento da- Travessa dos Ferreiros, que partindo da Praça de Afonso de Albuquerque vai encontrar o muro que separa o Jardim Colonial da referida travessa, sendo esto ponto o que determina .o comprimento das tangentes para a concordância cirentar dos referidos alinhamentos ; e pelo lado do norte uma linha que, partindo do ponto mais ocidental em que a supracitada rua encontra a casa da máquina de elevar água, siga dté a antiga casa de arrecadação dos coches ntima direcção paralela à rua já axistente que parte do chamado Largo da Estrêla perpenditulsrmente ao muro que separa o mesmo jnrdim do úartel: de cuvalária n.º 4. O leito da rua mencionada eará dentro da área reservada ao palácio, de maneira a poderem circular por-ela quaisquer veículos. O depósito das águas será isolado do Jardim Colonial por meio de um. muro porpendicular ao que actualmente o limita da Travossa do Pátio das Vacas, devendo abrir-se neste muro uma porta de serventia para o mesmo depósito, que fica pertencendo exclusivamente ao Ministério das Finanças. .
+
+Art. 2.º É cedida ao Jardim Colonial a posse plena, nos termos e condições do & 4.º do artigo 7.º da citada lei n.º 286, das minas do Baúto e dos pocinlios, continuando no domínio exelusiyo do Ministério das Finanças a da Sacota, cujas águas darão entrada no depósito mencionado no artigo drúterior, perteitcendo o oxcesso da sua cubagem ao mesmo Jardim Colonial, e para isso será transferida para o recinto murado junto ao depósito a cnixa de distribuição respectiva. Será interceptada toda e qualquer comunicação.do referido depósito com a canalização da Companhia das Águas, e bem assim da canalizacão dêle para o palácio com as canalizações do Jardim Colonial.
+
+' Art. 8.º A dotação ahual de água fornecida pelo Ministério do Fomento e a que se refero o artigo 7.º da mencionada lei será contada em contador privativo do palácio de Belêm.
+
+* Art. 4.º, Todo. o edifício quo constitui o chamado Palácio do Pátio das Vacas é cedido ao Jardim Colonial. - Art. 5.º Fica desobrigado o Jardim Colonial da construção a que se obrigou pelo artigo 3.º de uma passerelle para serventia das casas junto ao portão do Pátio dos Bichos; portilo que fica exclusivamente destinado para serventia dos moradores dessas casas e do palácio de Belém.
+
+Art. 6.º Té cedido ao Ministório da Guerra para alargamento do quartel do regimento de cavalaria n.º 4 0 terreno murado a norte da quinta de Belêm, conhecido pelo Atêrro,
+
+Art. 7.º Fica na posse do Ministório das Finanças 6 terreno e parodes da antiga arrecadação de coches, hojo destelhada, .junto à Calçada da Ajuda, a fim de pur cla se realizar uma entrada directa para a parte rústica da quinta que fica na posse desse Ministério.
+
+Art. 8.º A fiscalização do cumprimento das anteriores disposições e bem assim a execução de quanto respeita à Direcção Geral da I'azenda Pública nos sorviços administrativos do palácio de Belêm e moradias da sua dependência fica especialmente a cargo do primeiro oficial da Secretaria Geral da Presidôncia da República, adido à mesma Direcção (Geral, cujos vencimentos serão os de primeiro oficial da reforida Direcção Coral.
+
+Art. 9.º Fica revogada a legislação em contrário.
+
+Determinã-se portanto que “todas as antoridades, a quem o conhecimento e execução do presente decreto com forga de lei purteneer, o cumpram e façam cumprir o guardar tath inteiramente como nele se contêr.
+
+Os Ministros de todas as Repartições assim o tenhani entêndido e façain publicar. Paços do Covêrno-da República, 26 de Abril de 1919.— João po OaNTO E Castro SILVA ÁNtUNES — Antônio Joaquim Granjo — Amiltar du Silva Ramada Curto— António Maria Baptista— Vitor José de 'Deus de Macedo Pinto — Xuvier da Silva Júnior — Júlio do Patrocínio Martins — João Lópes Soares — Leonardo José Coimbra — Augiisto Dias da Silva — Jarge de Vasconcelos Nunes — Luis de Brito Guima-

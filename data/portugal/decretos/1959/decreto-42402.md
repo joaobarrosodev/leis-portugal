@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42402-1959-431862
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42402-1959-431862
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/16600/08370837.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7b4fb8174ae8d834418af2ab8259993a5fdfc4f740e6c0e0976dbbe866034ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:25Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42402
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/16600/08370837.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/16600/08370837.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Nos termos da parte final do artigo 1.º do Decreto-Lei n.º 39 315, de 14 de Agosto de 1953, é criado o lugar de adido militar junto da Embaixada de Portugal em Bona.
+
+A este adido militar, bem como aos adidos militares em Paris e no Rio de Janeiro, podem ser confiadas, cumulativamente, funções de representação de qualquer departamento das forças armadas.
+
+Publique-se é cumpra-se como mele se contém.
+
+Paços do Governo da República, 22 de Julho de 1959. — Américo Deus Ronricues THomaz — Antónão de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias,
+
+Direcção-Geral dos Negócios Económicos e Consulares

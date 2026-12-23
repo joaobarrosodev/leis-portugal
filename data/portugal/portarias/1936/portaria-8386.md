@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8386-1936-690407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8386-1936-690407
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/06300/03070307.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37ae51bcde9629d1f7ef716bcc11b9d8f0c982a8500e75c9ce1b9f2821bb9cc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:22Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8386
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06300/03070307.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06300/03070307.pdf)
+
+Requerea a União Eléctrica Portuguesa, sociedade anónima de responsabilidade limitada, com sede no Pôrto, Rua do Duquê de Loulé, 240, antorização para emitir 100:000 obrigações do valor nominal de 1008 cada uma, em titulos de 1, 5, 10 e 100' obrigações, ao juro anual de 5 1/3 por cento, livre de impostos, pagável nos dias 1 de Janeiro e 1 de Julho de cada ano, amortizáveis pelo valor nominal e por sorteios semestrais a realizar vos meses de Junhc e Dezembro, no prazo máximo de trinta anos, a começar em 1 de Janeiro de 1941, com a faculdade de antecipar a amortização por sorteio e pelo seu valor nominal, ou também por compra no mercado.
+
+Cumpridos os preceitos legais exigidos pelo preceituado no artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano, e tendo a sociedade requerente declarado conformar-se com o despacho ministerial de 18 de Fevereiro do corrente ano, que determina que a taxa não poderá exceder 5 por cento;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril de 1924:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, autorizar a União. Eléctrica Portuguesa, sociedade anônima de responsabilidade limitada, com sede no Pôrto, Rua do Duque de Loulé, 240, a emitir 100:000 obrigações do valor nominal de 1008 cada uma, em títulos de 1, O, 10 e 100 obrigações, ao juro -enual de 5 por cento, livre de impostos, pagável nos dias 1 de Janeiro e 1 de Julho de cada ano, amortizáveis pelo valor nominal e por sorteios semestrais a realizar nos meses de Junho e Dezembro de cada ano, no prazo máximo de trinta anos a começar em 1 de Janeiro do 194], com a faculdade de antecipar a amortização por sorteio e pele seu valor nominal, ou também por compra no mercado.
+
+Esta autorização é dada nas seguintes condições:
+
+1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º: Que a emissão só poderá realizar-se depois de darem entrada na Inspecção do Comércio Bancário o documento comprovativo de ter sido efectuado o competente registo na Conservatória Comercial, como dispõe o artigo 49.º do Código Comercial, e um exemplar do Diário do Govêrno no qual a sociedade tenha feito publicar o respectivo plano de amortização ;
+
+8.2 Fica à responsabilidade da sociedade o pagamento dos impostos que competem aos portadores destas obrigações, que serão calculados sempre em referência à importância do juro iliquido ;
+
+4.2 A autorização concedida é válida por noventa dias, a contar da data da publicação desta portaria no Diário do Govêrno.
+
+Ministério das Finanças, 17 de Março de 1936. — Pelo Ministro das Finanças, João Pinto do Costa Leite, Sub-Secretário de Estado das Finanças. '

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30145-1939-191975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30145-1939-191975
+  content_url: https://files.diariodarepublica.pt/1s/1939/12/29300/14131414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:38:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa2ba59c5e7cd9ef8f6e78e90a917c437ae8b59be81956dba8c9cdb98335f4cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:38:30Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30145
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/29300/14131414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/29300/14131414.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo ar-, tigo;
+
+“Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do Ministério da Justiça, um crédito especial da quantia de 470.000$, destinado a «Despesas de sustentação e outras concernentes aos presos internados nas cadeias concelhias, comarcis e de julgados municipais de todo o País», devendo a mesma importância ser adicionada à verba inscrita no artigo 193.º do capítulo 5.º do orçamento respeitante ao corrente ano econômico do segundo dos mencionados Ministérios.
+
+Art. 2.º E anulada a importância de 470.000$ no n.º 2) do artigo 6.º do capítulo 1.º do actual orçamento do Ministério das Finanças. .
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930. '
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôrno da República, 16 de Dezembro de 1939. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Ma-"1414
+
+“nuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite -—— Rafael da Silva Neves Duque.
+
+Em virtude do preceituado no artigo 7.º do decreto-lei n.º 25:299, de 6 de Maio de 1935, declara-se, para os devidos efeitos, que S. Ex.º o Sr. Ministro da Justiça au-"torizou, por seu despacho de hoje, nos termos do § 2.º “do artigo 17.º do decreto n.º 16:670, de 27 de Março de
+
+1929, a transferência da quantia de 6503 do n.º 3) para o n.º 2) do artigo 202.º, capítulo 6.º, do orçamento do Ministério da Justiça decretado para o corrente ano económico de 1939.
+
+4.º Repartição da Direcção Geral da Contabilidade Pública, 13 de Dezembro de 1939. — O Chefe da Repartição, António Coutinho.

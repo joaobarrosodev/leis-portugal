@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24597-1934-448566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24597-1934-448566
+  content_url: https://files.diariodarepublica.pt/1s/1934/10/24900/19121912.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:56:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a7f2483b301dafdb6666973acf7c5cdc89ffae6f64d56fe840380125e1da01c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:56:07Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24597
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24900/19121912.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24900/19121912.pdf)
+
+* Considerando que o & único do artigo 183.º do decreto n.º 2:241, de 29 de Fevereiro de 1916, que regula o transporte de explosivos prôpriamente ditos, limita o seu pêso, nos transportes terrestres por via ordinária, ao máximo de 500 quilogramas;
+
+Considerando que tal limite não está de harmonia com as actuais exigências da respectiva indústria nem com as possibilidades que o serviço de camionagem actualmente faculta no tráfego em geral;
+
+* Atendendo a que o perigo dos transportes de explosivos está intimamente ligado com o tempo que os mesmos permanecerem fora dos paióis e que, portanto, o desenvolvimento do seu transporte em camionetas não agrava e antes apresenta vantagens para à segurança pública, devido ao facto de o transporte por via fórrea, apesar de a velocidade poder ir até 25 quilómetros por hora, ser em geral mais demorado, e ainda mais sujeito a causas de perigo resultantes das demoras obrigatórias nas estações e das manobras nas mesmas realizadas ;
+
+Tendo em vista o parecer da comissão de explosivos ; Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte: Artigo 1.º É permitido o transporte de explosivos prdpriamente ditos até à quantidade máxima de 2:000 quilogramas, em camionetas de, pelo menos, 2:500 quilogramas de carga útil.
+
+Art. 2.º Às camionetas destinadas a estes transportes serão de preferência completamente fechadas, e, quando excepcionalmente sejam abertas, deverão ser cobertas com oleados impermeáveis.
+
+Art. 3.º Nos transportes atender-se-á, na parte aplicável, às prescrições constantes dos capítulos 11 e 111 do título vir do regulamento das, substâncias explosivas (decreto n.º 2:241, de 29 de Fevereiro de 1916).
+
+Art. 4.º A velocidade da marcha nunca deverá exceder 20 quilómetros à hora.
+
+Art. 5.º Só mediante autorização solicitada à Direcção Geral de Segurança Pública, devidamente fundamentada, os transportes poderão ser realizados de noite.
+
+Art. 6.º Cada camioneta será acompanhada por uma escolta composta de duas praças, requisitada, nos termos do artigo 179.º do referido regulamento.
+
+Art. 7.º À concessão a que alude o artigo 1.º dêste decreto fica suspensa desde que haja alteração de ordem pública ou quando fôr determinado superiormente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Glovêrno da República, 23 de Outubro de 1934. — ANTÓNIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar— Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júntor — Luiz Alberto de Oliveira— Anibal de Mesquita Guimarães -— José Caeiro da Mata— Duarte Pacheco — Armindo Rodriques Monteiro — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

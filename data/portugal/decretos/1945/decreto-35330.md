@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35330-1945-463385
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35330-1945-463385
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28200/11531154.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59fa1f883d4f3dd4ea58eac02ea5b94b3ac529aa6868f463bd7c4d4b1b59570e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:32Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35330
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11531154.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11531154.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e na alínea d) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, depois de onvido o Ministro das Finanças, nos termos da primeira das referidas disposições legais ejdo n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte : |
+
+Artigo 1.º No capítulo 4.º do actual orçamento do Ministério das Obras Públicas e Comunicações são refor-PE a ———— cadas com as quantias abaixo indicadas as seguintes dotações: -
+
+Artigo 76.º — Aquisições de utilização permanente:
+
+2) Móveis:
+
+e) Mobiliário e artigos diversos. . ... . 1500800 Artigo 78.º — Material de consumo corrente:
+
+1) Impressos. +... cccc ca. 1.000$00
+
+2) Artigos de expediente e diverso material não especificado:
+
+a) Livros de escrita, encadér- :
+
+nações, ete. .. ... 1.000$00 5.000 800
+
+3.500$00 Art. 2.º No referido capitulo é reduzida da importãncia de 3.500$ a verba do artigo 79.º, n.º 3). :
+
+Este cródito foi registado na Direcção Geral da Contabililade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Dezembro de 1945. — Antóxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

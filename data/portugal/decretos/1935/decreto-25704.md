@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25704-1935-581794
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25704-1935-581794
+  content_url: https://files.diariodarepublica.pt/1s/1935/08/17600/11241125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:20:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6a275710ef435a6b6e523e9ae79b361a072cfec59d4c37e7d3080d20eab8202
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,106 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:20:43Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25704
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/17600/11241125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/17600/11241125.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito especial da quantia de 610.000$, destinado ao pagamento dos vencimentos dos professores agregados de serviço eventual e de nomeação provisória e gratificações por horas extraordinárias do regência de turmas, devendo a mesma ee] ————————— oem importância reforçar respectivamente com 250.000$ a verba inscrita no n.º 3) «Pessoal contratado», do artigo 616.º «Remunerações certas ao pessoal em exercicio», e com 3860.0008 a verba inscrita sob o n.º 1) «Remunerações de horas extraordinárias de regência de turmas», do artigo 618.º «Remunerações acidentais», do capítulo 4.º do orçamento do segundo dos mencionados
+
+Ministérios.
+
+Art. 2.º São anuladas no orçamento do Ministério da
+
+Instrução Pública para o ano económico de 1934-1935 as seguintes verbas:
+
+CAPÍTULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instrução universitária
+
+Universidade de Coimbra
+
+Faculdade de Medicina
+
+Despesas com o pessoal:
+
+Artigo 95.º- Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei. . . . 100.000$00
+
+Faculdade de Ciências
+
+Despesas com o pessoal:
+
+Artigo 110.º — Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei . . . 50.000$00
+
+Universidade de Lisboa
+
+Faculdade de Letras
+
+Despesas com o pessoal:
+
+Artigo 184.º — Remunerações certas ao pessoal em exercicio: ,
+
+1) Pessoal dos quadros aprovados por lei. . . . 100.000$00
+
+Faculdade de Direito
+
+Despesas com o pessoal:
+
+Artigo 200.º — Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei. . 100.000$00
+
+Faculdade de Medicina
+
+Despesas com o pessoal:
+
+Artigo 209.º — Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei. .. . 200.000$00
+
+Anexos à Faculdade de Medicina
+
+Hospital Escolar
+
+Despesas com o pessoal:
+
+Artigo 219.º — Remunerações certas ao pessoal em exercício : -
+
+1) Pessoal dos quadros aprovados porlei. . . 50.000$00
+
+Faculdade de Ciências
+
+Despesas com o pessoal:
+
+Artigo 247.º — Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados porlei. . ... 10.000$00
+
+610.000$00 fiste crédito foi registado na Direcção Geral da Contabilidade Pública o a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 1 de Agosto de 1935.— AxtTóxiIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

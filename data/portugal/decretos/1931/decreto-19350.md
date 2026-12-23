@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19350-1931-210816
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19350-1931-210816
+  content_url: https://files.diariodarepublica.pt/1s/1931/02/03800/03070308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6aa5314ac357157f865bd60659858426c84eeafb622c64e91057f45307590b19
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:04Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/03800/03070308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/03800/03070308.pdf)
+
+Tendo em consideração o disposto no § 2.º do artigo 2.º da lei n.º 1:135, de 31 de Março de 1921;
+
+Atendendo ao disposto no § único do artigo 1.º do decreto n.º 18:023, de 1 de Março de 1930;
+
+Tendo ouvido o parecer da Comissão Central de Pes-: carias ;
+
+Não permitindo ainda as condições do Tesouro Público que se simplifiquem e se revejam os variados impostos que ao presente incidem sôbre a indústria da pesca;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928:
+
+Hei por bem, sob proposta dos Ministros das Finanças e da Marinha, decretar o seguinte:
+
+Artigo 1.º Para o lançamento do imposto da taxa progressiva sôbre o rendimento das artes de pesca ficam as despesas da indústria da pesca, para efeitos de descontos, avaliadas para o ano de 1930 da forma seguinte:
+
+Vapores de arrasto com a tonelagem bruta inferior a 200 toneladas, por mês de pesca ...cccccrrc cc. 120.000$00 Vapores de arrasto com a tonelagem bruta de 200 a 270 toneladas, por mês de pesca .. . 140,000800 o... qa su.
+
+Vapores de arrasto com a tonelagem bruta de mais de 270 toneladas, por mês de pesca +... so. Rr 150.000$00
+
+.. “o
+
+Traineiras a remos ou à vela, isto é (artigo 1.º do decreto n.º 18:023, de 1 de
+
+Março de 1980) empregando até dezasseis homens de companha, por mês de pesca . ....... 22.000$00 Cercos a remos ou à vela com a companha de dezasseis a trinta homens, por mês de pesca. . ....: 40.000$00 Cercos a remos ou à vela com a companha de trinta a cinquenta homens, por mês de pesca. . .. ... 4,0008500 Cercos a remos ou à vela com a companha de mais de cinquenta homens, por mês de pesca. . . 50.000$00 Traineiras a vapor ou de motor mecânico, isto é (artigo 1.º do decreto n.º 18:023, de 1 de Março de 1930) empregando até .
+
+vinte homens de companha, por mês de pesca . +... cc... . 60.000$00 Cercos a vapor ou de motor mecânico com a companha de vinte a trinta homens, por mês de pesca. +... .... 120.000$00 Cercos a vapor ou com motor mecânico com a companha de trinta a cinquenta homens, por mês de pesca . +... 125.000$00 Cercos a vapor ou com motor mecânico com a companha de mais de cinguenta homens, por mês de pesca . . . .. .« 130.000$00 Armações de sardinha à valenciana duplas, por mês de pesca, para materiais . . . 26.500$00
+
+Mais 42 por cento do produto bruto da pesca, deduzindo-lhe prôviamente os impostos pagos e taxas fixas anuais.
+
+Armações do sardinha à valenciana simples, por mês de pesca, para materiais . . . 22.500$00
+
+Mais 42 por cento do produto bruto da pesca, deduzindo-lhe próviamente os impostos pagos e taxas fixas
+
+- anuais.
+
+Grandes xávegas, por mês de pesca e por compunha . ...ccclc. cc... 50.000$00 Armações de atum, só de direito ou só de revés, por temporada de pesca, para materiais. . 230.000$00
+
+Mais 42 por cento do produto bruto da pesca, deduzindo lhe previamente os impostos pagos e as taxas fixas anuais.
+
+Armações de atum de direito e de revés, por temporada de pesca, para materiais 340.000$00
+
+Mais 42 por cento do produto bruto da pesca, deduzindo-lhe previamente os impostos pagos e as taxas fixas anqais.
+
+Qualquer arte não especificada, por mês de pesca + .... 20.000$00 & único. Os descontos para os aparelhos de arrasto rebocados por dois vapores (parelhas) devem ser caleulados pela soma da tonelagem dos dois barcos e como se fôssem aparelhos rebocados por um só vapor (vapores de arrasto).
+
+Art. 2.º As capitanias dos portos e delegações maritimas enviarão à competente repartição de finanças (e até o dia 20 de Fevereiro da 1931) a nota da importância do imposto da taxa progressiva relativa a cada interessado, seguindo-se depois 0 preceituado no & único do artigo 11.º da lei n.º 1:15, de 31 de Março de 1921, e demais legislação em vigor. . .
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Marinha assim o tenham entendido e façam executar. Paços do Grovêrno da República, 14 de Fevereiro de 1981. — AntóxIO Ós-CAR DE Fragoso CarMoNA — António de Oliveira Salazar — Luis António de Magalhães Correia.
+
+E CGOSDOD CACOS GA DOT

@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6645-1920-348138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6645-1920-348138
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10900/07340734.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7fbf8d66fff54db4ce25b390ff384e9f625e1366c030ae500316eca468da5fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:06Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6645
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10900/07340734.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10900/07340734.pdf)
+
+Verificando-se a insuficiência da verba inscrita no caitulo 4.º, artigo 29.º, do orçamento do Ministério da .
+
+strução Pública para o ano econômico de 1919-1920, destinada ao pagamento das despesas com O serviço estraordinário de regência de turmas das classes liceais, e reconhecendo-se a existência de sobras no artigó 26.º do mesmo capítulo, que, nos termos do $& 4.º do artigo 80.º da lei de 9 de Setembro de 1908, podem ser aplicadas a suprir a deficiência. da dotação consignada para aquele serviço: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro da Instrução Pública,
+
+PRP INR PIRIPIRI MD e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, determinar que do mencionado artigo 26.º seja transferida para o artigo 29.º do referido orçamento a quantia de 70.000$. )
+
+O presente decreto será publicado no Diário do Govêrno imediatamente depois de registado na Direcção Geral da Contabilidade Pública. .
+
+" Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Maio de 1920. — AxrÓNIO JOSÉ DE AL-MEIDA — Antônio Maria Baptista — José Ramos tdo * Francisco de Pina Esteves Lopes — João Estêvão quas —
+
+Joaquim Pedro Vieira Júdice Bicker — Antbal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado — Vasco Borges — Bartolomeu de Sousa Severino — João Luis Ricardo.

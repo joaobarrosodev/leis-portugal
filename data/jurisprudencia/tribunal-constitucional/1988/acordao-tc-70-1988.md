@@ -85,7 +85,7 @@ Relator Conselheiro Magalhães Godinho
 
 I. A., inicialmente condenado à revelia à pena única de 19 anos de prisão por acórdão de 21 de Maio de 1984 do 1.º Juízo Criminal de Lisboa, requereu, depois de capturado e notificado dessa condenação, novo julgamento, nos termos do art. 571.º., § 3.º, do Código de Processo Penal, de 1929 (C.P.P.).
 
-No decurso do segundo julgamento, o Ministério Público requereu que se procedesse à leitura das declarações prestadas na instrução contraditória pelo co-réu Mário Caetano Paulino Serúmbia, já julgado com sentença transitada, e entretanto evadido. Este requerimento foi deferido por despacho do Tribunal, com base no disposto nos arts. 422.º, § 3.º e 4.º, 3 465.º, corpo in fine, do C.P.P., e ainda com menção ao princípio da verdade material.
+No decurso do segundo julgamento, o Ministério Público requereu que se procedesse à leitura das declarações prestadas na instrução contraditória pelo co-réu [nome], já julgado com sentença transitada, e entretanto evadido. Este requerimento foi deferido por despacho do Tribunal, com base no disposto nos arts. 422.º, § 3.º e 4.º, 3 465.º, corpo in fine, do C.P.P., e ainda com menção ao princípio da verdade material.
 
 O réu interpôs recurso de tal despacho, o qual veio a subir com o interposto da decisão final (acórdão de 2 de Fevereiro de 1987, que o condenou na pena única de 19 anos e 6 meses de prisão).
 

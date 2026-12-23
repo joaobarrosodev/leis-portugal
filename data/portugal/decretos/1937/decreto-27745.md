@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27745-1937-426553
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27745-1937-426553
+  content_url: https://files.diariodarepublica.pt/1s/1937/06/12600/05380538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:25:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1ccf867b655157c3c9925f99d294e0c876b3527c6e567884b172ecf3f0ff045
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:25:45Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/12600/05380538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/12600/05380538.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no ARO 37.º do decreto n.º 18:381, de 24 de Maio de
+
+9,
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo único. São transferidas no orçamento do Ministério da Educação Nacional para o ano económico de 1937 as seguintes verbas:
+
+CAPÍTULO 8.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instrução artística
+
+Escola de Belas Artes de Lisboa
+
+Despesas com o pessoal :
+
+Do artigo 449.º — Remuner»ções certas ao pessoal em exercício:
+
+1) Pessoal dos quadros aprovados por lei 4.000$00 Para o artigo 450.º — Remunerações acidentais :
+
+1) Remunerações aos professores pela regência interina de cadeiras 4.000$00
+
+CAPÍTULO à.º
+
+Direcção Geral do Ensino Técnico
+
+Instrução agrícola
+
+Escola Superior de Medicina Veterinária — Hospital Veterinário
+
+. Despesas com o pessoal : ,
+
+Do artigo 721.º — Remunerações certas ao pessoal em exercício:
+
+1) Pessoal dos quadros aprovados por lei 60.000$00 Para o artigo 722.º — Remunerações acidentais :
+
+2) Gratificações pela acumulação do serviço de
+
+' rTegências . . 1... « 60N.000500
+
+Éste decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 1 de Junho de 1937. — AxTÓNIO ÓscCAR DE FraGoso CARMONA António de Oliveira Salazar — António Faria Carneiro Pacheco.

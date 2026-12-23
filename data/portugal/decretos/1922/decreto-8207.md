@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8207-1922-173905
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8207-1922-173905
+  content_url: https://files.diariodarepublica.pt/1s/1922/06/12300/05910591.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd5320a76cafa84da450a3e142c8b028463535f94d4772a936833c5fcaeba374
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:17Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8207
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/12300/05910591.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/12300/05910591.pdf)
+
+Sob proposta do Ministro da Instrução Pública, com fundamento na autorização conferida ao Govêrno pelo artigo 1.º do decreto com fórça de lei n.º 5:787-4J, de
+
+10 de Maio de 1919, para contrair um empréstimo destinado à construção de cdifícios para a instalação dos Institutos Clínicos e outros estabelecimentos necessários ao ensino médico;
+
+Usando da faculdade concedida ao Govêrno pela alíneu k) do n.º 10.º do artigo 34.º da carta do lei de 9 de Setembro do 1908, o nos termos do artigo 4.º da lei de 29 de Abril de 1913;
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças, cumpridas as formalidades da alínea a) do n.º 2.º do artigo 10.º do decreto com fôrça de lei n.º 5:525, de 8 de Maio de 1919, seja aberto, a favor do Ministério da Instrução Pública, um crédito especial, devidamento registado na Direcção Geral da Contabilidade Pública, da quantia de 500.000$, “importância do empréstimo contraído na Caixa Geral de Depósitos, nos termos do artigo 1.º do citado decreto com fôrça de lei n.º 5:787-4J, de 10 de Maio de 1919, que será entreguo ao Banco de Portugal, como Caixa Geral do Tesouro, a fim de ocorrer, no ano económico de 1921-1922, a despesas com a construção de edifícios para a instalação dos Institutos Clínicos e outros estabelecimontos necessários ao onsino médico.
+
+A importancia dêste crédito será descrita no capítulo 31º, artigo 95º, da despesa extraordinária do orçamento do Ministério da Instrução Pública no ano econômico do 1921-1922, sob a rubrica seguinte:
+
+Aquisição de terreno e construção de edifícios para a instalação dos
+
+Institutos Clínicos e outros estabelecimentos necessários ao ensino médico +. ..ccvcccccs 500.000$00 devendo escriturar-se em receita a importância correspondente às despesas quo mensalmente se forem efeetuando, sob a seguinte epígrafe: «Produto do empréstimo realizado pelo contrato de 27 de Agosto de 1919, nos termos do decreto com fôrça de lei n.º 5:787-4J, de 10 de Maio de 1919».
+
+O Conselho Superior de Finanças julgou este crédito nos termos legais de ser decretado.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 21 de Junho de 1922. — ANTÓNIO JOSÉ DE AL-MEIDA — António Maria da Silva — João Catanho de Meneses— Albano Augusto de Portugal Durão — Antônio Xavier Correia Barreto — Vitor Ilugo de Azevedo Coutinho — José Maria Vilhena Burbosa de Magalhites — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Jútio Navarro.
+
+DSO DT O 6 a O A A À

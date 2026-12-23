@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21433-1932-560637
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21433-1932-560637
+  content_url: https://files.diariodarepublica.pt/1s/1932/07/15200/13601360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f459a623b5f06d7159f5a53d911bd524521654bd9cce62b51919eb346922f27e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:58:24Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21433
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/15200/13601360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/15200/13601360.pdf)
+
+Usando da faculdade que mo confere o n.º 2.º do artigo 2.º do decreto n.º 19:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Miuistro da Guerra: hei por bem decretar que ao regulamento de provas equestres militares, a que se refere o decreto n.º 17:465, de 15 de Outubro de 1929, sejam feitas as seguintes alterações:
+
+Que o urtigo 71.º passo a ter a seguinte redacção:
+
+Artigo 71.º O Ministério da Guerra oforecerá sempre o prémio (taça) destinado à quarta corrida e, na falta de outros oferecidos por pessoas ou entidale de mais clevada categoria, os restantes indispen-áveis para completar os iluimos indicados na tabela anexa. As taças e escudos de honra das provas regimentais serão comprados por conta do Fundo de instrução do exército.
+
+Que na tabela do prémios (anexo n.º 1) do mesmo regulamento, a parte «Provas de equitação de escolar passe a ter a seguinte redacção:
+
+Provas de equitação de escola
+
+1.º (classificação superior a 15 valores) 400800 2.º aieadão superior a 15 valores) 300400 3.º (classificação superior a 15 valores) 100800 A estes três classificados são concedido 15 por cento no vencimento dos cavalos suas praças, se nêles obtiverem estas classificações.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Junho de 1982. — AnTÓNIO OSCAR DE FRAGOSO CARMONA — António Lopes Mateus.
+
+DOCE DDD CSS TST

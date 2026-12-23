@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7336-1921-361572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7336-1921-361572
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03600/01480148.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab0e508241106080d8d15c52aa107feb8c1712f429ac770c56a55a85e48b0840
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:05Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7336
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01480148.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01480148.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 de Abril de. 1911: hei por bem decretar que seja codida definitivamente à Junta de Freguesia de S. Tiago e anexas, concelho de Alcácer do Sal, a antiga residência paroquial, em ruínas, de Santa Catarina do Sitimos e terreno adjacente, com a área total de 577 metros quadrados, a fim de nele se construir um edifício escolar, mediante a indemnização ou importância de 603 que, para os efeitos do citado artigo, serão pagos por uma só vez à Comissão Central de Iixecução da Lei da Separação, por intermédio da Comissão sua delegada no referido concelho no acto da entrega da edificação e terreno.
+
+Esta cedência caducará, sem que a corporação cessionária tenha direito a qualquer indemnização, se ao prédio fôr dado destino diverso do indicado neste decreto.
+
+Paços do Govêrno da República, 19 de Fevereiro de 1921. AxrtóxiO José DE ALMEIDA — Artur Alberto Camacho Lopes Cardoso,

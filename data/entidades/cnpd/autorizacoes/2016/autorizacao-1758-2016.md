@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:88058
 title: Autorização da CNPD n.º 1758/2016
 short_title: null
-summary: Ana Cristina Tavares Paixão dos santos Girão — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Cristina Tavares Paixão dos santos Girão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 1758 12016
 I. Pedido
-Ana Cristina Tavares Paixão dos Santos Girão, no âmbito de Doutoramento em saúde
+[nome], no âmbito de Doutoramento em saúde
 Pública, pela Escola de Saúde Pública da Universidade Nova de Lisboa, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Prevalência da Síndrome Metabólica em jovens alunos do Ensino Superior. Fatores Preditivos.".
 O objetivo do estudo consiste em avaliar quais os fatores de risco associados à
@@ -120,7 +120,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento Ana Cristina Tavares Paixão dos Santos Girão;
+Responsável pelo tratamento [nome];
 Finalidade: estudo intitulado "Prevalência da Síndrome Metabólica em jovens alunos do
 Ensino Superior. Fatores Preditivos";
 Rua de São Bento, 148-3° • 1200-821 LISBOA

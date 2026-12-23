@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67810
 title: Autorização da CNPD n.º 7488/2014
 short_title: null
-summary: Ana Mónica de Sousa Pereira — Investigação
+summary: '[nome] — Investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Mónica de Sousa Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,10 +79,10 @@ Proco. n.º 5058/2014 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 1488 12014
-Ana Mónica Sousa Pereira, após ter sido notificada da Autorização n.º 6964/2014, concedida no âmbito do processo n.º 5058/2014, solicitou a rectificação da mesma por não contemplar na população do estudo os profissionais do ACES Porto Ocidental (ARS-Norte).
+[nome], após ter sido notificada da Autorização n.º 6964/2014, concedida no âmbito do processo n.º 5058/2014, solicitou a rectificação da mesma por não contemplar na população do estudo os profissionais do ACES Porto Ocidental (ARS-Norte).
 Porque a alteração da decisão seria favorável aos interesses da requerente e porque esta, mais do que dar o seu acordo a essa eventual modificação, a solicitou, nos termos do artigo 140.° do Código do Procedimento Administrativo delibera-se revogar a Autorização n.° 6964/2014 e conceder nova autorização, que segue:
 Do Pedido
-Ana Mónica Sousa Pereira notificou à Comissão Nacional de Proteção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Interação Trabalho-Família em Profissionais das
+[nome] notificou à Comissão Nacional de Proteção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Interação Trabalho-Família em Profissionais das
 Unidades de Saúde Familiar: Impacto dos Factores Psicossociais e das Atividades de
 Recuperação Diária na Saúde Ocupacional".
 A população em estudo, cerca de 1100 indivíduos, profissionais do ACES Porto Ocidental, ULS Matosinhos e ULS Alto Minho.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Mónica Sousa Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Interação Trabalho-Família em Profissionais das Unidades de Saúde Familiar: Impacto dos Factores Psicossociais e das Atividades de Recuperação Diária na Saúde Ocupacional"
 Categoria de Dados pessoais tratados: código de participante, idade, sexo, existência e número de filhos, número de pessoas que habitam com o titular, habilitações literárias, n.° de horas de trabalho por semana, perceções individuais sobre a atividade profissional e familiar e resultados da análise da saliva.
 Entidades a quem podem ser comunicados: Não há.

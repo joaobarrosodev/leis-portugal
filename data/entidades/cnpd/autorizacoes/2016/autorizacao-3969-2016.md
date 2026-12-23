@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:90052
 title: Autorização da CNPD n.º 3969/2016
 short_title: null
-summary: 'Ana Filipa Póvoa Quaresma Tavares — Tratamento de dados pessoais - Estudo intitulado "Viver na Incerteza: Adaptação
-  Individual e Familiar após o desaparecimento de uma criança".'
+summary: '[nome] — Tratamento de dados pessoais - Estudo intitulado "Viver na Incerteza: Adaptação Individual e Familiar após
+  o desaparecimento de uma criança".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Filipa Póvoa Quaresma Tavares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo N° 5274/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3969 12016 1. Pedido
-Ana Filipa Póvoa Quaresma Tavares, no âmbito de Doutoramento em Psicologia da
+[nome], no âmbito de Doutoramento em Psicologia da
 Família e Intervenção Familiar pela Faculdade de Psicologia da Universidade de
 Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Viver na
 Incerteza: Adaptação Individual e Familiar após o Desaparecimento de uma Criança".
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Ana filipa Póvoa Quaresma Tavares;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Viver na Incerteza: Adaptação Individual e Familiar após o Desaparecimento de uma Criança";
 Categoria de Dados pessoais tratados:
 Irmãos da criança desaparecida: código de participante; género; idade; escolaridade;
@@ -149,7 +149,7 @@ Interconexões de tratamentos: Não há.
 Transferência de dados para países terceiros: Não há.
 Prazo de conservação dos dados: A chave da codificação e a gravação áudio devem ser destruídas um mês após o fim do estudo.
 Lisboa, 26 de abril de 2016
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 www.cnpd.pt 21 393 00 39

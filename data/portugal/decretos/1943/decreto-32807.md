@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32807-1943-396280
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32807-1943-396280
+  content_url: https://files.diariodarepublica.pt/1s/1943/05/10300/03000300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7f76795f06432f70c1a4316240c283b62deaefefc4dd43c160c47afd37b8341
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:56Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/10300/03000300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/10300/03000300.pdf)
+
+Convém tornar extensiva a outros tipos de manômetros a aprovação referida no artigo 1.º do decreto n.º 29:710, de 19 de Junho de 1939,
+
+Nestas condições :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O artigo 1.º e seus parágrafos do decreto n.º 290:710, de 19 de Junho de 1939, passam a ter a redacção seguinte: -
+
+Artigo 1.º Só podem ser usados e aferidos, para se comprovarem as pressões no funcionamento de caldeiras e outros recipientes sujeitos a provas oficiais, os manómetros dos tipos que forem aprovados em portaria assinada pelo Ministro da Economia.
+
+§ único. Os manómetros terão mostradores e ponteiros bem visíveis, serão graduados e marcados em kg/cms, devendo a graduação exceder, pelo menos, um têrço da pressão de regime, a qual estará marcada a vermelho.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Maio de 1943. — ANTÓNIO ÓsCaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Rafael da Silva Neves Duque.

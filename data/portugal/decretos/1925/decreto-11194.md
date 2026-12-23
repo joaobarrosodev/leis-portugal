@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11194-1925-202802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11194-1925-202802
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/23400/13571357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ac00f89cd4c905ac523141dcb10058d6331ce7ce0aae9be36a2ab4abf856ce5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:44Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11194
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23400/13571357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23400/13571357.pdf)
+
+Atendendo às reclamações apresentadas contra 0 re- gime actualmente aplicado aos mantimentos destinados ao consumo dos navios nacionais, e ao parecer emitido sôbre o assunto pelo Conselho do Serviço Técnico Adua-" meiro, constituído em Comissão Revisora de Pautas ; - Usando em parte da autorização concedida pela base 5.º da lei n.º 1:335, de 25 de Agosto de 1922, e ouvid «o Conselho de Ministros :
+
++: Hei por bem decretar que o n.º 5.º do artigo 88.º das
+
+Instruções Preliminares das Pautas passe a ser redigido da segninte maneira; «Mantimentos, sal e gêlo para embarcações portuguesas em quantidades reputadas indisponsáveis para cada viagem».
+
+-- O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Outubro do 1925. — ManugL TEIXEIRA GOMES — Domingos Leite Pereira — Augusto Casimiro Alves Mon” teiro — António Alberto Torres Garcia — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — Jodo José da Conceição Camoesas — Francisco Alberto da Costa Cabral — Mamuel Gaspar de Lemos.

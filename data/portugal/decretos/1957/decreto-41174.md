@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41174-1957-279236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41174-1957-279236
+  content_url: https://files.diariodarepublica.pt/1s/1957/07/15100/06930694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5daba01e864248688af3aba5437147bea3e780fe206f600b6e410492ae996962
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:15Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41174
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15100/06930694.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15100/06930694.pdf)
+
+Com fundamento no disposto no artigo 2.º do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos da disposição legal citada;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São abertos no Ministério das Finanças, a favor do Ministério das Obras Públicas, créditos especiais no montante de 48:505.120$50, destinados a reforçar as seguintes verbas do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios :
+
+Capitulo 12.º «Plano de Fomento»:
+
+Artigo 111.º «Obras de hidráulica agricola», n.º 1) «Construções e obras novas: ...»:
+
+Alinea a) «Campina de Silves, Portimão e Lagoa» 677.065$60
+
+Alinea 6) «Rio Lis» . .. 820.858$20
+
+Alinea c) «Vale do Sorraia» 36:093.291$30
+
+Alinea e) «Enxugo dos sa-
+
+“. 6:979.301$20 pais algarvios» o.
+
+Alíinea f) «Paul da Cela
+
+(Br fase. ...... 934.604$20 45.505,190550 Artigo 112.º «Portos», n.º 1)
+
+«Construções e obras novas: ...»i
+
+Alíneag)«FigueiradaFoz» 1:500.000$00
+
+Alínea 7) «Vila Real de
+
+Santo Antônio» . . .. 1:500.000$00 3:000.000$00
+
+48:505.120$50 Art. 2.º Como compensação dos créditos designados no artigo anterior é adicionada a importância de 48:505.120$50 à verba inscrita no capítulo 9.º, artigo 310.º «Produto da venda de títulos ou de empréstimos, incluindo o recurso ao mercado de capitais, ...», do orçamento das receitas para o actual ano económico.
+
+Estas alterações orçamentais foram registadas na Direcção-Geral da Contabilidade Pública, como preceitua o § único do artigo 36.º do Decreto n.º 18 381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Julho de 1957. — Francisco Higino CraveIRO LoPESs — Antómio de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes "Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

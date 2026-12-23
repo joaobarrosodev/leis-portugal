@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10008-1924-548221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10008-1924-548221
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/18100/10921093.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:40:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45821549df76e5ec8d8bc5f9880fd6217a40401cc2fd71cd8b74395b9bcd976f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:40:10Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10008
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18100/10921093.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18100/10921093.pdf)
+
+Atendendo ao que foi exposto pela Inspecção de Marinha e considorando que a experiência demonstrou a " insuficiôncia dos prazos marcados nas bases 8.º 6 9.º anexas ao decreto n.º 9:516, do 19 de Março de 1924, para realização de todos os pagamentos de vencimentos a cargo do conselho administrativo da mesma Inspeccão: hei por bem, sob proposta do Ministro da Marinha, e usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portu. guesa, decretar o seguinte:
+
+Art. 1.º São alteradas as bases 8.º é 9.º anexas ao decreto n.º 9:516, de 19 de Março de 1924, que passam a ter a redacção seguinte:
+
+Base 8.º
+
+Os pagamentos a pessoal efectuar-se hão nos últimos seis dias úteis de cada mês no local que fôr designado aos próprios: ou aos seus legitimos procuradores, das doze às dezasseis horas: no primeiro dia aos oficiais generais e superiores em activo serviço, no segundo aos oficiais generais e superiores reformados, no terceiro aos oficiais subalternos em activo serviço e 20s funcionários civis das repartições do Ministério, no quarto aos oficiais subalternos reformados, no quinto aos sargentos e às praças de inferior graduação e no sexto e último aos pensionistas e aos operários.
+
+Este acto será regulado de forma que us interessados recebam os seus títulos em sítio distante da pagadoria, só ingressando nesta depois de os recibos selados e assinados e de esclarecidas pela secção de liquidação quaisquer dúvidas que porventura tenham.
+
+As comunicações quo produzam alteração nos venci. mentos s que sejam feitas depois do dia 10 de cada mês só serão consideradas na liquidação referente ao mês imediato.
+
+"* Base 9.º
+
+Fora dos seis dias indicados na base 8.º é expressamente proibido efectuar pagamentos de vencimentos, excepto ao pessoal que por motivo de fôrça maior não tenha podido comparecer no dia respectivo, o ao qual será feito o pagamento no terceiro e quarto dias úteis do mês seguinte. Ao pessoal que ainda em qualquer , dêstes dois dias não possa comparecer só será feito o pagamento no dia respectivo do fim do mês seguinte àquele a que respeita o vencimento.
+
+No mês de Junho o pagamento poderá realizar-se durante os últimos dez dias e pela ordem estabelecida na base 8.º
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido é faça executar. Paços do Govêrno da ltepública, 12 de Agosto de 1924. — MANvEL TEIXEIRA GoMEs — Fernando Augusto Pereira da Silva.

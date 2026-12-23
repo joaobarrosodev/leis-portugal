@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26982
 title: Autorização da CNPD n.º 343/2011
 short_title: null
-summary: ANA CATARINA DE MAGALHÃES CLARO PRIOR — Estudo para um trabalho cientifico
+summary: '[nome] — Estudo para um trabalho cientifico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA CATARINA DE MAGALHÃES CLARO PRIOR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 9948/2010
 AUTORIZAÇÃO N.º 343 12011
-Ana Catarina de Magalhães Claro Prior notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar as alterações de comportamento em crianças nascidas com muito baixo peso.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar as alterações de comportamento em crianças nascidas com muito baixo peso.
 Serão incluídos no estudo os bebés nascidos com menos de 1500g no ano de 2004 na
 Maternidade Júlio Dinis. O médico assistente solicitará consentimento informado aos legais representantes, cuja declaração deverá ser arquivada no processo clínico do doente.
 O estudo é composto pela consulta do processo clínico directamente médica investigadora, por uma entrevista e pelo questionário destinado a avaliar alterações de comportamento a ser respondido pelos encarregados de educação e pelo educador/professor da criança.
@@ -101,7 +101,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso dos representantes legais do titular dos dados.
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.° 1 do artigo 28° e art.
 30º da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Ana Catarina de Magalhães Claro Prior
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para avaliar as alterações de comportamento em crianças nascidas com muito baixo peso.
 Categoria de Dados pessoais tratados: código de participante, dados sócio-demográficos (data de nascimento dos pais, profissão, escolaridade, rendimento mensal por escalões, fonte de rendimento, condições da habitação, composição do agregado familiar, n.º de irmãos), história obstétrica, consumo de álcool e tabaco durante a gravidez, dados perinatais, permanência na UNIN, intercorrências na UCIN, marcos de DPM, avaliação com escala de desenvolvimento mental de Ruth Griffiths, guarda da criança, escolarização, apoios de que tenha beneficiado, rotina diária da criança, dados antropométricos (peso, estatura, perímetro encefálico e IMC), questionários de capacidades e de dificuldades (SDQ-Por).
 Entidades a quem podem ser comunicados: Não há.

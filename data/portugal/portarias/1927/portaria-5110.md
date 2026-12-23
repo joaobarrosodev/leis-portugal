@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5110-1927-680613
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5110-1927-680613
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27800/23612362.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:28:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 03f3e103305f946be4ef2727c2a1a4e6b49053205d0dc05bc656d7a16efbed1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:28:39Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5110
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27800/23612362.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27800/23612362.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, sejam entregues em uso e administração à corporação encarregada do culto católico na freguesia de Bunheiro, concelho da Murtosa, distrito de Aveiro, o edifício da igreja paroquial da freguesia, suas dependências e alfaias e as capelas de S. Gonçalo é de'S. Silvestre, . dependências e alíaias, sitas na área da freguesia, e o edifício da residência paroquial e quintal anexo, e bem assim o edifício da capela de 8. Paio, sita na área da freguesia civil da Terreira, mas pertencendo eclesiásticamente à de Bunheiro; bens estes oportunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega deve ser feita pelas entidades em cujo poder, guarda ou administração se encontram actualmente, com intervenção do administrador do concelho, observando-se o disposto na portaria n.º 1:244, do 4 de Março de 1918, e declarando a corporação cultual cessionária, no uuto de entrega, que toma a seu cargo as despesas com a guarda, conservação, reparação e seguro, em nome do Estado, dos bens que recebe.
+
+Esta entrega caducará caso se dê alguma das hipóteses previstas no $& 2.º do artigo 11.º e artigo 13.º do citado decreto n.º 11:587.
+
+” Paços do Govêrno da República, 16 de Dezembro ds 1927. — O Ministro da Justiça e dos Cultos, Manuel Rodrigres Júnior.

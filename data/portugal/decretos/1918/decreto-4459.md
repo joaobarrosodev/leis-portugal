@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4459-1918-170565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4459-1918-170565
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14000/09620962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 11f02a60296b08b5684fe931f51c49143b0b17a4bb56962682f66a9d0ab0ef3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:34Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4459
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09620962.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09620962.pdf)
+
+Atendendo à gravíssima crise que as classes desvalidas atravessam e ao dever qué aos Crovernos impende de lhes acudir, mormente auxiliando a formação de nhcleos beneficentes que se proponham valer-lhes nesta hora dificil que o país está atravessando; e
+
+Considerando que a instituição de sopas económicas é, perante o enorme número de indigentes que se encontram privados de adquirir os indispensáveis meios de subsistência, porventura a forma mais eficaz e económica de os socorrer: .
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: .
+
+Artigo 1.º | constituída na cidade da Guarda uma secção da Obra de Assistência 5 de Dezembro, composta de três membros, encarregada-do estabelecimento e administração de uma ou mais sopas económicas dentro da mesma cidade, e de angariar donativos para o seu amplo funcionamento. Essa comissão poderá agregar os demais membros que julgue necessários para a constituição de comis sões locais e desdobramento das suas funções.
+
+Art. 2.º A disposição desta comissão será posta a quantia de 6.000$, a pagar em prestações não superiores a 8008 mensais, devendo aquela verba ser escriturada como subsídio à referida comissão e saír da dotação consignada à Secretaria de Estado do Interior no orcamento das despesas excepcionais da guerra.
+
+Art. 3.º As prestações mensais serão requisitadas pela Comissão Central à Direcção Cteral da Contabilidade Páblica, por intermédio da Direcção Geral de Assistência, a fim de se proceder ao respectivo ordenamento, nos termos legais, pela 2.º Repartição daquela Direeção Geral.
+
+Art. 4.º De cada ano ou fracção a comissão enviará as respectivas contas ao govêrno civil dentro de noventa dias, depois de findo o prazo a que se referirem.
+
+Art. 5.º Em diploma especial serão indicados os nomes das pessoas que compõem a comissão, e sucessivamente se indicarão os locais onde se fará a distribuição da sopa económica.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrmo da República, 24 de Junho de 1918.--- Sipóxio Pars—. João Tamagnini de Sousa Barbosa —- Alberto Osório de Castro— Amilcar de Custro Abreu e Mota-—.José Carlos da Maia — Joaquim do Espirito Santo Lima — Joaquim Mendes do Amaval — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Ilenrique Forbes de Bessa — Eduardo Fernandes de Oliveira.
+
+DOC DOT DEDO DO

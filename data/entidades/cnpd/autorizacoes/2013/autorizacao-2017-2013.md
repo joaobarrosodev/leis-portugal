@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52272
 title: Autorização da CNPD n.º 2017/2013
 short_title: null
-summary: José João Simões de Faria — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José João Simões de Faria'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 2668/ 2013
 AUTORIZAÇÃO N.º 2017/ 2013
-José João Simões de Faria, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Loboska e endereço R. S.
-Sebastião da Pedreira, 53B 1050-206 Lisboa
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Loboska e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Área de venda/ Zonas das caixas registadoras/ Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -95,7 +94,7 @@ desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável José João Simões de Faria
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

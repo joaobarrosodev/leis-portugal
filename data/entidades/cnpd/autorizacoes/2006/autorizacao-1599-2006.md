@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4169
 title: Autorização da CNPD n.º 1599/2006
 short_title: null
-summary: RUI MANUEL DA SILVA CURICA - COLÉGIO DOS PLÁTANOS — Videovigilância
+summary: '[nome] - COLÉGIO DOS PLÁTANOS — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUI MANUEL DA SILVA CURICA - COLÉGIO DOS PLÁTANOS'
+- 'Entidade: [nome] - COLÉGIO DOS PLÁTANOS'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n°1878/05 1599
-AUTORIZAÇÃO N° /2006 1. Rui Manuel da Silva Curica (Colégio dos Plátanos) veio notificar o tratamento de videovigilância a realizar nas instalações.
+AUTORIZAÇÃO N° /2006 1. [nome] (Colégio dos Plátanos) veio notificar o tratamento de videovigilância a realizar nas instalações.
 Pretende-se colocar câmaras nos corredores do colégio.
 A entidade declara que não existe comissão de trabalhadores.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 A recolha de imagens deve confinar-se aos espaços interiores do estabelecimento e não pode envolver a recolha de imagens na via pública ou espaços exteriores ao perímetro do colégio.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Rui Manuel da Silva Curica (Colégio dos
+1. Responsável pelo tratamento - [nome] (Colégio dos
 Platanos).
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

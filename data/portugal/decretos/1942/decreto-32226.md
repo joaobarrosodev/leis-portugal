@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32226-1942-337578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32226-1942-337578
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/20000/11151115.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e15d3a81a3ac3525efbbacb7a7feb1aef6be98382f00b32894a359c1ac9802ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:25Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32226
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/20000/11151115.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/20000/11151115.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Winanças, nos termos do mesmo artigo;
+
+Usando: da faculdade conferida, pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: ,
+
+Artigo 1.º Tê aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 7.120$, a fim de constituir no orçamento do segundo dos mencionados Ministérios para o actual ano económico, no capítulo £.º «Superintendência dos Servicos da Armada — Direcção dos Serviços do Material de Guerra e Tiro Naval», artigo 113.º «Remunerações certas ao pessoal em exercício», n.º 2) «Pessoal assalariado», a dotação da seguinte rubrica nova:
+
+«Previsão para novos assalariamentosv.
+
+Art. 2.º É anulada a quantia de 7.120$ na verba de 28:197.000$ inscrita no mesmo orçamento, no capítulo 4.º «Superintendência des Serviços da Armada — Corpo de Marinheiros da Armada», artigo 4.º «Remunerações certas ao pessoal em exercicio», n.º 1) « Pessoal dos quadros e além dos quadros, assim discriminado», alínea a) «Pessoal dos quadros aprovados por leio.
+
+Éste crédito foi registado na Direcção Geral du Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+- Paços do Govêrno da República. 27 de Agosto de 1942. — AnxTÓNIO Óscar DE Fracoso CarMoNA — «lntónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra-—João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

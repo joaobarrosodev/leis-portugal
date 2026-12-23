@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7128-1920-395131
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7128-1920-395131
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23400/15931593.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc64cbf5470d83102ffdfc6753f21289bad688c90b50864941ed25f903d2fa9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:55Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7128
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23400/15931593.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23400/15931593.pdf)
+
+Tendo-se mostrado a conveniência de se restabelecerem os serviços do Conselho Disciplinar dos Oficiais de Justiça: hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos, o seguinte :
+
+Artigo 1.º E restabelecido o Conselho Disciplinar dos Oficiais de Justiça, nos termos do artigo 89.º do decreto de 29 de Novembro de 1901, e com as atribulções que lhe pertenciam pelo artigo 88.º do mesmo decreto,
+
+Art. 2.º Fica assim revogado o artigo 8.º do decreto de 24 de Outubro de 1910.
+
+O Ministro da Justiça e dos Cultos assim o tenha atendido e faça executar. Paços do Govêrno da República, 18 de Novembro de 1920. — ANTÓNIO JOSÉ DE ALMEIDA— Artur Alberto Camacho Lopes Cardoso.

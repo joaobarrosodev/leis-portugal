@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3108-a-1917-576527
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3108-a-1917-576527
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/06502/318A318A.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:14:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d452247c39ec790b290b4d67d9d60dbf1bd26867c7cdd32c73f449680dfb0eba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:14:41Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3108-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06502/318A318A.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06502/318A318A.pdf)
+
+Sob proposta do Ministro da Guerra, e usando da fa- euldade concedida no n.º 5.º, do artigo 25.º, da lei de 9 de Setembro de 1908, tornando-se indispensável reforçar a verba consignada ao «Fundo das diversas despesas do Hospital Militar de Lisboa», no artigo 28.º do capítulo 2.º do orçamento do Ministério da Cuerra para o ano económico de 1916-1917, e reconheeendo-se haver disponibilidade no artigo 38.º do mesmo capítulo e orçamento, destinado a «Instrução Militar»: hei por bem, tendo ouvido o Conselho de Ministros, decretar que do citado artigo 38.º do capítulo 2.º seja transferida para o artigo 28.º do referido capítulo, a quantia de 7254, para refôrco da epígrafe acima indicada: «Fundo das diversas despesas do Hospital Militar de Lisboa». oo
+
+O presente decreto será publicado no Diário do Govêrmno logo depois de registado na Direcção (eral da Contabilidade Pública.
+
+O Presidente do Ministério e os Ministros de todas. as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Abril de - 1917. —BerxaRDINO MACHADO — Antônio José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos— Vitor Hugo de Azevedo Coutinho — Augusto Luts Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Murin da Silva.

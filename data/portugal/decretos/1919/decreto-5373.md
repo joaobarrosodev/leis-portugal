@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5373-1919-204669
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5373-1919-204669
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/07300/06010602.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e3d99d48ee83b5c2790083dc3066c0ac7c5296cd791bfa2c3793eaae1f2c520
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:02Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5373
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07300/06010602.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07300/06010602.pdf)
+
+Reconhecendo-se a urgente necessidade da organização dos serviços de construções escolares dentro deste Ministério : .
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: :
+
+Artigo 1.º No Ministério da Instrução Pública 6 criada a Repartição das Construções Escolares.
+
+Art. 2.º Esta Repartição funcionará junto da Direcção Geral da Instrução Primária.
+
+Art. 3.º O chefe desta Repartição será um arquitecto. - Art. 4º O quadro do pessoal desta Repartição será organizado oportunamente e conforme as necessidades do serviço.
+
+Art. 5.º O provimento dos respectivos lugares será feito por contrato, ficando garantido ao pessoal da extinta secção de construções escolares da Repartição de Sanidade Escolar os seus vencimentos em atraso, os quais serão pagos pelas verbas a que se refere o artigo. 6.º, exceptuando os legados.
+
+Art. 6.º A verba para fazer face às despesas resultan-. tes da criação desta Repartição sairá do fundo das construções, fscolaros, assim oonioinido :
+
+. a verba de 5:000.000$, instituída n.º 4:649, de 14 de Jalho de 1918; pelo decreto
+
+2.º Por todas as verbas inscritas no Orçamento Geral do Estado com aplicação a construções escolares.
+
+Art. 7.º O Govêrno regulamentará oportunamente o presente decreto.
+
+Art. 8.º Este decreto entra imediatamente em vigor e revoga à legislação em contrário.
+
+-. Determina-se portanto que todas as autoridades, a quem
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

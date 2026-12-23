@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18592
 title: Autorização da CNPD n.º 3823/2009
 short_title: null
-summary: JOAQUIM DA COSTA CORREIA GORGULHO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOAQUIM DA COSTA CORREIA GORGULHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 4649/08 1.
 AUTORIZAÇÃO N.° 3823 /2009 1 - Pedido
-Joaquim da Costa Correia Gorgulho que se dedica à actividade de armeiro, veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua Central, n.º80, Cabeças em Tomar.
+[nome] que se dedica à actividade de armeiro, veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada].
 Segundo informações fornecidas pelo requerente, o sistema é composto por cinco câmaras, que procedem à captação e gravação no interior do estabelecimento e nos dois armazéns.
 II - Análise 3. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril ('), estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.°, n.º 1, alínea c), da Lei n.º 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.°, n.° 2, da citada Lei), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
@@ -110,7 +110,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.", n.° 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8., n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Joaquim da Costa Correia Gorgulho
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

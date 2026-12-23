@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:19081
 title: Autorização da CNPD n.º 4228/2009
 short_title: null
-summary: SARA CRISTINA DE ALMEIDA CASADO — tese de mestrado de nutrição clinica em «Excesso de peso e obesidade nas crianças
-  em idade escolarprevalência e factores de risco»…
+summary: '[nome] — tese de mestrado de nutrição clinica em «Excesso de peso e obesidade nas crianças em idade escolarprevalência
+  e factores de risco»…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SARA CRISTINA DE ALMEIDA CASADO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo 3291/09
 AUTORIZAÇÃO N° 4228 12009
 I RELATÓRIO
-SARA CRISTINA DE ALMEIDA CASADO nutricionista, veio notificar um tratamento de dados pessoais respeitante à tese de mestrado de nutrição clínica em "Excesso de peso e obesidade nas crianças em idade escolar:
+[nome] nutricionista, veio notificar um tratamento de dados pessoais respeitante à tese de mestrado de nutrição clínica em "Excesso de peso e obesidade nas crianças em idade escolar:
 prevalência e factores de risco" que está a preparar no âmbito de Mestrado que decorre na Faculdade de Medicina Universidade de Coimbra;
 Esse estudo consiste em determinar"...a prevalência de excesso de peso e da obesidade nas crianças em idade escolar do concelho de Mira e investigar a associação entre o índice da Massa Corporal das crianças e o aleitamento materno, o peso à nascença, o IMC parental e o estatuto socioeconómico dos pais";
 Para tal será feita a medição do peso e altura da criança e realizado um inquérito dirigido aos pais para determinar a duração do aleitamento materno, o peso da criança à nascença, o IMC dos pais e o respectivo estatuto socioeconómico;
@@ -158,7 +158,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 .A destruição física dos mesmos logo que apresentada a Tese.
 III) DECISÃO
 A CNPD nos termos dos normativos combinados dos arts° 4°/n°s 1 e 3 al.a), 5°, 7/nº2, 28° e 30° da Lei n°67/98 de 26 de Outubro AUTORIZA o tratamento de dados declarado, nas seguintes condições:
-Responsável: Sara Cristina de Almeida Casado;
+Responsável: [nome];
 Finalidade: Trabalho de investigação, destinado a tese de mestrado, em "Excesso de peso e obesidade nas crianças em idade escolar: prevalência e factores de risco";
 Categorias de dados pessoais tratados:
 -o nome e escola que a criança frequenta;
@@ -187,7 +187,7 @@ Medidas de segurança: Acesso restrito pela responsável do tratamento havendo g
 Outras Condições: Deverá ser comunicado à CNPD que os inquéritos foram destruídos.
 Lisboa, 4 de Ela (0)2009
 Carlos de Campos Lobo (Relator), Ana Roque, Helena Delgado António,
-Luís Barroso, Luís Paiva de Andrade, Vasco Almeida
+Luís Barroso, Luís Paiva de Andrade, Vasco [nome]
 Luís Lingnau Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

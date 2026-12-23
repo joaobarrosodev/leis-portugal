@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1044-1917-497176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1044-1917-497176
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/12800/06030603.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4342ae37a69d77947057117316572702b19bcd255e3ec144896b746b753328de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,86 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:44Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1044
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/12800/06030603.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/12800/06030603.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que o contra-torpedeiro Tejo passe ao estado de completo armamento, a contar de 4 de Agosto do corrente ano, com a lotação que faz parte desta portaria e baixa assinada pelo contra-almirante Major General da Armada.
+
+Paços do Govêrno da República, 3 de Agosto de 1917. — O Ministro da Marinha, José António Arantes Pedroso.
+
+Lotação do contra-torpedeiro «Tejo» a que se refere a portaria desta data
+
+Estado maior
+
+Comandante, eapitão-tenente .
+
+Imediato, primeiro tenente . .
+
+Primeiros ou segundos tenentes . pa pa poda Primeiro tenente maquinista
+
+Corpo de marinheiros
+
+1º Brigada
+
+Primeiro sargento artilheiro POE
+
+Segundo sargento artilhoiro. . . .....r.
+
+Cabo artilheiro. . .
+
+Primeiros artilheiros
+
+Segundos artilheiros
+
+2» Brigada
+
+Sargento ajudante condutor de máquinas .
+
+Primeiros sargentos condutores de máquinas
+
+Segundos sargentos condutores de máquinas .
+
+Cabos fogueiros .....ccccc.. gata SG Fo Primeiros fogueiros . lomd. Segundos fogueiros .
+
+Chegadores fred,
+
+3.º Brigada
+
+Primeiro sargento de manobra .
+
+Primeiro marinheiro T.S. ....
+
+Primeira ou segundo marinheiro. .
+
+Grumetes . ...lcccc lc.
+
+Cabo telegrafista . . .. cc...
+
+Primeiro telegrafista. .
+
+4.2 Brigada
+
+Artífice torpedeiro electricista ...
+
+Cabos torpedeiros. . . .......
+
+Primeiros torpedeiros .
+
+Segundos torpedeiros .
+
+Total Ta Secretaria Geral

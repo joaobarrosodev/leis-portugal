@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30428-1940-181256
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30428-1940-181256
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/10700/05730573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9d9ff34eb7801c9d40028d76fffa4a07df86fbdb8ca4d25778271c6e1080cc3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:23Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30428
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/10700/05730573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/10700/05730573.pdf)
+
+Considerando a necessidade de alargar a fiscalização sôbre o cumprimento das regras estatuídas no regis mento dos preços dos medicamentos;
+
+Considerando a conveniência de pôr côbro à venda de medicamentos fora dos preceitos estabelecidos na lei de saúde sôbre o exercício da profissão farmacêutica;
+
+Atendendo a que o Sindicato Nacional dos Farmacêuticos Portugueses está organizado de modo a poder auxiliar os serviços de saúde mesta fiscalização;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Ao Sindicato Nacional dos Farmacêuticos Portugueses é dada competência para fiscalizar o cumprimento das disposições e das tabelas de preços inscritas no regimento dos preços dos medicamentos e do preceituado mo artigo 2.º do decreto n.º 17:636, de 19 de Novembro de 1929.
+
+Art. 2.º À acção fiscalizadona do Sindicato Nacional dos Farmacêuticos Portugueses referida no artigo amterior fica inteiramente subordinada à orientação da Direcção Geral de Saúde, pela Inspecção do Exercício Farmacêutico.
+
+Art. 3.º Os fiscais serão escolhidos pelo Sindicato Nacional dos Farmacêuticos Portugueses, mas só poderão exercer as suas funções depois de sancionada a respectiva escolha pelo Sub-Secretário de Estado das Corporações e Previdência Social, mediante informação da Direcção Geral de Saúde, aprovada pelo Ministro do Interior.
+
+Art. 4.º Os autos de notícia das infracções levantados pelos fiscais do Sindicato Nacional dos Farmacêuticos Portugueses, na matéria dêste decreto, produzirão em juízo os mesmos efeitos que os autos levantados pelos fiscais sanitários.
+
+Art. 5.º As autoridades policiais e administrativas darão aos mesmos fiscais o auxílio necessário ao bom desempenho das suas funções.
+
+Publique-se e cumpra-se como mêle se contém.
+
+Paços do Govêrno da República, 9 de Maio de 1940. — António Óscar DE Fragoso CarMoNA — António de Oliveira Salazar — Mário Pais de Sousa.

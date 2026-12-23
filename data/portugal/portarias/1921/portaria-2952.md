@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2952-1921-573962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2952-1921-573962
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22700/13411341.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a39cde45564a1aafbbd13a15edc17784d9802d22d8f59936b85cba406639bba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:14Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22700/13411341.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22700/13411341.pdf)
+
+Tornando-se necessário esclarecer algumas das disposições da tabela n.º 4, anexa à lei n.º 1:039, de 28 de - Agosto de 1920, inserta na Ordem do Exército n.º 8,
+
+1.º sério, de 4 de Setembro do mesmo ano, manda o Govêrno da República, pelo Ministro da Guerra, observar as seguintes prescrições:
+
+1.2 A gratificação a que alude a alínea k) da citada tabela deve ser também abonada a todos os oficiais em serviço no Arsenal do Exército, por isso que, como prescreve a lei orgânica do exército, não só os estabelecimentos fabris, mas também os Depósitos, Secretarias, etc., fazem parte do referido Arsenal.
+
+2.º Que aos oficiais das unidades de reserva que se encontrem adstritos a qualquer regimento, grupo, batalhão ou companhia de tropas activas, aonde, cumulativamente com o serviço próprio daquelas unidades, desempenhem todo o serviço interno que corresponda à sua graduação e seja compatível com as suas habilitações profissionais, deve ser abonada a gratificação de comando ou comissão fixada na alínea 1) da já referida tabela.
+
+3.º Que acbando-se adstricta ao conselho administrativo da Inspecção do Serviço Telegráfico Militar a companhia de telegrafistas de praça, que é uma unidade “ activa, deve ser abonada ao tesoureiro do mesmo conselho administrativo a gratificação estabelecida na alinea k) da mencionada tabela n.º 4.
+
+4.º Que os oficiais que fazem parte dos quadros das repartições das direcções do estado maior do exército são equiparados, para efeitos do abono da gratificação de comando ou comissão, aos oficiais que compõem os quadros das repartições da Secretaria da Guerra.
+
+5.º Que os oficiais adjuntos do Supremo Tribunal Militar são equiparados para efeitos do abono de gratificação de comando ou comissão aos secretários dos Tribánais Militares Territoriais.
+
+6.º Que no abono da gratificação de comando ou comissão se observe o disposto no n.º 1.º do artigo 5.º das instruções a que se refere o n.º 3.º da Ordem do Exército n.º 1, 1.º série, de 1899.
+
+1.* As determinações contidas nesta portaria têm execução desde 1 do corrente mês.
+
+Paços do Govêrno da República, 4 de Novembro de - 1921. — O Ministro da Guerra, José Cortês dos Santos.

@@ -206,6 +206,14 @@ def tipo_de_ato(record: LegalRecord, body: str) -> str | None:
 _BREAK = "\n\n\x1e\n\n"
 
 
+def _limpar_cnpd(text: str, notes: Collection[str], nomes_proprios: Collection[str], apelidos: Collection[str]) -> Resultado:
+    from leis_portugal.infrastructure.entidades_cnpd import ENTIDADE, limpar_entidade, pessoa  # usa este módulo
+
+    entity = next((note.removeprefix(ENTIDADE) for note in notes if note.startswith(ENTIDADE)), "")
+    name = pessoa(entity, nomes_proprios, apelidos) if entity else None
+    return limpar_entidade(text, name) if name else Resultado(text)
+
+
 def _limpar_texto(text: str, kind: str | None, nomes_proprios: Collection[str], decisao: bool) -> Resultado:
     from leis_portugal.infrastructure.identificadores import cortar_identificadores  # usa este módulo
 
@@ -214,7 +222,9 @@ def _limpar_texto(text: str, kind: str | None, nomes_proprios: Collection[str], 
     return Resultado(more.texto, result.cortes + more.cortes, result.por_rever)
 
 
-def limpar_registo(record: LegalRecord, body: str, nomes_proprios: Collection[str]) -> tuple[str, Resultado | None]:
+def limpar_registo(
+    record: LegalRecord, body: str, nomes_proprios: Collection[str], apelidos: Collection[str] = ()
+) -> tuple[str, Resultado | None]:
     """Corta os particulares do registo inteiro (título, sumário, notas e texto). Devolve None se nada houver a cortar.
 
     Os atos da União Europeia ficam de fora: os que identificam pessoas são sanções, que só valem com a identificação."""
@@ -222,9 +232,11 @@ def limpar_registo(record: LegalRecord, body: str, nomes_proprios: Collection[st
         return body, None
     kind = tipo_de_ato(record, body)
     parts = [record.title, record.summary or "", *record.notes, body]
-    result = _limpar_texto(
-        _BREAK.join(parts), kind, nomes_proprios, record.document_type.startswith(("acordao", "decisao-sumaria", "assento"))
-    )
+    text = _BREAK.join(parts)
+    first = _limpar_cnpd(text, record.notes, nomes_proprios, apelidos) if record.document_type.endswith("-cnpd") else Resultado(text)
+    decision = record.document_type.startswith(("acordao", "decisao-sumaria", "assento"))
+    result = _limpar_texto(first.texto, kind, nomes_proprios, decision)
+    result.cortes[:0] = first.cortes
     if not result.cortes:
         return body, None if kind is None else result
     clean = result.texto.split(_BREAK)

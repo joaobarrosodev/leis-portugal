@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/646-1914-478860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/646-1914-478860
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/11700/04980498.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:21:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b583b16f8054349966ef2a936b1fd155f76d124e5c46256c721caeb0004b5b55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:21:13Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 646
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/11700/04980498.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/11700/04980498.pdf)
+
+Considerando que o decreto de 27 de Junho de 1907,. dando autonomia à Comissão Permanente Liquidatária de Responsabilidades, passou esta Comissão a ser 5.º Divisão autónoma da Secretaria de Estado dos Negócios da Marinha; N
+
+Considerando que o regulamento disciplinar da armada, de 25 de Agosto de 1913, deixou de definir a competência disciplinar do presidente daquela Comissão ;
+
+Considerando que esta competência, pela categoria do seu presidente, não deve ser inferior à que o referido re-, gulamento estatuiu para o director geral de marinha e administrador dos serviços. fabris, igualmente oficiais generais: ' º .
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+- Artigo 1.º É extensiva ao presidente da Comissão Permanente Liquidatária de Responsabilidades a competência disciplinar designada no regulamento disciplinar da armada para o director geral de marinha e administrador dos serviços fabris.
+
+Art. 2.º São tambêm extensivas ao presidente da Co- . missão Permanente Liquidatária de Responsabilidades as disposições dos artigos 35.º e 36.º do decreto de 11 de Abril de 1907, relativas a estes oficiais.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 15 de Julho de 1914. == Januel de Arriaga == Augusto Eduardo Neuparth.

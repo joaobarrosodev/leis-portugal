@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4882-1918-178159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4882-1918-178159
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22200/17801781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 860b3f02bd40e7124fbdc0164f15b1eaa7cbcbf97bbfc348600565a66910f422
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:13Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4882
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22200/17801781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22200/17801781.pdf)
+
+Usando das antorizações concedidas pelas leis n.º* 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916, e de. harmonia com o disposto no artigo 16.º do decreto n.º 4:808, de 11 de Setembro último:
+
+- Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto na Secretaria do Estado das Finanças, a favor da Secretaria de Estado da Justiça e dos Cultos, um crédito especial de 26.292$52, importância destinada a completar a dotação para despesas de pessoal e material do Instituto de Medicina Legal de Lisboa no actual ano económico.
+
+Art. 2.º A referida importância de 26.292$52 será inscrita no orçamento da Secretaria de Estado da Justica e dos Cultos, para o actual ano económico, pela forma seguinte:
+
+CAPÍTULO 8.º
+
+Serviços médico-legais
+
+Instituto de Medicina Legal (Morgue) de Lisboa
+
+Artigo 26.º
+
+Pessoal do quadro . . cc ceec a. . 14.462$52
+
+Artigo 28.º
+
+Material o diversas despesas . . L. cc cce. - 11830400
+
+26.292$52 Art. 3.º Fica revogada a legislação em contrário. Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 8 de Outubro de 1918. — Srmónxio Paris — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota — João do Canto e Custro Silva Antunes — Joaguim do Espírito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.

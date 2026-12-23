@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19546-1931-212273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19546-1931-212273
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/07500/05590559.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:22:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ea8ab28401320db3d0e120dcdb47165cfeb239038cfdeb2e867c41619bc84f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:07Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19546
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07500/05590559.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07500/05590559.pdf)
+
+Sendo de urgente necessidade providenciar quanto à administração do Hospital Escolar (Hospital das Clini-.
+
+Impnanga NACIONAE DE LISBOA cas Gerais o Especiais da Faculdade de Medicina da Universidade de Lisboa), de forma a assegurar o seu funcionamento normal, embora com dispensa das disposições legais que regulam o assunto ;
+
+Não sendo possível atender desde já a proposta apresentada pela Faculdade de Medicina para a constituição de um organismo único encarregado da administração de estabelecimentos hospitalaros na dependência pedagógica daquela Faculdade;
+
+E convindo igualmente promover as medidas que se tornem necessárias para se assegurar a vida regular de tam importante estabelecimento de ensino e de assistência médica, promovendo tudo o que se torne conveniente para remediar a anormalidade da situação actual;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar para valer como lei, o seguinte : Artigo 1.º Fica o Ministro da Instrução Pública autorizado a nomear, interinamente, o director do Hospital -Escolar (Hospital das Clínicas Gerais e Especiais da Faculdade de Medicina da Universidade de Lisboa), com dispensa das formalidades prescritas no artigo 9.º da lei n.º 1:785, de 22 de Junho de 1925;
+
+Art. 2.º O director do Hospital Escolar perceberá a gratificação de 1.000$ mensalmente, acumulável com quaisquer outros vencimentos, que será abonada pelas disponibilidades da verba do artigo 239.º, capítalo 3.º, da tabela de despesa do Ministério da Instrução Pública para o corrente ano económico. -
+
+Art. 3.º O director do Hospital Escolar será o presidente do conselho administrativo do referido Hospital, nos termos do artigo 8.º da lei n.º 1;785, de 22 de Junho de 1925.
+
+Art. 4.º Poderá o director interino do referido Hospital propor as medidas que achar convenientes para a mais útil organização dos serviços e o melhor aproveitamento do pessoal e das dotações orçamentais que lhe são atribuídas.
+
+Art, 5.º Fica revogada a legislação em contrário,
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Março de 1931. — AnTÓNIO Óscar DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira— António Lopes Mateus — José de Almeida Eusébio — Antônio de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luis António de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimarães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de ima.

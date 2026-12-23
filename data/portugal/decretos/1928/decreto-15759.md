@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15759-1928-587462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15759-1928-587462
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/16600/15311531.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:28:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b9a72d9f9402caed88e9608cf2570dca538cbf52947f3bd4ef466add5a66ee4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:28:53Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15759
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16600/15311531.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16600/15311531.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro das Finanças, com fundamento no artigo 4.º do decreto n.º 5:519, de 8 de Maio de 1919, mantido em pleno vigor pelo artigo 3.º da lei n.º 1:763, de 30 do Março de 1925, e tendo ouvido o Conselho de Ministros, hei por bem decretar:
+
+É aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de' 300.000$, destinada a reforçar a verba de 60U.0008, inscrita no orçamento do mesmo Ministério decretado para o ano económico de 1927-1928, no capítulo 12.º «Serviço de Contribuições», artigo 65.º «Despesa com a venda de papel selado e estampilhas».
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado é visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 23 de Julho de 1928. — AntTóxiO ÔscaB DE FRA-Goso Carmona — José Vicente de Freitas— José da Silva Monteiro — António de Oliveira Salazar —Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimardes— António Maria de Bettencourt Rorrigues—José Dias de Aroújo Correia — José Bacelar Bebiano - - Duarte Pacheco — Joaquim Mendes do Amaral,

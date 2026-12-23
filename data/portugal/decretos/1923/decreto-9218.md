@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9218-1923-373068
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9218-1923-373068
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23500/12821282.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 672592f0187b9f70e71305404674181d7d5f851c3cc014bd62b6c9a2255b2d95
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:49Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9218
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23500/12821282.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23500/12821282.pdf)
+
+Considerando que pelo decreto n.º 8:510, publicado no Diário do Govêrno n.º 5, 1.º séric, de 8 do Janciro do 1928, foi cedido a título definitivo, à Junta Escolar do concelho do Funchal, o terreno do antigo passal do pároco da freguesia do Santa Luzia, do mesmo concelho, com à superfício do 625 metros quadrados, a fim de aí ser construído o edifício para instalação das escolas primárias de ensino geral da referida freguesia, mediante a indemnizacio única de 1.500$, que deviam ser pagos à Comissão Central de Execução da Lei da Separação;
+
+Considerando quo no referido decreto não foram fixadas as datas nem do pagamento da indemnização pecuniária nem do comêço o conelusio das obras da construção do edificio das mencionadas oscolas;
+
+Sob proposta do Ministro da Justiça e dos Cultos: hei por bom decretar que o pagamento da importância fixada como indemnização pela cedência seja feito no prazo de um mês, a contar da publicação dêste decreto, devendo as obras iniciar-se no prazo de três meses o estarem terminadas no prazo de doze, contados da publicação deste diploma, que ficará semo feito e sem direito a qualquer indemnização à entidade cessionária se osta não der integral cumprimento ao decreto nos prazos fixados.
+
+Paços do Govêrno da República, 6 de. Novembro de 1928. — MaxueL TrixerrA GoMEs — António de .Abranches Ferrão.

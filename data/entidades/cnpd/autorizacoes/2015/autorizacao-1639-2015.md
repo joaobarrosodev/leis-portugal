@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74242
 title: Autorização da CNPD n.º 1639/2015
 short_title: null
-summary: 'Antonio Augusto dos Santos Paulo — Estudo intitulado " Características Psicossociais e Clínicas Predisponentes à
-  Aceitação da Histeroscopia feita em Ambulatório: um estudo Observacional":…'
+summary: '[nome] — Estudo intitulado " Características Psicossociais e Clínicas Predisponentes à Aceitação da Histeroscopia
+  feita em Ambulatório: um estudo Observacional":…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Antonio Augusto dos Santos Paulo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 1639 12015
 I. Pedido
-António Augusto dos Santos Paulo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Características Psicossociais e Clínicas Predisponentes à Aceitação da Histeroscopia feita em Ambulatório: um Estudo Observacional."
 O objetivo principal do estudo consiste em quantificar, para os doentes portugueses, a dor em histeroscopia ambulatória e também em histeroscopia cirúrgica, bem como saber com que frequência ocorrem alguns efeitos secundários raros como má disposição, queda da pressão arterial e pulso. Pretende-se Identificar os fatores psicossociais e clínicos que predispõem à ocorrência de dor, estratificar essa dor por fatores de risco putativos (Cesarean anterior, Cesarean de repetição ou condição pós menopáusica), avaliar a influência de outros fatores, tais como o tipo de parto, indice de massa corporal, história de dismenorreia, sangramento uterino anormal ou cirurgia do colo uterino e caracterizar o perfil psicossocial feminino, tentando estabelecer se a ansiedade é um fator que influencia a percepção dessa dor.
 Serão convidadas a participar todas as doentes adultas que devam realizar este exame/procedimento no Departamento de Ginecologia e Obstetrícia do Centro
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma licita (artigo 5.°, n.º1 alínea 
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Augusto dos Santos Paulo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo Características Psicossociais e Clínicas Predisponentes à
 Aceitação da Histeroscopia feita em Ambulatório: um Estudo Observacional.";
 Categoria de Dados pessoais tratados: código de participante; género; idade; sinais vitais; peso; altura; indice de massa corporal; história clínica; história clínica obstétrica e ginecológica; dados clínicos sobre a doença; tratamento; resultados de exames laboratoriais; medicação concomitante; questionário sobre a dor; questionário de satisfação;

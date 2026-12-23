@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7574-1921-512576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7574-1921-512576
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/13300/09130913.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:55:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 57851a00d18dc0d4be06a3083b5255bfeb798caa44303d1e6acfe8ae656cae2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:55:35Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13300/09130913.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13300/09130913.pdf)
+
+Sob proposta do Ministro da Marinha, com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908, tendo ouvido o Conselho de Ministros: hei por bem decretar que do capítulo 2.º, artigo 9.º, da proposta orçamental apresentada ao Congresso Nacional para o corrente ano económico de 1920-1921 seja transferida a importância de 12.564$45 para o artigo 13.º do mesmo capítulo, quantia esta necessária para satisfazer despesas gerais do Hospital da Marinha até fim da actual gerência.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 do Junho de 1921, — Axtóxio Josá DE ALMEIDA — Tomé José de Barros Queiroz— Abel Hipólito — José do Vale de iutos Cid-— Alberto Carlvs da Silveira -—lticardo Pais (Ytomes — João Corios de Melo Burreto -- Anténio Joaquim Gronjo — Celestino Germano Pais de Almeida -— António C'inesta! Machado — Júlio Ernesto de Lima Dugue — Manue! de Sousa du Cânara.-

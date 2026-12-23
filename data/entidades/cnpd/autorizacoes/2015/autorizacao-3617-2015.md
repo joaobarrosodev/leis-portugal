@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:76268
 title: Autorização da CNPD n.º 3617/2015
 short_title: null
-summary: Ricardo Jorge Costa Xavier — Estudo intitulado "A violência escolar e a sua relação com as diferentes psicopatologias".
+summary: '[nome] — Estudo intitulado "A violência escolar e a sua relação com as diferentes psicopatologias".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Jorge Costa Xavier'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 3617 12015
 I. Pedido
-Ricardo Jorge Costa Xavier, no âmbito de Tese de Mestrado pela Universidade
+[nome], no âmbito de Tese de Mestrado pela Universidade
 Fernando Pessoa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado A
 Violência Escolar e a sua Relação com as Diferentes Psicopatologias.
 O objetivo principal do estudo consiste em aferir se existe alguma relação entre as diversas psicopatologias da infância e da adolescência, como o défice de atenção e a hiperatividade, com a violência escolar.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ricardo Jorge Costa Xavier;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "A Violência Escolar e a sua Relação com as Diferentes
 Psicopatologias";
 Categoria de Dados pessoais tratados: código do participante; género; idade; escola;

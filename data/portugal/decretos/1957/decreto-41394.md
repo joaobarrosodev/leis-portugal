@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41394-1957-251671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41394-1957-251671
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/26600/12111211.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:01:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d8707b4d130bb84b53775016a361c447d9b82eebbc81085ed1b36b6ea8de9e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:01:15Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26600/12111211.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26600/12111211.pdf)
+
+Considerando que a situação financeira do serviço autónomo dos correios, telégrafos e telefones da província de Macau permite aplicar parte dos saldos das suas contas à amortização do empréstimo contraído pela província para execução do Plano de Fomento ;
+
+Tornando-se necessária a publicação de diploma que autorize essa aplicação, a fim de que o orçamento da província para o ano de 1958 já inclua essa receita;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º 60 por cento da importância dos saldos das contas anuais de realização orçamental do serviço autónomo dos correios, telégrafos e telefones da província de Macau, a partir do ano de 1957, inclusive, constituirão receita do orçamento geral da mesma província.
+
+Art. 2.º O serviço autónomo dos correios, telégrafos e telefones de Macau entregará desde já ao Governo da província, como receita desta, 60 por cento da importância dos saldos acumulados de gestão dos seus orçamentos privativos referentes a anos anteriores ao de 1957.
+
+§ único. Para o efeito do cálculo da importância a entregar deduzir-se-á aos saldos acumulados a quantia que, com contrapartida neles, foi inscrita no orçamento privativo do serviço para o ano de 1957.
+
+Art. 3.º A importância referida no artigo 1.º será entregue nos cofres da Fazenda logo que se apure o saldo anual do serviço e este esteja habilitado com os meios necessários ao processamento e liquidação da respectiva despesa.
+
+Art. 4.º As importâncias de que tratam os artigos anteriores serão escrituradas pelos serviços de Fazenda em conta especial de operações de tesouraria e ficam consignadas à amortização do empréstimo contraído ao abrigo do Decreto-Lei n.º 39 179, de 21 de Abril de 1953.
+
+§ 1.º Em cada ano, e na data da contabilização da despesa concernente ao pagamento da respectiva semestralidade do empréstimo, converter-se-á em receita orçamental da província, por transferência da conta de operações de tesouraria, importância correspondente ao pagamento efectuado pela competente dotação do capítulo 1.º da tabela de despesa do orçamento geral da província.
+
+§ 2.º A receita compensadora do pagamento será inscrita em artigo especial do capítulo 5.º do orçamento geral das receitas, sob a rubrica «60 por cento dos saldos das contas de exercício do serviço autónomo dos correios, telégrafos e telefones».
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Novembro de 1957. — Francisco Hicino CravEIRO Lopes — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Macau. — &. Ventura,

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27374-1936-331816
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27374-1936-331816
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30000/16831683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 56d5402085cb50db756137b027ef908123acb80833983cc0567c8d389e261dda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:22Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16831683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16831683.pdf)
+
+Atendendo às circunstâncias em que se encontra a economia da colónia de Angola, provenientes da crise geral e dos prejuízos que à agricultura causáram as invasões de acrídios, e bem assim à necessidade de evitar que deminua a actividade da exploração agrícola existente na colónia;
+
+Considerando que já pelo artigo 71.º do decreto n.º 22:793 foram mandados anular todos os juros e multas por falta de pagamento da contribuição industrial estabelecida pelo decreto n.º 19:773, de 27 de Maio de 1931, e suspender os processos de execução fiscal até 30 de Outubro do mesmo ano, podendo os interessados liquidar até essa data os seus débitos;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do 8 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. São anulados todos os juros de mora e multas impostas por falta de pagamento de contribuição industrial lançada nos termos do decreto n.º 19:773, de 27 de Maio de 1981, desde que os interessados satisfacam voluntâriamente, dentro-do prazo de sessenta dias, a contar da data da publicação do presente diploma no Boletim Oficial da colónia de Angola, os débitos provenientes da mesma contribuição e as custas devidas nos processos de execução fiscal que porventura tenham sido instaurados para cobrança coerciva da referida contribuição.
+
+§ único. Os processos de execução fiscal que tiverem sido instaurados para a cobrança coerciva da contribaição industrial e respectivas custas ficarão suspensos durante o prazo a que se refere o presente artigo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 23 de Dezembro de 1936. — AntóxiO Óscar DE FRAGOsO CARMONA— Antônio de Oliveira Salazar — Francisco José Vieira Machado.

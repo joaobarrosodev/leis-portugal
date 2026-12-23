@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15435
 title: Autorização da CNPD n.º 1528/2009
 short_title: null
-summary: Herdeiros de Albino Eduardo dos Santos — Videovigilância - Instalações
+summary: Herdeiros de [nome] — Videovigilância - Instalações
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Herdeiros de Albino Eduardo dos Santos'
+- 'Entidade: Herdeiros de [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 4848/07
 AUTORIZAÇÃO N° 15282009
-Herdeiros de Albino Eduardo dos Santos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no na Rua Direita, n.º51, em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no na Rua Direita, n.º51, em
 Óbidos (Casa Mourisca).
 A entidade responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as salas do estabelecimento comercial.
@@ -102,7 +102,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Herdeiros de Albino Eduardo dos Santos 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

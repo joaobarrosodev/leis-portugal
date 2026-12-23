@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5818-1919-363498
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5818-1919-363498
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10500/14061406.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79ed880157acb051c6c3b03f18cbfda41ad53d4860a60d4129c87f2053d2c7ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:42Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14061406.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14061406.pdf)
+
+Tendo-se os regimentos do cavalaria n.º 6 e infantaria n.º -19, da guarnição de Chaves, tornado dignos de ser galardoados pelo herofsmo e civismo que manifestaram em sustentar a integridade das instituições republicanas quando estas correram o perigo de ser subvertidus por ocasião do movimento monárquico do norte do pais: hei por bem decretar, sob proposta do Ministro da uerra, e nos termos da alínea 9) do artigo 2.º do decreto n.º 5:080, de 1 de Dezembro de 1918, o seguinte:
+
+Artigo 1.º É conferido aos regimentos de cavalaria n.º 6 o infantaria n.º 19 o grau de oficial da Ordem da Torre-e Espada, do Valor, Lialdade e Mórito, como recompensa dos relevantes serviços por êles prestados à Pátria e à República, e em especial pela nobre e decidida atitude que mantiveram perante as hostes monárquicas que durante alguns dias assolaram o norte do país, demonstrando exuberantemente a sua absoluta lialdade e indestrutível fé republicana.
+
+Art. 2.º À insígnia a que se refere o artigo antecedente será usada pelos referidos regimentos, pendente da sua bandeira.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 81 de Maio de 1919. — João DO Canto E Castro Smva AnTUNES — Antônio Maria Baptista. .
+
+Decreto n.º B:819
+
+Tendo cessado as causas que determinaram a suspensão das disposições legais que mandavam passar à situação de reforma os oficiais que atingissem a idade de setenta ou setenta c cinco anos: hei por bem docrotar, sob proposta do Ministro da Guerra, o seguinte: -
+
+Artigo 1.º Cessa desde a presente data a doutrina do decreto de 20 de Março de 1916, considerando-se restabelecidas para todos os efeitos as disposições legais em vigor anteriormente à data do referido decreto que determinaram a passagem à situação de reforma dos oficiais que atingem a idade de setenta ou setenta é cinco anos.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrmno da República, 31 de Maio de 1919. — João do «Canto E Castro Siva ANTUNES — António Maria Baptista. — ota —

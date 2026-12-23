@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:64102
 title: Autorização da CNPD n.º 3833/2014
 short_title: null
-summary: Bárbara Maria Granés Gonçalves Backstrom — Estudo sociológico para avaliação das condições de acesso dos imigrantes
-  aos serviços de saúde.
+summary: '[nome] — Estudo sociológico para avaliação das condições de acesso dos imigrantes aos serviços de saúde.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bárbara Maria Granés Gonçalves Backstrom'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3833
 /2014
 I. Do Pedido
-Bárbara Maria Granés Gonçalves Backstrom notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sociológico para avaliação das condições de acesso dos imigrantes aos serviços de saúde.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sociológico para avaliação das condições de acesso dos imigrantes aos serviços de saúde.
 Afirma ter como objeto a descoberta de mecanismos de intervenção nas áreas mais problemáticas, a melhoria dos serviços de cuidados de saúde que atendem imigrantes, a conquista de um melhor modelo de integração, bem como a articulação entre as diferentes instituições envolvidas.
 Declarou recolher os seguintes dados: Dados sociodemográficos (nacionalidade, naturalidade, idade, género, número de filhos, estado civil, agregado familiar, zona de residência, atividade profissional); dados relacionados com a visita ao Gabinete (questões de documentos, desconhecimento da legislação, dificuldades encontradas pelos membros da família no acesso ao SNS, dificuldades financeiras, pedidos de apoio económico e social, situação das grávidas, crianças e utentes menores, situação dos doentes ao abrigo do protocolo de cooperação na saúde, obstáculos no acesso ao SNS, desconhecimento do SNS, sentimento de discriminação, preconceitos e estereótipos, procura de informação, comunicação, dificuldades de linguagem).
 A investigadora pretende recolher os dados do sistema de informação do Gabinete de
@@ -134,7 +133,7 @@ Dias úteis das 10 às 13 h duvidas@cnpo.pt
 Proc. n.º: 11306/2013 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Bárbara Maria Granés Gonçalves Backstrom
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sociológico para avaliação das condições de acesso dos imigrantes aos serviços de saúde.
 Categoria de Dados pessoais tratados: Acesso aos dados de sistema de informação do Gabinete de Saúde do Centro Nacional de Apoio ao Imigrante para construção da tabela com a seguinte informação - Dados sociodemográficos (nacionalidade, naturalidade, idade, género, número de filhos, estado civil, agregado familiar, zona de residência atividade profissional); Dados relacionados com a visita ao Gabinete (questões de documentos, desconhecimento da legislação, dificuldades encontradas pelos membros da família no acesso ao SNS, dificuldades financeira, pedidos de apoio económico e social, situação das grávidas, crianças e utentes menores, situação dos doentes ao abrigo do protocolo de cooperação na saúde, obstáculos no acesso ao
 SNS, desconhecimento do SNS, sentimento de discriminação, preconceitos e estereótipos, procura de informação, comunicação, dificuldades de linguagem)

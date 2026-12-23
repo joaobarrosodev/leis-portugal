@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32653-1943-598129
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32653-1943-598129
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/02800/00900090.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4cdfd526b06ae1c58dd374cefad3f8ffce749c71e5dc0ac99b2e6bbd5ab7c16d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:10Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/02800/00900090.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/02800/00900090.pdf)
+
+Atendendo ao que foi proposto pelo governador da colónia de Cabo Verde;
+
+Tendo em vista o disposto no artigo 28.º do Acto Coloniyl e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º “do artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º da mesma disposição, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo único. K autorizada a utilização em 1943 do: saldo do crédito especial de 5:824.860$60 aberto na colónia de Cabo Verde pela portaria n.º 2:427, de 18 de Abril de 1942.
+
+Poblique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Cabo Verde.
+
+Paços do Govêrno da República, 4 de Hevereiro de 1943. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.
+
+POGOOODOSOSOCLOGIOOSOSSOCGGOGOCCOOCCOLOOGSOOOGO

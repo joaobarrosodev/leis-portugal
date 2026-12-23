@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51193
 title: Autorização da CNPD n.º 936/2013
 short_title: null
-summary: Miguel Venda da Graça Nery — Estudo Observacional sobre a prevenção da violencia no desporto - Bullying no contexto
-  desportivo.
+summary: '[nome] — Estudo Observacional sobre a prevenção da violencia no desporto - Bullying no contexto desportivo.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Miguel Venda da Graça Nery'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.º: 5443/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 936 12013 1. Do Pedido
-Miguel Venda da Graça Nery, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a prevenção da violência no desporto - bullying no contexto desportivo.
 A amostra será constituída por jovens atletas de competição dos escalões juvenis e juniores, de diferentes modalidades desportivas, de clubes selecionados por professores da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa, que aceitem colaborar no estudo.
 Será solicitado aos atletas que preencham questionários anónimos, nos quais caraterizem os maus tratos, as reações/estratégias para lidar com o bullying e que identifiquem pelo nome três colegas da sua equipa que agridam fisicamente outros, que agridam verbalmente outros, que tentem que o inquirido fique mal visto, os colegas que são normalmente agredidos física e verbalmente, os colegas que tentam resolver os seus problemas com os outros de forma a que ninguém se magoe, os colegas que vão embora quando têm problemas com os outros, quem se junta aos colegas agressores, quem ajuda o colega que é maltratado, quem fica quieto sem fazer nada e qual o local onde geralmente acontecem os problemas.
@@ -148,7 +147,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS colegas que desempenhem esse papel. Do mesmo modo, não poderá pedir aos treinadores que identifiquem as vítimas e agressores das suas equipas.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais nos termos supra apreciados, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Miguel Venda da Graça Nery
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a prevenção da violência no desporto -bullying no contexto desportivo.
 Categoria de Dados pessoais tratados: código de participante, género, idade, modalidade desportiva que pratica, questionários sobre caracterização dos maus tratos, reações/estratégias para lidar com o bullying e entrevista a atletas e treinadores sobre a sua experiência em fenómenos de bullying.
 Entidades a quem podem ser comunicados: Não há.

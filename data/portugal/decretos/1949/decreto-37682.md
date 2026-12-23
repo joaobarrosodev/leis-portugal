@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37682-1949-268584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37682-1949-268584
+  content_url: https://files.diariodarepublica.pt/1s/1949/12/27300/09490949.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1129b4ef3c205d3efd5dcb50cd0340d7f39f1a419b7c18720db90c73b6e28f22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:08Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27300/09490949.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27300/09490949.pdf)
+
+Com fundamento no & 1.º do artigo 17.º do Decreto n.º 16:670, de 27 de Março de 1929, no artigo 37.º do Decreto n.º 18:381, de 2t de Maio de 1930, e no artigo 2.º do Decreto-Lei n.º 24:914, de 10 de Janeiro de 1935, medianto proposta aprovada pelo Ministro das Tinanças, nos termos do aludido artigo 2.º- do Decreto-Lei n.º 24:94;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu pronulgo o seguinte:
+
+Artigo 1.º São transferidas as importâncias adiante indicadas dentro do actual orçamento do Ministério das Finanças:
+
+Do capitulo 3.º, artigo 25.º, u.º 1) «Pessoal dos quadros aprovados por lei» . . 0. — 2,5003800 Para o capitulo 3.º. artigo 80.º, n.º 1) «Ajudas de custo pela deslocação do Presidente do Conselho e do pessoal do Gabinete» . . . .... + 2.500$00 Do capítulo 11.º, artigo 198.º, n.º 2) «Arbitragem de hens móveis» . cc cc — 1.000$00 Para o capitulo 11.º, artigo 196.º, n.º 2) «Telefones» Llccclcc + 1.000$00 do Ministério do Interior, um crédito especial da quantia de 2:000.000$, destinado a reforçar a verba inscrita na alínea j) «Assistência à família — Comparticipação nos encargos de sustentação do Instituto de Assistência à Família ...» do n.º 1) do artigo 153.º, do capítulo 6.º, do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios.
+
+Art. 3.º Como compensação do crédito referido no artigo anterior, é adicionada a quantia de 2:000.000$ à epígrafe do artigo 240.º «Receitas diversas», capítulo 8.º, do actual orçamento das receitas do Estado.
+
+Estas correcções orçamentais foram registadas na Direcção-(teral da Contabilidade Pública, nos termos do S único do artigo 36.º e no da parte final do artigo 37.º do Decreto n.º 18:381, de 24 de Maio de 1930, e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o aludido § único do artigo 36.º do Decreto n.º 18:381.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Dezembro de 1949. — Antóxio Óscar DE FRraçoso Carmona — dntónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa-— Américo Deus Rodrigues Thomaz- -José Caeiro da Matta — José Frederico do Cusal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

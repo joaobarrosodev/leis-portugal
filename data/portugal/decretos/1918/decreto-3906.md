@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o emissor não consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3906-1918-403476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3906-1918-403476
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1718615c54c823b656df4f1539ffd0bb851dbe713182d445fedc0d502ad535d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:31Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3906
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+
+Sendo insuficientos as verbas dos créditos abertos pelos decretos n.º 3:814, 3:855 e 3:869, publicados em 8 e 23 do mês findo e 1 do corrente, e continuando avultadas as despesas com o combate da epidemia tifica: no uso da faculdade conferida ao Govêrno pelo artigo 35.º da lei de 9 de Setombro de 1908, o Govêrno da República Portuguesa decreta, para valer como lei, o seguintê :
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito extraordinário “de 50.000$ para continuação do combate do tifo exantemático.
+
+Art. 2.º Esta importância será adicionada à dotação do novo capítulo 7.º da despesa extraordinária do Ministério do Interior, do ano económico corrente.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 2 de Março de 1918. — Sidónio Pais — António Maria de Azevedo Machado Suntos — Alberto de Moura Pinto — António dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.
+
+COKE CID IODO CDOD LTL SS

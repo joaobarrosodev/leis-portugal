@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11110-1945-468440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11110-1945-468440
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/20900/07530754.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:47:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba57cb3b583443d296b763d7b0ebf979fe63f883ecebe85c82dba31862c6649e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:47:34Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11110
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20900/07530754.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20900/07530754.pdf)
+
+Considerando que o valor dos minérios de eromite nacionais não suporta os preços de transporte em que se acham actualmente incluídos segundo a classificação 1 SERIB — NOMERO 209 fé 2 geral de mercadorias, animais e veículos : manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 2.º do decreto-lei n.º 27:605, do 24 de Abril de 1937, que seja criada e incluída na referida classificação a nova rubrica «Minério do cromite», com a aplicação da 3.º classe da tarifa geral de transportes em grande o pequena velocidade, aprovada pelo decreto n.º 12:863, de 7 de Dezembro de 1926, e que seja aprovada a proposta feita pela Companhia dos Caminhos de Ferro Portugueses para à aplicação da tarifa espocial interna n.º 1, de pequena velocidade, à rubrica em questão.
+
+Ministério das Obras Públicas e Comunicações, 18 de Setembro de 1945. — Pelo Ministro das Obras Públicas e Comunicações, Roberto de Espregueira Mendes, Sub Secrotário de Estado das Comunicações.

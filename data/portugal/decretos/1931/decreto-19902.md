@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19902-1931-525010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19902-1931-525010
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/13900/11711171.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:06:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d462ab4acc90aa61133574bda0d48732b7c718598b4c009483a9dbecc0f2ac01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:06:11Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13900/11711171.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13900/11711171.pdf)
+
+Atendendo à grave crise por que está passando a população do arquipélago da Madeira, à qual se torna netessário acudir com prontas: medidas, pôsto que de-carácter transitórios:
+
+Considerando que o milho, que álitem de ser quási. todo importado, constitue para a grande massa da população madeirense a basc da 'sua alimentação ;'
+
+“Usando da, faculdade que me confere: o n.º 2.º do artita tigo 2.º- do “decreto n.º 12:740, de 26-de:-Novembrode 1926, por fórça do disposto: no artigo 1:º de 'decreto n.º 15:331, de-9 de Abril de 1928, sob proposta dos: Ministros de todas as, Repartições: .. LS
+
+"Hei por bem: decretar, para: valer como lei, o: seguinter Cc sc, A
+
+Artigo 1.º O milho em grão importado do estrangeiro no árquipélago da.Madeira pagará 50 por cento dos direitos da- pauta “mínima fixados no artigo 590 da pauta de importação, seja qual fôr a sua origem e procedência.
+
+'S§ único. -O' milho importado das colónias portuguesas continuará a gozar no arquipélago da: Madeira da redução: de 80 por cento estabelecida no decreto n.º 18:806, de 3 de Setembro de 1980, -em relação aos novos: direitos fixados nesto artigo. -
+
+- Art. 2.º O milho procedente das ilhas da Madeira e Pórto Santo será considerado no continente da Repú-“blica e no arquipélago dos Açõres como o estrangeiro, “ para os efeitos pautais.
+
+Art. 3.º Fica revogada a legislação em contrário. " Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar “tam inteiramente como nêle se contém...
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado-nos Paços do Govêrno da República, em 18 de Junho de 1931. — António ÓsCAR De Fracoso Carmona — Domingos - Augusto Alves da Costa Oliveira — Antônio Lopes Mateus — José de Almeida Eusébio — Antônio de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavô Cordeiro Ramos — Henrique Linhares de Lima.

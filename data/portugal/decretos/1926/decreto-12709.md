@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12709-1926-161354
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12709-1926-161354
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26200/20462047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b95b68da1d74eedc564f6a0448e4a2ee8983cdebab22b020f476d38029aa79c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:50Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12709
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26200/20462047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26200/20462047.pdf)
+
+Tendo os selos comemorativos da Independência de Portugal sido emitidos nos termos da lei n.º 1:814, de 19 de Agosto de 1925, e fabricados nas quantidades expressas no contrato celebrado em 4 de Fevereiro de 1926 entre a Administração Geral dos Correios e Telógrafos e a casa fabricante ;
+
+Considerando que, apesar dos cálculos feitos para determinação das quantidades de cada taxa a ser emitida, houve nos dois primeiros dias de afixação grande consumo de algumas taxas, das quais já não existem em depósito na Casa da Moeda, havendo portanto deficiência dessas taxas para a afixação dos próximos dia 30 de Novembro e 1 de Dezembro dêste ano; -
+
+Considerando que existe grande quantidade de selos de outras taxas que tiveram menor consumo daquele que tinha sido previsto;
+
+"- Considerando que é indispensável abastecer os distri-, 28 DE NOVEMBRO DE 1926 tros metropolitanos e insulares dos selos que a Casa da Moeda e Valores Selados não tem para fornecimento:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º Fica autorizada a Comissão Central 1.º de Dezembro de 1640, colectividade histórica legalmente constituída e a cargo da qual foram emitidos os selos comemorativos da Independência de Portugal, nos termos da lei n.º 1:814, de 19 de Agosto de 1925, a mandar sobrecarregar alguns selos nas quantidades mnínimas e taxas a seguir indicadas :
+
+Com a sobrecarga de j02:
+
+100:000 selos de 805; R 30:000 selos de 846;
+
+30:000 selos de 864.
+
+Com a sobrecarga de 803:
+
+40:000 selos de 875;
+
+30:000 selos de 896;
+
+50:000 selos de 14.
+
+Art. 2.º A operação da sobrecarga dêsses selos será feita de acôrdo entre a Comissão Central 1.º de Dezembro de 1640 e a Casa da Moeda e Valores Selados, sem nenhum encargo ou despesa para a Administração Geral dos Correios e Telégrafos, fazendo-se a distribuição dos selos pelos distritos metropolitanos e insulares, conforme . determinam as disposições regulamentares da lei n.º 1:814, já referida.
+
+Paços do Govêrno da República, 23 de Novembro de 1926. — António Oscar de Fragoso Carmona — Abilio Augusto Valdês de Passos e Sousa.
+
+DD DCI DEDE DEDO

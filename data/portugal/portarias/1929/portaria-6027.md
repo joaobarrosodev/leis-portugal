@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6027-1929-354496
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6027-1929-354496
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/06400/06730673.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14d2d9f6a7ac9350cfae4acefffb28016a289243a136156665e80d8a8d51667d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:49Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06400/06730673.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06400/06730673.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada do culto católico na fre: guesia de Freixo de Numião, concelho de Vila Nova de Fozcoa, distrito da Guarda, sejam entregues, em 'uso 6 administração, a igreja paroquial e as capelas de Santa Bárbara, Santo António, S. Sebastião e Senhora da Car valha, com todas as suas dependências, móveis, paramentos e alfaias, bens êstes oportunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita, mediante inventário, pelas entidades a quem está actualmente confiada a sua guarda ou administração, com intervenção do administrador do concelho.
+
+À corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça é dos Cultos um duplicado da referido auto de entrega, po prazo de três meses.
+
+" Esta entrega cadacará caso se dê a hipótese do artigo 13.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação dêste diploma. o
+
+Paços do Govêrno da República, 16 de Março de 1929, —O Ministro da Justiça e dos Cultos, Mário da Figueiredo, Va Cor
+
+ERA NDAÇÃS CR IADE GLAST ÇA E

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65471
 title: Autorização da CNPD n.º 5141/2014
 short_title: null
-summary: Ana Paula de Brito Garcia Mendes — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula de Brito Garcia Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° S/Y| 12014
 I. Do Pedido
-Ana Paula de Brito Garcia Mendes notificou um tratamento de dados pessoais com a finalidade de realização de um estudo validação do texto foneticamente equilibrado para o português europeu "O Sol" nas perturbações motoras da fala.
+[nome] notificou um tratamento de dados pessoais com a finalidade de realização de um estudo validação do texto foneticamente equilibrado para o português europeu "O Sol" nas perturbações motoras da fala.
 O estudo pretende incluir participantes 288 participantes, divididos em normofalantes e participantes com perturbações motoras da fala. A amostra deverá também refletir os três dialetos de português europeu (PE) - Setentrional, Centro-Meridional, insular
 Madeira e insular Açores.
 De acordo com o declarado pela responsável pelo tratamento, a participação no estudo consistirá na aplicação de um questionário sobre saúde física e vocal e haverá uma gravação áudio do texto escolhido.
@@ -103,7 +103,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 O fundamento de legitimidade é o consentimento dos titulares dos dados.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Paula de Brito Garcia Mendes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional validação do texto foneticamente equilibrado para o português europeu "O Sol" nas perturbações motoras da fala.
 Categoria de Dados pessoais tratados: código de participante, sexo, idade, Mês e ano de nascimento, concelho e distrito de nascimento e de residência, escolaridade, profissão, língua materna, bilingue, outras línguas, dados relativos a saúde física e vocal (diagnóstico, etiologia, data do diagnóstico, início e frequência de acompanhamento em terapia da fala, problemas de linguagem /fala, auditivos, respiratórios/alergias, existência de hábitos tabágicos e alcoólicos (s/n - dias/anos), medicação regular, condição física (boa/má/ razoável), em média quantas horas fala por dia).
 Entidades a quem podem ser comunicados: Não há.

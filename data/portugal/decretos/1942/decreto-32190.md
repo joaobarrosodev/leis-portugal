@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32190-1942-315279
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32190-1942-315279
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/18700/10231023.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:14:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4dbcbeef35be30d2f1161a27c67518d68e860f5717583dd4a160cf79827ccd9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:14:02Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32190
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18700/10231023.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/18700/10231023.pdf)
+
+Considerando a importância dos efectivos que actualmente constituem as guarnições militares dos Arquipélagos dos Açõres e da Madoira ;
+
+Tendo a experiência demonstrado a necessidade da criação de um órgão de comando na Ilha de S. Miguel, que permita desembaraçar o comandante militar dos Açõres de preocupações com o detalhe da defesa da mesma Nha; .
+
+Usando da faculdade conferida pelo n.º 3.º do ar-* tigo 109.º da Constituição, o Govêrno decreta e eu pro- mulgo o seguinte:
+
+Artigo 1.º Emquanto se verificarem as actuais cireunstâncias de emergência o comando militar dos Açõres e o comando militar da Madeira serão exercidos, respectivamente, por um general e por um brigadeiro de qualquer arma e será criado o comando militar da Ilha de S. Miguel, normalmente exercido por um brigadeiro.
+
+Art. 2.º A organização dos comandos militares dos Açôres e da Madeira e do comando militar da Ilha de S. Miguel será, emquanto se mantiver o refôrço da sua guarnição militar, fixado por despacho do Ministro da Guerra, tendo em vista as necessidades de comando das fórças mobilizadas. )
+
+Art. 3.º Logo que deixem de ter lugar as circunstâncias que determinaram o refôrço da guarnição militar dos Arquipélagos dos Açõres e da Madeira, a organização do comando militar dos mesmos Arquipélagos será a prevista no decreto n.º 30:362, de 8 de Abril de 1940.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 do Agosto de: 1943. — António Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar.

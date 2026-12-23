@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:407094:por#n-2'
     detail: 2.º Fica revogada a [Portaria n.º 13320], de 20 de Julho de 1950.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13320-1950-487714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13320-1950-487714
+  content_url: https://files.diariodarepublica.pt/1s/1950/10/20000/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0604c7012cccef6fcec38400672c6aa57e51de52a6fd84ee42ae10cfa2949b52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:31Z'
+  checked_at: '2026-12-23T14:49:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13320
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/20000/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/10/20000/08220822.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colônias, o seguinte:
+
+DD Na colónia da Guinô
+
+Nos termos do 8 1.º do artigo 9.º do Decreto n.º 37:879, de 8 de Julho de 1950:
+
+a) Reforçar com 15.000$ a verba do capítnlo 8.º, artigo 227.º, n.º 1), alínea a) «Serviços militares — Encargos gerais — Deslocações de pessoal — Ajudas de custo inerentes às deslocações fora da colónia — À pagar na metrópole», da tabela de despesa ordinária do orçamento geral em vigor, usando como contrapartida igual importância a sair da verba do capítulo 8.º, artigo 216.º,
+
+* 1) «Serviços militares — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da mesma tabela de despesa.
+
+2) No Estado da India
+
+Nos termos do artigo 8.º do Decreto n.º 35:770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+a) Abrir um crédito especial de rup. 20:616-06-09, destinado a reforçar a verba do capítulo 4.º, artigo 48. o º 1), alínea a) «Inspecção de Administração Colonial) Finarceira, das Alfândegas, de Fomento, de Saúde, do Ensino e de Serviços Judiciais — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos dos inspectores superiores e respectivos secretários», da tabela de despesa ordinária do orçamento geral em vigor.
+
+3) Na colónia de Macau
+
+Nos termos do artigo 8.º do Decreto n.º 35:770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos :
+
+a) Abrir um crédito especial de 8 50.000,00, destinado a reforçar a verba do capítulo 12.º, artigo 201. º, n.º 8) «Despesas extraordinárias — Para aquisição de uma barcaça», da tabela de despesa extraordinária do orçamento geral em vigor.
+
+b) Abrir um crédito especial de g 180.000,00, destinado a reforçar a verba do capítulo 4.º, artigo 90.º, n.º 2) «Serviços de saúde — Pagamento de serviços -— Despesas de higiene, saúde e conforto — Dietas, combustível e utensílios de cozinha», da tabela de despesa ordinária do orçamento geral em vigor.
+
+c) Abrir um crédito especial do. $ 50.000,00, destinado a reforçar a verba do capítulo 10.º, artigo 195.º, n.º 4», alínea db) «lincargos gerais — Deslocações do pessoal — Passagens de ou para o exterior — Por quaisquer outros motivos — À pagar na colónia», da tabela de despesa ordinária do orçamento geral em vigor.
+
+d) Abrir um crédito especial de & 15.000,00, destinado a reforçar a verba do capítulo 10.º, artigo 195. º, n.º 4), alinea «) «Encargos gerais — Deslocações do pessoal — Passagens de ou. para o exterior — Por motivo de licença “graciosa — À pagar na colónia», da tabela de despesa ordinária do orçamento geral em vigor.
+
+e) Abrir um crédito especial de 8 55.000,00, destinado a reforçar a verba do capítulo 10.º, artigo 196.º, n.º 1) «Encargos gerais — Diversas despesas — Alimentação e vestuário de presos indigentes, incluindo os condenados a trabalhos públicos», da tabela de despesa ordinária do orçamento geral em vigor.
+
+Nos termos do artigo 17.º do Decreto n.º 35:770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+f) Abrir um crédito especial de $ 58.000,00, destinado a ocorrer às despesas com internados chineses.
+
+Para ser publicada no «Boletim Oficial» das colónias da Guiné e Macau e do Estado da India. Ministério das Colónias, 6 de Outubro de 1950. — Q Ministro das Colónias, Manuel Maria Sarmento Rodriques.

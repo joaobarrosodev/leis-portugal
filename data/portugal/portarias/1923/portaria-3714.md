@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3714-1923-317332
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3714-1923-317332
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/16800/08480848.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:50:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5e73602d7493e2ffbfc8bc687dcdca8564aaa0d133c803d01bb5a40a00056d42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:50:14Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16800/08480848.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16800/08480848.pdf)
+
+Sendo conveniente alterar as disposições vigentos da portaria n.º 2:488, de 2 de Novembro de 1920, sôbre a execução dos serviços inerentes às agulhas magnéticas, na parte respeitante à tabela anexa da citada portaria, manda o Govêrno da República Portuguesa, pelo Ministério da Marinha, que, em substituição da tabela anexa à portaria n.º 2:488, de 2 de Novembro de 1920, se observe o seguinte :
+
+Instalação, compensação e regulação da agulha padrão +. ..lccrccracrac rs 135800 Instalação, compensação e regulação duma agulha azimutal, além da padrão . . . . . 108800 Compensação e regulação duma agaolha . . . 120500 Regulação duma agulha . +. +... .....- 60500 Compensação de cada agulha de govêrno, afora a padrão ou azimutal . +... 0... 27800 Inspecção das agulhas. . +... ..... «e. 7:550$ - Paços do Govêrno da República, 6 de Agosto de 1923. — O Ministro interino da Marinha, Abel Fontoura da Costa. .
+
+LOGO OSSOS COSOS OD

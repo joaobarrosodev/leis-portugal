@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22824-1933-317912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22824-1933-317912
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15600/13801380.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f09ad3a5717c8560b95dc0342a0a93d0bed00555daac271d450ba942ecd3de27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:48Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22824
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15600/13801380.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15600/13801380.pdf)
+
+Considerando que, apesar das frequentes visitas sanitárias e palestras às praças sôbre profilaxia das doenças venéreas, a percentagem destas doenças não tem deminuído, 9 que parece ser devido não só à falta de compreensão do pessoal, dos benefícios do seu tratamento, como também à falta de instalações próprias para esta profilaxia nas várias unidades;
+
+Considerando que, desde que haja cuidado bastante no tratamente profilático das doenças venéreas, 0 seu resultado é seguro;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Todas as unidades de marinha terão, sempre que seja possível, uma instalação sanitária para a profilaxia das doenças venéreas, que se regulará pelas normas seguidas no Dispensário de Higiene da Armada.
+
+Art. 2.º É obrigatório o tratamento profilático das doenças venéreas para todo o pessoal ao serviço. Para êsse efeito haverá em cada unidade um livro de registo onde será anotada, além da data e nome, a hora a que a desinfecção foi feita e o tempo decorrido depois do acto suspeito como infectante.
+
+Art. 8.º Aquele que uma vez contagiado o não declare imediatamente ao médico da sua unidade comete uma falta que será punida disciplinarmente, sendo agravante o faeto de não ter procedido à desinfecção devida.
+
+Art. 4.º A detenção sanitária será prescrita pelo médico sempre que a julgue necessária.
+
+Art. 5.º A praça portadora de doença venérea que necessite tratamento devido e cujo estado não careça de hospitalização fá-lo-á na consulta externa das vias urinárias do Hospital da Marinha ou no Dispensário de Higiene da Armada, conforme mais convenha às necessidades do serviço da unidade a que pertence.
+
+Art. 6.º O portador da doença venérea que necessite de tratamento diário, quando o navio saia do pôrto de armamento, recolhe à brigada, a fim de não sofrer interrupção no seu tratamento.
+
+Art. 7.º A praça portadora de doença venérea ou de sífilis em actividade na ocasião de terminar o seu período de serviço só pode ser reconduzida se depois de fazer o tratamento adequado fôr julgada apta.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Julho de 1933.— AxTóxio Óscar DE Fragoso CARMONA — Anibal de Mesquita Quimarâis.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5658-1919-271645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5658-1919-271645
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10701070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4f4a396d2628d2abf1cb2d807f92b22b1bd5a7203cdceb026abec2fa3ba93c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:22Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5658
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10701070.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10701070.pdf)
+
+Tornando se necessário reforçar a verba descrita, no actual orçamento do Ministério das Finanças, para «Material para laboração das oficinas da Casa da Moeda e Papel Selado», devido ao elevado preço por que têm de ser adquiridos os materiais para a laboração das mesmas oficinas; e
+
+Atendendo a que da deficiência da respectiva verba resultaria, com grave prejuízo do Estado, a paralisação dos serviços respeitantes àquelas oficinas: o
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, O seguinte :
+
+Artigo 1.º É aberto no Ministério das Finanças, é a seu favor, um crédito especial da quantia de 10.000$ destinado a reforçar a verba de 50.000$, descrita no orcamento do Ministério das Finanças, decretado para o ano econômico de 1918-1919, no capítulo 17.º «Casa da Moeda e Papel Selado e Contrastarias», artigo 83.º «Oficinas e armazêns do sêlo», «Material para laboração das oficinas».
+
+Art 2.º Fica rovogada a legislação em contrário. Determina-se portanto quê todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrga de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 10' de Maio de 1919. — JoÃo Do Canto E CasTRO SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimardes.

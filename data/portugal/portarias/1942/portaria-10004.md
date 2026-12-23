@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10004-1942-167606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10004-1942-167606
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/01600/00890089.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aae125765e6abe08ca7e17ff86fc3210bffdab5103c09a97f40d5d0fe7f8f99e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:16Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10004
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01600/00890089.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01600/00890089.pdf)
+
+Tendo em atenção a necessidade de reforçar a disciplina do comércio de artigos de mercearia e 20 abrigo do disposto no artigo 1.º, n.º 4.º, do decreto-lei n.º 29:904, de 7 de Setembro de 1939, manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º É obrigatória a inscrição no Grémio dos Retalhistas de Mercearia das respectivas áreas de todas as entidades quo se abastecem directamente dos armazenistas, compreendendo neste número os vendedores ambulantes de géneros de mercearia, os estabelecimentos hoteleiros e similares e as instituições de beneficência,
+
+2.º A falta do inscrição é circunstância impeditiva do fornecimento através dos armazenistas.
+
+3.º A inscrição deve efectuar-se no prazo máximo do dez dias, a contar desta data, para as entidades que exercam já à actividade respectiva.
+
+Ministério da Economia, 20 de Janeiro de 1942. — O Ministro da Economia, Rafael da Silva Neves Duque.

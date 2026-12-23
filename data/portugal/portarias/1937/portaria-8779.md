@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8779-1937-427868
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8779-1937-427868
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/19000/08410841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1952b3d30954813b0a4779c3af91425d5917a5b02f880054d4b23840cf74954
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:11Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8779
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/19000/08410841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/19000/08410841.pdf)
+
+Tendo-se reconhecido que deve ser aumentado o salário mínimo em dinheiro a que ficam tendo direito os trabalhadores indígenas de Moçambique, Angola e Cabo Verde que de futuro venham a ser contratados para os serviços das propriedades agrícolas da colónia de S. Tomé e Príncipe: manda o Govêmo da República Portuguesa, pelo Ministro das Colónias, de conformidade com o disposto no n.º 5.º do artigo 10.º da Carta Orgânica do Império Colonial Português e no § 2.º do artigo 5.º do decreto n.º 27:063, de 2 de Outubro de 1936, o seguinte:
+
+Os trabalhadores indigenas de Moçambique, Angola e Cabo Verde que vierem a ser contratados para os serviços das propriedades agrícolas da colónia de S. Tomé e Príncipe depois da publicação desta portaria terão direito, além de todas as outras vantagens contidas nas disposições legais em vigor, a um vencimento mínimo em dinheiro de 27$ os homens e metade desta importância as mulheres por cada período de trinta dias úteis de trabalho, descontando-se dêste salário 50 por cento para bónus de repatriação e constituindo os restantes 50 por cento a quantia a entregar mensalmente em mão “ao trabalhador.
+
+Para ser publicada nos «Boletins Oficiais» das colónias de S. Tomé e Principe, Moçambique, Angola e Cabo Verde.
+
+Ministério das Colónias, 16 de Agosto de 1937. — O Ministro das Colónias, Francisco José Vieira Machado.

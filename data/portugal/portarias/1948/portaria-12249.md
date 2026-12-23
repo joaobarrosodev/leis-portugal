@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12249-1948-153330
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12249-1948-153330
+  content_url: https://files.diariodarepublica.pt/1s/1948/01/01200/00630063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fb62c013d8d19d4ef0bfdd91d42ef01848739d3ca06d79ff58c11f931dc2c1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:08Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/01200/00630063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/01200/00630063.pdf)
+
+Em conformidade com o estabelecido no $& único do artigo 6.º do decreto n.º 26:096, de 23 de Novembro de 1935, sob proposta da Administração Geral da Caixa Geral de Depósitos, Crédito e Previdência, depois de ouvida a Administração Geral dos Correios, Telégrafos e Telefones:
+
+Manda o Governo da República Portuguesa, pelos Ministérios das Finanças e das Comunicações :
+
+Que relativamente ao ano de 1946 seja fixada em 1 por mil a permilagem de que trata a supracitada disposição legal. .
+
+Ministérios das Finanças e das Comunicações, 15 de Janeiro de 1948.— O Ministro das Finanças, João Pinto da Costa Leite.— O Ministro das Comunicações, Manuel Gomes de Araújo.
+
+OBRAS PÚBLICAS
+
+Verbas do orçamento Alterações com alstaçõos Yorbas rectificadas subsequentes Para mais Para menos .
+
+5.000$00 | 1.000$00 - —3- 6.000$00 — 230.560$00 4 1.000$00 | * 229.560$00
+
+400.000$00 | 100.000$00 | 4 500.000$00 200.000$00 | 50.000$00 -3- 250.000$00 750.000$00 | 50.000$00 —p- 800.000$00 (a) 82:925.000$00 -8- | 200.000$00 | (a) 82:725.000$00
+
+84:510.560$00 | 201.000$00 | 201.0C0300 84:510.560$00 Junta Autónoma das Obras de Hidránlica Agrícola. 3 de Dezembro de 1947.— O Presidente. Director das Obras de Hidráulica Agrícola, António Trigo de Morais. LA o aa o» Dm E mer Po TS IJ A JT HÃRÃ FPRÃICÇC TES ADpIVVO— LI dO LOZOMLVIO dO Iotle— LOCO MINISLIO UdS UDLAS LUDIICAS, Lábio USC MO LIVOAI AUUH ALA P beim da Cunha, Subsecretário de Estado das Obras Públicas. Visto.— 18 de Dezembro de 1947. Pelo Ministro das Finanças, Joaquim Dints da Fonseca, Subsecretário de Estado das Finanças.

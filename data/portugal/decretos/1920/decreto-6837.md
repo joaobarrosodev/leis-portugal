@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6837-1920-346689
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6837-1920-346689
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/16000/09930994.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 778af87e494abe766ba66b0d8da39c7c1bf50df454c9587c3bb7b9798c61c452
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:21Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6837
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16000/09930994.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16000/09930994.pdf)
+
+Tornando-se indispensável regulamentar os artigos 118.º, 110.º e 138.º do decreto n.º 4:560, de 8 de Julho do 1918, respeitante aos tiroeínios exigidos aos fumeionários aduaneiros para serem promovidos, por concnrso ou antiguidade, aos lugares do inspector e chefe de sorviço do quadro geral das alfândegas: hei por bem, nos termos da & único do artigo 2.º do citado decreto e sob proposta da Ministro das Finanças, decretar o ser guinto :
+
+Artigo 1.º O tirocínio em servigo de verificação, a que se refere o artigo 138.º do decreto n.º 4:560, de 8 de 994 tear eme eee te pe ee mm mm RSA SAT TT — mm Julho de 1918, compreende a classificação de mercadorias importadas do estrangeiro, cujo exame se não efectue fora das-casas de despacho. -.
+
+§ 1.º Ao funcionário tirocinante serão distribuídas verificações de mercadorias compreendidas em todas as classes da pauta, mas de preferência daquelas que se incluam nas secções «Produtos químicos e diversos» da classe 2.º, e nas classes 3.º, d.º,e 6.º .
+
+§ 2.º O tirocínio em serviço de verificação nunta será inferior a noventa dias. -
+
+Art. 2.º Para efeito de tirocínio administrativo como chefe de secção só se considera o prestado nas 1.º, 2.º e 3.º secções das 1.ºº Repartições das Alfândegas do continente ou em serviços equivalentes nas alfândegas insulares e nas casas de despacho de encomendas postais em Lisboa e Porto e bem assim na 1.º secção da 1.º Repartição e 2.º secção da 3.º Repartição da Direccão Geral das Alfândegas. -
+
+§ único. O tirocínio em serviços administraiivos não podorá ser inferior a noventa dias.
+
+Art. 3.º No caso de que trata o § 1.º do artigo 138.º do meucionndo decreto os prazos marcados nos artigos 1.º e 2.º daste regulamento serão reduzidos a metade.
+
+Art. 4.º Os tirocinios de verificação a que se referem os artigos 118.º e 119.º do citado decreto ficam sujeitos ao disposto no § 1.º do artigo 1.º dêste regulamento.
+
+Art. 5.º As informações acêrca da competência dos tirocinantes serão prestadas pelo Conselho de Direcção nas Alfândegas de Lisboa e Pórto e pelos chefes dos respectivos serviços na Direcção Geral das Alfândegas e nas alfândegas insulares.
+
+Art. 6.º Ficam revogadas as disposições em contrário.
+
+Paços do Govêrno da República, 19 de Agosto de 1920. — AxTónio Josi DE ALMEIDA — Inocêncio Camacho Rodrigues.

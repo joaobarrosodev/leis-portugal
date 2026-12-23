@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26478-1936-689794
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26478-1936-689794
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/07400/03590360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:37:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b676d3f40f2ef68951d448da002be5947d938b77041207ead7b5be54f7886877
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:37:06Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/07400/03590360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/07400/03590360.pdf)
+
+Considerando que, ao abrigo do decreto-lei n.º 25:554, - de 28 de Junho de 1935, foi contratado com uma firma “inglesa o salvamento do vapor Orania, afundado em Leixões, abrindo-se para êsse efeito, a favor do Minisa et SST tr, tório das Obras Públicas e Comunicações, um crédito especial da quantia de 4:560.000$, que foi inscrito no Suenmento que vigorou para o ano económico de 1934-1955;
+
+Considerando que por dificuldades que sobrevieram e por o estado do mar não permitir a continuação dos trabalhos foram estes suspensos no actual inverno, mas devendo os mesmos recomeçar brevemente, pelo que se torna urgente habilitar o Ministério das Obras Públicas e Comunicações com a importância de 3:203.231$40, correspondente ao saldo do citado crédito, a fim de ocorrer ao pagamento dos referidos trabalhos, por contrapartida de inscrição de igual quantia no orçamento das receitas do Estado;
+
+Com fundamento no artigo 4.º do decreto-lei n.º 25:554, de 28 de Junho de 1935, e no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro do mesmo ano;
+
+Usando da faculdade conferida pelo n.º 3.º do ar- tigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial de 3:203.231$40, que será escriturado no capítulo 4.º e artigo 69.º do orçamento do segundo dos referidos Ministérios actualmente em vigor, onde constituirá o n.º 3) «Salvamento do vapor Orania, afundado em Leixões».
+
+Art. 2.º No orçamento das receitas do Estado, no capitulo 7.º «Reembôlso e reposições», onde constituirá o artigo 179.º-A, sob a rubrica «Reembôlso das despesas -efectuadas com o salvamento do vapor Orania, nautragado em Leixões», será descrita igual quantia.
+
+Êsto crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Março de 1986. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque. o
+
+DESCE ODDS DOT o

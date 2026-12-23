@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4176-1924-546636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4176-1924-546636
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/19100/11251125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e706038c4a44d1a1834174c654d47f63ad94b0f04560a8b4b4c9c64af077d4a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:04Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4176
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19100/11251125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19100/11251125.pdf)
+
+Tendo a lei n.º 1:633, de 17 de Julho do corrente ano, mandado adicionar à tabela geral do imposto do sêlo as "bebidas engarrafadas e perfumarias, e tornando-se urgente fornecer aos tesoureiros da fazenda pública as estampilhas necessárias para a selagem dêstes produtos: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, determinar o seguinte:
+
+1.º Para a selagem das bebidas engarrafadas emitirá a Casa da Moeda e Valores Selados estampilhas de. côr verde alemão, tendo impressas a palavra «Bebidas», e para a das perfumarias estampilhas em côr purpurina, com a palavra «Perfumarias». :
+
+2.º Às taxas para a selagem das bebidas engarrafadas serão de 805, 810, 320, 3830, 540, 450, 18, 28, 38, 48, 68 e 98.
+
+- E para as perfumarias de £01, 502, 503, 804, 805, $06, 807, $08, 809, 810, 820, 330, 840, 850, 360, 870, $80, 590, 18, 28, 38, 48, 58, 68, 76, 88, 98, 108, 118, 125, 138, 145 e 158. | :
+
+3.º Emquanto pela Casa da Moeda e Valores Selados não forem emitidas as estampilhas criadas pela presente portaria, empregar-se hão na selagem das bebidas engarrafadas e perfumarias as estampilhas do imposto do sêlo em vigor.
+
+Paços do Govêrno da República, 25 de Agosto de 1924.— O Ministro das Finanças, Daniel José Rodrigues. COCODICCCOSIOCDCAIOOOCOOOLOCDLOCOLODIUT

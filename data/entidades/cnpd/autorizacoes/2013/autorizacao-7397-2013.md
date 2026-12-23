@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57934
 title: Autorização da CNPD n.º 7397/2013
 short_title: null
-summary: Etelvina do Rosário Silva Lima — Estudo observacional sobre a aquisição e o uso do gesto natural em crianças, dos
-  oito aos dezoito meses, com e sem deficiência auditiva…
+summary: '[nome] — Estudo observacional sobre a aquisição e o uso do gesto natural em crianças, dos oito aos dezoito meses,
+  com e sem deficiência auditiva…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Etelvina do Rosário Silva Lima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N. 3: 9809/2013|1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 7397 12013 1. Do Pedido
-Etelvina do Rosário Silva Lima, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a aquisição e o uso do gesto natural em crianças, dos oito aos dezoito meses, com e sem deficiência auditiva.
 O estudo pretende incluir dois grupos de quarenta e cinco crianças, um dos quais com surdez neurossensorial e o outro com desenvolvimento típico, de quatro distritos do país (Porto, Coimbra, Leiria e Lisboa). As crianças e os seus representantes legais serão convidadas a participar no estudo através dos departamentos de otorrinolaringologia das instituições de saúde envolvidas no projeto.
 A participação no estudo consistirá na resposta a questionários sociodemográfico, de competências comunicativas, escala de avaliação das competências no desenvolvimento infantil e na gravação, em formato áudio e vídeo, de interações entre os pais e as crianças.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Etelvina do Rosário Silva Lima
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a aquisição e o uso do gesto natural em crianças, dos oito aos dezoito meses, com e sem deficiência auditiva.
 Categoria de Dados pessoais tratados:
 - dos menores: código de participante, dados sociodemográficos (data de nascimento, género), dados clínicos (tipo de surdez, utilização de aparelho de amplificação auditiva), com quem está durante o dia (creche/ama/avós), terapia de fala/ensino especial, n.° de horas de contacto diário com os pais, questionário de competências

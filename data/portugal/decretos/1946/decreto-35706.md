@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35706-1946-155022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35706-1946-155022
+  content_url: https://files.diariodarepublica.pt/1s/1946/06/13300/05660566.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f05d87668301b4cb28ae147993658a3ab8aea46870b6be40c80ecc9f663f65e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:53Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35706
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/06/13300/05660566.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/06/13300/05660566.pdf)
+
+“"Tendo-se reconhecido que a aplicação dos artigos 304.º e 305.º do Contencioso Aduaneiro Colonial obsta à realização, na colônia de Cabo Verde, de concursos de concessão do exclusivo para a exploração de objectos abandonados no fundo do mar, que, por isso, não são convenientemente explorados, donde resultam prejuízos para os interesses da Fazenda;
+
+Tornando-se necessário e conveniente harmonizar as disposições do artigo 145.º do Estatuto Orgânico das Alfândegas Coloniais com as da Carta Orgânica do Império Colonial Português;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Portaguês, e nos termos do seu & 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Quando for conveniente para os interesses da Fazenda, pode o Ministro das Colónias autorizar que os concursos de concessão do exclusivo para a exploração, em águas profundas do arquipélago de Cabo Verde, de objectos abandonados, pertencentes a navios e cargas de embarcações naufragadas, sejam efectuados nos termos do regulamento para a exploração dos valores abandonados em águas profundas nos mares do arquipélago de Cabo Verde, provenientes de cascos e cargas de navios naufragados, aprovado pelo decreto de 4 de Julho de 1907, e do decreto n.º 7:078, de 30 de Outubro de 1920, sem aplicação dos artigos 304.º e 305.º do Contencioso Aduaneiro Colonial, aprovado pelo decreto n.º 33:531, de 21 de Fevereiro de 1944.
+
+“Art. 2.º O artigo 145.º do Estatuto Orgânico das Alfândegas Coloniais, aprovado pelo decreto n.º 31:105, de 15 de Janeiro de 1941, passa a ter a seguinte redacção :
+
+Artigo 145.º Os lugares de inspector dos servicos aduaneiros, de director dos mesmos serviços nas colónias de Angola e de Moçambique e de chefe da Repartição Central nas restantes colónias poderão ser desempenhados, em comissão, nos termos do artigo 99.º da Carta Orgânica do Império Colonial Português, por funcionários superiores do quadro técnico aduaneiro metropolitano, requisitados pelo Ministro das Colónias ao Ministro das Finanças. Art. 3.º É eliminado o § único do artigo 145.º do Estatuto Orgânico das Alfandegas Coloniais.
+
+Art. 4.º É criado um lugar de contínuo da 2.º classe para serviço do Conselho Superior Técnico das Alfândegas Coloniais e da Comissão Revisora das Pautas Aduaneiras Coloniais, o qual será pago pelas verbas inscritas nos orçamentos coloniais para despesas com o pessoal e material daqueles órgãos.
+
+8 único. E extinto o lugar de servente criado pelo artigo 4.º do decreto n.º 31:395, de 16 de Julho de 1941.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias, excepto Macau.
+
+Paços do Governo da República, 18 de Junho de 1946. — AxrTÓNIO OscAR DE FRAGosOo CARMONA — António de Oliveira Salazar — Marcello José das Neves Alves Caetano.

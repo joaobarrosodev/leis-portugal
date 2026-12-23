@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5682-1919-271635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5682-1919-271635
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6fa05e727ec5cc5c28484a4b63eebaaa752b0c141128e9a51face1ea7021c27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:15Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+
+Sendo necessário organizar no próximo ano lectivo as escolas anexas às novas escolas normais primárias do' Porto e Coimbra, para que; no ano lectivo do 1920-1921, estejam as referidas escolas anexas na plenitudo Go seu funcionamento, a fim de neles praticarem então os alunos normalistas; mas
+
+Considerando que nos termos do artigo 62.º do deereto n.º 2:213, de 10 de Fevereiro de 1916, o pessoal das referidas escolas anexas é nomeado precedendo concurso documental, seguido de provas práticas, provas que devem ser prestadas nas mesmas escolas anóxas ;
+
+Considerando, : porôm, quo as escolas anexas às novas escolas normais primárias do Pôrto e Coimbra ainda não funcionam ;
+
+Considerando que assim não é possível fazer 0 reerutamento dos professores das escolas anexas às novas escolas normais primárias do Pórto e Coimbra pox meio de concurso, como estabeleco o artigo 102.º do citado decreto n.º 2:213 de 10 de Fevereiro de 1916:
+
+Usando da faculdade que me confera o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º As primeiras nomeações de professoras e professores para as escolas anexas às novas escolas normais primárias do Porto e Coimbra serão feitas por li- vro escolha do Gevêrno, em indivíduos com habilitação legal e que possuam reconhecida competência para o ensino das reforidas escolas.
+
+Art. 2.º Fiea revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça publicar. Paços do (fovêrno da República, 10.de Maio do 1919. — João no Canto E CASTRO SILVA AxTUNES — Leonardo José Coimbra.

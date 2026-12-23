@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40394-1955-247269
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40394-1955-247269
+  content_url: https://files.diariodarepublica.pt/1s/1955/11/25600/10331034.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4efcf2345032ee346849c56c0ab176a72f697cf76f720aee9a55793ed858c4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +93,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:17Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/25600/10331034.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/25600/10331034.pdf)
+
+As exigências da presente situação internacional e os compromissos assumidos pelo País dentro da organização do Pacto Atlântico Norte determinam a constituição eventual de unidades e formações especializadas que ultrapassam as legalmente existentes em tempo de paz.
+
+Suscitando-se dúvidas sobre se a constituição de tais unidades e a colocação na situação de supranumerários dos seus oficiais e sargentes se contêm exactamente na competência conferida Jao Ministro do Exército pela segunda parte do artigo 58.º do Decreto-Lei n.º 28 401, de 31 de Dezembro de 1937, com a redacção que lhe foi dada pelo artigo 1.º do Decreto-Lei n.º 32 692, de 20 de Fevereiro de 1943;
+
+Estando, por outro lado, já preparados os elementos essenciais à constituição de uma das unidades de caçadores pára-quedistas prevista no artigo 9.º da Lei n.º 2055, de 27 de Maio de 1952:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A título de forças eventualmente constituídas podem desde já ser organizadas, na dependência do Ministério do Exército, um grupo divisionário de carros de combate e uma companhia divisionária de manutenção de material.
+
+S único. A localização e a organização em tempo de paz são fixadas, de harmonia com as conveniências de detesa, em portaria expedida pelos departamentos de Defesa Nacional e do Exército com a concordância do Ministro das Finanças. Inicialmente são as constantes das Portarias n.º* 15 218, 15 279 e 15 292, respectivamente, de 19 de Janeiro e 3 e 14 de Março de 1955.
+
+Art. 2.º Na dependência do Subsecretariado de Estado da Aeronáutica, em ligação com o Ministério do Exército, é desde já organizado, junto de uma das bases aéreas, um centro de formação e treino de caçadores pára-quedistas, integrando as unidades de tropas da mesma especialidade cuja constituição for determinada pelas circunstâncias.
+
+O quadro orgânico em tempo de paz do centro e das unidades anteriormente referidas constará de diploma regulamentar subscrito pelos Ministros da Defesa Nacional e das Finanças. De diploma regulamentar expedido pelo departamento da Defesa Nacional constarão também as normas reguladoras do recrutamento, instrução, obrigações de serviço e condições de mobilização das tropas pára-quedistas.
+
+Art. 3.º São colocados fora do quadro, na situação de supranumerário, os oficiais e sargentos pertencentes às unidades e formações mobilizadas ou expedicionárias ou constituídas em tempo de paz ao abrigo do presente diploma para além do número legalmente existente.
+
+Art. 4.º Os oficiais, sargentos e praças habilitados com o diploma de pára-quedistas terão, quando preenchidas as condições que forem estabelecidas, as seguintes gratificações mensais de serviço aéreo, isentas da revisão a que se refere o artigo 4.º do Decreto-Lei n.º 39 8492 de 7 de Ontubro de 1954: A
+
+Oficiais 0 20. 1.000$00 Sargentos e furriéis . . . 1... 600500 Cabos e soldados . . . . 450500
+
+Art. 5.º Aplicar-se-lo ao pessoal pára-quedista devidamente habilitado as disposições em vigor na Aeronáutica sobre aumentos de tempo de .serviço, cálculo da pensão de reserva ou de reforma e direito à pensão de preço de sangue.
+
+Art. 6.º No corrente ano económico os encargos resultantes da aplicação do presente diploma serão custeados pelo orçamento suplementar de defesa e em conta da verba extraordinária inscrita no artigo 494.º do capítulo 22.º do orçamento do Ministério das Finanças.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Novembro de 1955. — Francisco HriGINo CraveEIRO LorPES— Ántónio de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negretiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aquiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

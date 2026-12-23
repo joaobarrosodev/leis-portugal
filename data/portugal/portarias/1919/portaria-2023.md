@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2023-1919-348703
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2023-1919-348703
+  content_url: https://files.diariodarepublica.pt/1s/1919/10/20800/21432144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83764ec9932c14b380b665aa765074ca9d443955371eb7cdabb15b6f77d01ec2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:21Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2023
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20800/21432144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20800/21432144.pdf)
+
+Terminando, conforme dispõe a portaria n.º 1:714, de 15 de Março último, no próximo mês de Janeiro o prazo durante o qual a Companhia dos Caminhos de Ferro Portugueses e outras emprêsas ferroviárias foram autorizadas a cobrar a sobretaxa de 57 por cento sôbre todas as tarifas, e não tendo sido ainda modificadas as * circunstâncias que justificaram essa concessão, mas convindo desde já determinar outro termo para a dita cobrança:
+
+Manda o Grovêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, prorrogar até ulterior resolução o prazo fixado naquele diploma, e que esta disposição seja igualmente extensiva às companhias de caminhos de ferro em que a sobretaxa que estão cobrando é de 55 e 60 por cento.
+
+Paços do Govêrno da República, 14 de Outubro de 1919. —O Ministro do Comércio e Comunicações, Ernesto Júlio Navtrro.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22806-1933-318089
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22806-1933-318089
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15100/13631364.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bffce27a5819ee50bac52abf6cadb1bd0e8d1cfe4f8def673b045cf04b8a6af0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,100 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:59Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22806
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15100/13631364.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15100/13631364.pdf)
+
+Com fundamento do disposto no & 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu pros mulgo o seguinte:
+
+Artigo único. É transferida dentro do orçamento do
+
+Ministério do Comércio, Indústria e Agricultura para o ano económico de 1932-1933 a quantia de 9.120$, conforme o mapa junto, que faz parte integrante do presente decreto e baixa assinado pelos Ministros das Finanças e do Comércio, Indústria e Agricultura.
+
+Mapa a que se refere o decreto n.º 22:806, da presente data,
+
+Éste decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18: 381, de 24 de Maio de 1930.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Julho de 1933. António OscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Sebastião Garcia Ramires.
+
+e faz parte integrante do mesmo e baixa assinado pelos Ministros das Finanças e do Comércio, Indústria e Agricultura E! o ã E) Desiguação da despesa na
+
+[6]
+
+4.º Direcção Geral dos Serviços Agrícolas
+
+Estação Agrária Central
+
+Despesas com o pessoal:
+
+119º Quinto despesas com o pessoal:
+
+Ajudas de custo. +... ..... 3.000$00
+
+E 3) Subsídios de marcha, . +... 1.500$00
+
+Estação de Cultura Mecânica
+
+Despesas com o material:
+
+“| 157º | Aquisições de utilização permanente:
+
+, Aquisição de móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios | 3.120$00
+
+159.º | Material de consumo corrente:
+
+3) Diversos não especificados . . .| 1.500$00
+
+9,1203800
+
+E & Importâncias E ES Designação da despesa
+
+Ê « . ' se anulam 4o Direcção Geral dos Serviços Agrícolas
+
+Estação Agrária Central
+
+Despesas com o pessoal:
+
+127.º | Outras despesas com o pessoal:
+
+1) Ajudas de custo. . ... «| 1.000$00 2) Subsídios de marcha. . .... 500200 135.º | Outras despesas com o pessoal: .
+
+i Ajudas de custo. ....... 1.000$00
+
+Subsídios de marcha. ..... 500800 143.º | Outras despesas com o pessoal: .
+
+1) Ajudas de custo. . ...... 1.000$00 2) Subsídios de marcha. . .... 500300
+
+Estação de Cultura Mecânica
+
+Despesas com o material:
+
+158.º | Despesas de conservação e aproveitamento do material:
+
+De móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios. . | 3.120$00 159.º 1) Matérias primas e produtós acabados e meio acabados para usos industriais . . . . ... 1.500$00
+
+9.120$00
+
+Paços do Govêrno da República, 7 de Julho de 1933. — O Ministro das Finanças, António de Oliveira Salazar — O Ministro do Comércio, Indústria e Agricultara, Sebastião Garcia Ramires.

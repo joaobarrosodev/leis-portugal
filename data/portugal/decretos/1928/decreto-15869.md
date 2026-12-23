@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15869-1928-588242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15869-1928-588242
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/18900/17401741.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:31:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84dc3d715f1d6991b33b682480294eb048a92605617e2a26aac499ed00f51b09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:31:14Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15869
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18900/17401741.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18900/17401741.pdf)
+
+Pelo decreto com fôrça de lei n.º 13:587, de 11 de Maio de 1927, foi estabelecido na sua base 21.º o re-III Via gime de saída do continente da República para as colónias portuguesas ou para O estrangeiro do tabacos manipulados. Po
+
+Esta bass do decreto n.º 13:587 foi regulamentada pelo artigo 38:º do decreto n.º 13:591, de 12 do igual mês, determinando-se num e noutro diploma que se restituam os direitos de importação correspondentes a 90 por cento do. pêso Hqsido do tabaco que seja exportado, dovidamento manipulado, para as colónias portuguesas ou para o estrangeiro e que a restituição se faça por encontro em futuras importações de tabaco em tolha.
+
+Nestes .termos, é da maior conveniência a criação de titulos análogos aos actualmente usados nas alfândegas para a restituição de direitos de importação de mercadorias em regimo de drawback, que nas alfândegas so recebam como numerário, pelo quo:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926. por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro das Finanças: -
+
+Hei por bem decretar:
+
+Artigo. 1.º Para à restitaição dos direitos de tababo -em fólha.a que se refere o artigo 38.º do decreto-lei n.º 13:591, de 12 de Maio do 1937, são eriados títulos de restituição análogos: sos actaalmente usados nas al-“fândegas na restituição de: direitos de importação do . "mercadorias em regime de drrhaok.
+
+. Art. 2.º A restituição será foita por encontro em di-“Teitos de despacho do tabaco -em fôlha efectendo pelos exportadores, o os títulos de restituição eseritnrar-so hão em conta de «Operações de tesouraria», sob a rubrica do «Títulos de restituição de direitos de tabaco em fólha». o
+
+Art. 3.º Vica revogada a legislação em contrário.
+
+“O Ministro das Finanças assim o tenha entendido e faça uxventar. Paços do Govêrno da República, 16 de “Salho de 1928. AxTóxIO Ostar DE Fragoso CAR-«MONA — António de Oliveira Salazar.
+
+rea ço
+
+8.º Rapartição -

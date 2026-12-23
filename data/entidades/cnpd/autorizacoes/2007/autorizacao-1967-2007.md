@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1162
 title: Autorização da CNPD n.º 1967/2007
 short_title: null
-summary: ANA LUÍSA NUNES DE OLIVEIRA — Tese de Doutoramento
+summary: '[nome] — Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA LUÍSA NUNES DE OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 2018/2007
 AUTORIZAÇÃO N. 1967/2007
 L.
 Pedido 1.
-Ana Luísa Nunes de Oliveira, investigadora do Laboratório de Investigação em
+[nome], investigadora do Laboratório de Investigação em
 Educação em Português, integrado no Departamento de Didáctica e Tecnologia
 Educativa da Universidade de Aveiro, veio solicitar à Comissão Nacional de
 Protecção de Dados (CNPD) autorização para tratamento dos dados respeitantes à investigação necessária para sua tese de doutoramento intitulado Português
@@ -122,7 +122,7 @@ Escolas 14. Não haverá interconexão nem comunicação de dados ou fluxos tran
 16. Como medida de segurança, aponta-se o facto de apenas a responsável pelo tratamento tomar conhecimento dos dados, bem como o propósito de destruição dos suportes dos mesmos, uma vez terminada a defesa da tese.
 III - Decisão
 Face ao exposto, a CNPD decide autorizar o tratamento notificado, ao abrigo dos artigos 7.°, n.°s 1 e 2, 15.° e 28.°, n.º 1, alínea a) da Lei n.º 67/98 de 26 de Outubro, nos termos seguintes:
-A. Responsável: Ana Luísa Nunes de Oliveira.
+A. Responsável: [nome].
 B. Finalidade: Investigação para elaboração de tese de doutoramento.
 Rua de São Bento, 148 - 3.° -- 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

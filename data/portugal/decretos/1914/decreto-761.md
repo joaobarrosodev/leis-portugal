@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/761-1914-486345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/761-1914-486345
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/14200/06630664.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1e153da84eada2d3fb9da1b939c97def257b9a0494858c2e253fad2d73abae1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:33Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 761
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14200/06630664.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14200/06630664.pdf)
+
+Considerando que ao quadro dos segundos tenentes da armada faltam 41 oficiais;
+
+Considerando que, geralmente, são idênticos os serviços desempenhados pelos primeiros e segundos tenentes;
+
+Considerando que foi organizada a divisão naval de instrução e manobras, que emprega grande número de oficiais destas patentes, visto ser necessário completarem-se as lotações dos navios e o estado maior do vice-“almirante comandante;
+
+Considerando que a lei das capitanias, últimamente publicada, emprega maior número de oficiais destas patentos; . . .
+
+Considerando ainda que, na actual conjuntura os serviços da armada tem una maior intensidade, sendo, portanto, preciso empregar maior número de oficiais:
+
+Hei por bem, sob proposta do Ministro dà Marinha, decretar, para valer como lei, o seguinte:
+
+Todos os oficiais da armada que se achem na situação de licença ilimitada, ou como adidos a outros Ministérios esperando vacatura, e que se apresentem voluntáriamente no primeiro caso, ou sejam requisitados no segundo, fiquem provisóriamente supranumerários aos seus respectivos quadros; vencendo pela verba inscrita no or-“çamento do Ministério da Marinha para os oficiais da corporação da armada.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o-façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, e publicado em 14 de Agosto de 1914. = Manuel de Arriaga == Bernardino Machado == Eduardo Au-“gusto de Sousa Monteiro == António dos Santos Lucas == Antómio Júlio da Costa Pereira de Eça== Augusto Eduar-“do Neuparth== A. Hreire de Andrade== João Maria de - Almeida Lima= Alfredo Augusto Lisboa de Lima = José de Mutos Sobral Cid.
+
+Em IVANA ARA PA e a A ANA NANA

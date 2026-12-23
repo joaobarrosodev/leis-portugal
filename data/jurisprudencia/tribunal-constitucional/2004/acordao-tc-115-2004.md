@@ -137,7 +137,7 @@ Não estando preenchidos os pressupostos processuais do recurso previsto na alí
 
 3. Notificado para se pronunciar sobre a reclamação apresentada, o representante do Ministério Público junto do Tribunal Constitucional disse que “a presente reclamação é manifestamente improcedente, por não se verificarem os pressupostos do recurso interposto pelo arguido” (fls. 1462).
 
-Notificado também para se pronunciar sobre a reclamação, o recorrido Patrício André Costa não respondeu.
+Notificado também para se pronunciar sobre a reclamação, o recorrido [nome] não respondeu.
 
 Cumpre apreciar e decidir.
 

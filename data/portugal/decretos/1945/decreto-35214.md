@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35214-1945-464785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35214-1945-464785
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26700/10031004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58358087d0d46d8a6ab6d6c1d28764620434bb66b0265cd002bf737dee8b24c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:40Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10031004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10031004.pdf)
+
+Considerando que nos concursos para condutores de máquinas abertos nos últimos anos tem sido deminuto o número de concorrentes;
+
+Considerando que no último concurso, realizado em | Julho do corrente ano, não foi apurado nenhum candidato;
+
+Considerando que as necessidades dos serviços da armada exigem que se procure evitar o esvaziamento do quadro da classe dos condutores de máquinas;
+
+Considerando os bons resultados que se obtiveram permitindo que as praças habilitadas com o curso do 1.º grau de radiotelegrafia concorressem a artífices radiotelegrafistas ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O Ministro da Marinha, sempre que . as circunstâncias o exigirem, poderá autorizar que ao concurso para condutores de máquinas sejam admitidos cabos fogueiros sem um ano de embarque em navio armado e primeiros e segundos fogueiros, nas condições a fixar em portaria.
+
+Publique-sê e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Novembro de 1945. -— AxtÓxIO ÓSCAR DE Fragoso CARMONA — Antônio de Oliveira Salazar — Américo Deus Rodrigues Tomasz.

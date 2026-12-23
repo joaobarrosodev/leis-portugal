@@ -137,7 +137,7 @@ Ora, ao contrário do decidido na decisão reclamada, resulta bem evidente do te
 
 E, para tal alegaram expressamente que a decisão de fato se baseou em ilações erradas, tiradas dos diversos depoimentos das testemunhas que também, expressamente mencionaram.
 
-Para tal basearam-se nas indicações fornecidas pelas atas de audiência e julgamento e das indicações nelas contidas ou fornecidas, das gravações das testemunhas Dina Tavares (que afirmou expressamente nada saber do assunto e só lhe entregaram os papéis que levava consigo na ocasião do depoimento), Arlindo Silva e José Gomes Batista (que afirmou textualmente que só foi trabalhador da firma em causa durante cerca de 2 meses, tendo entrado de baixa médica e apesar disso continuou a figurar nas declarações enviadas à segurança social como se estivesse ao serviço da firma em causa).
+Para tal basearam-se nas indicações fornecidas pelas atas de audiência e julgamento e das indicações nelas contidas ou fornecidas, das gravações das testemunhas [nome] (que afirmou expressamente nada saber do assunto e só lhe entregaram os papéis que levava consigo na ocasião do depoimento), Arlindo Silva e José Gomes Batista (que afirmou textualmente que só foi trabalhador da firma em causa durante cerca de 2 meses, tendo entrado de baixa médica e apesar disso continuou a figurar nas declarações enviadas à segurança social como se estivesse ao serviço da firma em causa).
 
 Por outro lado, referiram que a sentença reclamada se baseou em simples e meros indícios, sem qualquer valor em sede de direito penal, quando muito em sede de direito fiscal.
 

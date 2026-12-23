@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9374-1924-236528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9374-1924-236528
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00800/00410041.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96999bb54e31349ad7495ae98f6c80f308a64f40dd0d558d2b3167c16d16c7fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:47Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00800/00410041.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00800/00410041.pdf)
+
+Considerando que a lei n.º 1:460, de 16 de Agosto de 1923, actualiza as pensões de relorma de todos os oficiais da armada; .
+
+Considerando que diversas praças do pré beneficiam das disposições das lois n.'* 1:464 e 1:407, de 18 de Agosto de 1923, competindo-lhes a reforma na classe dos oficiais da armada;
+
+Com fundamento no n.º 1.º do artigo 34.º da carta do lei do 9 do Setembro de 1908:
+
+Hei por bem, sob proposta do Ministro da Marinha, e tendo ouvido o Conselho do Ministros, decretar que seja aberto no Ministério das Finanças, à favor do Ministório da Marinha, um crédito especial da quantia de 280.000$, a fim de reforçar a verba inscrita no capitulo 3.º, artigo 23.º do orçamento da despesa ordiná-“ria deste último Ministério para o ano económico de 1923-1924.
+
+Êste crédito foi registado na Direcção Geral da Con- tabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e vi-. sado pelo Conselho Superior de Finanças, de conformi- . dade com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 do Maio de 1919.
+
+O Presidente do Ministério ce Miuistro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 11 de Janeiro do 1924. — MAnuEL TEIXEIRA Gomes — Álvaro Xavier de Castro— Alfredo Ernesto de Sá Curdoso— José Domingues dos Santos — António Germano Ribeiro de Carvalho — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Antônio Joaquim Ferreira da Fonseca — Mariano Martins — António Sérgio de Sousa — Júlio Ernesto de Lima Duque — Mário de .Ízevedo Gomes.

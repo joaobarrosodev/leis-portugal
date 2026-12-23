@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3648-1923-319325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3648-1923-319325
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/13700/07080709.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:53:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcc67a461310a20ab9db7ddddd58bc7cbe35b0a153071e634d70f9a3206824ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:53:26Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3648
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13700/07080709.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13700/07080709.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das águas medicinais, aprovado por decreto de 5 de Julho de 1894, e em conformidade com o parecer do Conselho Superior de Minas e Serviços Geológicos (Secção de guas), seja aprovado o aumento de preçário para aplicações terapêuticas e higiénicas da nascente de águas mínero-medicinais Caldas do Grerez, situadas na freguegia de Vilar da Veiga, concelho de Terras do Bouro, distrito de Braga, de que é concessionária a Emprêsa das Águas do Gerez, conforme a tabela junta.
+
+Taxa de inscrição para uso das águas:
+
+De liclasse ....cccccce... ..
+
+De 2º classe ..c.ccccc rr 850 De indigentes (grátis).
+
+Banho de imersão:
+
+De 1.º classe ..... corro o 2800 De 2.º classe ...cccclcrcrc rca 1450 De 4.º classe +... ..... Crer eras s70 Parcial. . ....ccccccrccrcas - « 1300 Duches A:
+
+De 1.º classe . .... cv. se. cc. 280 De2." classe ..c.ccrcccecaceras 1550 Duches B:
+
+Dei. classe ....... Coca ese. . 2300 De 2.º classe ......... cc... .. 1300 Irrigação (interoclise) de 1.º classe . +... ..... 2800 Agua para o domicilio:
+
+AtélO litros ... oco. 1800 Para banho com prescrição médica ...c20.. 2850 Chambre e toalha .......cclccccccccs. s80 Lençol e toalha . . cc. ccocccrcra oca. $80 Tosiha demãos. ......cccl cerco. 450 Agua engarrafada:
+
+- NoPôrto. ...cccccccorro sao. pe
+
+Em Lisboa ....t.ccarccrcscccro
+
+NoGerez. . ...... Corr rrrc. o)
+
+Todas as aplicações a indigentes são grátis.
+
+Paços do (Govêrno da República, 27 de Junho de 1923. — O Ministro do Trabalho, Alberto da Cunha Rocha Saraiva.

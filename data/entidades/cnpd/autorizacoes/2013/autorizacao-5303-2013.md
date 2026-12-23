@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55677
 title: Autorização da CNPD n.º 5303/2013
 short_title: null
-summary: Teresa Cosmo Domingos Maló Sequeira — Estudo - Tese de Doutoramento
+summary: '[nome] — Estudo - Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa Cosmo Domingos Maló Sequeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5 303 12013
 I. Do Pedido
-Teresa Cosmo Domingos Maló Sequeira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional subordinado ao temaiO processamento cognitivo de dispositivos não-linguísticos durante a aquisição da linguagem: o sistema integrado fala-gesto".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional subordinado ao temaiO processamento cognitivo de dispositivos não-linguísticos durante a aquisição da linguagem: o sistema integrado fala-gesto".
 O estudo pretende incluir três bebés de sete meses, em situação familiar de filho único, cuja língua materna é o Português, selecionados aleatoriamente e cujos pais demonstrem interesse em participar no estudo.
 A participação no estudo consistirá na observação e na gravação, em formato áudio e vídeo, dos comportamentos gestuais naturais e espontâneos das crianças em contexto de interação familiar. As sessões terão lugar mensalmente, durante aproximadamente uma hora, ao longo de quinze meses.
 A investigadora no estudo, solicitará consentimento informado aos representantes legais dos participantes, cuja declaração conservará em local de acesso reservado.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS informação previstas no artigo 15.° da LPD. Tais medidas devem aplicar-se tanto aos dados contidos em ficheiros automatizados, como aos dados manuais. Importa ainda ter em atenção os procedimentos concretos quanto às formas de recolha, processamento e circulação da informação.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Teresa Cosmo Domingos Maló Sequeira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional subordinado ao tema "O processamento cognitivo de dispositivos não-linguísticos durante a aquisição da linguagem: o sistema integrado fala-gesto".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género e data de nascimento), gravações, em formato áudio e vídeo, dos comportamentos gestuais naturais e espontâneos das crianças em contexto de interação familiar.
 Entidades a quem podem ser comunicados: Não há.

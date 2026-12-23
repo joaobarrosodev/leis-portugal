@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11145
 title: Autorização da CNPD n.º 2904/2008
 short_title: null
-summary: ANA ISABEL ABREU TEIXEIRA — AVALIAÇÃO DE FACTORES DE RISCO CARDIOVASCULAR EM ADOLESCENTES
+summary: '[nome] — AVALIAÇÃO DE FACTORES DE RISCO CARDIOVASCULAR EM ADOLESCENTES'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL ABREU TEIXEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n° 3056/08
 AUTORIZAÇÃO N° 19Uf/ 2008 1. O Pedido
-Ana Isabel Abreu Teixeira vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais, no âmbito de um trabalho académico para o curso de cardiopneumologia da Escola Superior de Tecnologia da Saúde do
+[nome] vem notificar a Comissão Nacional de Protecção de Dados (CNPD) de um tratamento de dados pessoais, no âmbito de um trabalho académico para o curso de cardiopneumologia da Escola Superior de Tecnologia da Saúde do
 Porto, com a finalidade de avaliar a prevalência dos factores de risco cardiovasculares em adolescentes.
 2. Metodologia
 Será aplicado a cerca de 150 alunos da Escola Secundária de Amarante, com idades compreendidas entre os 12 e os 17 anos, um questionário sobre os factores de risco cardiovasculares.
@@ -105,7 +105,7 @@ Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS na presente Autorização, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Isabel Abreu Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: estudo académico com a finalidade de avaliar a prevalência dos factores de risco cardiovasculares em adolescentes
 Categoria de Dados pessoais tratados: Idade, sexo, dados antropométricos (altura, peso, IMC e pressão arterial), hábitos tabágicos, hábitos de consumo de bebidas alcoólicas, hábitos alimentares, níveis de actividade física.
 Entidades a quem podem ser comunicados: Não há.

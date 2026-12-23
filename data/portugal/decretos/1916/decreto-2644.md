@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2644-1916-269441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2644-1916-269441
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/19500/09030903.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1673adcaf670be274649e2a165278516a1a2e78a098d086de5aab5f658685cb1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:27Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2644
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19500/09030903.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19500/09030903.pdf)
+
+Sob proposta do Ministro das Finanças e usando da faculdade que ao (Govêrno é concedida em o n.º 5.º do artigo 25.º da 3.º das cartas de lei de 9 de Setembro de 1908 e de harmonia com o § único do artigo 5.º do decreto n.º 1:052, de 17 de Novembro de 1914: hei por bem, tendo ouvido o Conselho de Ministros, decretar que da verba inscrita para «Pessoal em disponibilidade dos palácios do Estado», no artigo 35.º do capítulo 8.º do orçamento das despesas do Ministério das Finanças, aprovado para o ano económico de 1916-1917, seja transferida a quantia de 211535, para o artigo 34.º do referido capítulo, para refórço da verba de «Pessoal de administração e jornaleiro» nele descrita.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 26 de Setembro de 1916. — BernaRDINO MAcHADO — Afonso Costa — Brás Mousinho de Albuquerque -—Luis de Mesquita Carvalho— José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho -— Augusto Luis Vieira Soares-— Francisco José Fernandes Costa -- Joaquim Pedro Martins — António Maria da Silva.

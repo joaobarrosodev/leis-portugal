@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38962-1952-671377
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38962-1952-671377
+  content_url: https://files.diariodarepublica.pt/1s/1952/10/23900/10471047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:05:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e67873c3af86acbbd2fd958c728a115f24e66004a004c8a6943fd1f22a9dfe0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -93,18 +96,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:05:29Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/23900/10471047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/23900/10471047.pdf)
+
+Atendendo a que se torna por vezes vantajosa a alienação de material de guerra não necessário à mobilizacão das forças armadas e a que isso se pode fazer sem prejuízo do potencial militar ou fabril do Estado;
+
+Considerando a vantagem de estabelecer, na importação e na exportação, em favor dos estabelecimentos fabris do Estado e particulares, condições que lhes permitam produzir para os mercados externos;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Governo, pelos Ministérios do Exército e da Marinha e pelo Subsecretariado de Estado da Aeronáutica, a alienar material de guerra ou naval, munições e equipamentos militares não necessá-Tios à mobilização das forças armadas nem cativos de obrigações internacionais assumidas pelo Governo.
+
+§ 1.º Compete ao Ministro da Defesa, sobre informação dos departamentos interessados, verificar a disponibilidade do material e definir os princípios gerais a observar nas negociações.
+
+§ 2.º O produto da venda do material referido neste artigo dará entrada nos cofres do Estado e será consignado ao reforço da importância a que alude o artigo 25.º da Lei n.º 2 050, de 26 de Dezembro de 1951, para substituição do material de defesa alienado ou reequipamento dos estabelecimentos fabris militares do Estado, se necessário.
+
+Art. 2.º É permitido à indústria portuguesa, do Estado ou particular, mediante autorização para cada caso do Ministro da Defesa Nacional, aceitar encomendas de material de guerra ou naval, munições e equipamentos militares destinados a países estrangeiros para o efeito reconhecidamente idóneos.
+
+Árt. 3.º A importação de matérias-primas e produtos semiacabados ou acabados que não possam obter-se na indústria nacional e se destinem à produção das encomendas referidas no artigo 2.º, realizada pelos estabelecimentos fabris do Estado ou particulares, fica isenta do pagamento de quaisquer direitos ou taxas, com a única excepção do imposto do selo e dos emolumentos do despacho.
+
+Fica igualmente isenta do pagamento de quaisquer direitos ou taxas, com a aludida excepção, a exportação de material de guerra, equipamentos militares ou munições feita ao abrigo dos artigos 1.º e 2.º deste deereto.
+
+8 único. Considera-se descaminho para efeitos fiscais a aplicação dos artigos ou materiais importados a fins diferentes daqueles para que é legalmente concedida a isenção.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Outubro de 1952. — Francisco HremNo ICravEIRO LorPEeEs— António de Oliveira Salazar — João Pinto da Costa Leite— Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira— Artur AÁguedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich— Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca. '

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40151-1955-542846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40151-1955-542846
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/09400/03500350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:33:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d6c1f79590e8f45ec2e68b8f27480c52af8149263892f87fb51fae07f75bac7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:33:35Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40151
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09400/03500350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09400/03500350.pdf)
+
+Devendo providenciar-se para assegurar o funcionamento regular das aulas de Educação Física no Liceu Afonso de Albuquerque, de Goa, tanto para os alunos como para as alunas, e atendendo ao número elevado destas na frequência do mesmo estabelecimento ;
+
+Ouvido o Conselho Ultramarino ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É criado um lugar de professora de Educação Fisica no Liceu Afonso de Albuquerque, de Goa, a que é aplicável o disposto no n.º 1 do artigo 86.º é no n.º 3 do artigo 92.º do Estatuto do Ensino Liceal em vigor, segundo a redacção da Portaria n.º 14 292, de 7 de Março de 1953.
+
+Art. 2.º Quando no liceu a que se refere o artigo anterior não esteja provido o lugar de professor de Educação Física, esteja ausente ou impedido o respectivo titular, ou o serviço lectivo exceda o número de horas obrigatórias do mesmo, pode o governador-geral nomear, entre pessoas idóneas, professores eventuais, pelos quais o serviço, ou excesso de serviço, será distribuído sem limite mínimo obrigatório.
+
+& 1.º Aos professores eventuais nomeados nos termos deste artigo será abonada uma gratificação fixada pelo governador-geral, com base na remuneração por hora de serviço e acumulável com quaisquer outros proventos ou abonos.
+
+8 2.º A gratificação será paga pelas disponibilidades de dotação orçamental destinada a remunerações certas do pessoal em exercício no Liceu Afonso de Albuquerque.
+
+Art. 8.º Fica o governador-geral do Estado da Índia autorizado a abrir, observadas as disposições legais, os créditos especiais necessários para suportar os encargos criados pelo presente decreto, servindo de contrapartida as disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Abril de 1955. — Fraxcisco Higino Cravemro LorpEs — António de Oliveira Salazar — Manuel Maria Sarmento Rodriques.
+
+Para ser publicado no Boletim Oficial do Estado da India. — M. M. Sarmento Rodrigues.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2278-1916-609580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2278-1916-609580
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/05000/02480248.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:06:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e9208daf736f947cc1af978ee0c24367e83e0558b740812758e678a6089465a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:06:51Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2278
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05000/02480248.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05000/02480248.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e conformando-me com o parecer da Comissão Central da Execução da Lei da Separação do Estado das Igreas:
+
+) Hei por bem decretar que à comissão de moradores da Vila do Pôrto, do concelho desta denominação, na Ilha de Santa Maria, distrito de Ponta Delgada, seja concedida autorização para reconstruir a arruinada ermida de Santo Antão, sita nos subúrbios daquela vila, e filial da igreja matriz da respectiva freguesia, com o produto de donativos angariados entre o povo da mesma ilha, contanto que se observem as seguintes condições:
+
+a) Às obras deverão ser concluídas no prazo de um ano, à contar de 6 do corrente mês, e serão executadas sob a vigilância da comissão concelhia de administração, em face duma planta, em que se respeitem pelo menos os dados e arquitecturas da actual capela;
+
+b) À comissão reconstrutora assinará um termo de responsabilidade, devidamente autenticado, em que se obrigue à reconstrução, nos termos da condição anterior, ou à pagar ao Estado uma indemnização igual ao valor actual da capela. Para êste efeito so mencionará no termo o referido valor, fixado por acôrdo entre a comissão interessada, o presidente da respectiva junta de paróquia o o presidente da comissão concelhia.
+
+Paços do Govêrno da República, 15 de Março de 1916. — Bernardino Machado — João Catanho de Meneses,

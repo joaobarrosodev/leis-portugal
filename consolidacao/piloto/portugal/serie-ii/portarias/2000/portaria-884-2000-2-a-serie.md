@@ -38,7 +38,7 @@ ii) José Manuel Chamorro Fernandes;
 
 b) Representantes dos agricultores:
 
-i) António Maria de Sousa Cabral Fialho;
+i) [nome];
 
 ii) Luís Fernando da Moita Pinheiro;
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3160-1917-268858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3160-1917-268858
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/08400/03750375.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 887c7dd214adaa040b58386b02952a03b524e2a146f3c2fd299f6c385689678c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:57Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3160
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08400/03750375.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08400/03750375.pdf)
+
+Atendendo ao que representou a regente do Recolhimento de Orfãs de Barbacena, do concelho de Elvas;
+
+Vistas as informações oficiais e o disposto no artigo 438:º do Código Administrativo: |
+
+Hei por bem, sob proposta do Ministro do Interior, aprovar o quadro dos empregados do referido estabelecimento, o qual ficará constituído da seguinte forma :
+
+Um director, com a gratificação anual de 2408.
+
+Uma regente, com o vencimento anual de 24037.
+
+Uma ajudante, com o vencimento anual de 120%. Um médico, com à gratificação anual de 120%.
+
+Um secretário, com a gratificação anual de 120%. Um tesoureiro, com a percentagem de 10 por cento sôbre as receitas cobradas. :
+
+Um cobrador-pagador, com o vencimento anual de 1208 'e ajudas de custo, sempre que seja preciso sair em serviço tora do concelho.
+
+Pessoal assalariado:
+
+Uma cozinheira, uma criada para o serviço interno e um criado para recados e serviços externos.
+
+O Ministro do Interior assim o tenha entendido e- faça executar. Paços do Govêrno da República, 29 de Maio de 1917. —BERNARDINO MACHADO — Ártur R. de Almeida Ribeiro. e !

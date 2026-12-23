@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1775-1919-271393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1775-1919-271393
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09803/08640864.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 627c82a9227984b1d6b23456992a9d68c0cf7f75bda40f88a58ab4c10278a539
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:36Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08640864.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08640864.pdf)
+
+Tendo a mesa gerente da Confraria do Santíssimo Sacramento da freguesia de Sabrosa, do concelho de Paredes, distrito do Pôrto, solicitado autorização para construir, sem encargo algum para o Estado, a igreja paroquial da “freguesia de Sabrosa, concolho da Paredes, districto da Porto:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e Cultos, conformando-se com o parecer favorável da Comissão Central da Lei da Separação, que a referida Confraria seja autorizada a fazer a reconstrução do edifício da dita igreja, na corteza de que nunhans direitos lhe ficarão pertencendo pelas obras o benefícios a realizar, e de que não poderá alterar a linha e careterísticas arquitectónicas do templo, continuando o Estado a ser o único senhor e proprietário do edifício, embora afecto no culto católico emquanto se vetificarom as condições legais.
+
+As obras deverão ser fiscalizadas pela Junta da Freguosia, a cargo de quem estão a guarda e conservação do edifício, em conformidade da portaria n.º 1:244, de 4 de Março de 1918, e artigo 100.º, com referôntia ao artigo 89.º da lei de 20 de Abril do 1911.
+
+Paços do (Ctovêrno da República, 10 de Maio de 1919. — O Ministro da Justiça o dos Cultos, António Joaquim Granjo. ,

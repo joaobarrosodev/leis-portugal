@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2968-1917-263517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2968-1917-263517
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/01800/00830083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 482e5b17b5284729ea749dcbc6d9b45f8b42e313b979a4d33dc281ae34f9e2e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:47Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2968
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00830083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00830083.pdf)
+
+Tendo a Emprêsa das Águas de Vidago, Limitada, - submetido ao regimnc do simples policia florestal as pro-* pricdades denominadas Palheiro, Ponte c Serra, sitas - na freguesia do .Arcossô,. concelho do Chaves, distrito do Vila Rial, com a superfície do 21",72, por decreto de 28 de Fevereiro de 1914, requerido a submissão ao mesmo rogime das propriodades denominadas «Parque do Grando - Hotel de Vidago o Alameda da Casa de Banhos», situa-. das como as primeiras na mesma freguesia, concelho o . distrito;
+
++ Considerando que por parte das estações competentes - foi reconhecido que as referidas propriedades se encon-. tram nas condições previstas no artigo 29.º da parto v1 do decreto de 24 de Dezembro de 1901 e artigo 253.º do “regulamento do regime florestal de 24 de Dezembro de 1903; -
+
+* Sob-proposta do Ministro do Fomento:
+
+Hei por bem decretar a submissão ao-regime de-simples polícia florestal do Parque do Grande Hotel de Vidago e da Alameda da Casa de Banhos, situadas na freguesia do Arcossô, concelho de Chaves, distrito de Vila Rial, pertencentes à Emprêsa das Águas de Vidago, Limitada, com a superficie de 3",38, que são constituídos. por 3!,96 de mata do diversas essências, e 0",02 de cultura arvense, que junto aos 21,72 já submetidos ao mesmo rogime perfaz a totalidade de 25",10.
+
+O proprictário tica obrigau à conservação dos arvoródos existentes, a colocar nos limites da propricdade, nos tormos legais, taboletas com letreiros indicativos do decreto do submissão ao regimo Horestal, sujoitar-se à fiscalização do pessoal dos servitos florestais, continuando a assumir O encargo de manter um guarda florestal auxiliar que presta serviço às propriedades já sujeitas ao regime florestal.
+
+Para os efeitos de exccução de polícia, o presente doereto só surtirá cfeito decorrido o prazo de trinta dias, a contar da data da afixação dos editais regulamentares, nos lugares públicos do estilo, do concelho « da freguosia da situação das propriedades.
+
+O Ministro do Fomento assim o tenha ontendido o faça oxccutar. Paços do Ciovêrno da República, 1 do Fevereiro de 1917. — BerxaRDiIxo MAcuADO — Francisco José Fernandes Costu. o

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8690-1923-338812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8690-1923-338812
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/04500/02610262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c19a4eb0f3b13d60bd5873e87375d1a68283c2e52eb368d5b1711f2ef945fea9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:50Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8690
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/04500/02610262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/04500/02610262.pdf)
+
+Considerando que, por decreto de 20 de Agosto de 1911, foi cedido provisdriamente ao Ministério do Interior, sem fixação de rendas, o edifício no antigo seminário de Bragança, para instalação do respectivo liceu ;
+
+Considerando que o Ministério da Instrução Pública pediu que tal cedência fôsse convertida em definitiva, acrescentando-se-lhe a cêdencia da cêrea anexa ;
+
+Sob proposta do Ministro da Justiça e dos Cultos, e a pornos do artigo 104.º da lei de 20 de Abril de
+
+Hei por bem decretar que seja definitivamente cedido ao Ministério da Instrução Pública o edifício do seminário de Bragança, com a cêrca anexa, para instalação do Liceu Central da mesma cidade, mediante a indemnização, para os efeitos do citado artigo, de 15.000$, que serão pagos à Comissão Central de Execução da Lei de Separação, por intermédio da comissão sua delegada no concelho de Bragança, logo após a publicação dêsto decreto.
+
+Paços do Governo da República, 5 de Março de 1923. — AntTóNIO José DE ALMEIDA — António Abranches Ferrão.

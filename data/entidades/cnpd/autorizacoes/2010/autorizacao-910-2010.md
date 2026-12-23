@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21887
 title: Autorização da CNPD n.º 910/2010
 short_title: null
-summary: ISABEL MARIA RODRIGUES FERREIRA — GESTÃO DOS CLIENTES E FACTURAÇÃO DOS SERVIÇOS DE ESTETICISTA E MASSAGISTA A ELES
-  PERSTADOS
+summary: '[nome] — GESTÃO DOS CLIENTES E FACTURAÇÃO DOS SERVIÇOS DE ESTETICISTA E MASSAGISTA A ELES PERSTADOS'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA RODRIGUES FERREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 PROCESSO N.º 3047/2007 910
 AUTORIZAÇÃO N.º /2010
-Isabel Maria Rodrigues Pereira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de "Gestão dos clientes e facturação dos serviços de esteticista e massagista a eles prestados".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de "Gestão dos clientes e facturação dos serviços de esteticista e massagista a eles prestados".
 Pretende tratar os seguintes dados pessoais: Número de cliente, Nome, Data de nascimento, Idade,
 Sexo, Profissão, Contactos, Dados de saúde e Dados de facturação.
 ANÁLISE
@@ -102,7 +101,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Tudo ponderado, autoriza-se o tratamento notificado, consignando-se, nos termos do artigo 27.° - 1, do artigo 28.° - 1 a) e do artigo 30.° - 1, todos da Lei n.° 67/98, de 26 de Outubro, o seguinte:
-1. Responsável: Isabel Maria Rodrigues Pereira.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: Número de cliente, Nome, Data de nascimento, Idade,
 Sexo, Profissão, Contactos, Dados de saúde e Dados de facturação.
 3. Finalidade: Gestão dos clientes e facturação dos serviços de esteticista e massagista a eles prestados.

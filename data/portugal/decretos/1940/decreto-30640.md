@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30640-1940-192265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30640-1940-192265
+  content_url: https://files.diariodarepublica.pt/1s/1940/08/18300/08690869.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 679b13be3341686aa585f8dcaf24c44554f22578f4df120515ad79acc9261ef9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:39:50Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30640
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/18300/08690869.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/18300/08690869.pdf)
+
+Tendo sido criada a Missão da Doença do Sono, encarregada do estudo, profilaxia e combate à doença do sono na colónia de Moçambique pelo diploma legislativo n.º 653, de 5 de Julho de 1939, e havendo necessidale de alargar o número de médicos que dela façam parte para aumentar a eficiência dos serviços;
+
+Considerando que por êste motivo se torna necessário aumentar o quadro de saúde com mais três médicos, conforme o governador geral da colónia propõe;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 3.º do § 1.º do artigo 10.º «da Carta Orgânica do Império Colonial Português, e por motivo de urgência, nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aumentado de três unidades o número de médicos de 2.º classe do quadro dos serviços de saúde da colónia de Moçambique.
+
+Art. 2.º Este decreto entra em vigor em 1 de Janeiro de 1941,
+
+Publique-se e cumpra-se como nêle se contém.
+
+Pura ser publicado no «Boletim Oficial» da colómia de Moçambique.
+
+Paços do Govêrno da República, 8 de Agosto de 1940. — António Óscar DE Fragoso CarmoNa — An-“tónio de Oliveira Saluzar — Irancisco José Vieira Machado.
+
+comme ADO Ape ma

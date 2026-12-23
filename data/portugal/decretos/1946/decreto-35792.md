@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35792-1946-156457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35792-1946-156457
+  content_url: https://files.diariodarepublica.pt/1s/1946/08/17800/07210721.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:51:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4afc7ceae68e1c78518eb999449d2ca2f28201590e17cdd67fb4a0006ab13f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:51:53Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/17800/07210721.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/17800/07210721.pdf)
+
+Tendo.a experiência demonstrado não ser conveniente alistar no Corpo de Marinheiros da. Armada os alunos provenientes da classe civil abatidos ao efectivo da Escola de Alunos Marinheiros por falta de qualidades militares, por conveniência da disciplina ou dos fins educativos da Escola;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta o eu promulgo o seguinte:
+
+Artigo único. O artigo 21.º e seu § único (alterado pelo decreto n.º 34:245, de 19 de Dezembro de 1944) e o artigo 22.º do decreto n.º 32:708, de 16 de Março de 1943, passam a ter a seguinte redacção :
+
+Artigo 21.º Os alunos des cursos para alistamento provenientes da classe civil que, por falta de aproveitamento ou por desistirem da frequência do curso, tiverem de ser abatidos ao efectivo da Escola serão alistados no Corpo de Marinheiros como segundos grumetes, a fim do cumprirem na armada o tempo que lhes compete como voluntários, sendo-lhes aplicáveis no restanto todas as disposições relativas aos recrutados; os provenientes da classe militar revertem à sua situação anterior.
+
+§ único. O Ministro da Marinha pode dispensar o alistamento no Corpo de Marinheiros dos alunos abatidos ao efectivo da Escola, nos termos deste artigo, de idade inferior a 17 anos e dos que requererem a dispensa desse alistamento; os segundos terão de repor as importâncias com eles despendidas pelo Estado, cujo montante será fixado, em cada caso, pelo mesmo Ministro.
+
+Art. 22.º Os alunos dos cursos para alistamento provenientes da classe civil que, por motivo de falta de qualidades militares, por conveniência da disciplina ou dos fins educativos da Escola, por doença ou por incapacidade física para o serviço da armada, tiverem de ser abatidos ao efectivo da Escola e aqueles a quem, nos termos do § único do artigo anterior, for dispensado o alistamento no Corpo de Marinheiros ficam sujeitos aos preceitos da lei de recrutamento, não lhes sendo contado como tempo de serviço militar o tempo de serviço prestado como uno.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Agosto de 1946. — António Óscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Américo Deus Rodrigues Thomaz.

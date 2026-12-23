@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1304-1918-404153
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1304-1918-404153
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07900/04000401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d7dfafbd9d85373c065581dc857b8f8409d2cee9e17b49f10d54983149cad625
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:11Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1304
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04000401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04000401.pdf)
+
+Sendo necessário providenciar de pronto contra a alta excossiva dos produtos quo, oncarccendo a vida, só vai beneficiar indivíduos que, a coberto das dificuldades originadas pelo conflito internacional, so lançarâm numa, especulação infrone, enriquecondo à custa da miséria páblica, fora da alçada do fisco: .
+
+Manda o Govêrno da Ropública Portuguesa, pelo Ministro das Subsistências e Transpórtos:
+
+1.º Que as associações indústriais do país e os estabelocimentos fabris do Estado organizam dosdo já uma lista, om triplicado, de todas as matórias primas que careçam para a laboração de todas as oficinas nacionais até o fim do corrente ano civil e a remetam até o dia 81 do próximo mês de Maio ao Ministério das Subsistências e Transportes, para que o Govêrno esteja habilitado a al-. cançar pelã via diplomática as necessárias licançts de, exportação dos seus países de origem.
+
+2.º Que as mesmas associações e estabelecimentos organizem até o dia 31 de Julho de cada ano uma lista, em triplicado, de todas as matérias primas de que carecan para à laboração das oficinas nacionais durante O ano civil que se lhe siga. ,
+
+3.º Que vas listas mencionadas nos n.º 1.º 6 2.º se especifiquem qualidades, quantidades e aplicações.
+
+4.º Que pelo Ministério das Subsistências e Transportes se remeta às associações comorciais uma cópia dessas listas para que elas indiquem os comerciantes que se proponham fazer as transacções comerciais e a entrega directa das matérias primas importadas à indústria. j
+
+5.º Que os preços de venda à indústria das matérias primas importadas por ôste regime, que a presente portaria estabelece, seja calculado pelos preços das facturas, acrescidos dos gastos com transportes, seguros, direitos alfandegários, descargas e outros e por um lucro que, em caso algum, poderá ser superior a 10 por cento de todas as despesas com a importação.
+
+6.º Que quando a quantidade de matérias primas importadas não corresponda às necessidades das indústrias a que se destinam, sejam essas matérias primas zateadas pelos industriais na proporção devida,
+
+7.º Que nenhuma licença de importação seja passada a favor de casa comercial ou indivíduo que não traga 0 seu requerimento informado pelas associações industriais e comerciais.
+
+Paços do Govêrno da República, 14 de. abril de 1918. — 0 Ministro das Subsistências e Transportes, António Maria de Azevedo Machado Santos.

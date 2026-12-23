@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39227
 title: Autorização da CNPD n.º 12428/2011
 short_title: null
-summary: NUNO JORGE CARVALHO SOUSA — Estudo "MyHealth" que se destina a criar uma plataforma multimodal piloto de colheita
-  não-invasiva de informação/sinais clínicos…
+summary: '[nome] — Estudo "MyHealth" que se destina a criar uma plataforma multimodal piloto de colheita não-invasiva de informação/sinais
+  clínicos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NUNO JORGE CARVALHO SOUSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 11104/2011
 AUTORIZAÇÃON.º 12128 12011
 I. Do Pedido
-Nuno Jorge Carvalho Sousa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a eficácia de uma plataforma multimodal de colheita de informações clínicas que caracterizem o fenótipo de um indivíduo com o intuito de desenvolver planos terapêuticos individualizados.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a eficácia de uma plataforma multimodal de colheita de informações clínicas que caracterizem o fenótipo de um indivíduo com o intuito de desenvolver planos terapêuticos individualizados.
 O estudo será composto por uma entrevista clínica, colheita e análise de amostras biológicas, avaliação neuropsicológica e determinação do perfil cognitivo, neuroimagens funcionais e estruturais para avaliação de padrões de activação do cérebro, avaliação dos parâmetros cárdio-respiratórios, avaliação da actividade bioeléctrica cerebral e validação de sistemas de monitorização remota.
 Os diferentes módulos de colheita de dados clínicos operam numa plataforma tecnológica transversal, que permite a colecção, organização e processamento dos registos de forma integrada.
 Serão incluídos no estudo doentes internados ou em regime de ambulatório na Unidade Local de Saúde do Alto Minho.
@@ -106,7 +106,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Nuno Jorge Carvalho Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar a eficácia de uma plataforma multimodal de colheita de informações clínicas que caracterizem o fenótipo de um indivíduo com o intuito de desenvolver planos terapêuticos individualizados.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, idade, nacionalidade, freguesia de residência, estado civil, peso, altura, anos de escolaridade), testes cognitivos, antecedentes médicos, dados neurocognitivos, resultados de análises laboratoriais e dados da monitorização clínica.
 Entidades a quem podem ser comunicados: Não há.

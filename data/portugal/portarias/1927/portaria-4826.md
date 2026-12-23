@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4826-1927-459200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4826-1927-459200
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/05000/03610361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 897be2b2a132ff8803c97e31a446a7a56f5d3ccb713df70d2df7ceb0c429cd37
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:07Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05000/03610361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05000/03610361.pdf)
+
+'Tendo-se suscitado dúvidas na interpretação do artigo 1.º do decreto n.º 12:872, de 18 de Dezembro de 1926;
+
+sentado no sentido de não serem incluídas no número das mencionadas no artigo 3.º do mesmo decreto, já pelo deminuto auxílio que recebem do Estado, às vezes limitado à isenção do imposto do sêlo, já pela dificuldade de tratarem da emissão e reforma dos seus bilhetes do Tesouro, por falta de tempo dos dirigentes e de empregados que as instituições não podem ter; e
+
+Sendo justo determinar o quantitativo do auxílio que sujeita tais instituições ao prescrito no citado decreto:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declarar que:
+
+1.º Nem os serviços públicos, nem os corpos é corporações administrativas, nem as instituições de assistência, piedade e beneficência são obrigados a empregar os seus fundos em bilhetes do Tesouro, mas apenas a tomá-los nominativos, quando resolvam colocá-los por essa forma;
+
+2.º 86 se consideram abrangidas pelo disposto no artigo 3.º do decreto n.º 12:872, de 18 de Dezembro de 1926, as instituições que, além da isenção do imposto do sélo e contribuições, recebam do estado subsídio não inferior à media anual de 5.000$, a contar do ano de
+
+20; : -3.º Mesmo a estas será permitido encarregar os corretores oficiais da colocação dos seus fandos em bilhetes do Tesouro, sua reforma e recepção de juros, mas, neste caso, Os corretores farão uma proposta inteiramente separada e não perceberão a percentagem que o Govêrno lhes concede pelo serviço dos bilhetes do Tesouro, a qual lhes será imediatamente retirada se a cobrarem pelos das instituições abrangidas pelo citado artigo 3.º;
+
+4.º As repartições por onde são concedidos os subsidios são obrigadas a prestar os informes que sôbre o assunto lhes forem pedidos.
+
+Paços do Govêrno da República, 11 de Março de 1927.— O Ministro das Finanças, João José Sinel de Cordes.

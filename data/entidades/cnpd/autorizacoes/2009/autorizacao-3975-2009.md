@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18835
 title: Autorização da CNPD n.º 3975/2009
 short_title: null
-summary: MARIA ALICE FERREIRA MARTINS DOS SANTOS PINTO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ALICE FERREIRA MARTINS DOS SANTOS PINTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 995/08
 AUTORIZAÇÃO N.º3975/2009 1.
 I - Pedido
-Maria Alice Ferreira Martins dos Santos Pinto veio notificar junto da
+[nome] veio notificar junto da
 Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar no seu estabelecimento de comércio a retalho de artigos de caça e pesca. ( Rua Nova do Mercado, 28 - Vila Nova de Foz Côa.
 2. Pretende-se a colocação de 2 câmaras no balcão e expositores, entrada e montra.
 3. A entidade declara que não existe comissão de trabalhadores.
@@ -112,8 +112,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.", n.° 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Maria Alice Ferreira Martins dos Santos
-Pinto.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

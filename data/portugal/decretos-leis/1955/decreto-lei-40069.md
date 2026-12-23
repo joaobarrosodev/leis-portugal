@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40069-1955-538268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40069-1955-538268
+  content_url: https://files.diariodarepublica.pt/1s/1955/02/04200/01430143.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e28e682cbbe2cb5e69836471c860715f8b7382cda230a12f4289ed0a846478b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:45Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04200/01430143.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04200/01430143.pdf)
+
+Tendo em vista as atribuições dadas à Junta de Energia Nuclear pelo Decreto-Lei n.º 39 580, de 29 de Março de 1954;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Na realização de programas de prospecção e pesquisa de minérios radioactivos e afins em áreas já concedidas poderá o Presidente do Conselho, sobre proposta da Junta de Energia Nuclear, determinar que os respectivos trabalhos sejam executados segundo a modalidade estabelecida na alínea c) do artigo 6.º do Decreto- -Lei n.º 29 725, de 28 de Junho de 1939.
+
+§ único. Nos casos previstos neste artigo os trabalhos serão realizados através da Junta de Energia Nuclear, sendo-lhes aplicáveis as normas gerais fixadas pelo Decreto n.º 18 713, de 11 de Julho de 1930, para a efectivação da pesquisa de minérios.
+
+Art. 2.º Nas concessões mineiras de substâncias radioactivas que se encontrem em regime de suspensão de lavra não poderão os respectivos concessionários executar quaisquer trabalhos, sejam de que natureza forem, sem autorização da Junta de Energia Nuclear.
+
+Publique-se e cumpra-se como nele se contém,
+
+Paços do Governo da República, 23 de Fevereiro de 1955. — Francisco Hrerno Caaverro Lores — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Aguedo de Oliveira— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

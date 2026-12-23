@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9582-1924-652563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9582-1924-652563
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/07800/05130513.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:53:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 62f4fdba6591df3b21a0ad73c895a437147c2b9c485f3eeb379869eb15efa3b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:53:41Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9582
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07800/05130513.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07800/05130513.pdf)
+
+Convindo actualizar os emolumentos do Ministério dos Negócios Estrangeiros, que constam da tabela anexa ao decreto de 16 de Junho de 1911;
+
+Usando da antorização conforida ao Govêrno pela lei n.º 1:545 e uos termos do § 3.º do artigo 47.º da Consti-* tuição Política da República Portuguesa:
+
+“Hei poi bem decretar 'o seguinte:
+
+Artigo 1.º São elevados ao quíntuplo os emolumentos do Ministério dos Negócios Estrangeiros designados na tabela anexa ao decreto de 16 de Junho de 1911.
+
+Art. 2.º Fica assim alterada a referida tabela e revogada à legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças é o Ministro dos Negócios Estrangeiros assim o tenham entendido e façam executar. Paços do Govêrno da Repú- blica, 9 de Abril de 1924. — ManvEL TEIXEIRA GOMES — Alvaro Xavier de Castro — Domingos Leite Pereira. EDS KOOKS LDO

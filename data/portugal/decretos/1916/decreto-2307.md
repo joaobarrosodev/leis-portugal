@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2307-1916-610744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2307-1916-610744
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/06100/02880289.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:08:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5288fe87b3b6f9d13c6f94446e512f99b5fe06e71d4bb3799a3fdac81e82a040
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:08:31Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2307
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/06100/02880289.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/06100/02880289.pdf)
+
+Tendo-se verificado pela experiência a necessidade de embarcar a bordo de cada submerstvel e como montador de máquinas um operário da especialidade, prática há muito seguida nas marinhas estrangeiras, onde alêm do pessoal militar é mandado embarcar pessoal exclusivamente técnico: usando das faculdades conferidas ao Poder Executivo pela lei n.º 491, de 12 de Março de 1916, hei por bem, sob proposta 'do Govêrno, decretar o seguinte:
+
+Artigo 1.º Nos submersíveis da armada, alêm de pessoal militar da sua lotação, embarcará, como montador dc máquinas, um operário da oficina de máquinas do Arsenal da Marinha, para serviço nos motores de combustão interna.
+
+§ 1.º O recrutamento dêstes operários será feito de entre os voluntários que satisfaçam às condições físicas exigidas para o pessoal militar dos submersíveis, pelos mais hábeis e que tenham melhor prática de montagem ou reparação de motores de combustão ou explosão, conforme à informação da Direcção das Construções Navais do Arsenal da Marinha.
+
+S 2.º Estes operários ficarão na situação de adidos ao respectivo quadro e, tendo boas informações dos comandantes sob cujas ordens servem, serão promovidos sempre que, por antiguidade, recaia a promoção sôbre qualquer operário colocado à sua esquerda no quadro geral dos operários da oficina de máquinas.
+
+§ 3.º Estes operários ficarão incluídos nas excepções indicadas no § único do artigo 79.º das alterações ao regulamento da Administração dos Serviços Fabris, de 22 de Maio de 1911.
+
+Art. 2.º A estes operários, além das vantagens concedidas por lei, quando embarcados, será aplicada integralmente a lei n.º 175, de 30 de Maio de 1914, que estabelece as regalias a que tem direito as guarnições dos submersíveis, considerando-os como oficiais inferiores.
+
+Art. 3.º Fica revogada à legislação em contrário. - Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Março de 1916. — Bernardino Machado — Antônio José de Almeida — António Pereira Reis — Luis de Mesquita Carvalho — Afonso Costa — José Mendes kibeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho— Augusto Luis Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva. o
+
+Majoria General da Armada

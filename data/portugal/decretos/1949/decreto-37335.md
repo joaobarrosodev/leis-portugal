@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37335-1949-384191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37335-1949-384191
+  content_url: https://files.diariodarepublica.pt/1s/1949/03/05300/01650166.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9bb6d2247c99ebfd9a7e17d4c294eb726f0887b37214001eecf0241e6f360e4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:13Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37335
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05300/01650166.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05300/01650166.pdf)
+
+Vistos os n.º 6.º e 12.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-“Lei n.º 31:665, de 22 de Novembro de 19t1;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º E alterada como segue a redacção dos artigos 298-A, 299, 534-A e 717 da pauta de importação:
+
+Artigo 298-A — Gases, incluindo os comprimidos, liquefeitos, dissolvidos ou soliditicados, para aquecimento ou iluminação, não compreendendo a acetilene.
+
+Artigo 299 — Gases, ineluindo os comprimidos, liquefeitos, dissolvidos ou solidificados não especificados.
+
+Artigo 584-A — Percalinas tintas, próprias para encadernação de livros. |
+
+Artigo 717 — Recipientes metálicos para usos industriais com capacidade superior a 3 metros cúbicos.
+
+Art. 2.º São eliminadas do índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Alumínio e suas ligas, com excepção das de metais preciosos, em recipientes com capacidade superior a 3 metros cúbicos — artigo 717.
+
+Ferro ou aço batido, laminado ou forjado, em recipientes, esmaltados interiormente, com capacidade superior a 3 metros cúbicos — artigo T17.
+
+Percalinas tintas, gomadas, próprias para encadernação de livros — artigo 554-A.
+
+Recipientes de alumínio e suas ligas, com excepção das de metais preciosos, com capacidade superior a 3 metros cúbicos — artigo T1T.
+
+Recipientes de ferro, esmaltados interiormente, com capacidade superior a 3 metros cúbicos — artigo Ti7.
+
+Tecidos:
+
+Percalinas tintas, gomadas, próprias para encadernação de livros — artigo 534-A.
+
+Art. 3.º São introduzidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Aluminio e suas ligas, com excepção das de metais preciosos, em recipientes, para usos industriais, com capacidade superior a 3 metros cúbicos — artigo 717.
+
+Aparelhos radioeléctricos, simultâneamente receptores é transmissores — Vide Aparelhos e máquinas industriais, não especificados.
+
+Ferro ou aço batido, laminado ou forjado, em recipientes esmaltados ou não, para usos industriais, com capacidade superior a 3 metros cúbicos — artigo 717.
+
+Percalinas tintas, próprias para encadernação de livros — artigo 034-A.
+
+Recipientes metálicos, com excepção dos de ligas com metais preciosos, esmaltados ou não, para usos industriais, com capacidade superior a 3 metros cúbicos — artigo 717.
+
+Tecidos:
+
+Percalinas tintas, próprias para encadernação de livros — artigo 534-A.
+
+Art. 4.º Os dizeres do índice remissivo «Gases comprimidos, liqueteitos, dissolvidos ou solidificados» são substituídos por :
+
+Gases, incluindo os comprimidos, liquefeitos, dissolvidos ou solidificados.
+
+Art. 5.º A sinopse do índice remissivo da pauta de importação deverá ser alterada de harmonia com o estabelecido no presente decreto.
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 16 de Março de 1949. — AxTÓxIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — João Pinto da Costa Leite.

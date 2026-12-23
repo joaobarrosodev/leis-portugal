@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84028
 title: Autorização da CNPD n.º 10880/2015
 short_title: null
-summary: Tânia Manuel Moço Morgado — Estudo sobre "Efetividade de uma intervenção de promoção da literacia em saúde mental
-  de adolescentes em contexto escolar".
+summary: '[nome] — Estudo sobre "Efetividade de uma intervenção de promoção da literacia em saúde mental de adolescentes em
+  contexto escolar".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Tânia Manuel Moço Morgado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° / 0380 12015
 I. Pedido
-Tânia Manuel Moço Morgado notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobreiEfetividade de uma intervenção de promoção da literacia em saúde mental de adolescentes em contexto escolar".
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobreiEfetividade de uma intervenção de promoção da literacia em saúde mental de adolescentes em contexto escolar".
 Trata-se de investigação destinada a avaliar a literacia em saúde mental dos adolescentes em contexto escolar sobre a ansiedade e identificar a familiaridade dos adolescentes com a ansiedade.
 O estudo terá como participantes os alunos de 9.° ano da Escola Básica e Secundária
 Quinta das Flores, no ano escolar 2015/2016, cujos pais assinem declaração de consentimento informado.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Tânia Manuel Moço Morgado;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre Efetividade de uma intervenção de promoção da literacia em saúde mental de adolescentes em contexto escolar";
 Categoria de Dados pessoais tratados: sexo; idade; habilitações literárias dos pais;
 situação profissional dos pais (empregado/desempregado); agregado familiar;

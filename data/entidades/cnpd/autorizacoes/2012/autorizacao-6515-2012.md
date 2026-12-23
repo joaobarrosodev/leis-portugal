@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46701
 title: Autorização da CNPD n.º 6515/2012
 short_title: null
-summary: MARIA MARGARIDA NOGUEIRA MOTA GUEDES — Tese de doutoramento
+summary: '[nome] — Tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MARGARIDA NOGUEIRA MOTA GUEDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 7993/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 6515 12012 1. Do Pedido
-Maria Margarida Nogueira Mota Guedes, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "A saúde do adolescente em contextos de pobreza".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "A saúde do adolescente em contextos de pobreza".
 O estudo pretende analisar os padrões de comportamento dos adolescentes que vivem e frequentam escolas em áreas de maior vulnerabilidade social, no que respeita à adoção de estilos de vida saudáveis.
 Serão incluídos no estudo adolescentes de ambos os sexos entre os quinze e os dezanove anos de idade, de escolas do ensino básico e secundário dos concelhos de
 Amadora e de Sintra.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n° 1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Margarida Nogueira Mota Guedes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre o tema "A Saúde do adolescente em contextos de pobreza".
 Categoria de Dados pessoais tratados: código do participante, dados sócio demográficos (idade, sexo, país de origem, país de origem dos pais, escolaridade do inquirido e dos seus pais, profissão dos pais, n.º de reprovações, com quem vive, n.º e idade dos irmãos, n.° de divisões da habitação), beneficia de apoio no âmbito da
 Acção Social Escolar, caraterísticas da zona onde habita, oportunidades de participar em projetos e atividades na escola, escala de resiliência, questionário do sentido de coerência, questionário sobre o local de controlo de saúde, questionário de autoavaliação da personalidade e questionário de perfil do estilo de vida do adolescente.

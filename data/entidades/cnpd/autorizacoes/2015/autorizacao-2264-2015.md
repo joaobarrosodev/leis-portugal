@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74885
 title: Autorização da CNPD n.º 2264/2015
 short_title: null
-summary: MARIA MANUELA DE CARVALHO BARRELA — Prescrição medicamentosa electrónica.
+summary: '[nome] — Prescrição medicamentosa electrónica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MANUELA DE CARVALHO BARRELA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 2164/2015
 I - O Pedido
-Maria Manuela de Carvalho Barrela notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados apenas vêm referidos dados pessoais, dados clínicos e medicação, os quais são recolhidos de forma direta e presencial na Rua António
 Valente da Fonseca, 96, sala 15, Vila Real.
@@ -138,7 +138,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Maria Manuela de Carvalho Barrela
+Responsável: [nome]
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio
 Comunicação de dados: à ACSS, I.P.

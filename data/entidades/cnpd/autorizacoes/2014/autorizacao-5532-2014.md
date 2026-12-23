@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:65819
 title: Autorização da CNPD n.º 5532/2014
 short_title: null
-summary: Inês Rosendo Carvalho e Silva Caetano — Estudo Observacional denominado Impacto da Informação escrita dada pelo Médico
-  de Família no Controlo da Diabetes Tipo 2 (IECD 2)…
+summary: '[nome] — Estudo Observacional denominado Impacto da Informação escrita dada pelo Médico de Família no Controlo da
+  Diabetes Tipo 2 (IECD 2)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Inês Rosendo Carvalho e Silva Caetano'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5532/2014
 I. Pedido
-Inês Rosendo Carvalho e Silva Caetano, no âmbito da sua Tese de Doutoramento, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado Impacto da Informação escrita dada pelo Médico de Família no Controlo da Diabetes Tipo 2 (IECD 2).
+[nome], no âmbito da sua Tese de Doutoramento, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional denominado Impacto da Informação escrita dada pelo Médico de Família no Controlo da Diabetes Tipo 2 (IECD 2).
 A amostra do estudo será constituída por 1170 utentes diabéticos de Unidades de
 Cuidados de Saúde Personalizados e de Unidades de Saúde Familiar das regiões
 Norte, Centro e Sul de Portugal.
@@ -134,7 +134,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.9: 2441/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Inês Rosendo Carvalho e Silva Caetano.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional denominado Impacto da Informação escrita dada pelo Médico de Familia no Controlo da Diabetes Tipo 2 (IECD 2).
 Categoria de Dados pessoais tratados: código de participante, género; idade;
 formação (número de anos de escolaridade; tempo de evolução da Diabetes; peso;

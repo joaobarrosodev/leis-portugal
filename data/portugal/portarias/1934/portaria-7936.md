@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7936-1934-446120
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7936-1934-446120
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27700/20372037.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 095ba4de18a92a587cbfb2e6b4c2cf6d248a130506947250e8bd7813f85e5b7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:00Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7936
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27700/20372037.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27700/20372037.pdf)
+
+“A fim de permitir a documentação, nas tesonrarias da Fazenda Pública dos concelhos que fancionam como delegações da Caixa Geral de Depósitos, Crédito e Previdência, da entrega de receitas do cofre do notariado e do cofre dos conservadores do registo predial: manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e das Finanças, que de futuro sejam passadas em quadruplicado as guias à que se referem o artigo 260.º do Código do Notariado e os artigos 293.º e 324.º do.
+
+RA e
+
+Perca W
+
+E NÚMER
+
+Semestre +. .... 1808 O proço dos anúncios (pagamento adiantado) dO rc 485 é do 2850 q linha, acrescido do respectivo im-DO. 435 ||. posto do sôlo. Os anúncios a quo so reforem os » Ce 39 | $$ 1.º 2.º do artigo 2.º do decreto n.º 10:112,
+
+«+ duas páginas do 24-1x-1924, tôm 40 por cento do abatimento. Código do Registo Predial, ficando dois exemplares nas mencionadas tesourarias.
+
+Ministério da Justiça, 24 de Novembro de 1934. — O Ministro da Justiça, Manuel Rodrigues Júnior —O Ministro das Finanças, António de Oliveira Salazar.
+
+LOGGED CS LOSS CSS SOS SSOS SS SS SS SS

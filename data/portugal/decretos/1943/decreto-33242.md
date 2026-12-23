@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33242-1943-253587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33242-1943-253587
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/25000/07680768.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:03:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97940f51d49e20473c2daf2a01c28594b13322dbcdd0c074b5c5746251009b1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:03:11Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33242
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25000/07680768.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25000/07680768.pdf)
+
+Com fundamento na alínea b) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, e no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, o mediante proposta aprovada pelo Ministro das Finan- cas, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1983, e do citado artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govérno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizados no orçamento da despesa ordinária da Administração Geral dos Correios, Telégrafos e Telefones para o ano económico de 1943 os seguintes reforços:
+
+Artigo 15.º, n.º 1), alínea b) Conservação de linhas, rêdes e estações e suas instalações, compreendendo mudanças, pequenas ampliações e alterações . . 120.000$00 Artigo 17.9, n.º 2) Luz, aquecimento, água, lavagem elimpeza. ....ciccccccc cc. 10.000$00 Artigo 25.º, n.º 1) Remunerações por serviço extraordinário, nos termos do artigo 28.º do decreto-lei nº2900D. ecl 7.000$00 Artigo 26.º, n.º 1) Ajudas de custo ........ 220.000$00 Artigo 28.º, n.º 3) Artigos de expediente e diverso material não especificado. . . ......... 6.000$00
+
+363.000$00 Art. 2.º São anuladas no orçamento da despesa ordinária daquela Administração Geral as seguintes importâncias :
+
+Artigo 18.º,n.º 3) Transportes .......... 136.000$00 Artigo 24.º, n.º 2) Pessoal contratado. . ..... 227.000$00
+
+363.000$00 Estes créditos foram registados na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada. e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Novembro de 1948. — António Óscar DE Fragoso CARMONA — Antório de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

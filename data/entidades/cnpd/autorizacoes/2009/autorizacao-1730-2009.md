@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15670
 title: Autorização da CNPD n.º 1730/2009
 short_title: null
-summary: JOÃO LUÍS SILVA CARVALHO — Estudo Clínico - Caracterização da Infertilidade em Portugal - Estudo Afrodite
+summary: '[nome] — Estudo Clínico - Caracterização da Infertilidade em Portugal - Estudo Afrodite'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO LUÍS SILVA CARVALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 10872/08
 AUTORIZAÇÃO N.° 130/2009
-João Luis Silva Carvalho, médico, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico de caracterização da infertilidade em Portugal, designado por AFRODITE..
+[nome], médico, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico de caracterização da infertilidade em Portugal, designado por AFRODITE..
 A empresa Key Point é a entidade subcontratada para o processamento da informação.
 Serão incluídos no estudo indivíduos de ambos os sexos, com idade igual ou superior a 20 anos e inferior a 70 anos, residentes em Portugal, que contactados telefonicamente aceitem participar no estudo.
 O consentimento será prestado verbalmente.
@@ -97,7 +97,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 De acordo com a Deliberação supra referida, sempre que o estudo possa ser feito sem identificar directamente os titulares dos dados, deve ser esta a opção tomada. Assim, deve responsável abster-se de relacionar os dados que permitem a identificação do participante (morada e telefone).
 O fundamento de legitimidade será o consentimento do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: João Luís Silva Carvalho,
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico de caracterização da infertilidade em Portugal, designado por AFRODITE..
 Categoria de Dados pessoais tratados: região, concelho, código do inquiridor, sexo, idade, concelho de residência, estado civil, escolaridade, dados antropométricos, situação profissional, indicação se trabalha com produtos químicos ou com altas temperatura, hábitos tabágicos, consumo de bebidas alcoólicas, prática de exercício físico, medicação regular, conhecimentos sobre infertilidade, causas e soluções, número de filhos e problemas de infertilidade.
 Entidades a quem podem ser comunicados: Não há.
@@ -113,5 +113,5 @@ Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa,20 de Abril de 2009
 Ana Roque, Carlos Campos Lobo, Luís Paiva de Andrade, Helena Delgado António,
-Luis Barroso (relator), Vasco Almeida
-Luis Lingnau da Silveira (Presidente)
+[nome] Barroso (relator), Vasco Almeida
+[nome] Lingnau da Silveira (Presidente)

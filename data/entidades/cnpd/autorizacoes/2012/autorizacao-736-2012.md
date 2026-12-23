@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40893
 title: Autorização da CNPD n.º 736/2012
 short_title: null
-summary: CARLA MARINA DA PONTE GUERRA — realização de consultas de reeducação alimentar, completadas pelo aconselhamento de
-  suplemento alimentar…
+summary: '[nome] — realização de consultas de reeducação alimentar, completadas pelo aconselhamento de suplemento alimentar…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLA MARINA DA PONTE GUERRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 1115/08
 AUTORIZAÇÃO N.° 736/2012
-Carla Marina da Ponte Guerra notificou um tratamento de dados pessoais com a finalidade de realização de consultas de reeducação alimentar, complementadas pelo aconselhamento de suplemento alimentar.
+[nome] notificou um tratamento de dados pessoais com a finalidade de realização de consultas de reeducação alimentar, complementadas pelo aconselhamento de suplemento alimentar.
 Pretende tratar os seguintes dados: Nome, morada, telefone, profissão, dados de saúde, antecedentes familiares.
 Os dados recolhidos deverão ser apenas acessíveis aos "técnicos responsáveis pelo sistema de nutrição", contratualmente obrigados a respeitar a confidencialidade das informações a que tenham acesso na actividade.
 Embora os dados objecto de tratamento sejam pertinentes e necessários, o tratamento de dados de saúde no âmbito de consultas de nutrição não consubstancia a prática de qualquer dos actos de natureza médica previstos na lei (medicina preventiva, de diagnóstico médico, de prestação de cuidados ou tratamentos médicos), não se lhe aplicando o regime previsto no n° 4 do artigo 7° da Lei 67/98. Nesse sentido, considera-se que o n° 4 do artigo 7° da Lei 67/98 não constitui fundamento de legitimidade para o tratamento notificado.
@@ -99,7 +98,7 @@ Impõe-se ainda que sejam adoptadas as medidas de segurança adequadas à sensib
 LPD.
 O sistema deve garantir uma separação lógica entre os dados referentes à saúde e os restantes dados pessoais, de natureza administrativa (n° 3 do artigo 15° da LPD).
 Assim, nos termos dos artigos 7°, n° 2, 27° n° 1, 28°, n° 1 al. a) e 30° da Lei 67/98, de 26 de Outubro, autoriza-se o tratamento nos seguintes termos e com as seguintes condições:
-1. Responsável: Carla Marina da Ponte Guerra 2. Categorias de dados pessoais tratados: Nome, morada, telefone, profissão, dados de saúde, antecedentes familiares.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, morada, telefone, profissão, dados de saúde, antecedentes familiares.
 3. Finalidade: Realização de consultas de reeducação alimentar.
 4. Entidades a quem podem ser transmitidos: Não há comunicação ode dados.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação escrita ou pessoal junto do responsável.

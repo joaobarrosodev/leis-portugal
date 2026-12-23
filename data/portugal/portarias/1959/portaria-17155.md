@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17155-1959-423384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17155-1959-423384
+  content_url: https://files.diariodarepublica.pt/1s/1959/05/10500/04890489.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bab2f43e7ffc24e17027e917cee8de353939c57fa1758a0a4f183c0ecfc97774
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:56Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17155
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/10500/04890489.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/10500/04890489.pdf)
+
+Manda o Governo da República Portuguesa, . pelo Ministro dos Negócios Estrangeiros, abonar à Embaixada de Portugal em Washington, com efeitos a partir de 1 de Abril de 1959, pela verba do n.º 4) do artigo 23.º do orçamento em vigor, as importâncias mensais abaixo indicadas, a fim “de ocorrer ao pagamento de salários ao pessoal assalariado em serviço naquela missão diplomática; ficando assim alterada, a partir daquela data, a Portaria n.º 17 009, de 24 de Janeiro de 1959, na parte respeitante à mencionada Embaixada:
+
+Dólares americanos Empregado encarregado dos serviços de imprensa Cr 605,00 Secretário . 351,00 Dactilógrato . 315,00 Dactilógrato . 300,00 Dactilógrafo . " 300,00 Motorista . 290,00 Empregado 220,00 Porteiro . 182,00
+
+Dólares . americanos Servente de limpeza . 77,00 Servente de limpeza. . 77,00 Jardineiro .. 50,00
+
+Total 2:778,00 Ministério dos Negócios Estrangeiros, 8 de Maio de 1959. — O Ministro. dos Negócios Estrangeiros, Marcello Gonçalves Nunes Duarte Mathias.
+
+(Não carece “de visto ou anotação do Tribunal | de

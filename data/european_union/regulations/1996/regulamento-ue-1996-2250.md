@@ -1,0 +1,153 @@
+---
+schema_version: '1.0'
+id: eu:celex:31996R2250:por
+title: Regulamento (CE) nº 2250/96 da Comissão de 25 de Novembro de 1996
+short_title: null
+summary: Regulamento (CE) nº 2250/96 da Comissão de 25 de Novembro de 1996 que altera o Regulamento (CE) nº 918/94, que estabelece
+  uma derrogação ao Regulamento (CEE) nº 778/93, que fixa as normas de qualidade para os tomates, no respeitante aos tomates
+  presos ao pedúnculo (tomate em cacho)
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1996/2250
+official_date: null
+publication_date: '1996-11-26'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 302 de 26.11.1996
+  number: '302'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/b8ed4373-bbd4-4193-8911-be7f2604b12a.0011.02/DOC_1
+entry_into_force_dates:
+- '1996-11-29'
+- '1997-01-01'
+end_of_validity_date: '1997-12-31'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31996R2250
+  eli: http://data.europa.eu/eli/reg/1996/2250/oj
+  oj: oj:JOL_1996_302_R_0016_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:31996R2250:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31996R2250
+  metadata_url: http://publications.europa.eu/resource/cellar/b8ed4373-bbd4-4193-8911-be7f2604b12a.0011
+  content_url: http://publications.europa.eu/resource/cellar/b8ed4373-bbd4-4193-8911-be7f2604b12a.0011.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:13Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-06T08:19:57.557+02:00'
+integrity:
+  source_sha256: 64c2005f8ae307a696f4605496afcedb3022f9db338a4ea4dc136d096d74a92c
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:13Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- legume de fruto
+- norma de comercialização
+- preparação para o mercado
+relationships:
+- type: amends
+  target: celex:31994R0918
+  label: null
+  source: http://publications.europa.eu/resource/cellar/8c3d87ab-3eeb-4e25-be42-34b3ecc46775
+  date: '1994-04-27'
+- type: based_on
+  target: celex:31972R1035
+  label: null
+  source: http://publications.europa.eu/resource/cellar/88c06a27-9606-4c44-956d-9a4b33cdb99e
+  date: '1972-05-20'
+- type: cites
+  target: celex:31995R2728
+  label: null
+  source: http://publications.europa.eu/resource/cellar/b9373899-bc5d-4db0-a44f-7d47d5aa3ff2
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:13Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# Regulamento (CE) nº 2250/96 da Comissão de 25 de Novembro de 1996
+
+REGULAMENTO (CE) Nº 2250/96 DA COMISSÃO de 25 de Novembro de 1996 que altera o Regulamento (CE) nº 918/94, que estabelece uma derrogação ao Regulamento (CEE) nº 778/93, que fixa as normas de qualidade para os tomates, no respeitante aos tomates presos ao pedúnculo (tomate em cacho)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) nº 1035/72 do Conselho, de 18 de Maio de 1972, que estabelece a organização comum de mercado no sector das frutas e produtos hortícolas (1), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 1363/95 da Comissão (2), e, nomeadamente, o nº 2 do seu artigo 2º,
+
+Considerando que o Regulamento (CE) nº 918/94 da Comissão (3), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 2728/95 (4), estabeleceu uma derrogação ao Regulamento (CEE) nº 778/83 da Comissão (5), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 1657/92 (6), no sentido de autorizar, por um período experimental, a comercialização de tomates presos ao pedúnculo (tomate em cacho) durante a campanha de 1994; que esse período foi estendido pelo Regulamento (CE) nº 2728/95 à campanha de 1996; que a campanha de comercialização do tomate, para um determinado ano, abrange o período de 1 de Janeiro a 31 de Dezembro;
+
+Considerando que se afigura oportuno inserir definitivamente as disposições que permitem autorizar a comercialização de tomate preso ao pedúnculo (tomate em cacho) no Regulamento (CEE) nº 778/83; que, no entanto, na pendência da entrada em vigor e da aplicação da reforma da organização de mercado no sector das frutas e produtos hortícolas frescos, é conveniente prorrogar o referido período experimental por mais uma campanha;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de gestão das frutas e dos produtos hortícolas,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1º
+
+No nº 1 do artigo 1º do Regulamento (CE) nº 918/94, o ano «1996», no primeiro trecho de frase, é substituído por «1997».
+
+###### Artigo 2º
+
+O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+É aplicável a partir de 1 de Janeiro de 1997.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 25 de Novembro de 1996.
+
+Pela Comissão
+
+Franz FISCHLER
+
+Membro da Comissão
+
+(1) JO nº L 118 de 20. 5. 1972, p. 1.
+
+(2) JO nº L 132 de 16. 6. 1995, p. 8.
+
+(3) JO nº L 106 de 27. 4. 1994, p. 5.
+
+(4) JO nº L 284 de 28. 11. 1995, p. 4.
+
+(5) JO nº L 86 de 31. 1. 1983, p. 14.
+
+(6) JO nº L 172 de 27. 6. 1992, p. 53.

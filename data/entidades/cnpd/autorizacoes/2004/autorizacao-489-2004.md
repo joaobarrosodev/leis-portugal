@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9078
 title: Autorização da CNPD n.º 489/2004
 short_title: null
-summary: MARIA HELENA VENÂNCIO MARTINS — Questionário, tese de doutoramento
+summary: '[nome] — Questionário, tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA HELENA VENÂNCIO MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 262/2004
 Autorização n° 489 /2004
 Introdução
-Maria Helena Venâncio Martins, Psicóloga, docente da Universidade do
+[nome], Psicóloga, docente da Universidade do
 Algarve, vem notificar um tratamento de dados relativo a um questionário, preparatório da sua tese de doutoramento, sobre factores que "favorecem os alunos com necessidades educativas especiais e que lhes permitam sucesso na aprendizagem académica e na vida social relacional".
 II) Descrição sintética da Declaração 1) Dados a tratar
 Pretende-se recolher no questionário uma série de dados que, na sua grande maioria, têm natureza de dados sensíveis.

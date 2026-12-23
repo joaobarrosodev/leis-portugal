@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15542
 title: Autorização da CNPD n.º 1656/2009
 short_title: null
-summary: António da Cunha Alves — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António da Cunha Alves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 4919/07
-AUTORIZAÇÃO N.° 1656 /2009 1. António da Cunha Alves veio notificar os tratamentos de videovigilância nas instalações do seu estabelecimento comercial. (Av. da Povoençan°45 - Areosa -
+AUTORIZAÇÃO N.° 1656 /2009 1. [nome] veio notificar os tratamentos de videovigilância nas instalações do seu estabelecimento comercial. (Av. da Povoençan°45 - Areosa -
 Viana do Castelo).
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no balcão e zona de atendimento.
@@ -98,7 +98,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António da Cunha Alves.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
@@ -117,7 +117,7 @@ DE PROTECÇÃO DE DADOS 6. Direito de acesso - Podendo o exercício do direito d
 9. A recolha de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 10. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 14 Abril 2009
-Ana Roque, Carlos Lobo, Helena António, Vasco Almeida (Relator), Luís Barroso,
+Ana Roque, Carlos Lobo, Helena [nome], Vasco Almeida (Relator), Luís Barroso,
 Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13473-1927-467193
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13473-1927-467193
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/07800/05730574.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:16:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1d6c199fdc8f78d6bebd976ae1333852fc924d69b1fa92faf373eba8bad1fabe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:16:31Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13473
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07800/05730574.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07800/05730574.pdf)
+
+Devendo por virtude do artigo 2.º do decreto com fórga de lei n.º 13:154, de 17 de Fevereiro de 1927, ser exercidas por meio de am eonselho administrativo as relações do Ministério da Marinha com o Ministério das Finanças ;
+
+Sendo lógico distribuir tal encargo ao conselho administrativo que funciona na Administração Central, que é o conselho administrativo da Inspecção da Marinha ;.
+
+Atendendo à multiplicidade de serviços que já incumbem ao mesmo conselho administrativo; .
+
+Usando da faculdade que me confere o n.º 2.º do ar-5Tá tigo 2.º do decreto n.º 12:740, de 2 de Novembro de
+
+1926, sob proposta do Ministro da Marinha:
+
+Hei por bem decretar:
+
+Artigo 1.º É aumentado ao efectivo do conselho administrativo da Inspecção da Marinha, e com carácter transitório, um vogal, oficial superior da administração naval, ao qual, e com exclusão de qualquer outro encargo ou responsabilidade a dentro do mesmo conselho admiuistrativo, incombirá:
+
+1.º Todo o expediente necessário à efectivação para o
+
+Ministério da Marinha das disposições do decreto com fôrça de lei n.º 13:154, de 17 de Fevereiro de 1927;
+
+2.º A fiscalização da aplicação dos fundos consignados às varias administrações de marinha em virtude do de-.
+
+creto citado e ajustamento das respectivas contas antes da sua remessa à 2.º Repartição da Direcção Geral da
+
+Contabilidade Pública.
+
+8 único. Poderá ser provido neste cargo um ofieial superior da administração naval do quadro auxiliar ou reformado, se o não houver disponível no quadro activo ou se, havendo-o, não convier a sua distracção de outro serviço.
+
+Art. 2.º O conselho administrativo da Inspecção da
+
+Marinha, já assistido do novo vogal, proporá superiormente as «Instruções» por que deverá reger-se o novo serviço. Até a sua aprovação superior vigorarão na parte aplicável e que não contrarie as disposições gerais sôbre contabilidade pública, a dontrina do decreto n.º 13:154 citado e a do presente decreto, as «Instruções» que foram publicadas para execução, no Ministério da Marinha, do decreto n.º 3:243, de 10 de Julho de 1917.
+
+Art. 3.º Ao novo vogal do conselho administrativo da Inspecção da Marinha é estabelecida a gratificação de comissão em terra de 908, constante da alínea k) da tabela do decreto n.º 9:820, de 18 de Junho de 1924, a O
+
+Impronsa Nactoxát be Lrssoa salvo caso da acumulação de cargos, em que terá aplicação. a doutrina do artigo 1.º do decreto n.º 9:280, de 11 de Dezembro de 1923.
+
+Art. 4.º E revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Marinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Abril de 1927. — ANTÔNIO ÓsCAR DE Fragoso Carmona — Jodo José Sinel de Cordes — Jaime Afreixo.

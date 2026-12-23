@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32026
 title: Autorização da CNPD n.º 5048/2011
 short_title: null
-summary: Marta Carapeto Amaral — Estudo Clinico
+summary: '[nome] — Estudo Clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Carapeto Amaral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1846/2011
 AUTORIZAÇÃO N.° 5048 12011
-Marta Carapeto Amaral, Ana Grilo, Ivone Silva e Lélita Santos notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o risco de desenvolvimento de ulceração digital em doentes com esclerose sistémica, utilizando, designadamente, videocapilaroscopia da prega ungueal.
+[nome], Ana Grilo, Ivone Silva e Lélita Santos notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o risco de desenvolvimento de ulceração digital em doentes com esclerose sistémica, utilizando, designadamente, videocapilaroscopia da prega ungueal.
 Serão incluídos no estudo os doentes com a patologia a receber acompanhamento médico nos centros participantes. As investigadoras no estudo solicitarão consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato electrónico.
 No "caderno de recolha de dados" não há identificação nominal dos titulares, sendo aposto um código de doente. A chave desta codificação só pode ser conhecida do médico assistente.
@@ -120,7 +120,7 @@ Dias úteis das 10 às 13 h 2
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Marta Carapeto Amaral, Ana Grilo, Ivone Silva e Lélita
+Responsável pelo tratamento: [nome]
 Santos
 Finalidade: Estudo observacional para avaliar o risco de desenvolvimento de ulceração digital em doentes com esclerose sistémica, utilizando videocapilaroscopia da prega ungueal.
 Categoria de Dados pessoais tratados: código do doente, código do hospital, dados demográficos (idade, sexo, raça, peso e altura), história da doença, história médica, resultados de exames, eventos adversos, pressão arterial, valor LVEF, ECG, medicação, condicionamentos cardio-vasculares, classificação pela New York Heart

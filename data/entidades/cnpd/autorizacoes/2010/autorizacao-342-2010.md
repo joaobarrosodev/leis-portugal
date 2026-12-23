@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21250
 title: Autorização da CNPD n.º 342/2010
 short_title: null
-summary: 'ISABEL MARIA COSTA SOARES — Projecto de investigação "Comportamentos de vinculação de tipo inibido e de tipo indiscriminado:
-  Comparação Multi-Nível"…'
+summary: '[nome] — Projecto de investigação "Comportamentos de vinculação de tipo inibido e de tipo indiscriminado: Comparação
+  Multi-Nível"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA COSTA SOARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 8904/2009
 AUTORIZAÇÃO N° 342 _ 12010
-Isabel Maria Costa Soares notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para identificar comportamentos perturbados de vinculação de tipo inibido e de tipo indiscriminado em crianças institucionalizadas: comparação multi-nível com perturbações do espectro do autismo e com o síndrome de Williams.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para identificar comportamentos perturbados de vinculação de tipo inibido e de tipo indiscriminado em crianças institucionalizadas: comparação multi-nível com perturbações do espectro do autismo e com o síndrome de Williams.
 Serão incluídas no estudo 200 crianças institucionalizadas, 30 com síndrome de Williams e 30 com perturbações do espectro do autismo com idades compreendidas entre os 3 e os 5 anos.
 • investigador no estudo solicitará consentimento informado aos representantes legais das crianças, aos cuidadores institucionais e aos directores das instituições.
 No âmbito deste projecto, pretende-se recolher dados relativos às crianças, ao cuidador institucional/mãe, à relação entre eles e à qualidade do contexto institucional/familiar.
@@ -103,7 +103,7 @@ Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Isabel Maria Costa Soares
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para identificar comportamentos perturbados de vinculação de tipo inibido e de tipo indiscriminado em crianças institucionalizadas: comparação multi-nível com perturbações do espectro do autismo e com o síndrome de Williams.
 Categoria de Dados pessoais tratados: das crianças - código do estudo, observações da criança com o seu cuidador institucional/mãe em situações lúdicas, que serão filmadas;
 entrevistas ao cuidador institucional/mãe e ao director de cada instituição; testes psicológicos para avaliaçao do desenvolvimento global da criança; análise dos registos médicos da consulta pediátrica de rotina do bebé relativamente ao peso, comprimento/estatura, perímetro cefálico, audição, visão, linguagem e vacinação; recolha de saliva do bebé, com vista a avaliar os níveis de cortisol e avaliação genética específica; monitorizar a actividade electroencefalográfica durante a visualização de estímulos emocionais. Dos directores - idade, sexo, habilitações literárias. Dos cuidadores institucionais - idade, sexo, habilitações literárias, n° de filhos, horário de trabalho, funções desempenhadas e n° de crianças a seu cargo na instituição.

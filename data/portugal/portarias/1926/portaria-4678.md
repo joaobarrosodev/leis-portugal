@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4678-1926-163588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4678-1926-163588
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/16700/09120912.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3514d659f57e6096c6fbf373f19d3d87cc170151f8797cfd6e23afddb4eae01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:30Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4678
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/16700/09120912.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/16700/09120912.pdf)
+
+Considerando que, contra o estabelecido no & único: do artigo 3.º da lei de 21 de Julho de 1899, relativa aoprocesso de concessão de assistência judiciária gratuita,. se tem no fôro adoptado por vezes o sistema de o escri-. rio do ofício a quem coube o processo no ano em que funcionou perante a comissão do assistência não ser aquele que acompanha o mesmo processo até final;
+
+Considerando que dessa prática ilegal resulta que o. escrivão do oficio seguinte que vier a funcionar perante a comissão de assistência terá de acumular o sen serviço com aquele quo lhe é enviado pelo ofício que cessou as. suas funções ;
+
+Considerando que ultimamente já nas varas cíveis da comarca de Lisboa so vai seguindo a praxe, que é a legal, de ser o escrivão que inicialmente recebe o processo quem segue todos os seus termos até final conclusão do mesmo, embora êle venha a sor concluído em época em que já tivessem cessado as funções do escrivão do ofício. a qaem competia funcionar perante a respectiva comis-. são de assistência judiciária;
+
+Considerando que convém obstar aos inconvenientes resultantes destas diversas formas do agir:
+
+O Govêrno da República Portuguesa, pelo Ministro da Justica e dos Cultos, determina: . e
+
+Que para exacto comprimento do disposto no § único do artigo 3.º da lei de 21 de Julho de 1899 os escrivães. e oficiais de diligências do ofício a quem competir funcionar perante a respectiva comissão de assistência judiciária c ao qual inicialmente os processos tiverem sido: entregues serão os competentes para praticarem todos. os actos e termos até final conclusão dos mesmos, embora êsses processos venham a ser concluídos em épocaem que já tiverem cessado as funções dêsse ofício junto da voferida comissão.
+
+Paços do Govêrno da República, 31 do Julho de 1926. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.

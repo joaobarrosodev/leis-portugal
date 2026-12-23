@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24575
 title: Autorização da CNPD n.º 3457/2010
 short_title: null
-summary: CARLOS ALBERTO DE BRITO PAIXÃO — Videovigilância - Instalações - Rua Fernão Magalhães - Lisboa
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS ALBERTO DE BRITO PAIXÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 7774/08
 AUTORIZAÇÃO N.° 3457
 /2010
-Carlos Alberto de Brito Paixão veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Rua Fernão Magalhães, n.º16, em
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada]
 Lisboa.
 O sistema é constituído por duas câmaras e o responsável pelo tratamento declarou que as mesmas «não visionam propriedades de terceiros, apenas a via pública».
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ Em face da finalidade, o tratamento deve apresentar-se como adequado, pertinente
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, a câmara fixa deve ser recolocada de forma a não captar a via pública mas apenas a porta principal de entrada da moradia. A câmara rotativa que efectua 'rondas periódicas no exterior da habitação' deve ser retirada.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Carlos Alberto de Brito Paixão 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -129,7 +129,7 @@ Dias úteis das 10 às 13 h 3 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Ana Roque, Carlos Lobo (Relator), Helena Delgado António, Vasco Almeida, Luís
+Ana Roque, [nome] Lobo (Relator), Helena Delgado António, Vasco Almeida, Luís
 Barroso, Luís Paiva de Andrade
 Silvere
 Luís Lingnau da Silveira (Presidente)

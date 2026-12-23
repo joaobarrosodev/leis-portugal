@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48534
 title: Autorização da CNPD n.º 8386/2012
 short_title: null
-summary: Margarida Maria Carvalho de Figueiredo Ferreira Braga — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Margarida Maria Carvalho de Figueiredo Ferreira Braga'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 8386 12012
 I. Do Pedido
-Margarida Maria de Carvalho Figueiredo Ferreira Braga notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caraterização de "Estados de Humor, Hipertensão e Lesão de Orgão".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caraterização de "Estados de Humor, Hipertensão e Lesão de Orgão".
 Serão incluídas no estudo aproximadamente trezentas e cinquenta mulheres entre os trinta e cinco e os sessenta e cinco anos de idade, aleatoriamente selecionadas, através da base de dados SINUS, da população que recorre aos cuidados de saúde primários.
 A participação no estudo consiste na recolha de dados da história clínica dos doentes, avaliação clínica, variáveis psicossociais, história familiar, estatuto socioeconómico, qualidade de vida, assim como na recolha de amostras biológicas.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada junto da equipa de investigação.
@@ -119,7 +119,7 @@ DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Margarida Maria de Carvalho Figueiredo Ferreira Braga
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caraterização de doentes e da doença, os obstáculos aos cuidados de saúde e a qualidade de vida das mulheres seropositivas em Portugal.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, estado civil, número de filhos, estatuto socioeconómico, literacia), história clínica, medicação, resultados de meios complementares de diagnóstico, hábitos de sono, tabágicos e de consumo de álcool, avaliação psicológica (personalidade, estado emocional, estado cognitivo, traços de personalidade, escala de ansiedade e depressão, estado afetivo, qualidade de vida, qualidade do sono, e stress), saúde sexual, história familiar de saúde, parâmetros clínicos, suporte social e amostras biológicas e suas análises laboratoriais.
 Entidades a quem podem ser comunicados: Não há.

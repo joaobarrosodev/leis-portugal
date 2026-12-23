@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98733
 title: Autorização da CNPD n.º 12614/2016
 short_title: null
-summary: Alexandre Miguel Pais Martins Baptista — Prescrição medicamentosa eletrónica
+summary: '[nome] — Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alexandre Miguel Pais Martins Baptista'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.° 7554/2016 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 12614|2016 1 - O Pedido
-Alexandre Miguel Pais Martins Baptista notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados são apenas os necessários à execução da prescrição médica.
 Os dados são recolhidos de forma direta e presencial.
@@ -128,7 +128,7 @@ Quanto à conservação dos dados, os processos clínicos e demais documentos de
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da LPDP, a Comissão
 Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Alexandre Miguel Pais Martins Baptista
+Responsável: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

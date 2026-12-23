@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54246
 title: Autorização da CNPD n.º 3903/2013
 short_title: null
-summary: LUÍS FILIPE DA COSTA OLIVEIRA ANTUNES — Videovigilância - Instalações - Rua Passos Manuel - Porto
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS FILIPE DA COSTA OLIVEIRA ANTUNES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. 9357/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 3YO3 12013
-Luís Filipe da Costa Oliveira Antunes veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Passos Manuel, 71, 3.1 sala 25, 4000-385 Porto)
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara na entrada do consultório e sala de espera.
 Através da deliberação n.º 61/2004, de 19 de abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho.
 Não se autoriza a recolha de imagens na sala de espera, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais. Contudo, a CNPD ressalva a possibilidade de recolocação da câmara para que se capte apenas a entrada do consultório sem que se recolha imagens da sala de espera.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Luis Filipe da Costa Oliveira Antunes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -
@@ -137,7 +137,7 @@ DE PROTECÇÃO DE DADOS
 Notificada a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA, e a mesma nada tendo dito no prazo estabelecido, determina-se converter o projeto de autorização de 19 de março de 2013 na presente autorização.
 Lisboa.21 Amaio de 2013
 Ana Roque (Relatora), Carlos Lobo, Helena António, Vasco Almeida, Luís Paiva de
-Andrade, Luis Barroso,
+Andrade, [nome] Barroso,
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7689-1921-510408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7689-1921-510408
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/17500/10751076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de2e8d77b815db172c5d2430727480dd919d3c6384fe80838fff92457e1094ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:27Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7689
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17500/10751076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17500/10751076.pdf)
+
+Tendo sucedido levantarem-se dúvidas, aliás improcedentes, sôbre as normas e atribuições da fiscalização sanitária dos géneros alimentícios, cuja organização e exercício estão especialmente pautados pelo decreto de 23 de Agosto de 1902 e instruções executivas de 29 de Novembro do mesmo ano, confirmadas pelo $& 1.º do artigo 2.º do decreto de 22 de Julho de 1905, dúvidas de que por vezes têm resultado embaraços postos ao andamento regular dos respectivos processos:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º A fiscalização sanitária dos géneros alimentícios dependente da Direcção Geral de Saúde, do Ministório do Trabalho, continua a reger-se pelas estipulações do decreto de 23 de Agosto de 1902 e mais disposições subsequentes dêle derivadas.
+
+8 1.º Das amostras colhidas por essa fiscalização, aquela que se destinar a análise laboratorial será remetida ao laboratório competente apenas com um número de ordem e o carimbo da repartição remetente, sem a designação da pessoa ou do estabelecimento de que provém ou qualquer outras indicações de procedência, salvo o caso dos artigos que são já vendidos ao consamidor em recipientes fechados e rotulados. .
+
+& 2.º O Instituto Central de Higiene de Lisboa e o Laboratório de Higiene do Pôrto continuarão a satisfazer
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

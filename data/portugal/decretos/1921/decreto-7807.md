@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7807-1921-578565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7807-1921-578565
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/23000/13551355.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3f988c1b675f818bef093bc5a8b4c4eb29276f83ae1ece78b76abe43da221fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:07Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23000/13551355.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23000/13551355.pdf)
+
+Tendo sido, pelo decreto n.º 7:776, de d do corrente mês de Novembro, dispensado o exame final aos cabos artilheiros matriculados no presente ano no curso para sargentos, na Escola Prática de Artilharia Naval, que obtiveram classificação para serem considerados aptos para exame; e
+
+Considerando que os primeiros artilheiros matriculados na mesma Escola, no curso para cabos artilheiros, se encontram em condições análogas àquelas que deram motivo à ser dispensado o exame final dos referidos cabos:
+
+Hei por bem, sob proposta do Ministro da Marinha, tendo sido prêviamente ouvido o Conselho Escolar da Escola Prática de Artilharia Naval, decretar:
+
+Artigo 1.º Aos primeiros artilheiros matriculados no currente ano no curso para cabos artilheiros que, por virtude da sua classificação final, tenham sido considerados aptos para exame, é dispensado 0 exame final, sendo a classificação do curso feita pelas médias obtidas,
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+Paços do Govêrno da República, 16 de Novembro de 1921. — AntTÓNIO JOSÉ DE ALMEIDA — João Manel de Carvalho.

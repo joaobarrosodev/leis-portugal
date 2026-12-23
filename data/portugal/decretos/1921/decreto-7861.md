@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7861-1921-579149
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7861-1921-579149
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a217fc1fc0e8abdfb83a97b44ef6d5b02fd101c58a4f4774294ba49595eb0684
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:57Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7861
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+
+Tendo-se reconhecido que a frequência das Escolas Primárias Superiores de Braga, Castelo Branco, Coimbra, Evora, Faro, Guarda e Viseu exige um quadro de pessoal maior do que o fixado no decreto n.º 7:802;
+
+Considerando que as referidas cidades são centros de população que asseguram a actual fregiência ;
+
+avido o Conselho de Ministros: hei por bom deeretar, para valer como lei, o seguinte:'
+
+Artigo 1.º O quadro do pessoal docente das Escolas Primárias Superiores de Braga, Castelo Branco, Coimbra, Evora, Faro, Guarda e Viseu passará a ser organizado da seguibte forma:
+
+1.º, 2.º e 3.º grupos — três professores em cada grupo; 4.º e 5.º grupos — um professor em cada grupo.
+
+Art. 2.º O quadro do pessoal menor das Escolas a "que se refere o artigo anterior é aumentado de dois serventes, sendo dêstes um pelo menos do sex6 feminino.
+
+Art. 3.º Nos lugares de professores e empregados menores criados por êste decreto serão providos de preferência os funcionários que por virtude das disposições do deereto n.º 7:802, de 14 de Novembro de 1921, seriam colocados na situação de disponibilidade.
+
+Art. 4.º Fica em vigor o decreto n:º 7:802, de 14 de Novembro de 1921, com as alterações consignadas no presente decreto.
+
+O Presidente do Ministério q Ministro do Interior é os Ministros das demais Repartições assim o tenha entendido o façam executar. Paços do Govêrno da República, 2 de Dezembro de 1921. ANTÓNIO José DE ALMEIDA — Carlos Henrique da Silva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso — João E. Pinto de Magalhães -—- João Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho, '

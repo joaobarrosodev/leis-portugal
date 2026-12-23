@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8043-1922-569756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8043-1922-569756
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/03900/01700170.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3a8192fbcb224cd72ce11f4501e4ab1e2dc10d88f7a344cda4f0ab337c16a65a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:20Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8043
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03900/01700170.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03900/01700170.pdf)
+
+Considerando ter a oxporiência demonstrado de um modo claro ser necessário proceder com urgência à revisão da organização actual dos serviços do Ministério das Colónias, aprovada pelo decreto n.º 7:029, de 16 de
+
+Outubro do 1920; o
+
+Considerando que essa revisão tem de abranger os serviços de quást todos os organismos que fancionam junto do mesmo Ministério, incluindo os serviços das auditorias e da Auditoria Geral, organizada por decreto n.º 7:182ºde 18 de Novembro de 1920;
+
+Considerando que é de toda 'a conveniência que antes de feita essa revisão se não publiquem quaisquer medi-
+
+VOC EAR MR ra ca rear plo AAA nr ATA das que possam dificultá-la ou contrariá-la na sua justa orientação;
+
+E considerando finalmente que o artigo 3.º da lei n.º 954, de 22 de Março de 1920, dá ao Govêrno a faculdado de suspender, no todo ou em parte, a execução do qualquer diploma com fôrça do lei, que determine despesa, quando não tenham sido criadas e realizadas receitas compensadoras;
+
+Usando da faculdade que me confere o artigo 3.º da lei n.º 1:005, de 7 de Agosto de 1920, que alterou a Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Cclónias, decretar o seguinte:
+
+Artigo 1.º Ficam suspensas e sem efeito todas as disposições contidas no decreto n.º 8:012, do 3 de Fevereiro do corrente ano.
+
+Art. 2.º Esto decreto entra desde já em vigor.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 23 de Fevereiro de 1922. — AxTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Albano Augusto Portugal Durão — António Xavier Correia Barreto — Vítor Hugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto — Alberto Rodrigues Gaspar — Augusto Pereira Nobre — Fasco Borges-- - Ernesto Júlio Navarro.

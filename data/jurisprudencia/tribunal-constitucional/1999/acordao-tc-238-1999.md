@@ -233,7 +233,7 @@ Mas existe ainda uma outra circunstância que resulta dos documentos juntos ao p
 
 Se se observar a folha de pagamento relativa ao mês de Dezembro de 1989 – na qual se verificou o erro – com um mínimo de atenção e mesmo sem se recorrer a outros elementos, facilmente se verificará que não era verosímil pagar-se 17 500$00 a cada estagiário, relativamente a todo o mês de Dezembro e 59 333$00, relativamente a apenas 11 dias de Setembro. Visto objectivamente, o erro ronda, assim, salvo o devido respeito, a quase grosseria jurídica.
 
-Por outro lado, o Despacho de 17.10.89, lavrado na Informação de Serviço nº 755/SE/89, e junto aos autos pelo recorrente Joaquim A. Osório Alves de Castro, só autorizou a atribuição das fracções das bolsas mensais a partir de 9 de Outubro de 1989, pelo que nenhum pagamento relativo a Setembro do mesmo ano deveria ser feito sem novo Despacho. Mais um factor, pois, que, se não pode ser atendido para acentuar a ilegalidade da despesa, uma vez que só agora foi trazido ao processo, também em nada abona a favor da relevação da responsabilidade.
+Por outro lado, o Despacho de 17.10.89, lavrado na Informação de Serviço nº 755/SE/89, e junto aos autos pelo recorrente [nome], só autorizou a atribuição das fracções das bolsas mensais a partir de 9 de Outubro de 1989, pelo que nenhum pagamento relativo a Setembro do mesmo ano deveria ser feito sem novo Despacho. Mais um factor, pois, que, se não pode ser atendido para acentuar a ilegalidade da despesa, uma vez que só agora foi trazido ao processo, também em nada abona a favor da relevação da responsabilidade.
 
 Improcede, assim, também a conclusão das alegações dos recorrentes relativa à relevação da responsabilidade financeira."
 

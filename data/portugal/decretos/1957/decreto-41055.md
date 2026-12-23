@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41055-1957-650969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41055-1957-650969
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/07600/03770378.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7493cb1dab5f5e3345bbca14e73f72a2e28b97f57b91370bddc4f556024331e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:59Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41055
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/07600/03770378.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/07600/03770378.pdf)
+
+Considerando que foi adjudicada a Amaro & Mota, L.º*, a execução das «Obras da frente marginal da cidade de Lagos»;
+
+Considerando que os trabalhos da referida empreitada, como se verifica do respectivo caderno de encargos, abrangem os anos económicos de 1957, 1958 e 1959;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1997;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizadas a Direcção-Geral dos Serviços Hidráulicos e a Junta Autónoma dos Portos de Barlavento do Algarve a celebrar o contrato com Amaro & Mota, L.“, para execução da empreitada das «Obras da frente marginal de Lagos», pela importância de 7:771.304$, acrescida de 2:228.696$, para ocorrer a previsíveis aumentos das quantidades de trabalho constantes do projecto na parte da empreitada a Lquidar, nos termos do caderno de encargos, por quantidades de trabalho efectivamente executadas.
+
+§ único. Da importância limite do contrato a celebrar corresponderão:
+
+A Direcção-Geral dos Serviços Hidráulicos . . cc cc. 6:000.000$00 A Junta Autónoma dos Portos de
+
+Barlavento do Algarve . 4.:000.000$00 Art. 2.º Seja qual for o valor das obras a realizar, só poderão ser despendidas com pagamentos relativos às obras executadas, por virtude do contrato, as Importâncias abaixo indicadas, ou o que se apurar como saldo dos anos anteriores:
+
+Direcção-Geral 3 unta Autónoma dos dos Portos do Bar-Widrhulicos alento 1957. 2:300.000$00 1:000.000$00 1958 . 2:300.000$00 1:500.000$00 1959. 1:400.000$00 1:500.000$00 § único. As importâncias a despender em cada ano acrescem os saldos dos anos anteriores.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 3 de Abril de 1957. — Francisco Hrerxo Craveiro Lores — Antómio de Oliveira, Salazar — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira — Manuel Gomes de Araújo.

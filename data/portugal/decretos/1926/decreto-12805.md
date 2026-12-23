@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12805-1926-143097
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12805-1926-143097
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/27700/21662166.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 408870661756770a42d568b85a352f4e4c2447fa5907ed2645d7e06b31299f63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:31Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27700/21662166.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27700/21662166.pdf)
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, para valer como lei, o seguinte :
+
+Artigo 1.º É aberto no Ministério das Finanças e a favor do mesmo Ministério um crédito especial da quantia de 397.069$15, que irá reforçar a verba de 8:237.432$94 inscrita no respectivo orçamento, aprovado para O corrente ano económico, no capítulo 22 “-B, artigo 99.º-C, sob a rubrica «Instituto de Seguros Sociais Obrigatórios e de Previdência Garal — Subsídio para auxiliar as despesas a cargo do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral».
+
+§ único. A referida importância de 397.069$15 é descrita com a seguinte discriminação e sub-rubricas:
+
+Casa Pia de Évora
+
+Subsídio para a manutenção de 200 alunos, como dispõe o regulamento de 27 de Outubro de 1836, a que se refere o decreto da mesma data +... «. 200.000$00 Para reparações no edifício da mesma Casa Pia (secção masculina) e convento novo (secção feminina) 70.000$00 Para pagamento do deficit de gerência do mesmo estabelecimento, apurado em 31 de Agosto de 1926 127069315
+
+397.069$15 Art. 2.º É adicionada à verba de 8:678.919$38, que constitui o capítulo 8.º, artigo 3.º, do orçamento da re-“ceita do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, decretado para o corrente ano económico, a aludida quantia de 397.069$15.
+
+§ único. É inscrita no 'capítulo 11.º, em novo artigo numerado 28.º-A, de idêntico orçamento de despesa do "mesmo Instituto, a citada quantia de 397.069$15 com a discriminação e sub-rubricas que constam do § único do “artigo 1.º dêste decreto.
+
+Art. 3.º Fica revogada a legislação em contrário. . Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+“” Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Novembro de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Fodrigues — Abílio Augusto Valdês de Passos e Sousa — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pe

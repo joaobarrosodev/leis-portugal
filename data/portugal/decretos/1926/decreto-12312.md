@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12312-1926-160109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12312-1926-160109
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/20500/13171317.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6bfefaa3b2ebfef320a1e59f6ccacdcc909d9d59eda4f034f662f62e38c96c14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:52Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12312
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20500/13171317.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20500/13171317.pdf)
+
+Considerando que no presente momento se impõe um cuidado policiamento no distrito da Horta, devido às circunstâncias em que êsse distrito se encontra por motivo do terremoto, que assolou uma grande parte da sua área, o Govêrno da República Portuguesa, por proposta do Ministro do Interior, há por bem decretar o seguinte:
+
+Artigo 1.º Provisôriamente, e emquauto subsistirem as circunstâncias em que se encontra o distrito da Horta, devido ao terremoto que assolou grande parte da sua área, fica o Governador Civil respectivo autorizado a fazer alistar até quinze indivíduos da classe civil que satisfaçam às condições previstas no decreto n.º 9:790, . de 12 de Junho de 1924, para transitoriamente prestarem serviço no corpo de polícia do referido distrito, é aos quais serão abonados vencimentos e melhorias como guardas de 2.º classe.
+
+§ único. Estes guardas serão dispensados do serviço logo que terminem as circunstâncias anormais em que o distrito da Horta se encontra nêste momento.
+
+Art. 2.º As despesas com os vencimentos dêstes guar-' das serão satisfeitas por fôrça do decreto n.º 12:240, de 31 de Agosto último, abrindo um crédito de 2:000.000$ no Ministério das Finanças para ocorrer às despesas dérivadas do referido. abalo sísmica. o “ Art. 3.º Fica revogada a legislação em contrário, Os Ministros do Interior e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Setembro de 1926. -- António Oscar de Eragoso Carmona — Jaime Afretxo — João José Sinel dê

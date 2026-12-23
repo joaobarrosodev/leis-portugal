@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25257-1935-377348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25257-1935-377348
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/08800/05210522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64fa7e6db0bc648d2e613a2040d0e1ab26803e0ba6d708c810098247e09730c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:13Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25257
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08800/05210522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08800/05210522.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição,-o Govêrno decreta e eu promulgo o seguinte:
+
+E definitivamente cedido à Junta de Freguesia da Conceição, concelho de Tavira, distrito de Faro, o edifício conhecido pelo nome de «Casa do sacristão» e seu quintal, a fim de aí ser instalada a Casa do Povo, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 7003, que serão pagos à Comissão Jurisdicional dos Bens Caltuais, directamente ou por intermédio da comissão sua delegada no concelho de Tavira, logo após a publicação do presente diploma, que ficará sem efeito, não sendo devida qualquer indemnização ou restituição à entidade cessionária, se esta não pagar a quantia estipulada no prazo marcado ou se der ao edifício cedido aplicação diversa da que fica consignada.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Abril de 1935. AxTÓNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior.

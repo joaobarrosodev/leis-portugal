@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10192
 title: Autorização da CNPD n.º 40/2001
 short_title: null
-summary: MANUEL DESIDÉRIO FIALHO — Acesso a dados pessoais
+summary: '[nome] — Acesso a dados pessoais'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL DESIDÉRIO FIALHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc 294/00
 Autorização n.° 40/01
 A Comissão de Acesso aos Documentos Administrativos (CADA) enviou à
 Comissão Nacional de Protecção de Dados (CNPD) a questão que lhe foi colocada pelo
-Hospital de Garcia de Horta no sentido de saber se poderia fornecer os dados pessoais de um dos seus doentes a um Advogado (o Senhor Dr Manuel Desidério Fialho), respondendo a um pedido formulado por este, sendo o mesmo considerado pelo próprio
+Hospital de Garcia de Horta no sentido de saber se poderia fornecer os dados pessoais de um dos seus doentes a um Advogado (o Senhor Dr [nome]), respondendo a um pedido formulado por este, sendo o mesmo considerado pelo próprio
 Hospital como «um terceiro não autorizado». Os dados em questão são a morada de uma doente deste hospital (a Senhora D. Luciana Assunção Dias Gomes), que tem recorrido à urgências e consultas no mesmo. Segundo informa o Hospital, a informação referente à identificação dos doentes encontra-se em suporte informatizado.
 A CNPD notificou, nos termos do art. 100.° CPA, o projecto de autorização ao
 Hospital de Garcia de Horta, que entendeu não se pronunciar. Por isso se delibera agora, em definitivo, nos termos e fundamentos que se seguem:

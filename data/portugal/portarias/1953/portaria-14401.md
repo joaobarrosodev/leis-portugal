@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14401-1953-643277
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14401-1953-643277
+  content_url: https://files.diariodarepublica.pt/1s/1953/05/10900/07790780.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:51:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f2ffda2ff0c8b2cbebd4911d001764c41edc6a13decb1bcdf7d9d7acfc3566d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:51:44Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14401
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/10900/07790780.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/10900/07790780.pdf)
+
+Nos termos e para efeito do disposto no artigo 2.º do Decreto-Lei n.º 39 138, de 18 de Março último: manda o Governo da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Os concelhos em que pelo Estado é subsidiada a construção de nitreiras, nos termos do artigo 1.º do Decreto-Lei n.º 39 138, de 18 de Março de 1953, serão designados em cada ano económico por despacho do Ministro da Economia, sob proposta da Direcção-Geral dos Serviços Agrícolas.
+
+2.º A Direcção-Geral dos Serviços Agrícolas comunicará aos grémios da lavoura dos concelhos designados de harmonia com o número anterior qual o prazo em que devem receber a inscrição dos agricultores que desejem beneficiar das disposições desta portaria.
+
+3.º A importância dos subsídios será fixada no início do «ano para cada região por despacho do Ministro da Economia, sob proposta da Direcção-Geral dos Servigos Agricolas. ,
+
+4.º O subsídio será pago através do grémio da lavoura, quando exista, depois de concluída a construção e de esta se considerar aprovada pelos técnicos do organismo regional competente da Direcção-Geral dos Serviços Agricolas.
+
+5.º O recibo, assinado pelo agricultor, deve incluir a declaração de que aceita as condições impostas pelo Estado para a concessão do subsídio, designadamente a de que se compromete a utilizar regularmente a nitreira durante cinco anos, restituindo ao Estado um quinto do valor do subsídio por cada ano em que, sem motivo justificado, confirmado pelo organismo regional competente da Direcção-Geral dos Serviços Agrícolas, deixe de o fazer.
+
+6.º No caso de as possibilidades orçamentais não permitirem a concessão de subsídio a todos os inscritos em determinado ano económico, a ordem de precedência será estabelecida por despacho ministerial, sob proposta fundamentada dos serviços, aguardando os que excederem as disponibilidades financeiras o ano econômico seguinte, em que terão preferência.
+
+7.º Ao agricultor a quem se conceda subsídio será fornecido um projecto da nitreira indicada para o seu caso e prestada assistência técnica compatível com as actuais possibilidades,
+
+8.º As nitreiras subsidiadas pelo Estado devem obedecer às condições indicadas pelos técnicos dos organismos regionais da Direcção-Geral dos Serviços Agrícolas, obrigando-se o construtor a acatar as suas recomendações.
+
+9.º O pavimento das nitreiras poderá ser construído de betonilha, tijolo, blocos de cimento, paralelepípedos, lajes ou calçada à portuguesa e será devidamente impermeabilizado com argamassa rica de cimento.
+
+10.º Cada nitreira terá de ser dotada pelo menos com uma fossa para recolha do chorume e uma bomba para rega do estrume.
+
+11.º No corrente auo será subsidiada a construção de nitreiras nas áreas da Ii é XIV regiões agrícolas, definidas no artigo 74.º do Decreto-Lei n.º 27 207, de 16 de Novembro de 1936, e nos termos dos números seguintes:
+
+12.º Só será subsidiada a construção de nitreiras cuja plataforma tenha uma superfície útil compreendida entre 15 m? e 300 m?2.
+
+13.º As nitreiras cobertas só serão subsidiadas na área da II região agrícola e apenas até ao limite máximo de 50 m? de plataforma, devendo a cobertura ser de telha, fibrocimento, zinco, abobadilha de tijolo ou cimento armado.
+
+14.º Os subsídios, calculados por escalões, serão concedidos de harmonia com a tabela seguinte :
+
+Ároa úul Nitrolras Nitreiras da plataforma impormeabiliznda descobertas cobortas
+
+Metros quadrados Escudos por mº Escudos por mº De 15a 50........ . 40500 100500 De 513100. .......: 30500 -
+
+De 1012200. ........ 15800 -
+
+De 2013300. ........ 5800 -
+
+Assim, para o máximo de 300 m? de plataforma descoberta o subsídio será de:
+
+50m? a 40500 . . .... 2.000$00 50m? a 305800 . . .... 1.500$00 100mº a 15800 . . ... 1.500$00 100m? a 5800 .. 500800 Área total 300 mº — subsídio total. . . . 5.500$00 Ministério da Economia, 25 de Maio de 1953. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

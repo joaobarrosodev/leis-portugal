@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11323-1925-203423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11323-1925-203423
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26100/18061806.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1468881cb461206e6919af25a556af976718e22bb30aea62b783ec1714bb41d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:20Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11323
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26100/18061806.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26100/18061806.pdf)
+
+Com fundamento no disposto no § único do artigo 1.º do decreto n.º 11:054, de 1 de Setembro de 1925: hei por bem, sob proposta dos Ministros dos Negócios Estrangeiros e do Comércio e Comunicações, tendo onvido o Conselho de Ministros, decretar que da proposta orçamental do Ministório do Comércio e Comunicações maúdada vigorár para o ano econômico de 1925-1926 seja transferida do capítulo 16.º, «Caminhos de Ferro do Estado», artigo 154.º, «Pessoal adido», para a proposta orçamental do Ministório dos Negócios Estrangeiros para o mesmo ano económico, a importância de 5.476$80, cóm consignação ao pagamento dos vencimentos de um segundo oficial adido da administração geral dos referidos caminhos de ferro prestando serviço neste último Ministério, devendo as quantias de 4.095$ e 2103, respectivamento do vencimento de categoria e diuturnidade, ser adicionadas ao capitulo 4.º, artigo 22.º, «Pessoal» além do quadro e adido», e a de 1.171$80 à terceira das rubricas do artigo 33.º do capítulo 9.º, «Melhorias de vencimentos ao pessoal interno».
+
+O presente decreto será publicado imediatamente ao sem registo na Direcção Geral da Contabilidade Pá-
+
+O Presidente do Ministério » Ministro do Interior o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 7 de Dezembro de 1925. — ManuzL TerxemAa Gomes — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — António Alberto Torres Garcia — José Esteves da Conceição Mascarenhas — Fernando Augusto ereira da Silva — Vasco Borges — Nuno Simões — Ernesto Maria Vieira da Rocha — João José da Conceição Camoesas — Manuel Gaspar de Lemos.
+
+a MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

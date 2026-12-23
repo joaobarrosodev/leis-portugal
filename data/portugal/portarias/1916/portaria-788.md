@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/788-1916-269459
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/788-1916-269459
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/19700/09160916.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa7f2f81411088a8a5c34324bc6938d1b66a68138033a6884ddb7efa387d8826
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:45Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 788
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19700/09160916.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19700/09160916.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que seja pôsto em execução no concurso para admissão do artífice caldeireiro para a Escola Prática de Torpedos e Electricidade, a que se refere o decreto n,º 2:456 de 19 de Junho do corrente ano, o programa que faz parte desta portaria e baixa assinada pelo contra-almirante, major generál da armada.
+
+Paços do Govêrno da República, 28 de Setembro de 1916. — O Ministro da Marinha, Vítor Hugo de Azevedo Coutinho.
+
+Programa para 0 concurso para a admissão do artífice caldeireiro para à pero Prática de Torpedos e Electricidade a que se refere a portaria esta daia :
+
+1.º Os concorrentes a caldeireiros de cobre para a Escola Prática de Torpedos e Electricidade serão interrogados sôbre tados os trabalhos da sua especialidade e tambêm sóbre os trabalhos mais usuais da especialidade de caldeireiros de ferro.
+
+2.º Os concorrentes comprovarão a sua aptidão profissional pela execução de trabalhos indicados pelo júri, nas oficinas do. caldeireiros de cobre e de ferro do Arsenal de Marinha.
+
+3.º O júri para êsses exames será composto de-um en: genheiro naval e dois maquinistas navais, um dos quais será indicado pelo comando da Escola Prática de Torpedos o Electricidade, Este júri será auxiliado pelos oficiais dirigentes, mestres e contramestres das respectivas oficinas,. podendo ser ouvidos agentes técnicos.se for.convehiente.
+
+4.º Serão condições de preferência, satisfeitas as. dis, posições déste programa e as outras indicações do decreto n.º 2:456. de 19 de Junho último:
+
+2) Ter os três primeiros anos do curso dama: das es. colas industriais ou equivalente; |
+
+&) Possuir conhecimentos sôbre geometria, desenho geométrico, elaboração de orçamentos e aritmética, que tenham aplicação aos trabalhos práticos de ariífices caldeireiros.
+
+Majoria General da Armada, 28 de Setembro de 1916, — lvaro da Costa Ferreira, contra-almirante; major -gene-Pal da armada,

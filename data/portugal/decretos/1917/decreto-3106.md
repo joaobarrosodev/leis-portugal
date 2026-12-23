@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3106-1917-270628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3106-1917-270628
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/06400/03120312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f26cd5a597ad9d03519bc0350fea2945ea99c8ea7d03e5a06e2b2609afbc2480
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:44Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3106
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06400/03120312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06400/03120312.pdf)
+
+Tornando-se necessário alterar algumas das disposições contidas nas instruções a que se refere o decreto n.º 2:865, de 80 de Novembro de 1916, para convenientemente serem assegurados os indispensáveis meios de subsistência para as famílias dos oficiais, praças e fancionários civis em campanha, tendo em vista o que me foi proposto pelo Ministro da Guerra: hei por bem, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo único. O n.º 12.º das instruções para o abôno de vencimentos e pensões dos militares e funcionários civis em campanha, a que sê refere o decreto n.º 2:865, de 80 de Novembro de 1916, passa a ser assim rediido:
+
+é «Os vencimentos de tempo de paz, dos oficiais e praças em campanha, serão abonados pelas unidades de depósito e entregues como pensão, líquida de descontos, às pessoas do saas famílias, compreendidas nos graus de parentesco descritos nas elineas «) a e) do artigo 19.º do decreto n.º 2:498, de 11 de Julho de 1916, observando-se a ordem desta descrição quando haja conhecimento de que as indicadas pessoas de família estavam a seu cargo exclusivo, devendo sempre ser assim consideradas a mulher, filhas solteiras de qualquer idade e filhos varões atê os 16 anos. Só no caso de não existirem parentes nas condições referidas, poderão as pensões ser pagas a pessoas estranhas à família, sendo mensalmente depositados na Caixa Económica Portuguesa, ou nas suas delegações, em nome dos interessados, os vencimentos dos oficiais e praças que não houverem feito declaração alguma sôbre a sua entrega. O procedimento que, para efeito desta disposição, fica atribuido aos conselhos administrativos ou unidades de depósito, só se torna obrigatório quando haja reclamação de parte dos interessados, devendo, em caso contrário, observar-se 0 que as respeotivas declarações indicarem e efectuar-se o depósito quando não exista reclamação ou declaração».
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 24 de Abril de 1917. — BeRNARDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luís Vieira Soares — Praneisco José Fernandes dosia — Joaquim Pedro Martins — António Maria da iva. ego
+
+Rectificação
+
+No regulamento geral do serviço de saúde da Sociedade Portuguesa da Cruz Vermelha, publicado no Diário do Govêrno de 21 do corrente, no & 1.º do artigo 3.º, p. 307, linha 12, onde se l8: «um oficial médico do activo», deve ler-se: «um oficial médico dos quadros permanente ou miliciano»; e no § 2.º do mesmo artigo, dita página, linha 17, onde se lê: «trimestralmente», deve ler-se: «trienalmente».

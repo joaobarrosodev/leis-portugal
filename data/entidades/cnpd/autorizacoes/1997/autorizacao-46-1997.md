@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10753
 title: Autorização da CNPD n.º 46/1997
 short_title: null
-summary: HENRIQUE DOS SANTOS SILVA — Base de dados, gestão de clientes, análises laboratoriais
+summary: '[nome] — Base de dados, gestão de clientes, análises laboratoriais'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HENRIQUE DOS SANTOS SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc. N° 234/97
-AUTORIZAÇÃO N° 46/ 97 1. O Laboratório de Análises Clínicas Dr. Henrique dos Santos Silva veio requerer
+AUTORIZAÇÃO N° 46/ 97 1. O [nome] veio requerer
 Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de analises laboratoriais.
 A informação de identificação do cliente é recolhida quando este se dirige ao laboratório para solicitar a realização de análises clínicas. E registado, igualmente, o nome da entidade requisitante (vg. ARS, Hospital) e o nome do médico que solicitou a análise . E tratado automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
 Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91).
@@ -118,7 +118,7 @@ INFORMATIZADOS sensíveis, nomeadamente em relação a "diagnósticos fatais", d
 • Em relação aos resultados das análises clínicas não há qualquer justificação ou pertinência para guardar esta informação por um período superior a 3 anos.
 Admite-se que sejam guardados os dados clínicos - para efeitos de investigação e estatística - desde que não sejam identificáveis as pessoas a que respeitam (cf. art° 11° n° 2 da Lei 10/91 de 29 de Abril e art° 5° al. e) da Convenção do Conselho da Europa ratificada pelo Dec. do Presidente da República n° 21/93, in DR Iª Série de 20/8/93).
 A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar, nos termos do art° 8° n°1 al. b), 17° n° 2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto, a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável: Laboratório de Análises Clínicas Dr. Henrique dos Santos Silva com sede na Rua Batalhoz n° 7 - 1° Esq. 2070 CARTAXO 2. Características: Computador pessoal em rede.
+1. Responsável: Laboratório de Análises Clínicas Dr. [nome] com sede na [morada]
 3. Finalidade : Identificação dos clientes, entidades requisitantes, gestão de custos e registo dos resultados dos exames/análise efectuadas.
 4. Serviços encarregados do processamento da informação: o responsável do ficheiro.
 5. Dados pessoais registados: Nome, data de nascimento, idade, morada, n° de telefone, n° de beneficiário, entidades convencionadas, nome do médico assistente, resultados dos exames/análises.
@@ -169,7 +169,7 @@ INFORMATIZADOS
 Joaquim de Seabra Lopes
 Nunò Albuquerque Morais Sarmento
 Luís José Durão Barroso oão' Alfredo M
-Labescat da Silva |
+Labescat da [nome] |
 Mário Manuel Varges Gomes
 Augusto Victor Coelho (Presidente)
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32

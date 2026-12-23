@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1366-1915-285099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1366-1915-285099
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a77b2c228cc5513111cddb8caa7c4ab5fac923a0a07337aa940135a9d7269ba0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:26Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1366
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf)
+
+Sendo insuficientes, para ocorrer ao pagamento de encargos resultante da crise económica, os créditos inscritos na despesa extraordinária do orçamento do Ministério do Fomento para o ano económico corrente de 1914-1915, pelos decretos n.º 768 v 1:279, publicados no Diário do Govêrno n.º 146 e 13, respectivamente, de 19 de agosto de 1914 e 18 de Janeiro último ;
+
+Tornando-se, portanto, necessário e urgente reforçar essas verbas, que constituem o artigo 83.", capítulo 16.º, do aludido orçamento :
+
+"Hei por bem, sob proposta do Ministro do Fomento, com fundamento na lei n.º 292, de 15 de Janeiro último, c artigo 8.º do decreto n.º 1:309, -de 10 do presente mês, e tendo ouvido o Conselho de Ministros, decretar que à favor do citado Ministério seja aberto, no das Finanças, um crédito extraordinário da quantia de 4:000.000$, o qual será adicionado aos já inscritos no citado artigo 83.º
+
+O Presidente do Ministério « Ministro da Guerra c os Ministros das demais Repartições assim o tenham entendido ce façam exccutar. Dado nos Paços do Govêrno da República cm 23, e publicado em 25 de Fevereiro de 1915. — Munuel de Arriaga — Joaquim Pereira Pimenta de Custro—Pedro Gomes Teixeira Guilherme Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito — José Nunes da Ponte— Teófilo José da Trindade — Manuel Goulurt de Medeiros.

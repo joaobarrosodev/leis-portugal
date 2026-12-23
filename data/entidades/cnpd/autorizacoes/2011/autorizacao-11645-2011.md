@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38688
 title: Autorização da CNPD n.º 11645/2011
 short_title: null
-summary: Sílvia Maria Anciães Minhoto — Saude
+summary: '[nome] — Saude'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sílvia Maria Anciães Minhoto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 10376/2011
 AUTORIZAÇÃON: 11645 12011
 I. Do Pedido
-Sílvia Maria Ansiães Minhoto, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização da postura estática de crianças com sobrecarga (mochilas) às costas.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização da postura estática de crianças com sobrecarga (mochilas) às costas.
 O estudo pretende verificar se existem alterações nos alinhamentos segmentares na postura estática ao suportar uma mochila escolar.
 Serão incluídas no estudo aproximadamente 200 crianças, com idades compreendidas entre os 9 e os 13 anos, sendo a recolha dos dados feita na Escola de Macedo de Cavaleiros.
 Aos participantes no estudo serão tiradas fotografias em quatro posições (anterior, posterior, lateral direita e lateral esquerda) com e sem carga. Os participantes no estudo serão pesados e medidos e fotografados em fato de banho.
@@ -105,7 +105,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Sílvia Maria Ansiães Minhoto
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterização da postura estática de crianças com sobrecarga (mochilas) às costas.
 Categoria de Dados pessoais tratados: altura, peso, indice de massa corporal, massa da mochila e avaliação postural (em fotografias).
 Entidades a quem podem ser comunicados: Não há.

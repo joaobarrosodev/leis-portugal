@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7658-1921-509412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7658-1921-509412
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/16000/10181018.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed20b5a74ff375da0caf3373f0372de3b4e44e2aac2a23977172c6ece561b2a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:18Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7658
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/16000/10181018.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/16000/10181018.pdf)
+
+Tendo o Banco Nacional Ultramarino, em conformidade com o disposto no artigo 34.º do decreto n.º 5:809, de 30 de Maio de 1919, quo regula o regime bancário ultramarino, ce elâusula 1.º do contrato de 4 de Agosto do mesmo ano, solicitado a aprovação do Govêrno para as alterações estatutárias votadas em assemblea geral extraordinária do mesmo Banco realizada em 28 de Maio de 1981;
+
+E atendendo a que dessas alterações não resulta qualquer prejuízo para o Estado:
+
+Hei por bem aprovar as mencionadas alterações, quo baixam assinadas pelo Ministro das Colônias.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Agosto de 1921. — AntTÓxIO JOSÉ DE ALMEIDA — Celestino de Almeida.
+
+Alterações aos estatutos do Banco Nacional Ultramarino votadas em assemblea geral extraordinária do mesmo Banco realizada em 28 de Maio de 1924,
+
+Artigo 13.º A administração e gerência dos negócios do Banco é confiada ao govêrno do Banco, composto, no mínimo, de um governador e cinco vice-governadores, eleitos pela assemblea geral de entro os accionistas que sejam cidadãos portugueses.
+
+§ 1.º Actual 8 1.º
+
+§ 2.º Quando a assemblea geral assim o haja por conveniente aos interôsses do Banco poderá o número dos vice-governadores ser elevado até oito.
+
+8 3.º Actual 8 2.º
+
+§ 4.º Actual 8 3.º
+
+Artigo 17.º A fiscalização da administração social 6 confiada a um conselho fiscal, composto, no mínimo, de três vogais eleitos de três em três anos de entre os accionistas que sejam cidadão portugueses e cujas atri- buições serão as que legalmente lhes competem.
+
+S 1.º Quando a assemblea assim o haja por convenionto aos interêsses do Banco poderá o número de vogais do conselho fiscal ser elevado até cinco.
+
+S 2.º Actual & único.
+
+Artigo 22.º Os trabalhos da assemblea geral serão dirígidos pela respectiva mesa, a qual sorá cleita tricnalmente ce será composta de um presidente, um vice-presidente, dois socretários e dois vice-socretários.
+
+Artigo 23.º Substituir o § 1.º pelo seguinte:
+
+8 1.º Quando caso ocorrente imponha a urgente convocação da assemblea geral extraordinária, poderá o prazo de três meses fixado neste artigo ser reduzido a quinze dias.
+
+Paços do (Governo da República, 8 de Agosto do 2921. O Ministro das Colónias, Celestino de Almsida.

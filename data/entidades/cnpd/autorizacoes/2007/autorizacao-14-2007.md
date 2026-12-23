@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3626
 title: Autorização da CNPD n.º 14/2007
 short_title: null
-summary: OFFICE PAK - COMÉRCIO DE MATERIAL E EQUIPAMENTO ESCRITÓRIO, ESCOLAR E DOMÉSTICO — Videovigilância
+summary: '[nome] - COMÉRCIO DE MATERIAL E EQUIPAMENTO ESCRITÓRIO, ESCOLAR E DOMÉSTICO — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: OFFICE PAK - COMÉRCIO DE MATERIAL E EQUIPAMENTO ESCRITÓRIO, ESCOLAR E DOMÉSTICO'
+- 'Entidade: [nome] - COMÉRCIO DE MATERIAL E EQUIPAMENTO ESCRITÓRIO, ESCOLAR E DOMÉSTICO'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 3099/06
-AUTORIZAÇÃO NºI /2007 1. A Office Park, Comércio de Material e Equipamento de Escritório,
+AUTORIZAÇÃO NºI /2007 1. A [nome], Comércio de Material e Equipamento de Escritório,
 Escolar e Doméstico, S.A. veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras nos corredores, balcão, entrada e armazéns.

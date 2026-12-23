@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42693-1959-438900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42693-1959-438900
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/27700/18461846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73416a16fb2fb5af5a947e366ede1592d86b5213d9963d0e11077090ba7857da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:38Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/27700/18461846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/27700/18461846.pdf)
+
+O Decreto n.º 40 156, de 7 de Maio de 1955, conferiu poderes aos governos das províncias ultramarinas para autorizarem a instalação de armazéns gerais à cargo de sociedades anónimas de responsabilidade limitada nas localidades onde os não haja estabelecidos pelo Estado.
+
+Os resultados práticos de tal diploma têm sido muito reduzidos e claramente insuficientes para resolverem os problemas suscitados pelas circunstâncias actuais do mercado internacional do café, as quais tornam vurgente a adopção de providências rápidas de auxílio à produção, ao comércio e à exportação desse produto.
+
+A Junta de Exportação do Café será o organismo naturalmente indicado para realizar essa tarefa, através da instalação de armazéns gerais e consequente emissão dos respectivos títulos.
+
+Entende-se, pois, ser da maior conveniência autorizar aquele organismo a instalar armazéns gerais, em ordem a facilitar o financiamento dos detentores de cafés comerciais.
+
+Sendo assim:
+
+Por motivo de urgência, nos termos do disposto na base x, n.º Iv, alínea a), da Lei Orgânica do Ultramar ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Junta de Exportação do Café a instalar armazéns gerais nas províncias ultramarinas onde exerce à sua acção.
+
+Art. 2.º A actividade desses armazéns reger-se-á por um regulamento a elaborar pela Junta e aprovado pelo govetno da respectiva província ultramarina,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República; 2 de Dezembro de 1959. — Américo Deus Ropricues THomaz — António de Olimeira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — Vasco Lopes Alves.

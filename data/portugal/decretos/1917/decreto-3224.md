@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3224-1917-500266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3224-1917-500266
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/10600/05060507.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd019a0cdf70b9b3e0eb711cd8dfc39815a5b8df9c1bfd2ee03a885875809e5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:40Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10600/05060507.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10600/05060507.pdf)
+
+Verificando-se a insuficência da verba inscrita no capítulo 4.º, artigo 27.º, do orçamento da despesa do Ministério de Instrução Pública, aprovado pela lei de 26 de Maio de 1916, para o ano económico de 1916-1911, destinada ao pagamento das despesas com O serviço extraordinário de regência de turmas ou cursos paralelos em que se dividem as classes liceais, e reconhe-" cendo-se a existência de sobras no artigo 24.º do mesmo capítulo, que, nos termos do § 4.º do artigo 80.º da lei de 9 de Setembro de 1908, podem ser aplicadas a suprir a deficiência da dotação consignada para aquele serviço: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro de Instrução Pública, e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Se-' tembro de 1908, decretar que do mencionado artigo 24.º seja transferida para 0 artigo 27.º do referido orçamento a quantia de 27.000$.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1917. BERNARDINO MACHADO — Afonso Costa — Artur R. de Almeida Ribeiro — Alexan-" dre Braga—José António Arantes Pedroso — Augusto
+
+Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45800
 title: Autorização da CNPD n.º 5471/2012
 short_title: null
-summary: JOSÉ DE JESUS VILARINHO — Videovigilância - Instalações - Rua da Boa Hora - Ilhavo
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ DE JESUS VILARINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 9666/08
-AUTORIZAÇÃO N° 5471 /2012 1 - O Pedido 1. José de Jesus Vilarinho veio notificar o tratamento de videovigilância a realizar nas suas instalações (Rua da Boa Hora, 6 Gafanha do Carmo, 3830-405 (lhavo)
+AUTORIZAÇÃO N° 5471 /2012 1 [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações ([morada] (lhavo)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no exterior das instalações, escritório, hall de entrada e áreas, fundo e traseiras da loja.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD) elaborou o projecto de autorização de 07 de Maio de 2012, no sentido de não autorizar a recolha de imagens no interior do escritório, no refeitório nem nos balneários tendo sido a entidade requerente notificada do referido projecto, através do ofício n.º 12998, de 29 de Maio de 2012, nos termos e para os efeitos do disposto no artigo 100.º do Código do Procedimento
@@ -117,7 +117,7 @@ Face ao exposto, a CNPD entendeu, no projecto de autorização que foi remetido 
 No entanto, a entidade requerente veio aos autos sustentar que não há captação de imagens no interior do escritório, mas sim que a câmara está localizada no exterior do escritório, pelo que a CNPD nada tem a obstar quanto à recolocação desta câmara.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.9 n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José de Jesus Vilarinho.
+1. Responsável pelo tratamento - [nome].
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

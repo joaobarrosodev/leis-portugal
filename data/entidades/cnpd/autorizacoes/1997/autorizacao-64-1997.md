@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10687
 title: Autorização da CNPD n.º 64/1997
 short_title: null
-summary: MANUEL AUGUSTO DE LEMOS COUTO AZEVEDO — Base de dados, doentes, consultório, comunicação de dados
+summary: '[nome] — Base de dados, doentes, consultório, comunicação de dados'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL AUGUSTO DE LEMOS COUTO AZEVEDO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,12 +82,12 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 AUTORIZAÇÃO N°64/97
-Manuel Augusto de Lemos Couto Azevedo, médico ortopedista, solicita autorização para a criação de um tratamento informático relativo aos seus doentes.
+[nome], médico ortopedista, solicita autorização para a criação de um tratamento informático relativo aos seus doentes.
 Trata-se de um vulgar tratamento informático, de consultório médico, contendo as necessárias informações para consultas e acompanhamento dos seus doentes, cujas únicas especialidades são a de haver comunicação da informação para a Rússia e para os países que compõem a CPLP.
 A justificação reside no facto de o Requerente pertencer a um forum internacional composto por aqueles países, sendo que a Rússia é a "casa-mãe" do conhecido método Ilizarov.
 Uma vez que tal comunicaçãoé sempre feita de forma anonimizada, nada obsta a que a mesma tenha lugar.
 Quanto ao mais, e mostrando-se verificados todos os condicionalismos previstos no Art° 17° n° 2 da Lei 10/91, de 29/04, na redacção dada pela Lei 28/94, de 29/08, entende-se autorizar a sua constituição nos seguintes termos :
-Responsável - Manuel Augusto de Lemos Couto Azevedo, médico ortopedista, com consutório na Rua José Rodrigues da Silva Jn., 479, 1° Dt°, 4470 Maia
+Responsável - [nome], médico ortopedista, com consutório na Rua José Rodrigues da Silva Jn., 479, 1° Dt°, 4470 Maia
 Tel.- 02- 9417984
 Fax - 02- 9483987 ;
 Características - Computador pessoal isolado, com sistema de gestão de base de dados ;

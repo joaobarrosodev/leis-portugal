@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42617-1959-440867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42617-1959-440867
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/24600/13621362.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:44:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8953e4fc17f20afba4e3e9887050aa6cf2826e8124247b3a81018ce33965d171
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:44:39Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42617
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/24600/13621362.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/24600/13621362.pdf)
+
+Atendendo à afluência de alunos ao ensino primário na província de Cabo Verde e ao que foi exposto pelo governador da mesma província;
+
+Tendo em consideração que neste caso se verifica a urgência prevista na alínea a) do n.º 1v, 4.º, da base x da Lei Orgânica do Ultramar, Pois - se deseja atender todos os pretendentes an matrícula ainda no corrente ano lectivo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta «e eu promulgo o seguinte:
+
+Artigo 1.º É elevado a vinte e cinco o número de professores do quadro eventual do ensino primário da província de Cabo Verde, a que se refere o artigo 1.º do Decreto n.º 42 0838, de 31 de Dezembro de 1958.
+
+Art. 2.º Fica o Governo de Cnbo Verde autorizado a abrir, observadas as disposições legais aplicáveis, o crédito especial necessário para suportar os encargos resultantes do presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 26 de Outubro de 1959. — AmérIiICO Deus RopriIGUES THOMAZ — António de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Cabo
+
+Verde. — Vasco Lopes Alves.

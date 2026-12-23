@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:63632
 title: Autorização da CNPD n.º 3368/2014
 short_title: null
-summary: Luis Carlos Ferreira Pinto Vouga (Director do S. de Cirurgia Cardiotorácica - CH — Estudo observacional prospetivo
-  para avaliação de cirurgias cardíacas em adultos
+summary: '[nome] (Director do S. de Cirurgia Cardiotorácica - CH — Estudo observacional prospetivo para avaliação de cirurgias
+  cardíacas em adultos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Carlos Ferreira Pinto Vouga (Director do S. de Cirurgia Cardiotorácica - CH'
+- 'Entidade: [nome] (Director do S. de Cirurgia Cardiotorácica - CH'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 3368 /2014
 I. Do Pedido
-Luís Carlos Ferreira Pinto Vouga notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar estudo observacional prospetivo para avaliação de cirurgias cardíacas em adultos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar estudo observacional prospetivo para avaliação de cirurgias cardíacas em adultos.
 O estudo, multicêntrico, terá a colaboração de quarenta centros. Serão incluídos no estudo os doentes dos centros participantes, submetidos a cirurgias cardíacas, que o consintam. O Centro de Cirurgia Cardiotorácica de Vila Nova de Gaia/Espinho foi convidado a integrar o registo em análise.
 O referido registo consiste num registo europeu, concebido pela Sociedade Europeia de
 Cirurgia
@@ -113,7 +113,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Luís Carlos Ferreira Pinto Vouga
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional prospetivo para avaliação de cirurgias cardíacas em adultos.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -31,7 +31,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:518058:por#n-3'
     detail: 3.º Fica revogada a [Portaria n.º 17491], de 23 de Dezembro de 1959.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,13 +53,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17491-1959-441904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17491-1959-441904
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29400/20592059.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 758cb78bdce3bc1eb9a41a70a333d6b87a578274f21c9e76e0e88e660db3ec26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:03Z'
+  checked_at: '2026-12-23T14:49:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17491
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29400/20592059.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29400/20592059.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 18.º do Decreto de 20 de Setembro de 1906, que regula a pesquisa e lavra de minas nas províncias ultramarinas, “e em harmonia com o disposto na base xi da Lei Orgânica do Ultramar Português, que sejam vedadas a pesquisas de todos os minérios as áreas da província de Moçambique assim definidas:
+
+1. Area nas circunscrições de Milange e Morrumbala, do distrito da Zambésia, limitada: a este, meridiano 36º 00” este de Greenwich; m sul, paralelo 16º 42' sul; a oeste, fronteira com a Niassalândia, e a norte, paralelo 16º 00” sul,
+
+2.º Área nas circunserições do Barué, Chemba e Gorongosa, do distrito de Manica e Sofala, limitada: a oeste, meridiano 34º 00º este Greenwich; a sul, paralelo 18º 15 sul;.a este, meridiano 34º 30” este Greenwich, e a norte, paralelo 17º 45" sul.
+
+Esta portaria entra imediatamente em vigor.
+
+Ministério do Ultramar, 23 de Dezembro de 1959. — Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Fomento Ultramarino.
+
+Para ser publicada no Boletim Oficial de Mocambique. — Carlos Abecasis.

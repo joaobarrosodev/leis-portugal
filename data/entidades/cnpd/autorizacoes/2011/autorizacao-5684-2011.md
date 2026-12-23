@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32475
 title: Autorização da CNPD n.º 5684/2011
 short_title: null
-summary: MICHAEL JOHN ROCHE — Videovigilância - Instalaçõrs - Largo Jerónimo Osório - Silves
+summary: '[nome] — Videovigilância - Instalaçõrs - Largo Jerónimo Osório - Silves'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MICHAEL JOHN ROCHE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 4946/09
 AUTORIZAÇÃO N.5684/2011
-Michael John Roche veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita no Largo Jerónimo Osório em Silves.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita no [morada].
 O sistema é constituído por 3 câmaras que abrangem a frente da moradia e entrada do estabelecimento que é sua propriedade e o quintal/jardim. O responsável pelo tratamento declarou que «pretende instalar uma das câmaras direccionada para a s portas do estabelecimento», captando a via pública.
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -101,7 +101,7 @@ Em face da finalidade, o tratamento deve apresentar-se como adequado, pertinente
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, a câmara exterior deve ser recolocada de forma a não captar a via pública mas apenas as portas de acesso à residência/estabelecimento.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Michael John Roche 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98
 Rua de São Bento, 148-3° • 1200-821 LISBOA

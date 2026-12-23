@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7089-1920-393234
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7089-1920-393234
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/22300/15311531.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e9edc6e992fc69a9fa2d8a62286c1f40e3cccb83529c9c92a452ceb07cdd8be1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:34Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22300/15311531.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22300/15311531.pdf)
+
+Tendo em atenção o que, ao Conselho de Administração do Pórto de Lisboa, foi exposto pelo pessoal da mesma Administração acêrca do actual agravamento das dificeis condições de vida; e
+
+Considerando a necessidade de ocorrer ao aumento de despesa resultante das melhorias que é justo conceder ao mesmo pessoal:
+
+Hei por bem decretar, sob proposta do Ministro do Comércio e Comunicações, 6 seguinte :
+
+Artigo 1.º A partir da presente data serão elevadas de 100 por cento as tarifas do pôrto de Lisboa actualmente em vigor, reduzindo-se de 100 por cento a importância das sobretaxas cobradas nos termos do decreto n.º 6:447, de 7 de Março do corrente ano, continuando a isenção da cobrança de sobretaxa com relação às mercadorias desembarcadas dos navios ex-alemães.
+
+S 1.º As contas de receita da Administração do Pórto que tenham por base contratos existentes resultantes de hasta pública não são aplicáveis as disposições dêste artigo, cobrando-se, porêm, a sobretaxa actualmente em vigor aumentada de 100 por cento com relação aos restantes contratos.
+
+§ 2.º Não são aplicáveis as disposições dêste artigo às contas que digam respeito a rebocadores, devendo, porêm, cobrar-se as tarifas pelo mesmo estabelecidas quando se trate de serviços de reboque prestados a navios nacionais.
+
+8 3.º Não são igualmente aplicáveis as disposições dêste artigo às contas que digam respeito ao aluguel, pelos navios, das docas sêcas ou de reparação, por isso que as taxas respectivas já têm a sobretaxa especial va- riável com o preço do carvão.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Novembro de 1920. — ANTÓNIO JOSÉ DE ÁLMEIDA — Inocêncio Camacho Rodri- . gues — Francisco Gonçalves Velhinho Correia. :

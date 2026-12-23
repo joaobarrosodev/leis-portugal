@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9354-1924-236363
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9354-1924-236363
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00400/00180019.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a353eaf95541433eadea86c6af9d7a7f4d423496b530d34a418b8eab5b1502b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:32Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9354
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00180019.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00180019.pdf)
+
+Considerando que o tipó de instituição educativa denominado Escola Primária Superior, ou de Continuação, é um organismo da maior importância no sistema de educação pública de uma sociedade moderna e democrática;
+
+Considerando que, por isso mesmo, cumpre que as várias escolas dêsse tipo sejam organizadas de acôrdo com a definida finalidade que lhes corresponde e com o maior escrúpulo pedagógico, quer na sua estrutura legal, quer na composição do seu pessoal docente;
+
+Considerando que as nossas actuais escolas primárias superiores não foram organizadas segundo aquela bem. definida finalidade social que compete a êsse tipo de escolas, nem com o necessário rigor na admissão do pessoal docente, nem segundo os melhores pfincípios pedagógicos;
+
+Considerando que convém seleccionar êsse pessoal, submetendo a concurso de provas públicas aqueles dos seus membros que foram admitidos sem demonstração suficiente do seu saber nos ramos de sciências que ensinam e nas didácticas respectivas;
+
+Considerando a necessidade de estabelecer unia nova estrutura pedagógica das nossas escolas primárias superiores, de acôrdo com a função social que compete a êsse género de escolas e com as mais recentes experiências pedagógicas neste ramo de ensino ;
+
+Considerando que, no pensamento que presidiu à sua criação, pelo decreto com fôrça de lei de 29 de Março de 1911, competia aos municípios o encargo do pagamento das despesas com o ensino primário superior ;
+
+Considerando que o 8 1.º do artigo 8.º do decreto n.º 5:504, de 5 de Maio de 1919, é antagônico de tal pensamento:
+
+Usando da faculdade que me confere o artigo 1.º da lei n.º 1:344 e o decret «n.º 8:469, e nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São suprimidas, a partir de 30 de Marçq de 1924, as Escolas Primárias Superiores instituídas nos termos dos artigos 1.º e 9.º do decreto com fórça de lei n.º 5:504 e do artigo 1.º do decreto com fórça de lei n.º 5:505, de 5 de Maio de 1919, bem como quaisquer outras criadas por decretos ulteriormente promulgados.
+
+Art. 2.º Poderão subsistir quaisquer Escolas Primárias Superiores instituídas por virtude dos diplomas citados no artigo 1.º do presente decreto, desde que pelos respectivos mpnicípios ou pelas Juntas Gerais de Distrito
+
+19' CO A AAA —[]"[— ——ee eee e e e —— seja directamento subsidiada a totalidade dos encargos e que o respectivo pessoal reúna as condições de idoneidade e competência necessárias para o exercício da sua função, verificadas nos termos que oportunamente forem fixados.
+
+Art. 3.º Passa à situação de adido todo o pessoal do-
+
+“cente, administrativo e menor das escolas suprimidas, nos termos das disposições do decreto .n.º 8:469, de 6 de Novembro de 1922.
+
+Art. 4.º O Govêrno apresentará oportunamente ao
+
+Parlamento as medidas necessárias para a remodelação do ensino primário superior nos moldes do ensino de
+
+“continuação que melhores provas tem dado na experiência pedagógica, e para selecciofiação do respectivo pessoal docente.
+
+NADAL IARA SALSA SALSA PSP SPA a
+
+Art. 5.º Os professores que acumularem outras funções do magistério ou de qualquer outro serviço público não perceberão qualquer vencimento, como professores das escolas suprimidas, na situação de adidos.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 7, de Janeiro de 1924. — ManveL TEIXEIRA GO-MES — Álvaro Xuvier de Castro — Alfredo Ernesto de Sá Cardoso— José Domingues dos Santos — Antônio Germano Ribeiro de Carvalho — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Antônio Joaquim Ferreiro da Fonseca— Mariano Martins — Antônio Sérgio de Sousa — Júlio Ernesto de Lima Duque — Mário de Azevedo Gomes.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24183
 title: Autorização da CNPD n.º 3089/2010
 short_title: null
-summary: FERNANDO ANTÓNIO RODRIGUES VIEIRA — dissertação de doutoramento na área das ciências da Educação
+summary: '[nome] — dissertação de doutoramento na área das ciências da Educação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO ANTÓNIO RODRIGUES VIEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONA
 DE PROTECÇAO DE DADOS
 Processo n° 4173/2010
-AUTORIZAÇÃON° 3089/2010 1 - Fernando António Rodrigues Vieira vem notificar à Comissão Nacional de
+AUTORIZAÇÃON° 3089/2010 1 [nome] vem notificar à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de elaborar uma dissertação de doutoramento a realizar na
 Faculdade de Motricidade Humana da Universidade Técnica de Lisboa na área das
 Ciências da Educação, especialidade de Análise e Organização de Situações de
@@ -130,7 +130,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Os dados pessoais apenas podem ser conservados durante o período necessário para prossecução das finalidades da recolha ou do tratamento posterior. Deste modo, o responsável deve eliminar os dados logo que efectuado o estudo.
 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, com as especificidades acima referidas, consignando-se, nos termos dos artigos 7° nº2, 28° nº1, alínea a), e 30° da Lei n° 67/98, de 26.10, o seguinte:
-Responsável pelo tratamento: Fernando António Rodrigues Vieira
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: dissertação de doutoramento
 Categoria de Dados:
 Dos professores participantes - nome, e-mail, telefone/telemóvel, género, idade, categoria profissional, escola, número de anos de serviço, anos de escolaridade do
@@ -140,7 +140,7 @@ Comunicação de dados: não há
 Interconexões de dados: não há
 Forma de exercício do direito de acesso e rectificação: mediante pedido escrito dirigido ao responsável.
 Lisboa, 1 3 de Sedase Go de dolo
-Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado António (relatora),
+Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado [nome] (relatora),
 Vasco Almeida, Luís Paiva de Andrade
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

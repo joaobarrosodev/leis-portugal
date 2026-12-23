@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16765-1958-352693
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16765-1958-352693
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/15000/06250625.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4df8e4b9a0c0c7c5cccd4fc306e30811b535a2c0c2a4fdd80f2f8cbef573ae07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:30Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16765
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15000/06250625.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15000/06250625.pdf)
+
+Ouvida a Comissão do Dontínio Público Marítimo e com pareceres favoráveis da Capitania do Porto de Aveiro e da Junta Autónoma do Porto de Aveiro:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças e das Comunicações, que:
+
+1.º Seja desafectada do domínio público do Estado, nos termos do dispesto no § 1.º do artigo 2.º do Decreto-“Lei n.º 39 083, de 17 de Janeiro de 1953, uma parcela, de terreno, com a área de 2170 m?, situada na povoação de Barra, freguesia da Gafanha da Nazaré, concelho de Nhavo, junto do extremo oeste do molhe central, a confrontar por todox es lados com o domínio público marítimo, e que é destinada exclusivamente à construção das instalações para a secção local de pilotos do porto de Aveiro e dos anexos necessários à recolha de material desta secção.
+
+2.º As obras a efectuar neste terreno para os fins constantes do n.º 1.º carecem de autorização, a conceder pela Junta Autónoma do Porto de Aveiro.
+
+3.º O terreno a que se refere o n.º 1.º voltará ao domínio público marítimo uma vez que se não torne necessário para os fins da sua desafectação.
+
+Ministérios das Finanças e das Comunicações, 12 de Julho de 1958. — O Ministro das Finanças, António Manuel Pinto Barbosa. — O Ministro das Comunicavões, Munuel Gomes de Araújo.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7605-1921-511846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7605-1921-511846
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/14600/09750975.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7db02ad5d8e0016f338f8eb9c28fe4b863e73c7fef41fd192589b01b8493188e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:03Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7605
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14600/09750975.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14600/09750975.pdf)
+
+Considerando que nos termos do decreto n.º 7:581, o atendendo às circunstâncias especiais em que se encontram as províncias ultramarinas, foi marcado o dia 24 de Julho para na província de Moçambique se realizarem as eleições para Deputados e Senadores, em obediência ao decreto n.º 7:529, de 1 de Junho do ano corrente;
+
+Mas considerando que, posteriormente, o Alto Comissário daquela província informou o Govêrno, pelo Ministério das Colônias, que o mesmo acto eleitoral não poderia ter lugar no próximo dia 24, atenta as dificuldades de ordem material que se apresentaram ;
+
+Tendo ouvido o Conselho de Ministros e usando da faculdade concedida. pelo artigo 8.º da lei n.º 1:005, de 7 de Agosto de 1920, que alterou a Constituição Politica da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte :
+
+Artigo 1.º As eleições para Deputados e Senadores na província de Moçambique mandadas cfectuar pelo decreto n.º 7:529, de 1 de Junho do corrente ano, deverão realizar-se no dia 21 de Agosto.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e . faça executar. Paços do Govêrno da República, 20 de Julho de 1921. — AnTÓNxIO JOsÉ DE ALMEIDA— Celestino Germano Pais de Almeida.

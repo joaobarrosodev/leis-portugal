@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:109932
 title: Autorização da CNPD n.º 10170/2017
 short_title: null
-summary: Ana Célia Caetano Catarino dos Santos — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Célia Caetano Catarino dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 10/70 12017
 I. Pedido
-Ana Célia Caetano Catarino dos Santos notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado "Chronic Constipation and Defecation Disorders -
 Portuguese Reality Portrait.
 A responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo nome e número de utente.
@@ -129,7 +129,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 14348/2017 | 2v.
 condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Célia Caetano Catarino dos Santos;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado "Chronic Constipation and Defecation
 Disorders - Portuguese Reality Portrait;
 Categoria de Dados pessoais tratados: código de participante; idade/data de nascimento, género; dados antropométricos; composição do agregado familiar (dados agregados); dados da história clínica; dados de medicamentação prévia e concomitante;

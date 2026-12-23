@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29766-1939-202055
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29766-1939-202055
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/16800/07500750.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38d67650974f25d4eced54d6a51f842ff447c3a5ea49311f702d38308bb2d241
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,98 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:58Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29766
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/16800/07500750.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/16800/07500750.pdf)
+
+Ouvido o Conselho do Serviço "Tecenico Aduaneiro, constituído em Comissão Revisora de Pautas;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É eliminado do texto da pauta de importação o artigo 811.
+
+Art. 2.º E introduzido no texto da pauta de importação o artigo 1:083-A, com as seguintes redacção e taxas :
+
+Artigo 1:088-A. Tranças e rendas, de palha; tecidos c passamanarias, imitando erina ou palha, u outros arteíavtos não especiticalos, para fabrico de chapéus:
+
+Pauta máxima — quilograma, 13.
+
+Pauta mínima — quilograma, 850.
+
+Art. 3.º Dos dizeres do artigo 1:070 da. pauta de importação são eliminadas as palavras: «de ouro, prata, platina, plaqué de ouro ou dourados».
+
+Art: 4.º Sião alteradas para SUI(D) por quilograma as actuais taxas de exportação dos artigos 81 e Yi da respectiva pauta, referentes a manteiga natural ou artificial e a queijos.
+
+Art. 5.º São alteradas para o artigo 1:082-A as actuais remissões dus seguintes rubricas do índice remissivo da pauta de importação :
+
+artefactos:
+
+Para fabrico de chapéus, não especificados.
+
+Crina:
+
+(Tecidos e passamanarins de) para fabrico de chapéus. (Tecidos e passamanarias imitando) para fabrico de cas púus.
+
+Encanastrados de maileira, em neça, forrados ou não, c artefactos semelhantes, para o fabrico de chapéus.
+
+Madeira:
+
+Em encanastrados, em peça, forrados ou não, para 0 fabrico de chapéus.
+
+Palha:
+
+Em tranças ou rendas.
+
+fFecilos e pa-samanarias d») para fabrico de chapéus. (Tecidos e passa.nanarias imitando) para fabrico de chapéus.
+
+Passamanaria:
+
+De crina ou palha, para fabrico de chapéus.
+
+Juitando crina ou palha, para fabrico de chapéus.
+
+Rendas e suas imitações:
+
+De palha.
+
+Imitando crina ou palha, para fabrico d: chapéus,
+
+Tecidos:
+
+Pe erina ou palha, para fabrico de chapéus.
+
+De maileira, para fabrico de eliapeus.
+
+Imitaudo crina ou palba, para fubrica de chapéus,
+
+Tranças:
+
+De palha.
+
+luitando crina ou palha, para fabrico de chapéus.
+
+“Art. 6.º É alterada para os artigos 1:070 e 1:075 à actual remissio da rubrica do índice remissivo da pauta de importação «Relógios de uso pessoal, não especificados».
+
+Art. 7.º Na sinopse do índice remissivo da pauta de importação deverão fazer-se as seguintes alterações:
+
+1.º Transferir para a secção 7.º da classe G.º,sobo n.º 1:088-A, os «izeres do actual artivo 811 e respectivas rubricas. 2.º Eliminar dos dizeres do artiso 1:070 as palavras «de ouro, prata, platina, plajué de ouro ou dourados».
+
+Art. 8º Continua a não ser obrigatória a declaração nos despachos roferentes às mercadorias abrangidas | clo artigo 1:U88-A, criado pelo presente diploma.
+
+Publique-se e cumpra-se como néle se contém.
+
+Paços do Govêrno da República, 20 de Julho de 1939. — Axróxio DE OLIVEIRA SALAZAR.

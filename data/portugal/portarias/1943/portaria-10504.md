@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10504-1943-255471
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10504-1943-255471
+  content_url: https://files.diariodarepublica.pt/1s/1943/10/21700/06610661.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12415bbe4b26a4ca86706f1d1760ae63342308393b1f387e7ca5dae78ad8aecc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:13Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10504
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21700/06610661.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21700/06610661.pdf)
+
+O quadro dos primeiros tenentes da classe de marinha foi fixado em 100 pelo artigo 5.º do decreto-lei n.º 28:210, de 23 de Novembro de 1937, ficando porém estabelecido no artigo 153.º do decreto n.º 28:211, da mesma data (Estatuto dos Oficiais da Armada), que o ingressar no quadro, não encontrem nêle vacatura.
+
+De harmonia com estas disposições, foi já aquelo quadro alargado para 94 pela portaria n.º 9:231, de 3 de Junho de 1939. , . Sucedendo agora terem sido promovidos ao pôsto de segundo tenente, a contar do dia 16 de Setembro do ano corrente, por portaria de 17 do mesmo mês, 25 guardas-marinhas, dos quais 22 ficaram excedendo ao respectivo quadro, torna-se, assim, necessário, em cumprimento do disposto no citado artigo 153.º, alargar para 100 o quadro dos primeiros tenentes.
+
+Por estes fundamentos :
+
+Manda o Govêrno da Kepública Portuguesa, pelo Ministro da Marinha, de acôrdo com o artigo 153.º do decreto n.º 28:211, de 23 de Novembro de 1937 (Estatuto dos Oficiais da Armada), alargar para 100, desde 16 de Setembro de 1943, o quadro dos primeiros tenentes da classe de marinha,
+
+Ministério da Marinha, 7 de Outubro de 1943. — O Ministro da Marinha, Manuel Ortins de Bettencourt.
+
+LO GOODOGOUDOOOOO0000D00D00000000000H0 000

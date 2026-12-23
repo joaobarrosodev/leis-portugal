@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12850-1926-142934
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12850-1926-142934
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28400/22282228.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a31d6c266239adee71eed9d6702cf68efbbc7a9221854228b06229e6f5d8d36
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:00Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28400/22282228.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28400/22282228.pdf)
+
+Fm nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Art. 1.º É concedida a revisão dos processos instaurados por infracções disciplinares de carácter político nos termos dos decretos n.º* 5:203 e 5:368, respectivamente de 5 de Março e 8 de Abril de 1919, quando tiverem ocorrido circunstâncias que justifiquem a inocência dos condenados.
+
+Art. 2.º O funcionário condenado que pretendur a revisão do processo disciplinar apresentará ao respectivo Ministro o seu requerimento, que poderá instruir com documentos justificativos do pedido.
+
+Art. 3.º O Ministro, ouvido o Conselho Disciplinar do Ministério, admitirá ou não o pedido.
+
+§ único. Do despacho do Ministro que não admita a revisão cabe recurso para o Conselho de Ministros, interposto por meio de requerimento no prazo de dez dias a contar da publicação ou comunicação do despacho.
+
+Art. 4.º Admitida a revisão, seguirá esta apensa ao processo disciplinar, nomeando-se sindicante diferente do primeiro, observando-se em tudo o mais o disposto no regulamento de 22 de Fevereiro de 1918.
+
+Art. 5.º Em seguida será o processo apresentado, com o: relatório do sindicante, ao Ministro, que o levará a Conselho de Ministros, a fim de ser julgado definitivamente.
+
+§ único. Se fôr julgada improcedente a acusação, deverá o acórdão declarar nula a decisão condenatória.
+
+Art. 6.º O funcionário reabilitado será colocado em lugar idêntico àquele que exercia antes da condenação, ficando adido até à primeira vaga, mas sem direito aos vencimentos que deixou do perceber desdo a data da condenação, contando-se porém êsse tempo para o efeito da aposentação, logo que paguo as cotas correspondentes. . ;
+
+Art. 7.º Fica o Govêrno autorizado a abrir os créditos especiais para pagamento dos vencimentos dos funcionários absolvidos, a contar da data do deereto- que os reintegre, devendo inscrever-se nos futuros orçamentos gerais do Estado as vorbas necessárias para 0 mesmo mesmo fim. '
+
+Art. 8.º Fica revogada a legislação em contrário. | “Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam .inteiramente como nêle se contém.
+
+Os Ministros, de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govérno da República, em 20 de Dezembro de 1926. — AnTóNIO ÓS-CAR DE FRAGOSO CARMONA — José, Ribeiro Castanho — Munuel Roilrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Tetgeira—Jodo Belo —José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

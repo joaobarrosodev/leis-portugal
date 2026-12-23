@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:53143
 title: Autorização da CNPD n.º 2800/2013
 short_title: null
-summary: Renata Isabel Braga Fernandes Rocha Lima — Estudo Observacional sobre "Padrões de consumo recreativo noturno de substências
-  psicoativas, na cidade de Coimbra"…
+summary: '[nome] — Estudo Observacional sobre "Padrões de consumo recreativo noturno de substências psicoativas, na cidade
+  de Coimbra"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Renata Isabel Braga Fernandes Rocha Lima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 2289/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 200O 12013 1. Do Pedido
-Renata Isabel Braga Fernandes Rocha Lima, no âmbito da sua tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Padrões de consumo recreativo noturno de substâncias psicoativas, na cidade de Coimbra".
+[nome], no âmbito da sua tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Padrões de consumo recreativo noturno de substâncias psicoativas, na cidade de Coimbra".
 O estudo pretende incluir aproximadamente 281 indivíduos, entre os dezoito e os trinta anos, aleatoriamente selecionados à entrada de discotecas e bares de Coimbra.
 A participação no estudo consistirá no preenchimento de um questionário em papel e na recolha de uma amostra de uma amostra biológica (sangue, urina ou saliva). A recolha da amostra biológica terá lugar numa unidade móvel, à saída dos estabelecimentos de diversão noturna.
 A investigadora no estudo solicitará consentimento informado titulares, cuja declaração conservará em local de acesso reservado.
@@ -122,7 +122,7 @@ Atente-se que havendo absoluta necessidade de se usarem amostras identificadas o
 O código de participante no estudo não poderá ser o n.º do Bilhete de Identidade ou do Cartão do Cidadão, devendo a investigadora atribuir um código aleatório, ficando na sua posse a chave dessa codificação.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Renata Isabel Braga Fernandes Rocha Lima
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26446-1936-690260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26446-1936-690260
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/06800/03320333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 829eee0fbaa78faeb09da7af3d07bc588096fa522c7ca902ae38c9bba43b521e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:21Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26446
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06800/03320333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06800/03320333.pdf)
+
+Pelo decreto n.º 22:123, de 14 de Janeiro de 1933, mandado publicar nos Boletins Oficiais de todas as colônias pela portaria ministerial n.º 7:879, de 5 de Setembro de 1934, foi criada a marca regional de vinhos licorosos «Estremadara» ;
+
+Considerando que se torna necessário fazer as devidas alterações nas pautas em vigor nas colónias, nas rubricas correspondentes aos vinhos generosos e licorosos, a fim de que os vinhos licorosos «Estremadura» tenham o tratamento pautal devido; ,
+
+Ouvido o antigo Conselho Superior das Colónias ; Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelos artigos 10.º é 171.º da Carta Orgânica do Império Colonial Portaguês, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. São alteradas, na forma que abaixo se indica, as rubricas pautais em vigor nas colónias sôbre vinhos generosos e licorosos regionais, com o objectivo de abrangerem os vinhos regionais dessa classe denominados «Estremadura», e aos quais se refere o decreto n.º 22:123, de 14 de Janeiro de 1988:
+
+4) Cabo Verdo — Acrescentar ao artigo 26.º da pauta o seguinte: «e Estremadura» ; '
+
+B) Guiné — Acrescentar ao artigo 9.º da pauta o seguinte: «o Estremadura» ;
+
+C) S. Tomé e Príncipe — Acrescentar ao artigo 14.º da panta o seguinte: «o Estremadura» ;
+
+D) Angola — Acrescentar ao artigo 13.º da pauta o seguinte: «o Estremadura» ;
+
+E) Moçambique — Acrescentar à alínea B) do artigo 11 da pauta, a seguir à palavra «Carcavelos», O seguinte: «o Estremadura»;
+
+F) Índia — Acrescentar à alínea B) do artigo 12 da pauta, rubrica «Especiais — Generosos e licorosos», uma nova alínea com a letra e) «Estremadura» ;
+
+A alínea que com a letra e) figurava para «Espumosos» ficará com a letra f) «Espumosos» ;
+
+G) Timor — Acrescentar à alínea F) do artigo 14 da pauta o seguinte: «e Estremadura».
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 23 de Março de 1936. — AntÓNIO ÓsCAR DE FRAGOSO CARMONA — Antómo de Oliveira Salazar — Francisco José Vieira Machado.

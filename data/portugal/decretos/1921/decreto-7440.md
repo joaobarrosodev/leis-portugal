@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7440-1921-359143
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7440-1921-359143
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/07400/05810581.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 437f7fcefe6f090b60ce25995efa14cfbe4d1bfc696fb9a78baa4651962b59a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:07Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7440
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/07400/05810581.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/07400/05810581.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setombro de 1908, a 4.º Direcção Geral da Marinha, pelos Depósitos de Marinha, entregou no Banco de Portugal a quantia de 30.365$87, proveniente de artigos de material cedidos a diversas estações oficiais. |
+
+Sendo esta importância indispensável para aquisição - de material que substitua o que foi cedido, em conformidade com a alínea 9) do n.º 10.º do artigo 34.º da citada carta de lei, cumpridas as formalidades da alínea a) “do n.º 2.º do artigo 10.º do decreto com fórça de lei n.º 5:525, de 8 de Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros é sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, devidamente registado na Direcção Geral da Contabilidade Pública, a favor do Ministério da Marinha, um crédito especial de 30.365$87, a fim de reforçar o capítulo 2.º, artigo 9.º, da proposta orçamental da despesa ordinária dêste último Ministério apresentada ao Congresso Nacional para 0 ano econômico de 1920-1921.
+
+O Conselho Superior de Finanças julgou êste crédito nos termos de ser decretado.
+
+O Presidente do Ministério. e os Ministros de todas as Repartições assim o tenhâm entendido e façam executar. Paços do Govêrno da República, 11 de Abril de 1921. — ANTÓNIO José DE ALMEIDA — Bernardino Luis Machado Guimarães — Artur Alberto Camacho Lopes Cardoso — António Maria da Silva, Álvaro Xavier de Castro — Fernando Brederode— Domingos Leite Pereira — Antônio mes — Júlio do Patrocinio Martins — José Domingues dos Santos. a
+
+Guias
+
+N.º 85. ....... . 15.668$82
+
+N.º 9... .. 4.697$05

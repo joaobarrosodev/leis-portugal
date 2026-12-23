@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26294-1936-685865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26294-1936-685865
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02400/01240125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:28:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc8df58e945f7a9d3ba99cb598389520dae9e288a28bd3f3d44662138704c370
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:28:29Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26294
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02400/01240125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02400/01240125.pdf)
+
+Considerando que o artigo 385.º do decreto n.º 4:560, de 8 de Julho de'1918, estabeleceu que a liquidação dos direitos das mercadorias recebidas em armazéns alfandegados é fixada pela verificação de entrada ;
+
+Considerando que esta disposição tende a justamente garantir os interêôsses do Estado, mas que, sendo. expressa, não consente excepção, não abrangendo portanto o caso de a mercadoria ser destruída ou avariada por sinistro quando ainda no recinto do armazém; .
+
+Considerando que nos armazéns alfandegados as mercadorias estão seguramente guardadas, fazendo-se o tráfego das mesmas por uma única porta, da qual uma «chave está na posse da alfândega e outra na do dono * do armazém;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º No caso de sinistro ocorrido em armazém alfandegado as mercadorias destruídas não devem direitos, caso se prove, em processo devidamente organizado e.documentado, que o sinistro foi casual e que os direitos das mercadorias se não encontravam segaros-contra o sinistro que as destruíu.
+
+Art. 2.º As mercadorias simplesmente avariadas por sinistro ocorrido em armazém - alfandegado é aplicável o disposto no artigo 81.º e seguintes das instruções preliminares das pautas, observadas as formalidades a que se refere o artigo 1.º deste diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+“Paços do Govêrno da República, 29 de Janeiro de 1986, — AxTÓNIO ÓSCAR DE FRAGOS0 CARMONA — António de Oliveira Salazar. -

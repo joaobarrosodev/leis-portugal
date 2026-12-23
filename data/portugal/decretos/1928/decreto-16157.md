@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16157-1928-604425
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16157-1928-604425
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/26900/23732373.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:00:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e05b008f1e663a272978260683aa7dfda5548e68375981bc9966fef259a885eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:00:52Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/26900/23732373.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/26900/23732373.pdf)
+
+Dispondo as bases anexas ao decreto n.º 14:921, de 20 de Janeiro de 1928, que um dos membros da Junta da Moeda de Angola será o vogal do Conselho Superior das Colónias eleito por esta colónia, e tendo deixado de fazer parte do mesmo Conselho vogais eleitos pelas colónias ;
+
+Sendo assim necessário harmonizar a doutrina daquelas bases com o decreto n.º 16:108, de 5 de Novembro de 1928, que reorganizou o referido Conselho ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto ? 2373 n.º 15:351, de 9 de Abril de 1928, sob proposta do Mi. nistro das Colónias :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O n.º 2.º da base v das bases anexas ao decreto n.º 14:921, de 20 de Janeiro de 1928, passa a ter a redacção seguinte:
+
+2.º A Junta será constituída por cinco membros escolhidos e nomeados pelo Ministro das Colônias. Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 21 de Novembro de 1928. — António-Oscar DE Fragoso CARMONA — José Bacelar Bebiano.

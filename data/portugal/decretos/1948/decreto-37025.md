@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37025-1948-384462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37025-1948-384462
+  content_url: https://files.diariodarepublica.pt/1s/1948/08/19700/08340835.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e698fa8c613ba9edea24088564bf6a32c81f76baae40de3f8fd065a7e87d755
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:30Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37025
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/08/19700/08340835.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/08/19700/08340835.pdf)
+
+A importância das funções da marinha mercante em relação à defesa e economia nacionais reflecte-se em elevado grau na eficiência das forças armadas.
+
+Convindo, assim, guarnecer as novas unidades da marinha mercante com pessoal que tenha una preparação técnica mais adequada;
+
+Considerando a instrução especial recebida pelos indivíduos matriculados nas Escolas Náutica, de Pesca e de Marinheiros e de Mecânicos da Marinha Mercante;
+
+Considerando a necessidade de actualizar, em efectivos, as reservas da Marinha;
+
+Usando da faculdade conferida pelo n.º 3.º do ar-“tigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os indivíduos que obtenham aproveitamento nos cursos professados na Escola de Pesca e na Escola de Marinheiros e de Mecânicos da Marinha Mercante e ainda os que obtenham aproveitamento no 1.º ano de qualquer dos cursos da Escola Náutica têm passagem imediata às reservas da Marinha, sendo alistados provisoriamente na reserva marítima ou reserva M. da Armada.
+
+& 1.º Aos individuos que durante a frequência dos. cursos na Escola de Pesca ou na Escola de Marinheiros. e de Mecânicos da Marinha Mercante atinjam a idade para a prestação do serviço militar poderio ser concedidos, a seu pedido e com informação dos directores das respectivas Escolas atestando boas qualidadês, adiamentos sucessivos desse serviço, até à conclusão do curso.
+
+§ 2.º Aos indivíduos que frequentem a Escola Náutica pode ser adiada, a seu pedido e com informação do di-.. rector da Escola comprovando boas qualidades, a prestação do serviço militar até final do 1.º ano dos cursos que nela funcionam.
+
+Art. 2.º Os indivíduos que se não tenham matriculado no 2.º ano da Escola Náutica ou que não obtenham as respectivas cartas de curso terão passagem ao Exército, onde prestarão o serviço militar a que são obrigados por lei.
+
+§ único. O Comando das Reservas da Marinha poderá adiar por um ano a passagem ao Exército dos alunos que não efectuaram esta matrícula ou dos que, sendo externos, se não apresentaram ao exame por motivo de doença, devidamente comprovada, ou por terem embarcado, e ainda daqueles que, tendo ficado reprovados, obtenham do director da Escola parecer favorável à repetição do 2.º ano.
+
+Art. 3.º O Estado-Maior Naval, de acordo com o. Estado-Maior do Exército, promoverá a elaboração dos end programas da instrução militar a ministrar aos indivíduos que terminem o 1.º ano da Escola Náutica, os quais deverão conter as matérias tanto quanto possível equivalentes às professadas no 1.º cielo dos cursos de sargentos milicianos do Exército.
+
+Aos indivíduos que concluirem os cursos das Escolas Náutica, de Pesca e de Marinheiros e de Mecânicos da Marinha Mercante será dada, pelo Ministério da Marinha, uma instrução militar e profissional adequada para a sua utilização nas reservas da Marinha.
+
+Art. 4.º As passagens às reservas da Marinha referidas no presente decreto serão feitas mediante comunicação do Ministério da Marinha ao Ministério da Guerra.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Agosto de 1948. — AxróNIO Óscar DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz.

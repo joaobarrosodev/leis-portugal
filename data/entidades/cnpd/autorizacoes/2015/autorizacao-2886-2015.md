@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75521
 title: Autorização da CNPD n.º 2886/2015
 short_title: null
-summary: Rita Mónica Ferraz Ferreira de Oliveira — Estudo intitulado "Otimização Terapêutica em Doentes Idosos em Quimioterapia".
+summary: '[nome] — Estudo intitulado "Otimização Terapêutica em Doentes Idosos em Quimioterapia".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rita Mónica Ferraz Ferreira de Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 2886/2015
 I. Pedido
-Rita Mónica Ferraz Ferreira de Oliveira, no âmbito do Programa Doutoral em Ciências e tecnologias da Saúde, Especialização em decisão Clínica pela Universidade de
+[nome], no âmbito do Programa Doutoral em Ciências e tecnologias da Saúde, Especialização em decisão Clínica pela Universidade de
 Aveiro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado iOtimização
 Terapêutica em Doentes Idosos em Quimioterapia".
 Os objetivos gerais do estudo consistem em identificar e avaliar a ocorrência de potenciais interações medicamentosas e de medicamentos potencialmente inapropriados em pacientes idosos em quimioterapia assistidos em Hospital de Dia e caracterizar o seu perfil terapêutico. Adicionalmente, espera-se que o estudo permita otimizar os tratamentos farmacológicos por forma a obter eficácia terapêutica.
@@ -128,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N. 13742/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Rita Mónica Ferraz Ferreira de Oliveira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Otimização Terapêutica em Doentes Idosos em Quimioterapia";
 Categoria de Dados pessoais tratados: código do participante; data de nascimento;
 idade; sexo; estado civil; nível de ensino/grau de escolaridade; com quem vive;

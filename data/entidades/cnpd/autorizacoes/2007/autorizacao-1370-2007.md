@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1939
 title: Autorização da CNPD n.º 1370/2007
 short_title: null
-summary: CECÍLIA DO ROSÁRIO DA MOTA AGUIAR — Pós-Doutoramento, projecto de investigação
+summary: '[nome] — Pós-Doutoramento, projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CECÍLIA DO ROSÁRIO DA MOTA AGUIAR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 2153/07
 Autorização N.°1370/2007
-Cecília do Rosário da Mota Aguiar, psicóloga investigadora do Instituto Superior de
+[nome], psicóloga investigadora do Instituto Superior de
 Psicologia Aplicada e bolseira de Pós-Doutoramento da Fundação para a Ciência e
 Tecnologia, notificou um tratamento de dados pessoais com a finalidade de elaborar um projecto de investigação sobre "Qualidade da Participação Social de Crianças com
 Incapacidades em Contextos Pré-Escolares Inclusivos".
@@ -102,7 +102,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento do titular dos dados.
 Verifica-se que a declaração de consentimento junta aos autos cumpre os requisitos legais. Com efeito, para o tratamento de dados pessoais neste âmbito impõe a lei que seja garantido ao titular o direito de informação previsto no artº10 da Lei n.° 67/98 e que o consentimento seja, ainda, livre, específico expresso e escrito.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e, por aplicação extensiva, as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Cecília do Rosário da Mota Aguiar
+Responsável pelo tratamento: [nome]
 Finalidade: elaborar um estudo sobre "Qualidade da Participação Social de Crianças com Incapacidades em Contextos Pré-Escolares Inclusivos".
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA -- Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

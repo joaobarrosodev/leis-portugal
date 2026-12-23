@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8270-1935-537221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8270-1935-537221
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/25900/16401640.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b2f5f39ae018d437931be29a264faa5ce69f0dffd111c5f95e33b027ff40ca5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:30Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8270
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25900/16401640.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25900/16401640.pdf)
+
+Nos termos do artigo 8.º do decreto-lei n.º 25:572, de 1 de Julho último :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, estabelecer, nos termos seguintes, as condições da inscrição no Grémio do Comércio de Exportação de Vinhos e nos grémios de exportadores das diferentes regiões demarcadas das entidades referidas nos artigos 1.º e 3.º do citado decreto-“lei:
+
+1.º Os exportadores de vinho regional com direito a certificado de origem que exportem outro prodato vinícola ficam sujeitos a todas as obrigações impostas aos sócios do G. C. E. V., mas isentos do pagamento da taxa de exportação em relação ao vinho regional com direito a certificado de origem.
+
+2.º Aqueles que forem exclusivamente exportadores de vinho regional com direito ao certificado gozam da isenção referida no n.º 1.º e ainda das regalias seguintes:
+
+a) Isenção de qualgner encargo de inscrição no G. C. E. V., no caso de na respectiva região de-
+
+Postos de ensino (verso) Postos onde tem servido
+
+[ 1 : 1 o o I
+
+3. : | se SIZE S e
+
+Estero dif GlgEl galês ERR o Ss 3 o ERS) > Se a LS z o
+
+To, em e o =) = =] Edo! “o = Se. gs. RI E - “a g s Ea as sá ES si2 | Bjglglão Elês| g|êEasl é SiS blS ES SiêlSlaalÃg'o É SiS |EIS|AjgslSjsElalcal gi ERRO Ra ERR sã À 21 E. 5 Ro i E5, 8. â ' a
+
+A ' Azl À cás |
+
+- . a E RR ER -
+
+' , | | e i .
+
+' ' 1 : : y |
+
+E Cr e re ee
+
+Efectividade e qualidade do serviço
+
+Efectividade = a Se
+
+' Ss da : Qualificação Se SE
+
+RERRE Nos anos Anos | Meses Dias i a Es loetivos de 8 | , EA | sa = o DO . DI
+
+' 1
+
+E SEE Saae cen... de... de 19...
+
+Assinatura do regente,
+
+Rubrica do mesmo,
+
+ERICO TATILDA marcada haver grémio de exportadores em funcionamento;
+
+b) Isenção do pagamento de jóia e redução da cota mensal a 205, quando na respectiva região demarcada não funcionar grêmio de exportadores e a exportação dessa região no ano anterior não tiver excedido 50:000 litros;
+
+c) Redução da jóia e da cota a 2005 e 205, respectivamente, nos casos não abrangidos pelas alíneas anteriores.
+
+3.º Os encargos mencionados no n.º 2.º, bem como as despesas resultantes de análises, fiscalização e outras devidas ao G. C. E. V., são independentes das imposições a que os exportadores estiverem sujeitos pelos respectivos organismos regionais e podem ser satisfeitos por intermédio dos mosmos organismos, sob a respon sabilidade dêstes e nos prazos estabelecidos.
+
+4.º Os exportadores não produtores das regiões demarcadas abrangidos por êste decreto são obrigados a manter uma existôncia permanente minima de 25:000 litros de vinhos regionais com direito ao respectivo certificado de origem, se outra existência permanente não estiver imposta pelos diplomas que regem as respectivas regiões.
+
+Ministério do Comércio e Indústria, 8 de Novembro de 1935.— O Ministro do Comércio e Indústria, Sebastião Garcia Ramires.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7464-1921-359768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7464-1921-359768
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/08500/06550655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25805f00e28d00905c634f21f91e9a7b5096fa0515b0ed288732943f0750155b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:16Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7464
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08500/06550655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08500/06550655.pdf)
+
+Tornando-se necessário [introduzir algumas modificações no decreto n.º 6:186, de 30 de Outabro de 1919, que criou a «Medalha da Vitória»; ,
+
+Atendendo a que o reverso com os escudos das diferentes nações inter-aliadas foi nalguns países, como a França e a Inglaterra, pôsto de parte por inexequível, ponto de vistã político, visto algumas dessas nações, como o Montenegro e a Bulgária, terem desaparecido, por se terem fandido noutros Estados maiores ;
+
+Considerando ainda que o Conselho de Arte Nacional, única entidade que organiza e julga os concursos para a escolha das composições destinadas a medalhas comemorativas, foi de parecer e aprovou que o carácter artístico devia ser, não o constante do estatuído no decreto já citado, mas sim conforme o modêlo que então apresentou :
+
+Hei por bem decretar o seguinto :
+
+Artigo 1.º Que o artigo 2.º do decreto n.º 6:186, já referido, passe a ter a seguinte redacção :
+
+Artigo 2.º A medalha será de bronze fôsco, redonda, com 07,036 de diâmetro, 07,004 de espessura, tendo ao centro da face anterior uma figura alada, completa, simbolizando a Vitória de pé o de frente, sôbre fundo sem qualgner inscrição ou data, e no reverso, em lugar evidente, um escudo português e a legenda «Medalha da Vitória», sendo o escudo assente sôbre uma faixa, onde se verão em relêvo algumas Cruzes de Guerra. Os bordos serão lisos. A fivela será igualmente de bronze fôsco. Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Grovêrno da República, 25 de Abril de 1921. — AxTóNIO José DE ALMEIDA — Alvaro Aavier de Castro.

@@ -156,7 +156,7 @@ Quanto ao crime de burla informática:
 
 "Por isso considerando a moldura penal abstrata de 2 a 8 anos considerou ajustada a pena de 2 anos e 9 meses de prisão, pena equilibrada e proporcional, próxima do limite mínimo, não carecendo de qualquer intervenção correctiva, nem sendo admissível recurso atenta a pena aplicada pelo Tribunal da Relação, em recurso, ser inferior a cinco anos de prisão, atento o disposto no art.º 400º, n.º 1, al. e), do Código de Processo Penal."
 
-A inconstitucionalidade surpresa ocorre, sem qualquer dúvida, neste acórdão do STJ quando, de forma inesperada, imprevisível e surpreendente, do novo acórdão de Março de 2024, que proferiu uma decisão completa em relação ao arguido Nuno Silva e a todos os crimes, agora se veio a entender que, quanto a estes dois crimes de burla informática e de branqueamento de capitais, tal acórdão de 2024 é irrecorrível nos termos das alíneas f) e e) do n.º 1 do artigo 400º do C.P.P., porquanto estas penas ficaram decididas no primitivo acórdão de 2022.
+A inconstitucionalidade surpresa ocorre, sem qualquer dúvida, neste acórdão do STJ quando, de forma inesperada, imprevisível e surpreendente, do novo acórdão de Março de 2024, que proferiu uma decisão completa em relação ao arguido [nome] e a todos os crimes, agora se veio a entender que, quanto a estes dois crimes de burla informática e de branqueamento de capitais, tal acórdão de 2024 é irrecorrível nos termos das alíneas f) e e) do n.º 1 do artigo 400º do C.P.P., porquanto estas penas ficaram decididas no primitivo acórdão de 2022.
 
 A defesa tem interpretação normativa totalmente e a interpretação que a defesa fez (e faz) está baseada no texto de lei e na sua interpretação literal. Ora vejamos:
 
@@ -176,7 +176,7 @@ Entendeu o STJ que, se o acórdão da Relação que anulou o primeiro acórdão 
 
 Sucede que, se o acórdão de Junho de 2022 foi anulado, no seu todo, pelo acórdão da Relação de 2023, não estamos - obviamente - perante duas decisões confirmatórias das penas de prisão efetiva - que nem existiam àquela data porquanto a pena única inicialmente aplicada foi de 5 anos de prisão, suspensa por igual período.
 
-Tanta razão tem o arguido Nuno Silva que, em bom rigor, nunca existiu nenhuma pena de prisão efetiva no primeiro acórdão de 1ª Instância nem a Relação de Guimarães, no acórdão de 2023, quando decretou o reenvio para a 1ª Instância, nem sequer referiu (o TRG) que a pena de prisão a aplicar no novo acórdão que viesse a ser proferido tinha que ser em prisão efetiva.
+Tanta razão tem o arguido [nome] que, em bom rigor, nunca existiu nenhuma pena de prisão efetiva no primeiro acórdão de 1ª Instância nem a Relação de Guimarães, no acórdão de 2023, quando decretou o reenvio para a 1ª Instância, nem sequer referiu (o TRG) que a pena de prisão a aplicar no novo acórdão que viesse a ser proferido tinha que ser em prisão efetiva.
 
 A inconstitucionalidade surpresa que aqui ocorre pode ser alvo de aperfeiçoamento meramente formal ou linguístico.
 

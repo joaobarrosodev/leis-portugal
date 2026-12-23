@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59135
 title: Autorização da CNPD n.º 8554/2013
 short_title: null
-summary: 'HERCULANO LOPES DO NASCIMENTO — Finalidade Instalado em: Formulário de Notificação Geral: Notificação Geral'
+summary: '[nome] — Finalidade Instalado em: Formulário de Notificação Geral: Notificação Geral'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HERCULANO LOPES DO NASCIMENTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º: 11561/2013
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8S'S4 / 2013 1. Pedido de autorização
-Herculano Lopes do Nascimento notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clinico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
@@ -107,7 +107,7 @@ O acesso à informação para avaliação do funcionamento da consulta, quer na 
 Cada ato de prescrição é enviado à ACSS, através da rede privada multimédia do
 Ministério da Saúde, em ficheiro XML, para integração no Sistema de Conferência de
 Faturas de Medicamentos através de acesso ao sítio da ACSS, via R/S (Rede Interna da Saúde), em protocolo HTTPS. A autenticação na aplicação faz-se por login e password fornecidos pela ACSS.
-São comunicados os seguintes dados à ACSS: Dados do utente (sexo, data de nascimento, localidade); Dados sobre o medicamento (n.º de registo, quantidade, tipo de medicamento, produtos abrangidos pelo protocolo da Diabetes, descrição do manipulado, autorização para fornecimento de genérico); Dados do médico prescritor (n.º de prescritor atribuído pela Ordem dos Médicos); Local de prescrição e dados sobre a receita (n.°, data, tipo de receita, regime especial de comparticipação).
+São comunicados os seguintes dados à ACSS: Dados do utente (sexo, data de [nome], localidade); Dados sobre o medicamento (n.º de registo, quantidade, tipo de medicamento, produtos abrangidos pelo protocolo da Diabetes, descrição do manipulado, autorização para fornecimento de genérico); Dados do médico prescritor (n.º de prescritor atribuído pela Ordem dos Médicos); Local de prescrição e dados sobre a receita (n.°, data, tipo de receita, regime especial de comparticipação).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -154,7 +154,7 @@ Proc. N.: 11561/2013 | 5
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-1. Responsável: Herculano Lopes do Nascimento 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.

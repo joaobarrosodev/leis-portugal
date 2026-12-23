@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3411-1917-495735
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3411-1917-495735
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16900/09470947.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e9d9492a9d84698e90796e1b82afc8dc7e8c4c63cef445128f472ec4f05ded52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:02Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3411
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16900/09470947.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16900/09470947.pdf)
+
+Sendo necessário estabelecer o uniforme especial que, conforme o disposto no artigo 18.º da lei n.º 798, de 31 de Agosto findo, deverá ser usado pelos oficiais do novo corpo do estado. maior: hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º O uniforme dos oficiais do corpo do estado maior, criado pela lei n.º 798, de 31 de Agosto de 1917, compreende os seguintes artigos:
+
+Uniformes n.º 1,2 e 3:
+
+Barrete, dragonas, casaco é dólman — como os oficiais de engenharia, tendo, porôm, os botões fixados para os oficiais do antigo corpo do estado maior nas alterações ao plano de uniforme decretadas em 1913, uma estrêla de prata no barrete em lugar do emblema, e os bordalas do casaco e do dólman, em lugar dos emblemas e sem o galão dourado da gola dos casacos e dólmanes dos oficiais: daquela arma.
+
+Calça, calção, capote, polainas, botas, espada, esporas, luvas, banda e fiador de espada -— como os dos oficiais de engenharia.
+
+Agulhetas — do modêlo actualmente usado pelos oficiais do serviço do estado maior. .
+
+Uniforme n.º £ ou 5:
+
+Como o dos oficiais de qualquer arma, tendo, porêm, os botões fixados para os oficiais do antigo corpo do estado maior nas alterações ao plano de uniformes decretadas em 1913, mas oxidados, uma estrela de prata na lista do barrete, e os bordados da figura 39 do plano de uniformes de 1911 na gola do dólman.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 29 de Setembro de 1917. -— BeRNARDINO MacHaDO — José Mendes Ribeiro Norton de Matos.
+
+——— DI NTo————

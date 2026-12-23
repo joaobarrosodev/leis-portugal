@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10953-1925-211641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10953-1925-211641
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16200/08320832.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 22cdc3495fef7f67bf89128e699e23b85b66c610c451945e01ef3085aac744f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:25Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10953
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16200/08320832.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16200/08320832.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa ;
+
+Tendo ouvido o Conselho de Ministros; e
+
+Sob proposta dos Ministros do Comércio e Comunicações e da Agricultura:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Os engenheiros civis abrangidos pelo decreto n.º 10:150, de 1 de Ontubro de 1924, vão imediatamente preencher as vagas de engenheiros civis de 2.º classe existentes no quadro dos engenheiros civis do Ministério do Comércio e Comunicações, por ordem das suas antiguidades, passando a fazer parte integrante daquele quadro.
+
+* Art. 2.º So as vagas existentes no quadro dos engenheiros civis do Ministério do Comércio o Comunicações forem insuficiontes para a colocação imediata dos engenheiros abrangidos pelo decreto n.º 10:150, ficarão estes adidos ao quadro do Ministério do Comércio e Comunicações, preenchendo sucessivamente as vagas que nesse quadro se forem dando.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 23 de Julho de 1925.— MANUEL TEIXEIRA GOMES — António Maria da Siva — Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva — Manuel Gaspar de Lemos — Filemon da Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — Antónto Joaquim Machado do Lago Cerqueira — António Alberto Tôrres Garcia.

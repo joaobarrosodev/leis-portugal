@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21934-1932-597279
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21934-1932-597279
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/28300/23662366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:50:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a380fbc4c9c7dcea9af999a0c9e7618f1fd88f644d837fe216711200f4abc03e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:50:59Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21934
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28300/23662366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28300/23662366.pdf)
+
+- Tendo em vista o que determina o artigo 35.º do regulamento aprovado pelo decreto n.º 19:242, de 5 de Janeiro de 1931;
+
+-Atendendo à proposta feita pelo Departamento Marítimo do Centro;
+
+Onvida a Comissão Central de Pescarias ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo único. O artigo 8.º e seus 88 1.º, 2.º,3.º 6 4.º do regulamento aprovado pelo decreto n.º 19:242, de 5 de Janeiro de 1931, são substituídos pelo seguinte:
+
+Artigo 8.º Na venda directa ao público, nas regiões delimitadas pelo artigo 1.º, será sempre exigível a apresentação do certificado de salubridade ou seu duplicado, bem como da guiã de transporte, tanto pelo comprador como por qualquer autoridade sanitária, marítima, fiscal, aduaneira, administrativa ou policial.
+
+8 1.º À não apresentação do certificado ou seu duplicado e" da guia de transporte será punida com a apreensão das ostras, que serão inutilizadas, e com a pena de multa até 5008, imposta pela autoridade a que esteja subordinado o apreensor.
+
+§ 2.º São competentes para realizar a apreensão todas as autoridades sanitárias, marítimas, fiscais, aduaneiras, administrativas e policiais.
+
+§ 3.º A multa cominada no presento artigo é aplicada ao indivíduo que tenha as ostras à venda ou as tenha apresentado para serem: consumidas.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir 6 guardar tam inteiramente como nêle se contém..
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 2 de Dezembro de 1932. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Aníbal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia amires.

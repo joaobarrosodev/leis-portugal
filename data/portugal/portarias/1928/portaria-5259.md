@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5259-1928-646750
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5259-1928-646750
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06500/05520552.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:55:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bdb1af568212d71c2e251f43b32eec60bf432cf6da89d9ec39d5a49852cb84e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:55:50Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5259
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06500/05520552.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06500/05520552.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça o dos Cultos, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que sejam entregues, em uso e administração, à corporação fabriqueira paroquial da freguesia de Fontoura, concelho de Valença, distrito de Viana do Castelo, os edifícios da igreja paroquial e os das capelas do Senhor do Cruzeiro e de S. Gabriel, com suas dependências, adros, paramentos, alfaias, vasos sagrados é imagens, e a casa da residência paroquial com o passal - anexo, bens estes arrolados por efeito da loi de 20 de
+
+Abril de 1911, que serão entregues pelas entidades em cujo poder, guarda ou administração se encontram actualmente, com intervenção do administrador do concelho, observando-se o disposto na portaria n.º 1:244, de 4 de Março de 1918.
+
+A corporação cultual declarará no competente auto de entrega que se responsabiliza pelas despesas anuais com a guarda, consorvação, reparação e seguro, em nome do Estado, dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos, no prazo do três meses, contados da publicação dêste diploma, cópia da apólice do seguro dos bens, segundo a avaliação acordada entre a corporação cnltual e a junta da freguesia ou a câmara municipal, conforme se tratar dos templos e alfaias ou do edifício da residência paroquial.
+
+A entrega caducará caso se dê alguma das hipóteses previstas no § 2.º do artigo 11.º e no artigo 13.º do decreto n.º 11:887, ou se a corporação cultual deixar do apresentar a apólice do seguro no prazo marcado.
+
+Paços do Govêôrno da República, 17 do Março de 1928. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.

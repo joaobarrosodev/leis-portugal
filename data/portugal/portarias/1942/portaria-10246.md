@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10246-1942-343946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10246-1942-343946
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/25600/13681368.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38edf716492c5aff236a8362d99bf2304f15bb9c3ad17787de40454621952a15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:38Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/25600/13681368.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/25600/13681368.pdf)
+
+Em cumprimento do disposto na alínea n) do artigo 2.º - do decreto-lei n.º 26:914, de 22 de Agosto de 1936, e em complemento das disposições regulamentares coustantes da portaria n.º 9:773, de 5 de Abril de 1941: manda o “ Gouvêrno da República Portuguesa, pelo Ministro da
+
+Economia, o seguinte:
+
+1.º Que a partir de 1 de Outubro de 1943 não seja permitida a venda ou a exposição para a venda, no mercado interno, de garrafas com vinho do Porto sem sêlo de garantia.
+
+2.º Exceptuam-se do disposto no número anterior as garrafas existentes em hotéis, restaurantes e estabelecimentos similares quando autorizados pelo Instituto do Vinho do Pôrto, devendo para tanto os interessados: .
+
+a) Declarar dentro de trinta dias que pretendem continuar a vender os vinhos velhos existentes nas suas garrafeiras privativas;
+
+b) Manifestar dentro do prazo fixado na alinea anterior as respectivas existências ;
+
+c) Sujeitar-se para tal fim à fiscalização do Instituto do Vinho do Pôrto;
+
+d) Não vender êsses vinhos senão quando autorizados pelo Instituto do Vinho do Pôrto.
+
+3.º S6 é permitida a venda ao cálico de vinho do Pôrto que provenha de garrafas cuja venda se encontre legalmente autorizada,
+
+4.º A infracção às disposições da presente portaria será punida com a apreensão e perda da mercadoria, a favor do Instituto do Vinho do Porto, acrescida, em caso de reincidência, de multa variável entre 1.000$ a 20.000$.
+
+Ministério da Economia, 5 de Novembro de 1942. — Pelo Ministro da Economia, André Francisco Navarro, Sub-Secretário de Estado da Agricultura.
+
+ImpeENSA NACIONAL DE LISBOA

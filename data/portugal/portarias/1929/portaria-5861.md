@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5861-1929-356368
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5861-1929-356368
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01300/01210122.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27fd555a1b6f19cbfc3f5ea0b8283239a286f24c24d15a246575fa1b731df316
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:00Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5861
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01300/01210122.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01300/01210122.pdf)
+
+Considerando que os navios que compõem o actual agrupamento de contra-torpedeiros estão presentemente sotrendo grandes beneficiações o fabricos, os quais estão sendo feitos com q pessoal de bordo;
+
+E reconhecendo-so ser o pessoal fixado pela portaria n.º 5:882 insuficiente para dar por findos os trabalhos, . do forma a que os navios estejam prontos para comissão de serviço na próxima primavera:
+
+Manda o Govêrno da República Portuguesa, pelo Mi-* nistro da Marinha, que as lotações a que se refere a portaria n.º 5:832, do 7 do corrente mês, dos contra-torpodeiros Guadiana, Tâmega o Vouga o torpedeiro Ave sejam aumentadas com o seguinte pessoal:
+
+Contra-torpedeiros «Guadiana», «Tâmega» e «Vouga»
+
+(Em cada navio)
+
+Brigada de marinheiros:
+
+Marinheiro de manobra . ........... 141 Grumetes do manobra. ............ 6 Segundo cozinheiro. ...ccccccc..cc a
+
+Brigada de artilheiros:
+
+Primeiro ou segundo sargento artilheiro . . ....
+
+Cabnartilheiro. . ..ccccclcccl.. a pa to Marinheiros artilheiros, . . ...c..c.c..
+
+Brigada do mocânicos :
+
+Primeiros ou segundos sargentos condutores de máquinas. ..ccccccclclc. cl.
+
+Cabos foguciros. . ......cccccl.
+
+Marinheiros foguciros . . ...L..cc...
+
+Cabos torpedeiros .......cccc..
+
+Grumetes foguciros . . Lc...
+
+2 ———————————oTOTT IT TT
+
+Torpedeiro cAve»
+
+Brigada de marinheiros :
+
+Despenseiro . . cette cc cre 1 Grumetes do manobra. . . ce cc carr. 3
+
+Brigada de artilheiros:
+
+Marinheiros artilheiros +... «cc cos
+
+Brigada de mecânicos :
+
+Primeiro sargento condutor de máquinas. . ... Cabos fogueiros +... cccccrce e. Cabo torpedeiro . . cv. cce caco fot DO pá foi fd Marinheiro torpedeiro . +. . «ce cc cv. Grumete fogueiro. . +. cc cc cce.
+
+Paços do Govêrno da República, 16 do Janciro de 1929. — O Ministro da Marinha, Anibal de Mesquita Guimardes.

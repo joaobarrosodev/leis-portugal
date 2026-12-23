@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26374-1936-686990
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26374-1936-686990
+  content_url: https://files.diariodarepublica.pt/1s/1936/02/04600/02340235.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:29:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64f5ebfe9932c553a9a10a7207ab490e4524e2a99a6a279015be67a00a5d07fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:29:59Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04600/02340235.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04600/02340235.pdf)
+
+Determina o artigo 9.º do decreto n.º 24:182, de 17 de Julho de 19834, que, nas hipóteses previstas nos artigos 25.º, 26.º e 27.º do decreto n.º 23:941, de 31 de Maio do mesmo ano, mandados continuar em vigor pelo § único do artigo 31.º do decreto n.º 25:306, de $ de Maio de 1935, não serão preenchidas as vagas respectivas emquanto os funcionários ou empregados incapazes do serviço não passarem à situação de aposentação ou reforma, continuando a ser-lhes feito o deseonto para compensação de aposentação ou reforma emquanto forem abonados pelas verbas orçamentais dos quadros a que pertenciam.
+
+Dando-se porém a circunstância de se tornar indispensável e urgente o provimento de certos cargos com atribuições especiais definidas por lei e de outros cujo preenchimento seja imposto pelas necessidades de serviço, que não podem ser considerados vagos emquanto os respectivos proprietários, desligados do serviço para efeito de aposentação ou reforma, continuarem a ser abonados nos termos acima indicados por falta de disponibilidades nas competentes verbas do capítulo 3.º das tabelas de despesa dos correspondentes orçamentos coloniais ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial, e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial
+
+Português, e nos termos do § 2.º da mesma disposição, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo único. Os funcionários das colónias desligados do serviço para aposentação ou reforma por efeito da aplicação do artigo 1.º do decreto-lei n.º 25:317, de 13 de Maio de 1935, tornado extensivo às colónias pela portaria n.º 8:110, de 23 do mesmo mês e ano, emquanto não tiverem disponibidades nas competentes verbas do capítalo 8.º. da tabela de despesa dos correspondentes
+
+IxpreNsAa NACIONAL DE LisBOA orçamentos coloniais, poderão ser abonados da pensão a que tiverem direito pela verba de duplicação de vencimentos do capítulo da mesma tabela em que estiverem inscritos os quadros a que pertenciam, em vez de o serem nos termos do artigo 9.º do decreto n.º 24:182, de 17 de Julho de 1934, mas sem prejuízo do desconto a que esta disposição se refere, em todos os casos em que, por necessidade de serviço reconhecida em Conselho de Ministros, tenham de ser definitivamente substituídos.
+
+§ 1.º As verbas de duplicação de vencimentos das tabelas de despesa dos orçamentos coloniais serão devidamente reforçadas, nos termos legais em vigor, sempre que isso seja necessário para execução do disposto neste artigo, devendo ser aproveitadas em primeiro lugar as disponibilidades que se verificarem nas verbas de pessoal dos quadros a que pertencerem os funcionários desligados do serviço.
+
+& 2.º Sempre que se trate de vencimentos a pagar na. metrópole ou de vencimentos de funcionários dos quadros comuns do Império Colonial Português, os reforcos a que se refere o parágrafo antecedente serão efeo-' taados nos termos do artigo 7.º do decreto-lei n.º 23:367, de 18 de Dezembro de 19383.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 26 de Fevereiro de 1936. — AxtóNio Oscar DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Francisco José Vieira Machado.

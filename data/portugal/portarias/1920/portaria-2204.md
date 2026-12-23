@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2204-1920-629849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2204-1920-629849
+  content_url: https://files.diariodarepublica.pt/1s/1920/03/05400/04140415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fce742ebabfda3cf33ae7faff06d14b2a20b1890440f8f0c0247e937c3a1fca2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:38Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2204
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/05400/04140415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/05400/04140415.pdf)
+
+Considerando que, em face da actual carestia do ensto “da vida, se torna necessário facilitar o mais possível às classes menos abastadas o rocurso aos benefícios do cooperativismo ; o :
+
+“Atendendo ae que, louvavelmente, expôs a direcção da Cooperativa A Pensionista, com sede em Lisboa, sôbrê à pretensão que lhe foi formulada pelo director da Faculdade de Sciências da Universidade do Lishoa, prestando-se a fazer fornecimentos de génoros de primeira necessidade aos funcionários do referido estabelecimento superior de ensino:
+
+Manda o Govêrno da República Portuguesa. pelo Ministro do Trabalho, que a Cooperativa A Pensionista autorize a inscrição dos funcionários da Faculdade de Sciências da Universidade de Lisboa como seus sócios consumidores, para o que devem adquirir, préviamente, o cartão de identidade, mediante o pagamento da importância de 550.
+
+Paços do Govêrno da República, 18 de Março de 1920. — O Ministro do Trabalho, Bartolomeu de Sousa Severino. ros
+
+Direcção dos Serviços da Tatela dos Organismos de Assistência Pública
+
+8 Beneficência Privada

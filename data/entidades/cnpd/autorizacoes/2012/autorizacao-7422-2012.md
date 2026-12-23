@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47558
 title: Autorização da CNPD n.º 7422/2012
 short_title: null
-summary: Liliana dos Reis De Vale Loureiro — Estudo observacional sobre o desenvolviento de testes temporais para avalição
-  do processamento auditivo…
+summary: '[nome] — Estudo observacional sobre o desenvolviento de testes temporais para avalição do processamento auditivo…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Liliana dos Reis De Vale Loureiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 74 22 12012
 Do Pedido
-Liliana dos Reis de Vale Loureiro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o "Desenvolvimento de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o "Desenvolvimento de
 Testes Temporais para Avaliação do Processamento Auditivo".
 Serão incluídos no estudo aproximadamente sessenta indivíduos, metade dos quais apresentem uma lesão cortical que envolva o sistema nervoso auditivo central, acompanhados medicamente no Hospital Privado da Boavista, e a restante parte configurará o grupo de controlo.
 A participação no estudo consiste na recolha de dados da história clínica dos doentes e na compilação dos resultados dos testes auditivos.
@@ -108,7 +107,7 @@ O consentimento informado deverá mencionar o nome e contacto da investigadora, 
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Liliana dos Reis de Vale Loureiro
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

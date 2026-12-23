@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11583-1926-207870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11583-1926-207870
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25203d14620a30f0e40365404caff07d04b62ee064fb95c0cb16bf52f887922f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:11Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11583
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf)
+
+À importação até 1:200 bovinos adultos, autorizada pelo decreto n.º 11:445, de 14 do mês de Fevereiro último, que devia fazer-se até 15 do corrente mês, não pode realizar-se por completo, como já se acha reconhecido, mas sendo certo haver necessidade de êsses animais serem importados pára suprimento do deficit de carne, já existente, para o consumo da cidade de Lisboa;
+
+Usando da faculdado que me confere o.n.º 3.º do artigo 41.º da Constituição Política da República Portuguesa e sob proposta do Ministro da Agricultura:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Continua antorizada a importação até 1:200 bovinos adaltos, a quo se refere o decreto n.º 11:445, de 19 de Fevereiro último, podendo, porém, essa importação fuzer-se para os animais embarcados nos portos do Rio da Prata até o dia 30 do corrente mês.
+
+| Art. 2.º Ficam revogadas as disposições em contrário. ,
+
+Os Ministros das Finanças-e da Agricultnra assim o tenham entendido e façam executar. Paços do Govêrno da República, 16 de Abril de 1926. — BerxarpINO MAcHaDO — armando: Marques Guedes— António Alberto Tôrres Garcia.

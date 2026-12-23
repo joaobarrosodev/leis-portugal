@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10753-1925-219911
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10753-1925-219911
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/10000/04860487.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:31:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d53d4a751c9737a628bbc94b63d2915d07c0f61069dfb81e3ded2690b6cfccf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:31:03Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10753
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/10000/04860487.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/10000/04860487.pdf)
+
+Sob proposta do Ministro das Finanças e com fundamento no artigo 2.º da lei n.º 1:773, de 30 de Abril do 1925: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+E aborto no Ministério das Finanças um crédito especial da quantia de 2:710.000$, 'a fim de ocorror às desesas com a manutenção da ordem pública (lei n.º 1:773, de 30 de Abril de 1925), a favor dos Ministérios abaixo indicados:
+
+Ministério do Interior. . ..... 250.000$00 Ministério das Finanças. . .... 60.000$00 Ministério da Guerra. +... .... 2:100.000$00 Ministério da Marinha . +... . .- 300.000$00
+
+2:710.000$00 487. a a e re e e e Sr tr VP mea rm
+
+As importâncias referidas scrão descritas nos orçamentos dos aludidos Ministérios em vigor no ano económico de 1924-1925, conforme o mapa À qne faz parte integrante dêste decreto e baixa assinado pelo Ministro das Finanças.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro do 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham enteudido e façam oxecatar. Paços do Governo da República, 8 do Maio de 1925. — MaxueL Terxema Gomes — Vitorino Máximo de Carvalho Guimarães — Vitorino Henriques (Godinho — Adolfo Augusto de Oliveira Coutinho — Antônio Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva — Joaquim Pedro Martings — Frederico António Ferreira de Simas — Henrique Monteiro Correia da Silva — Rodolfo Xavier da Silva — Angelo, de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Reis.
+
+Mapa A a que se refere o decreto n.º 40:753, desta data E 8 Designação da despesa Importâncias
+
+Despesa extraordinária
+
+Ministério das Finanças
+
+928.º | 100.º |Despesas a realizar pela Presidência do Ministório com a manutenção da ordem pública (lei n.º 1:773, de 30
+
+Abril de 1925) . . +... 0... 60.000$00
+
+Ministério do Interior . 12.º |) - [Despesas a realizar com a manutenção da ordem pública (lei n.º 1:73, de
+
+80de Abril de 1925). . . ...... 250.000$00
+
+Ministério da Guerra
+
+22,0 | “ | Despesas a realizar com a manutenção da ordem pública (lei n.º 1:773, de
+
+30 de Abril de 1925) . . .... 2:100.000$00
+
+Ministério da Marinha
+
+10.º] - Despesas a realizar com a manutenção da ordem pública (tei n.º 1:773, de
+
+30 de Abril de 1925). . . ..... 300.000$00
+
+Soma .. cc... 2:710.000$00 Paços do Governo da República, 8 de Maio de 1925. —O ' Ministro das Finanças, Vitorino Máximo de Carvalho Quimardes.
+
+DECS COSTS ISSO

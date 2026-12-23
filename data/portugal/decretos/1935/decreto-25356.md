@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25356-1935-577894
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25356-1935-577894
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/11200/06830683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65e8da16771183a05928d8048684d875ebe04a0141994ab8ec86613d2644878f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:32Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25356
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06830683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06830683.pdf)
+
+Tendo em atenção o que representou a Escola Industrial e Comercial de Jácome Ratton, de Tomar, sôbre a conveniência de ser substituído o curso 'de marceneiro-.
+
+Ra 683 -entalhador, criado pelo decreto n.º 25:145, de 19 de Março do corrente ano, pelo curso de marceneiro ;
+
+Considerando que desta medida não resulta qualquer aumento de despesa; ,
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu pro: mulgo o seguinte:
+
+Artigo único. É extinto na Escola Industrial e Comercial de Jácome Ratton, de Tomar, o curso de marceneiro-entalhador, e criado na mesma escola o curso de marceneiro.
+
+Publigne-se e cumpra se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Maio de 1935. — ANTÔNIO Óscar DE Fragoso CARMONA — Eusébio Tamagnini de Matos Encarnação.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6945-1920-345959
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6945-1920-345959
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/18500/11491149.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 609770c59b4e02e97bb84cf941285bb5968f1b647ef9e7caacc8a628190e395f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:45Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18500/11491149.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18500/11491149.pdf)
+
+Tendo sido anulada por sentença da Auditoria Administrativa do distrito de Lisboa a eleição da Junta de freguesia dos Anjos (1.º bairro de Lisboa), mandada efectuar por decreto de 30 de Março último: hei por bem, no uso da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, ' que alterou a Constituição Política da República Portuguesa, fixar o dia 24 do próximo mês de Outubro para repetição da cleição da mencionada junta de freguesia.
+
+O Ministro do Interior assim o tenha entendido e faça
+
+1
+
+Bemesiro +... ««.. | O preço des anúncios (pagamento adiantado),
+
+| é de 560 a linha, acresaido de dOot(s) de sêlo por cada um. Excoptuam-so 08 casos previstos vos 88 1.º62º doartigo 3.º da leln.º1:648, publicada no | Diário do Govêrno n.º 169, 1.º sário, 81-vin-19390. executar. Paços do Govêrno da República, 18 de Setembro de 1920. — ANTÓNIO JOSÉ DE ALMEIDA — Felisberto Alves Pedrosa.

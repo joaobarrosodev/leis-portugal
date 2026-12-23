@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10678
 title: Autorização da CNPD n.º 2690/2008
 short_title: null
-summary: FERNANDO CARNEIRO PEREIRA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO CARNEIRO PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 7486/2008
 Autorização n.2690j/2008
-I - Pedido 1. Fernando Carneiro Pereira veio notificar, junto da Comissão Nacional de
-Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar nas suas instalações, sitas na Rua dos Bacalhoeiros, n.º 145/146, no
+[nome] veio notificar, junto da Comissão Nacional de
+Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar nas suas instalações, sitas na [morada], no
 Porto.
 2. O responsável pelo tratamento pretende instalar 3 câmaras fixas, que procedem à gravação de imagem e som, na entrada do estabelecimento e via pública.
 3. Não existe Comissão de Trabalhadores.
@@ -126,7 +126,7 @@ DE PROTECÇAO DE DADOS 14. Face as disposições citadas, entende a CNPD que o r
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98 e
 Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - Fernando Carneiro Pereira, com capacidade de 130 lugares.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7555-1933-255981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7555-1933-255981
+  content_url: https://files.diariodarepublica.pt/1s/1933/03/07300/04140414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6870e4b3be44562b4fdaad626f1b35c13ce84d7744dbb995bdff663464cd0892
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:48Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/07300/04140414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/07300/04140414.pdf)
+
+Sendo por vezes deficientes e confusas as informações prestadas, por algumas instâncias coloniais, sôbro matéria de abonos, e as constantes de guias de vencimentos, respeitantes aos funcionários ou empregados, civis, ao serviço das colónias ;
+
+Considerando que frequentemente se verifica citarem-so nesses documentos disposições legais, que ora não têm aplicação aos casos de que se trata, ora, quando a têm, são reforidas com erros e inexactidões, o que causa perturbação ao serviço público, prejuízo aos interessados, demora na resolução dos assuntos e ainda outros inconvenientes:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, que os respectivos governadores coloniais determinem às repartições competentes que, nas informações quo prestarem, acêrca de abonos, em todas as guias de vencimentos que passarem, referentes aos funcionários ou empregados, civis, mencionem sempre, com rigorosa exactidão o clareza, além das disposições legais, aplicáveis aos diferentes casos, o carácter das nomeações dos interessados, isto é, se são definiti-"vas, em comissão, provisórias ou interinas, bem como a situação dos de nomeação provisória, relativamente a passagens de conta do Estado, isto é, se já terminou ou não o primeiro período do dois anos de serviço efectivo, a que alude o artigo 109.º da portaria orçamental, de 28 de Junho de 1932, quanto aos da colónia de Angola, o artigo 22.º da portaria orçamental, de 23 de Julho do mesmo ano, quanto aos da colónia de Moçambique, e o artigo 1.º do decreto n.º 22:247, de 23 de Fevereiro de 1983, quanto aos das restantes colónias.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colônias.
+
+Paços do Govêrno da República, 30 de Março de 1933. —O Ministro das Colônias, Armindo Rodrigues Monteiro.

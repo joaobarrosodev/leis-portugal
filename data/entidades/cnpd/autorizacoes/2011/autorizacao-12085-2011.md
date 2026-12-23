@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:38913
 title: Autorização da CNPD n.º 12085/2011
 short_title: null
-summary: Dra. Joanna White — estudo observacional para avaliar os processos contemporâneos relacionados com a gravidez e com
-  o parto em Portugal…
+summary: Dra. [nome] — estudo observacional para avaliar os processos contemporâneos relacionados com a gravidez e com o parto
+  em Portugal…
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dra. Joanna White'
+- 'Entidade: Dra. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 12031/2011
 AUTORIZAÇÃO N.º/ 2085 12011
 I. Do Pedido
-Joanna White notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os processos contemporâneos relacionados com a gravidez e com o parto em Portugal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os processos contemporâneos relacionados com a gravidez e com o parto em Portugal.
 O estudo pretende aprofundar a percepção da experiência e do empenho na gravidez e no parto, por parte dos profissionais de saúde e das mulheres.
 Serão incluídos no estudo profissionais de saúde e mulheres grávidas, aos quais serão realizadas entrevistas durante o período de um ano. As mulheres grávidas serão ainda convidadas a escrever ou gravar digitalmente um diário da gravidez e narrativa do parto.
 As participantes no estudo serão recrutadas através de anúncios afixados em clínicas, centros de saúde, hospitais e entidades que ministram cursos de preparação para o parto. Os profissionais de saúde serão recrutados com a colaboração dos centros hospitalares.
@@ -104,7 +104,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Joanna White
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar os processos contemporâneos relacionados com a gravidez e com o parto em Portugal.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, peso e altura), nível de instrução, experiências e processos de decisão durante a gravidez e durante o parto.
 Entidades a quem podem ser comunicados: Não há.

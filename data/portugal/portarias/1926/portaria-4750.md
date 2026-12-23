@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4750-1926-161969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4750-1926-161969
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/24600/17901790.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61fc13b6d850d0d965807c956009c6c4f052504ffae454813df5750ecbdd02e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:55Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4750
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24600/17901790.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24600/17901790.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que as funções de agentes do Ministório Público junto do tribunal que há-de julgar os crimes e delitos a que se refere o deereto n.º 12:359, do 22 de Setembro de 1926, sejam desempenhadas pelos delegados e subdelegados do Procurador de República junto dos juízos das transgressões é execuções da comarea de Lisboa, conforme a área da competência do tribunal onde servem, e que, quando se trate de processos vindos de outras comarcas para Lisboa, sejam os mesmos representantes do Ministério Público escalonados por semanas.
+
+Paços do Governo da República, 2 de Novembro de 1926. — O Ministro da Justiça e dos Cultos, Manuel Kodrigues Júnior.

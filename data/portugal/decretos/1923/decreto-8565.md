@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8565-1923-240224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8565-1923-240224
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/00500/00290029.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3d4755d72aca73f7af0b719d0b85303beabf87a238525c0f7f3a8cc4be6ed6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:11Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8565
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00500/00290029.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00500/00290029.pdf)
+
+Sob proposta do Ministro da Justiça o dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Camara Municipal do coneelho de Portalegre, distrito de Portalegre, sejam definitivamente cedidos, para edificação de um novo bairro, os terrenos denominados Marrada das Freiras, com a superficie total de 43:951 metros quadrados, mediante o preço ou indemnização única, para os efeitos do citado artigo, de 2.197$55, que serão pagos à Comissão Central de Execução da Lei da Separação por intermédio da comissão sua delegada no concelho de Portalegre, logo depois de publicado êste decreto, que será declarado sem efeito e sem direito a qualquer indemnização se a ontidade cessionária der aos terrenos cedidos destino diverso do indicado.
+
+Paços do Govêrno da República, 8 de Janeiro de 1923. — AntÓNIO JOSÉ DE ALMEIDA — Antônio de Abranches Ferrão. ——

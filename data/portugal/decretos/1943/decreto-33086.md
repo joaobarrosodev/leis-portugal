@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33086-1943-259231
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33086-1943-259231
+  content_url: https://files.diariodarepublica.pt/1s/1943/09/20500/06320632.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1556d0b1b58a820913918ad2fcc10d8d0a6900ad54e055d0250be7c184cc3819
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:20Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33086
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/20500/06320632.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/20500/06320632.pdf)
+
+Porque a prática vem demonstrando que o modêlo do impresso dos vales telegráficos nacionais tem deficiências que convém remediar, de forma a que o respectivo pagamento, sempre urgente, possa ser executado o mais rápidamente possível, sem contudo deixar de fazer-se em condições de segurança, e ainda tendo em vista dar cumprimento ao disposto na. portaria n.º 4:430, de 22 de Junho de 1925;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo 1.º O artigo 19.º do regulamento para o serviço de permutação de fundos por intermédio do correio. aprovado por decreto de 16 de Novembro de 1912, passa a ter a seguinte redacção:
+
+Se o vale requisitado fôr telegráfico, emitir-se-á, como se fôsse postal, no modêlo 6, preenchendo-se depois um impresso modêlo 7.
+
+§ 1.º O encarregado da emissão deverá entregar ao tomador ou pessoa que o represente o recibo do vale. A parte restante do mesmo não se destacará do talão e será riscada seguidamente com dois iraços em cruz a toda a altura, com a seguinte indicação a tinta vermelha: «Vale telegráfico».
+
+§ 2.º Pelo modêlo 7 se fará a transmissão telegráfica à estação destinatária. Esta, ao receber u vale, preencherá o modêlo 8, à vista do qual será preenchido o impresso modêlo 9.
+
+Este impresso compõe-se de quatro partes, denominadas: talão, verificador, corpo do vale e cupão.
+
+O talão, o corpo do vale e o cupão serão preenchidos a tinta vermelha, os dois primeiros pela estação destinatária e o último pelo encarregado do pagamento, conforme as indicações impressas que nos mesmos se contêm. O verificador, onde se acham indicadas, a partir da direita, quantias que vão de 250% a 5.000$, deverá separar-se por meio de um corte no corpo do vale, conforme está determinado para os vales postais.
+
+Art. 2.º O artigo 48.º do citado regulamento passará a ter a seguinte redacção: ci
+
+O pagamento dos vales dirigidos a localidades situadas fora das sedes dos concelhos, qualquer que seja a sua importância, estará sujeito a demora toda a vez que a respectiva estação não esteja habilitada com fundos suficientes para os pagar imediatamente.
+
+§ único. Estes vales poderão sempre ser pagos na sede do concelho, independentemente de qualquer condição ou formalidade.
+
+Art. 8.º O artigo 69.º do regulamento de permutação de fundos passa a ter a seguinte redacção:
+
+Os vales postais nominais e os vales telegráficos são susceptíveis de endôsso, feito no lugar para isso reservado no verso dos mesmos vales.
+
+Art. 4.º Fica limitada a aplicação do disposto no artigo 49.º e § único do regulamento para o serviço de permutação de fundos por intermédio do correio aos anteriores impressos modêlo 9, que continuarão a utilizar-se até completo esgotamento da actual existência.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Setembro de 1943. — Anróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Duarte Pacheco.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20006-1931-530403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20006-1931-530403
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15300/13941395.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:16:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1606e6198705c4e3672f0b93bf35c00e5151ff3fb6661d76dce9de019b6ab4ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:16:31Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20006
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15300/13941395.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15300/13941395.pdf)
+
+Considerando que a verba de 50:000$ inscrita no capítulo 16.º, artigo 271.º, n.º 2), do orçamento do Ministério das Finanças decretado para 6 ano económico de 1930-1931 não comporta a totalidade das despesas a que é destinada;
+
+Considerando que, sem prejuízo do serviço, podem ser anuladas em verbas do mesmo orçamento importâncias necessárias para perfazer à totalidade do respectivo encargo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Wi reforçada com a quantia de 7.500$ à verba de 50.000$ inscrita no capítulo 16.º «Junta do Crédito Público», artigo 271.º «Material de consumo corrente», D.º 2) «Expediente e encadernação de livros, assinaturas do Diário do Govêrno, jornais e publicações, compra de livros, pequenas reparações eventuais e diversas não especificadas», do orçamento do: Ministério das Finanças decretado para o ano econômico de 1930-1931.
+
+Art. 2.º É anulada em cada uma das verbas, de idêntico orçamento, abaixo descritas : a quantia que respectivamente vai indicada:
+
+Capítulo 16.º, artigo 268. º, n.º 1), verba de
+
+10.000$ . . . 5.500$00 Capítulo 16.º, o artigo 273. o, nº 3), verba de
+
+8. 0008. .. . 2.000$00
+
+No total de. -. 7.500$00
+
+Art. 3.º Considera-se devidamente liquidada na sua totalidade a verba reforçada pelo artigo 1.º do presente decreto, podendo a 2,8 Repartição da Direcção Geral da Contabilidade Pública autorizar oportunamente a entrega à Junta do Crédito Público das importâncias que esta requisitar em conta da mesma verba:
+
+Art. 4.º Este decreto entra imediatamente em vigor e revoga a legislação em contrário. ,
+
+"* Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça - de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Junho de 1931.— António ÓSCAR DE FRAGOSO. Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousá Schiappa de Azevedo — Luiz António de Magauhãis Correia — Fernando Augusto Branco — João Antunes Quimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3352-1922-208810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3352-1922-208810
+  content_url: https://files.diariodarepublica.pt/1s/1922/10/22100/12391239.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: caab8eaf7eed8f6cf702a5a3ce5861b196db3773a1b1f330b4d8fc8122013b0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:11Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3352
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22100/12391239.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22100/12391239.pdf)
+
+Atendendo a que, para as necessidades das ligações “do continente com as ilhas adjacentes, não existe ainda - um serviço nacional regular de carreiras para pasgageiras ;
+
+Atendendo à conveniência em facilitar as comunicações marítimas com as referidas ilhas e com os portos de Marrocos ;
+
+Atendendo a justas reclamações formuladas neste sentido por agentes em Lisboa de companhias de navegação estrangeiras ;
+
+Atendendo ainda à necessidade de evitar dúvidas que: possam surgir relativamente à aplicação das taxas estabelecidas no decreto n.º 8:388, de 25 de Setembro último, a passageiros viajando com bilhetes de ida e volta até Lisboa :
+
+Manda o Govêrno da República Portuguesa, pelos Miistros das Finanças e do Comércio e Comunicações : d.º Que o transporte de passageiros com destino às ilhas adjacentes seja permitido, até determinação em contrário, à navegação estrangeira;
+
+2.º Que o transporte de mercadorias com destino à llha da Madeira seja igualmente permitido, até deliberação em contrário, à navegação estrangeira;
+
+3.º Que a bonificação a que se reforo o § 1.º do artigo 11.º do citado decreto n.º 8:383 seja extensiva às passagens maritimas para as mesmas ilhas e portos de Marrocos; .
+
+4.º Que aos passageiros com bilhetes até Lishoa, de ida e volta, sejam aplicáveis, como a todos os outros que figurarem nas listas a que se refero o mencionado artigo 11.º, as taxas estabelecidas neste mesmo artigo.
+
+8 único. Exceptuam-se aponas os passageiros transitando por Lisboa com destino a Casa Blanca.
+
+Paças do (Goxêrno da República, 24 de Outubro de 1922. — Vitorino Máximo de Carvalho Guimaries — Vasco Borges.

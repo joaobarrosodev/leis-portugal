@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12244-1948-153339
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12244-1948-153339
+  content_url: https://files.diariodarepublica.pt/1s/1948/01/01000/00570057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cfe406879e0164cf0c04500542efb75d7ed7e998e289b5ea6ef2dcc250efa8ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:13Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12244
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/01000/00570057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/01000/00570057.pdf)
+
+Nos termos do artigo 181.º do decreto-lei n.º 35:108, de 7 de Novembro de 1945: manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que o quadro do pessoal de direcção e chefia do Asilo de Mendicidade de Lisboa, em Alcobaça, fique assim constituído:
+
+Grupo de vencimentos segundo o artigo 12.º do decreto-lei n.º 26:115 l director... ..ccllclll cc. H 1 chefe de secretaria. . .......... L Ministérios do Interior e das Finanças, 13 de Janeiro de 1948. — O Ministro do Interior, Augusto Cancella de Abreu. — O Ministro das Finanças, João Pinto da Costa Leite.

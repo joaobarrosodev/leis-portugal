@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4966-1918-181783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4966-1918-181783
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/24900/19391939.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fff3da64b62e8c793a67128d1678d1421c6630c3e563c4827f15963994afb4d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:38Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4966
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19391939.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19391939.pdf)
+
+Atendendo às necessidades do serviço no corpo de tropas da guarnição de Lisboa e no Campo Entrincheirado de Lisboa, em nome da Nação, o Govêrno da República Portugnesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º O quadro n.º 5 da bataria de artilharia de posição anexo ao decreto n.º 4:255, de 7 de Maio do corrento ano, passa a ter composição constante do quadro junto.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guarda tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 5 de Novembro de 1918. — Smmóxio Pais — António Bernardinô Ferreira — Jorge Couceiro da Costa — João Tamagnini de Sousa Barbosa — Alvaro César de Mendonça-— João do Canto e Castro Silva Antunes — António Caetano de Abreu Freire Egas Moniz — João Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá -— José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José Jolto Pinto da Cruz Azevedo.
+
+Quadro n.º &5
+
+Bataria de artilharia de posição
+
+Quadro permanente
+
+Homens &ulípedes Viaturas as a Sela | Tiro |*Eo” | tFo-Capitão. . . scr. 1 Ti 1 i-|-1|0. Subalternos. ...... ... 4 4] 4 - -Oficial do quadro auxiliar dos serviços de artilharia. . . .., Li.1/ 1)-)-|-Sargento ajudante. +... ... - 1, àd)-1-|-Primeiro sargento . . ... ..| - 1) 1) -|-|-Segundos sargentos +... .|- 6| 6| =; - | = Apontadores soldados ou cabos | = 6] - -l- -Ciclistas . ..... cce c.J-l B] - - |9)2| -Primeiros cabos telefonistas ou sinaleiros . . cc. cc... - 4| - =| = -Soldados telefonistas ou sinalei-
+
+TOB crer. ce] - 8) — -| — -Soldados serventes. . «. ... | =| 84] - - | — -Soldados condutores . « ....| — 10| - -|- | -Enfermeiros. . . .. cerca | - 1) -— == -Maqueiros. ». 2... «cc cv] m aj. | -1-|-Clarins. . vc cc... ».. - 2 2| - - n-Ferradores +... ccccsse| - 2/ 2] - | - -Seleiro-correeiro. .. . cc cc) - 1) -|-|- -Serralheiro ferreiro . . ....| - 1) - - | — -Primeiros cabos condstores . . - 41 4] <=; - -Obuses. ....cccccesN]o- =| — - 41 -Tractores. . cce ca. | — 21 — - | -
+
+Armõdes 9º... cccrrce]- d2) - | Md] -Carros de esquadrão para trans- ' E porte de munições . +... ..| - 6) - | 12) - a Camiões, idem. . +... o 2 -| — p) Viatura para material de observação e preparação de tiro .. | - 1, - 2) 1] -Carros de forragens e víveres. . | — 6| - | 12| - 2 Carro de companhia .. .... - 1) - 91 1) -" Reserva de pessoal e gado . . - 3| -— 6| - | -
+
+Soma. ..... 6 1123] 22) 581 12 7 (a) Um com síde-car.
+
+(b) Provisóriamente emquanto não tiver viaturas automóveis é carros de munições próprios.
+
+Paços do Govêrno da República, 5 de Novembro de 1918. — O Secretário de Estado da Guerra, Alvaro César de Mendonça.

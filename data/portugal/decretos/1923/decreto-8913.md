@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8913-1923-319102
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8913-1923-319102
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/12600/06330634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 144d50c9f718cc9d8d3ef1af65bdeb442a7812d21ff9c3657e709e6d870b7d4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:54Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8913
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12600/06330634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12600/06330634.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 4.º do decreto n.º 5:519, de 8 de Maio de 1919: hei por bem, tendo onvido o Conselho de Ministros, decretar o seguinte:
+
+É aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 250.000$ a fim de reforçar a verba de 480:000$ inscrita no capítulo 15.º, artigo 68.º, do orçamento da despesa do referido Ministório, aprovado para o actual ano económico de 1922-1923, sob a rubrica «Cotas aos empregados das Alfândegas — Carta de lei do 16 de Agosto de 1887 e artigo 179.º do decreto-n.” 4:560, de 8 de Julho de 1918»...
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Junho de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freéria — Vitor Elugo de Azevedo Coutinho — Domingos Leite Pereira — João Teiaeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa.
+
+LOCTICIAECDCDSO TITS > Teses
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES .

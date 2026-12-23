@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23739
 title: Autorização da CNPD n.º 2911/2010
 short_title: null
-summary: MANUEL MONTEIRO DA ROCHA DIAS — Videovigilância - Gasolineira
+summary: '[nome] — Videovigilância - Gasolineira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL MONTEIRO DA ROCHA DIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 2299/08
 AUTORIZAÇÃO N.° 2911 /2010
 I. O Pedido
-Manuel Monteiro da Rocha Dias que se dedica ao comércio a retalho de combustíveis veio notificar o tratamento de videovigilância nas suas instalações sitas na Estrada
-Nacional n.° 105, São Tiago da Carreira, em Santo Tirso.
+[nome] que se dedica ao comércio a retalho de combustíveis veio notificar o tratamento de videovigilância nas suas instalações sitas na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 9 câmaras que abrangem as seguintes áreas: bombas de gasolina, zona da lavagem, cafetaria e loja de conveniência.
 II. Análise
@@ -102,7 +101,7 @@ DE PROTECÇAO DE DADOS complementaridade e subsidiariedade face às competência
 Considera no entanto, a CNPD que se apresenta como excessiva - por violar a «liberdade de movimentos» e a privacidade dos clientes - a colocação de câmaras na zona das mesas da cafetaria. Efectivamente, em termos de proporcionalidade, entende-se que a recolha de tais imagens naqueles locais é susceptível de invadir a reserva da vida privada na medida em que permite ao responsável uma intromissão desproporcionada nos movimentos dos clientes no interior das instalações. Deste modo, as câmaras devem ser direccionadas apenas para a entrada/saída do espaço sem captar imagens dos clientes que se encontram nas mesas e no balcão a tomar as suas refeições.
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel Monteiro da Rocha Dias 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres Para sua

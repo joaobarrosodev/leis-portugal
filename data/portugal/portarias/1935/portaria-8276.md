@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8276-1935-537664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8276-1935-537664
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26400/16781678.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f91f2f132fca90cc5cf64a9814f16ba478021f14a281513f41fd22cef1e66740
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:43Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8276
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26400/16781678.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26400/16781678.pdf)
+
+Nos termos do artigo 7.º do decreto-lei n.º 25:572, de 1 de Julho do corrente ano:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros do Comércio e Indústria e da Agricultura, fixar nos termos seguintes as características dos vinhos regionais adiante indicados que se destinem à exportação:
+
+1.º Vinho de Carcavelos: as características indicadas no decreto n.º 23:763, de 12 de Avril de 1934;
+
+2.º Vinho moscatel de Setúbal: as indicadas no decreto n.º 23:734, de 2 de Abril de 1934;
+
+3.º Vinho de Colares:
+
+Graduação alcoólica mínima. +... ..... 10,5 graus Ciraduação alcoólica máxima. . ....... 12 » Extracto sêco minimo, por litro . ...... 22 gramas Acidez fixa mínima, expressa em ácido sulfúrico 2,5 » Acidez volátil máxima, em ácido acético:
+
+Vinhos tintos. . ...cLclccc. 13 » Vinhos brancos... .. cc... 12 » 4.º Vinho de Bucelas:
+
+Graduação alcoólica mínima. . . ...... 11 graus Graduação alcoólica máxima, ...... .. 12 v Extracto sêco minimo, por litro ...... - 16 gramas Acidez fixa minima, expressa em ácido sulfúrico ; » Acidez volátil máxima, em ácido acético . .. 1,2 » 5.º Vinho do Dão:
+
+Graduação alcoólica minima. . ....... 11 graus Extracto sêco mínimo, por litro:
+
+Vinhos tintos. . ........ Pe. 20 gramas Vinhos palhetes +... ...ccc... 18 » Vinhos brancos. +. .....ccccc.. 16 » Acidez fixa mínima, em ácido sulfúrico. . .. 25 o Acidez volátil máxima, em ácido acético . .. 15 » 6.º Viuhos verdes:
+
+Graduação alcoólica mínima. +... ..... 8 graus Graduação alcoólica máxima. . ....... 145 » Extracto sêco mínimo, por litro:
+
+Vinhos tintos ........ cc... 20 gramas Vinhos brancos. . +... ..cc.c... 16 D Acidez fixa minima, em ácido sulfúrico . ... 4 » Acidez volátil máxima, em ácido acético . .. 15 » Ministério do Comércio e Indústria, 14 de Novembro . de 1935. — 0 Ministro do Comércio e Indústria, Sebastido Garcia Ramires. — O Ministro da Agricultura, Rafael da Silva Neves Duque.

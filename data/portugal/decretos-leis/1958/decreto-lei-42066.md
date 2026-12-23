@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42066-1958-342607
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42066-1958-342607
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/28200/15601561.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c20fe0f4db0b37dd8855e6ff78f65b999da1cabc4bbd97d92f69130a0ed46694
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -140,18 +143,108 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:38Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28200/15601561.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28200/15601561.pdf)
+
+Convindo dar cumprimento, no que respeita a pessoal militar permanente da Força Aérea, a pessoal do
+
+Exército ou da Armada em serviço na Porça Aérea, a pessoal equiparado a militar e a pessoal civil contratado, ao estabelecido mos artigos 7.º, 17.º, 23.º e 27.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957;
+
+MAPA 1
+
+Pessoal militar permanente privativo da Força Aérea
+
+Oficiais
+
+Pilotos nvinrinras
+
+. e pilotos Engenheiros navegadores
+
+8 a
+
+ES 4
+
+£ o |2a õ e o o 2 5a
+
+Designações E E g $ Ê Es
+
+. & do - 5 E ER fl E s Ss >» | 58 e E E o Eq Ea
+
+E E o ES
+
+Ê ê 5 E so
+
+Eltlalêlalo
+
+= o a &
+
+" Generais +... cc cc... 3| - - - - -
+
+Brigadeiros . .... cc... 4| - - - - -
+
+Coronéis ....ccccc.c...| 13) - 2 1 1] -
+
+Tenentes-coronóis . ... cc... 24 1 2 3 2 1
+
+Majores. .....cccccc..| 4] 8/10/14] 5/1
+
+Capitãos +... ..cccc.c..|79B|12|]| T|IZ] BIS
+
+Subalternos . . .........|107|] 28 4 9 7 8
+
+. Total... [M6/49 [25 [29] 28 | 15
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os quadros do pessoal militar permanente privativo da Força Aérea, do pessoal militar privativo do Exército ou da Armada em serviço na Força Aérea, do pessoal equiparado a militar e do pessoal civil contratado, referidos respectivamente nos artigos 7.º, 17.º, 28.º e 27.º do Decreto-Lei n.º 41 492, de 81 de Dezembro de 1957, são os constantes dos mapas I, II, II, IV e v anexos.
+
+§ único. O estabelecido no corpo deste artigo não prejudica o disposto no artigo 4.º do Decreto-Lei n.º 41 059, de 9 de Abril de 1957, nem o disposto no artigo 2.º do Decreto-Lei n.º 41 594, de 23 de Abril de 1958:
+
+Art. 2.º A forma de preenchimento de 50 por cento das vacaturas inicialmente verificadas no quadro de sargentos especialistas de abastecimento e nos quadros do serviço de engenharia é fixada em portaria do Subsecretário de Estado da Aeronáutica.
+
+O preenchimento das restantes vacaturas verificadas nos mesmos quadros e das vacaturas verificadas noutros quadros é, enquanto não for promulgada a regulamentação referida no artigo 49.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, feito de harmonia com as disposições vigentes, .
+
+Art. 3.º As disposições do presente diploma entrih em vigor em 1 de Janeiro de 1959. ,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 29 de Dezembro de 1958. — Américo Deus Ronriaves THoMaz — Antómio de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnallo Schulz — João de Matos Antunes Varela — Antônio Manuel Pinto Barbosa — Afonso Magalhães de AlImeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vusconcelos Martins de Carvalho.
+
+. Para ser presente à Assembleia Nacional.
+
+Técnicos de
+
+De operações De manutenção | | & | g | o - e s|&|5 E
+
+- e Ê E É
+
+E SE lãs 8 z g 2 8 “a o ou oe o 2 =8 SL 5 5 elas &| É E les |kg& 3 3 & : É S E) oo = Sa a E É Ê
+
+Ef É ; 5 SS | ES o 5 g Ea 5 É jéslsi g :s E a z 3 [a E o 3 3 o 5 E ES E É , E Bu | 8E 2) s SS | ga ê E :
+
+é És 2 & a) =o Em A <- u és SE q o EE Rm E no o
+
+E [ES ÉS E 3 2 | EE o E a
+
+[e gr | ÉS E SS las| É E
+
+E E ê sIgs E ê & : Do 2 a A
+
+-|-|otoloto|lol-|0|-|- 3 -lotolotol- boto lol-|- 4 -|lolotolotolol-lalal-| 19 sililalaialaáalaslalasloloelo- | 45 olilalslalaolil2|] 6| 6| 6/108 vlolqlal ln] sl cl aB/15| 44]|25 ml qlas lola |15| v|mliolair] os] sa | 21 | 14 | 38 | 44 jn/» | 14 | 20 | 29 | 41 [104 | qu
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

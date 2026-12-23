@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33951-1944-565586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33951-1944-565586
+  content_url: https://files.diariodarepublica.pt/1s/1944/09/20300/09190919.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:05:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 08c02a862c606c30d8bd0b6361c886f3d2df073ccaa359a3672c98dc9a2cb214
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:05:14Z'
+  checked_at: '2026-12-23T14:48:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/20300/09190919.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/20300/09190919.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 2% de Março de 1929; e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É transferida a quantia de 900% da verba de 6.000$, destinada a «Despesas de conservação e aproveitamento do material —De semoventes— Ascensor do Ministério», inscrita no capítulo 2.º, artigo 14.º, n.º 2), alinea a), do orçamento do Ministério das Colónias do corrente ano económico, para a dotação ile 4.000$ atribuída a «Despesas de conservação e uproveitamento do material — De móveis» no n.º 3) dos mesmos artigo, capítulo e orçamento.
+
+tabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Setembro de 1944. — Axróxio Óscar DE Fragoso CARMONA — Antório de Oliveira Salazar — João Pinto da Costa Leite — Marcelo José das Neves Alves Caetano.

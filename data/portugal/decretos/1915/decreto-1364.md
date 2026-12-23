@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1364-1915-285097
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1364-1915-285097
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a77b2c228cc5513111cddb8caa7c4ab5fac923a0a07337aa940135a9d7269ba0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:26Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1364
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03600/02020202.pdf)
+
+Tendo requerido a Junta de Paróquia da freguesia dos 'Marrazes, distrito de Leiria, para que novamente voltasse à sua posse uma pequena faixa de terreno, na superficic de 0h,9260, quo faz parte da charncea que a mesma junta submeteu ao regime florestal, cm 3 de Outubro de 1903;
+
+Tendo em consideração o parcecr favorável das estações competentes, que não sómente informam .não haver inconveniente no deferimento daquele pedido sob o ponto do vista do bom regime «do rio Lis o sous afluentes, por constituir aquola faixa de terreno uma pequena parcela da referida charneca, que tem uma superfícic total de 107",50, mas tambêm por se achar êsse pequeno trato de terreno separado dos que constituem a referida charneca por uma cstrada florestal, e dar-se ainda a agravante de na sua proximidade se achar estabelecido, de há longos anos, um forno de tejolo, que convêm fique isolado do povoamunto em criação; cv
+
+Sob proposta do Ministro do Fomento:
+
+Há por bem o Govêrno da República Portuguesa decretar, em harmonia com o disposto no artigo 185.º do Código Administrativo, que visto não se reconhecer de utilidade pública a manutenção no regime florestal da citada parcela da charneca dos Marrazes, concelho e distrito de Leiria, na superfície de 0",9260, sita ao sul da estrada florustal, pelas razões acima alogadas, csta faixa do terreno passe novamente para a posse da Junta de Paróquia da freguesia dos Marrazes, cessando para êsse efeito de continuar submetida ao regimo florestal, a que ficou sujeito pelo decreto de 3 de Outubro de 1903, o que tudo deverá ser tomado cm consideração para os cfeitos do n.º 4 das condições anexas ao citado decreto.
+
+O Ministro do I"'omento assim o tenha entendido e faça executar. Dado nos Paços do Ctovêrno da República, e publicado em 25 de Fevereiro de 1915. — Manuel de Irriaga — José Nunes da Ponte.

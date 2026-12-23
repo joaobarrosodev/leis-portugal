@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15517-1955-236932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15517-1955-236932
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/18800/07650765.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8484ca8daae39fa5283701786ad7df6ed9699058bc0f2eab8a0b266663540b44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:04Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18800/07650765.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18800/07650765.pdf)
+
+Considerando que as praças que não obtiverem aproveitamento nos cursos especializados de aeronáutica devem, nos termos do artigo 22.º da Lei n.º 2056, de 2 de Junho de 1952, regressar ao Ministério do Exército e ali cumprir a obrigação normal de serviço militar a que legalmente estiverem sujeitas;
+
+Considerando que, por outro lado, as praças destinadas ao preenchimento dos quadros das unidades e formações das forças aéreas são transferidas do Ministério do Exército para a aeronáutica militar, nos termos do artigo 28.º da Lei n.º 2055, de 27 de Maio de 1952;
+
+Verificando-se a vantagem de manter directamente nas fileiras das forças aéreas praças que alcançaram níveis de instrução em regra mais compatíveis com o exercício imediato de funções auxiliares de serviços especializados da aeronáutica do que as praças do serviço geral do recrutamento normal, sem; contudo, se motivar prejuízo dum melhor aproveitamento no Ministério do Exército daquelas que tiverem um grau de habilitações literárias mais elevado :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional:
+
+1.º Todas as praças com habilitações literárias inferiores às equivalentes às do 2.º ciclo do curso liceal, recrutadas por conscrição ou por voluntariado, e que, frequentando cursos de especialização técnica da aeronáutica, não obtenham aproveitamento em qualquer fase da instrução, são, se tal convier às forças aéreas, obrigadas a passar ao serviço geral da aeronáutica. As praças em idênticas condições, mas que possuam habilitações iguais ou superiores às equivalentes às do 2.º ciclo do curso liceal, são transferidas das forças aéreas para o Ministério do Exército.
+
+2.º Às praças que forem transferidas para o serviço geral das forças aéreas nas condições do número anterior ficam abrangidas por todas as disposições legais aplicáveis às praças do serviço geral da aeronáutica, incluindo o tempo de permanência no quadro permanente constante da alínea a) do n.º 2) do artigo 9.º da Lei n.º 2056.
+
+Presidência do Conselho, 25 de Agosto de 1955.— Pelo Ministro da Defesa Nacional, Kaulza Oltveira de Arriaga, Subsecretário de Estado da Aeronáutica..

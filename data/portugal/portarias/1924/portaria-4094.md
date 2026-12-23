@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4094-1924-542628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4094-1924-542628
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/13500/08590859.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a8047dce62b8388121dd4fba48c59b96cba7939a65c90ca4b6d78d5820dbeea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:42Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4094
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13500/08590859.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13500/08590859.pdf)
+
+Em comprimento do determinado no artigo 5.º do decreto n.º 9:664, dé 9 de Maio de 1924: manda o Govêrno da República Portuguesa, pelo, Ministro da Agricultura, sob proposta da Manutenção Militar, que os tipos de farinha para panificação que as fábricas de moagem de Lisboa e Pôrto e concelhos limitrofes ficam obrigadas a produzir e fornecer às fábricas de pão, bem como os respectivos preços, no corrente mês, sejam os seguintes:
+
+Farinha de 1.º... ..... 3200
+
+Farinha de 2.º. Ver. 1380
+
+Pão de 1.º, cada quilograma a . 2580
+
+Pão de 2.º, cada quilograma a . 1580
+
+A extracção do farinha deve ser feita nas percentagens de 39 de 1.º e 39 de 2.º permitido o fabrico de pão de luxo em volumes não superiores a 400 gramas, fabricado em quantidade não superior a 20 por cento do pão de 1.º c só com farinha igual à dêste pão.
+
+O preço do pão de 1.º, exclusivamente fabricado com farinha de 1.º, será vendido ao preço de 2380 por quilograma, e o pão de 2.º sorá vendido ao preço de 1580 por quilograma e o de luxo a 3820.
+
+Tanto o pão de luxo como o de 1.2 e 2.º serão fornecidos nas condições de pesagem consignadas nos artigos 6.º e 8.º do decreto n.º 9:664, de 9 de Maio último, devendo o pêso do primeiro ser feito por grupos do mínino de dez pães ou 500 gramas.
+
+Paços do Govêrno da República, 18 de Junho de 1924. — O Ministro da Agricultura, Joaquim António de Melo e Castro Ribeiro. DC ,

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4930-1918-177623
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4930-1918-177623
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/23900/18971898.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0e2ccd552a0a239b665c34add3817e0ec59b292ea02067157cf55be4e20780b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:43Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/23900/18971898.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/23900/18971898.pdf)
+
+Subsistindo us causas que determinaram a promulgação de providências para valer à crise das artos gráficas, a que se referem os decretos de 2 de Setembro, n.º 1:159, de + de Dozembro de 1914, n.º 2:550-D, de 3 de Agosto de 1916, e n.º 3:429, de 8 de Outubro de 1917: hei por bem, sob .proposta do Secretário de Estado do Interior, e no uso da autorização que mc concedem as leis n.º* 373, de 2 de Setembro de 1915, o 491, de 12 de Março de 1916, tendo ouvido o conselho de Gabinete, decretar quo continue, no actual ano económico de 1918-1919, a providência a que sc referem os citados decretos, pola qual meme e ————e——mem me >>> >> o director geral da Imprensa Nacional de Lisboa foi autorizado a entregar à indústria particular todos os trabalhos de composição, impressão e encadernação cuja execução está cometida .ao referido estabelecimento, visto não ter cessado ainda a crise que determinou essa providência. ,
+
+As despesas com os trabalhos entregues à indústria particular, nos termos acima declarados, continuarão a sêr pagas pela vorba de férias da Imprensa Nacional, as quais não poderão exceder à sua dotação anual.
+
+Os Secretários de Estado do Interior e das Finanças assim o tenham entendido e façam executar. Paços do Governo da República, 31 de Outubro de 1918. — Srpón1o Pars— António Bernardina Ferreira — João Tamaqmini de Sousa Barbosa.

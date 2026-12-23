@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40969-1957-401957
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40969-1957-401957
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/00400/00120012.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 44491fdd5bd3383faa7bd59f529cdfdd9564b65f3e1a24e8c9cc12dd452156fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:34Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40969
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/00400/00120012.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/00400/00120012.pdf)
+
+Reconhecendo-se a necessidade de alterar os artigos 2.º, 3.º e 20.º do Decreto-Lei n.º 37 130, de 4 de Novembro de 1948, para que o Instituto Superior Naval de Guerra melhor possa satisfazer aos altos fins para que foi criado;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Groverno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os artigos 2.º, 3.º e 20.º do Decreto-Lei n.º 37 130, de 4 de Novembro de 1948, alterado pelo Decreto-Lei n.º 39 696, de 15 de Junho de 1954, passam a ter a seguinte redacção:
+
+. ES Ea Var ao Var Maas Near Rasa CRS A NAN e... Art. 2.º O Instituto funcionará, integrado no Estado-Maior da Armada, na directa dependência e sob a orientação superior do almirante chefe do Estado-Maior da Armada e terá como director um contra-almirante, responsável pelo respectivo ensino, que assume pessoalmente a direcção de todos os cursos nele professados ou a professar e dos conselhos de instrução correspondentes. :
+
+§ único. O director do curso superior naval de guerra exercerá as funções de subdivrector do Instituto e substituirá o director durante os seus impedimentos.
+
+Art. 3.º Do Instituto farão pante, além do director, os oficiais do corpo docente dos cursos a que se refere o artigo 7.º deste decreto-lei, com a composição seguinte:
+
+a) Corpo docente do curso superior naval de guerra — um comodoro, director do ensino respectivo, e quatro professores, comodoros ou capitães-de-mar-e-guerra, habilitados com o respectivo curso, que só excepcionalmente poderão ser substituídos por oficiais de patente inferior; b) Corpo docente do curso geral naval de guerra — um capitão-de-mar-e-guerra ou capitão-de-fragata, director do ensino respectivo, e cinco professores, sendo quatro oficiais superiores <a classe de marinha, dos quais um do quadro das forças aeronavais, e um oficial superior da classe de administração naval.
+
+§ 1.º À lotação de oficiais do Instituto poderá ser aumentada quando funcionem outros cursos para oficiais da classe de marinha ou de outras classes da Armada.
+
+§ 2.º O oficial do quadro das forças aeronavais será remunerado por verba especialmente inscrita no orçamento do Ministério da Marinha.
+
+Art. 20.º As pessoas que efectuem conferências técnicas na sede do Instituto durante o primeiro período dos cursos perceberão por cada uma àa remuneração de 2508.
+
+Art. 2.º O Regulamento do Instituto Superior Naval de Guerra, aprovado pelo Decreto n.º 36 697, de 15 de Junho de 1954, continuará em vigor, com as alterações impostas pelo presente decreto-lei. |
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Janeiro de 1957. — Francisco HrGiNxo Craveiro LoPrES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser presente à Assembleia Nacional.

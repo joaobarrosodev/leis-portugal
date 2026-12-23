@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1522
 title: Autorização da CNPD n.º 464/2008
 short_title: null
-summary: Fan Shiyong — Videovigilância - Lojas
+summary: '[nome] — Videovigilância - Lojas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fan Shiyong'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n° 309/07
 AUTORIZAÇÃO N.° 464/2008
 L.
 O Pedido
-A Fan Shiyong veio notificar o tratamento de videovigilância a realizar nas suas instalações.
+A [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 A entidade requerente declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras na área da loja e escritório.
 Análise
@@ -104,7 +104,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Contudo, a CNPD admite a captação de imagens na zona acima referida desde que as câmaras se direccionem exclusivamente para o cofre, não captando nunca o trabalhador no exercício da sua actividade profissional.
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Fan Shiyong 1. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

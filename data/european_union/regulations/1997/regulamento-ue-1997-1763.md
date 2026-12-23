@@ -1,0 +1,137 @@
+---
+schema_version: '1.0'
+id: eu:celex:31997R1763:por
+title: REGULAMENTO (CE) Nº 1763/97 DA COMISSÃO de 11 de Setembro de 1997
+short_title: null
+summary: REGULAMENTO (CE) Nº 1763/97 DA COMISSÃO de 11 de Setembro de 1997 relativo à entrega de certificados de importação
+  para carne de bovino de alta qualidade, fresca, refrigerada ou congelada
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1997/1763
+official_date: null
+publication_date: '1997-09-12'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 249 de 12.9.1997
+  number: '249'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/62b0aade-b5ad-4be8-aafe-bf0c40fad2c1.0002.01/DOC_1
+entry_into_force_dates:
+- '1997-09-12'
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31997R1763
+  eli: http://data.europa.eu/eli/reg/1997/1763/oj
+  oj: oj:JOL_1997_249_R_0001_001
+  dre: null
+  dre_path: null
+  internal: eu:celex:31997R1763:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31997R1763
+  metadata_url: http://publications.europa.eu/resource/cellar/62b0aade-b5ad-4be8-aafe-bf0c40fad2c1.0002
+  content_url: http://publications.europa.eu/resource/cellar/62b0aade-b5ad-4be8-aafe-bf0c40fad2c1.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:16Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-07T11:58:31.765+02:00'
+integrity:
+  source_sha256: 912a928a7dccd274bf8658b6a398e81ca501acdcedf87c776aaee2081949f8fc
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:16Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- carne de vaca
+- carne fresca
+- licença de importação
+- produto congelado
+- produto refrigerado
+- qualidade do produto
+relationships:
+- type: based_on
+  target: celex:31997R0936
+  label: null
+  source: http://publications.europa.eu/resource/cellar/b57ada91-ee2c-4a23-85c4-d6c22a2f80e1
+  date: '1997-06-04'
+article_structure:
+  article_count: 1
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:16Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 1763/97 DA COMISSÃO de 11 de Setembro de 1997
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/62b0aade-b5ad-4be8-aafe-bf0c40fad2c1.0002.01/DOC_1).
+
+REGULAMENTO (CE) N.º 1763/97 DA COMISSÃO de 11 de Setembro de 1997 relativo à entrega de certificados de importação para carne de bovino de alta qualidade, fresca, refrigerada ou congelada
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CE) n.º 936/97 da Comissão, de 27 de Maio de 1997, relativo à abertura e modo de gestão dos contingentes pautais para carnes de bovino de alta qualidade, fresca, refrigerada ou congelada ('),
+
+Considerando que o Regulamento (CE) n.º 936/97 prevê nos seus artigos 4? e 5? as condições dos pedidos e a emissão dos certificados de importação da carne referida na alínea f) do seu artigo 1 ?;
+
+Considerando que o Regulamento (CE) n.º 936/97, na alínea f) do seu artigo 2?, fixou em 11 500 toneladas a quantidade de carne de bovino de alta qualidade, fresca, refrigerada ou congelada, originária e proveniente dos Estados Unidos da América e do Canadá, que pode ser importada em condições especiais para o período de 1 de Julho de 1997 a 30 de Junho de 1998;
+
+Considerando que é importante lembrar que os certificados previstos pelo presente regulamento só podem ser utilizados durante todo o seu período de validade sem prejuízo dos regimes existentes em matéria veterinária,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+Artigo IP 1.
+
+Todos os pedidos de certificado de importação apresentados de 1 a 5 de Setembro de 1997 em relação à carne de bovino de alta qualidade, fresca, refrigerada ou congelada, referida na alínea f) do artigo 2? do Regulamento
+
+(CE) n.º 936/97, serão satisfeitos na íntegra.
+
+2. Os pedidos de certificados podem ser depositados, nos termos do artigo 5? do Regulamento (CE) n.º 936/97, no decurso dos cinco primeiros dias do mês de Outubro de 1997 para 1 503 toneladas.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 12 de Setembro de 1997.
+
+O presente regulamento é obrigatorio em todos os seus elementos e directamente aplicavel em todos os Estados-membros .
+
+Feito em Bruxelas, em 11 de Setembro de 1997.
+
+(') JO L 137 de 28 . 5. 1997, p. 10 .
+
+Pela Comissão Franz FISCHLER Membro da Comissão

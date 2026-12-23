@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4426-1925-213650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4426-1925-213650
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/13000/06730673.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:34:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8eab576e257c905c99b583bc555dddf93bc3560c7d10a3d84eed340d1e7272f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:34:42Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4426
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/13000/06730673.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/13000/06730673.pdf)
+
+Convindo esclarecer a forma da constituição das tutorias comarcãs pelos funcionários e pessoal a que se referem os artigos 72,º a 75.º, inclusivo, do deereto n.º 10:767, de 15 de'Maio de 1925;
+
+Considerando que as funções a desempenhar pelos dos já são funcionários públicos, aos quais apenas são atribuídas novas funções; =
+
+Considerando: que o disposto no § 6.º do mesmo artigo 75.º já dispensa do diploma de tanções públicas os secretários, os delegados de vigilância o seus auxiliares:
+
+Manda o Govêrno da República Portugnesa, pelos Ministros da Justiça e dos Cultos e das Finanças, que os indivíduos nomeados juízes adjuntos, efectivos ou substitutos, secretários o agentes auxilizres de vigilância das tutorias comarcãs que pela sua qualidade de funcionários já estejam munidos de diploma de funções públicas, e bem assim os indivíduos nomeados delegados de vigilância, sejam considerados, sem mais formalidades, no exercício das suas funções nos referidos tribunais, logo que fique mencionada na respectiva acta a sua compa-Tência à sessão da tutoria para a qual forem convocados pelo juiz presidente, imedintamente a seguir à publicação dos respectivos despachos no Diário do Govêrno, ou às nomeações feitas pelo presidente do tribunal. Os indivíduos nonieados juízes adjuntos, efectivos ou substitutos, que não possuam diploma de funções públicas pelo exercício de outros cargos deverão, para entrar no exercício daquelas funções, munir-so do respoctivo diploma e tomar posse perante o juiz presidente do tribunal, do que se lavrará o competente auto.
+
+Paços do CGovêrno da República, 13 de Junho de 1925. — Vitorino Máximo de Carvalho Guimarães — Adolfo Augusto de Oliveira Coutinho.

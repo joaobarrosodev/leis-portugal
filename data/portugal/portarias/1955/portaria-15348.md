@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15348-1955-541015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15348-1955-541015
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bdb757b498c150e8f257558b8daa8de888787cc3e4010e73968ac1c05414e02
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:43Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf)
+
+Dada a expansão que iltimamente tem tido o comércio e a venda dos vinhos engarrafados em recipientes de várias capacidades, superiores a 11, torna-se necessário regulamentar aquele comércio e venda de forma a garantir ao consumidor um produto que se imponha pela sua qualidade: manda o Governo da República Portuguesa, pelo Ministro da Economia, e ao abrigo do disposto no artigo 22.º do Decreto-Lei n.º 35 846, de 2 de Setembro de 1946, o seguinte:
+
+1.º Para o mercado interno, os vinhos comuns, quer sejam ou não de marca registada, contidos em garrafas, garrafões, botijas, frascos, etc., de capacidade superior a 11 e até 5,31, deverão obedecer às seguintes características :
+
+a) Boas características organolépticas, isto é, apresentarem-se límpidos ou cristalinos, cor própria e com aroma e sabor vinoso.
+
+b) Força alcoólica mínima de 11,5 graus para vinhos maduros e 8 graus para vinhos verdes. c) Acidez fixa mínima de 3,5 g por litro, expressa em ácido tartárico.
+
+d) Acidez volátil máxima de 1 g por litro, expressa em ácido acético, depois de terem sido deduzidos no destilado o gás carbónico, o anidrido : sulfuroso livre e metade do combinado.
+
+e) Extracto correcto por litro não inferior a 21 g para os vinhos tintos, 19 g para os vinhos palhetes e 17 g para os vinhos brancos.
+
+F) Cinzas totais numa percentagem não inferior a
+
+— 10 por cento do extracto correcto.
+
+g) Cloretos, expressos em cloreto de sódio, não superiores a 1 g por litro.
+
+li) Sulfatos, expressos em sulfato de potássio, não superiores a 2 g por litro.
+
+?) Ácido cítrico em dose não superior a 1g por litro.
+
+3) Anidrido sulfuroso total e anidrido sulfuroso livre em doses não superiores a 200 mg e 80 mg por litro, com tolerância de 10 por cento. 2.º O disposto no n.º 1.º, no que respeita a graduação alcoólica, acidez fixa e extracto correcto, não se aplica aos vinhos típicos e das regiões demarcadas, desde que nos recipientes estejam apostos e intactos os selos de garantia dos respectivos organismos, ou desde que sejam acompanhados do certificado de origem passado pelas adegas cooperativas, e obedeçam às características legais exigidas para esses vinhos.
+
+3.º As infracções ao disposto nos números anteriores são punidas nos termos dos artigos 27.º e 34.º do Decreto-Lei n.º 35 846, de 2 de Setembro de 1946.
+
+Ministério da Economia, 19 de Abril de 1955.-— O Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

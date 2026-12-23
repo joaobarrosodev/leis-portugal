@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20229-1931-528664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20229-1931-528664
+  content_url: https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:11:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7081875b70d8d5638c379a98d72dbfeef2469781244c93da9bf12fc5839d338
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:11:29Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20229
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf)
+
+Usândo da faculdade que me confere o n:º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no. artigo 1.º. do decreto n.º 15:831, de 9 de Abril.dê 1928, sob proposta dos Ministros de' todas as Repartições: hei por bem decretar, para valer como léi, o seguinte:
+
+Artigo 1.º:0 artigo '35.º do :decroto n.º 18:717, de.27 de Julho de 1930, passa a ser assim. redigido:
+
+- Artigo 35.º Poderio' concorrer a professores catedráticos os professores catedráticos, os professores auxiliares o os professores agregados ou livres do mesmo. grupo ou secção da respectiva Faculdade ou Escóla, ou de outra congénere, em harmonia com opreceituado nas leis orgânicas.
+
+§ 1.º Os :professores anxiliares deverão 'ter.pelo. “menos dois anos de efectivo serviço para: poderem "concorrer às vagas de-.professores catedráticos.
+
+" § 2.º Quando o concurso para professores cate-dráticos ficar deserto e não houver: no respectivo grupo ou secção nenhum professor cutedrático, poderá aibrir-se:novo concurso ao.qual:os professoros "auxiliares e os doutores do mesmo grupo oú- secção terão o direito de concorrer, devendo as respectivas próvas, ser-con juntamente as dos concursos para professor auxiliar e para professor catedrático.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a. todas as autoridades a quem |. o conhecimento e execução do presente decreto com: fôrea de:lbi pertencer o cumpram e façam cumprir é guardar tam :inteiramento como-nêle se contém.
+
+“Os Ministros de todas as' Repartições o façam imprimir, publicar e correr. Dado nos Paços do CGovêrno da República, em 18 de Agosto de 1931 Axtóxio Os-CAR DE FRAGosO CarMoNA— Domingos Augusto - Alves da Costa Oliveira — António Lopes' Mateus — José de Almeida Eusébio — Antônio de Oliveira Salazar — Luiz António de Magnlhãis Correia — Fernando Augusto Branco — João Antunes Guimarãis — Armindo Rodriques Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

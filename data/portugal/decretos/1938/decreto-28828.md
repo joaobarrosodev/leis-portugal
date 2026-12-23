@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28828-1938-365108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28828-1938-365108
+  content_url: https://files.diariodarepublica.pt/1s/1938/07/15600/10691069.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:29:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50ef223ce88c96cbfac4fb6c4214b9bf72459279fa8bf2809642e7eb19ff3a01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:29:39Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28828
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15600/10691069.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15600/10691069.pdf)
+
+Com fundamento nas «lisposições do artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante . proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o CGovêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º 1 aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de TO.ÚUDA, destinado a armamento e correame para os informadores fiscais, devendo a mesma importância ser inscrita no capítulo 14.º do orçamento respeitanto ao corrente ano econômico do mencionado Ministério, na seguinte conformidade:
+
+17.000$, num novo número — n.º 2) — intitulado «De material de detesa», do artigo 230.º, sob a rubrica «Aquisição de equipamento para os informadores fiscais» ;
+
+58.000$, num novo número — n.º 2) — intitulado «De material de defesa», do artigo 237.º, sob a rubrica «Conservação do armamento distribuido 20s informadores iiscais».
+
+Art. 2.º E anulada igual quantia de 70.000$ na verba de 1:600.000$ inscrita no n.º 1) do artigo 149.º, capítulo 10.º, do mesmo orçamento.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preecitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém. Paços do Govêmo da República, 83 de Julho de 1958. — AxtTÓxIO Óscar DE Fragoso CarMoNA — .Jntónio de Oliveira Nulacar — Mário Pais de Soust— Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Antônio Faria Carneiro Pacheco — João Pinto da Costa Leite — Rufuel da Silva Neves Duque.
+
+SD CS DS DDS DLC LTL DDT DITOS

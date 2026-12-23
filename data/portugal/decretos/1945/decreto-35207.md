@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35207-1945-464825
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35207-1945-464825
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26500/09990999.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 74ab11ecab2802eafa943e3e663effb19ad319c28632142a6b8cca1b81b0ad64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:54Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35207
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26500/09990999.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26500/09990999.pdf)
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu prowulgo o seguinte:
+
+Artigo 1.º É autorizada à direcção da Escola Técnica do Enformagem, do Instituto Português de Oncologia, a admitir as candidatas que, não tendo as habilitações oxi- gidas 50 artigo 40.º do decreto n.º 30:447, de 17 de Maio de 1940, possuam as que a referida direcção julgar suficientes para a fregiiôncia do respectivo curso.
+
+Art. 2.º À autorização concedida no presente decreto só poderá ser utilizada duranto o período máximo de três anos.
+
+Publique-se: o cumpra-se como nêle se contém.
+
+Paços do Govêrno du República, 28 do Novembro de 1945. — Axróxio Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — .Jusé Cueiro da Mata.

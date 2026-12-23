@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42448-1959-432227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42448-1959-432227
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/18700/09620962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94853723149704b705a47e4a5c9c2698f2fd33a8ff6ceb733dfac82b3d499918
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:26Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42448
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18700/09620962.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18700/09620962.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo de-' creta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À quantidade de cana sacarina a colher no arquipélago da Madeira no ano industrial de 1959-1960 é prevista em 59 000t, das quais serão reservadas 54 050 t para a indústria do açúcar e álcool, 4500 t para a produção de aguardente e 450 t para a do mel.
+
+Art. 2.º A cana eventualmente em excesso sobre a previsão da colheita será destinada à indústria do açúcar e álcool,
+
+- Art. 3.º Se a colheita for inferior às 59 000 t previstas, a diferença será suportada pela indústria do açúcar e álcool.
+
+Art. 4.º À cana fornecida para os fins industriais referidos no artigo 1.º não poderá ser adquirida a preço inferior ao estabelecido oficialmente.
+
+Art. 5.º É prorrogado durante o ano industrial de 1959-1960 o disposto no Decreto-Lei n.º 32 788, de 10 de Maio de 1943, que suspendeu durante o ano industrial de 1943-1944 o preceituado no § 2.º do artigo 5.º do Decreto-Lei n.º 23 847, de 14 de Maio.de 1934, que obrigou ao rateio entre as fábricas existentes da quantidade de aguardente a produzir, ficando a Direcção da Alfândega do Funchal autorizada a manter, como nos últimos anos, o regime de concentração industrial que reputar mais conveniente para ser obtido o melhor rendimento na produção."
+
+Art. 6.º Continua suspensa no ano industrial de 1959-1960 a cobrança de 1% por litro de aguardente vendida ao público, a que alude o artigo 8.º do Decreto-Lei n.º 36 884, de 24 de Maio de 1948.
+
+Art. 7.º É tornado extensivo às fábricas de aguardente o disposto no artigo 60.º do Decreto n.º 16 083, de 29 de Outubro de 1928.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Agosto de 1959. — Américo Deus RoprIGUES THOMAZ -— António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela— António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de M iranda Vasconcelos Martins de Carvalho.

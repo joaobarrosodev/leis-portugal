@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23443
 title: Autorização da CNPD n.º 2648/2010
 short_title: null
-summary: MANUELA DOROANA — Estudo clinico- Raltegravir em doentes com VIH
+summary: '[nome] — Estudo clinico- Raltegravir em doentes com VIH'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUELA DOROANA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1353/2010
 AUTORIZAÇÃO N.° 26 LO/2010
-Manuela Doroana notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar a segurança e eficácia do
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar a segurança e eficácia do
 Raltegravir®, associado a uma terapêutica de base optimizada, numa população de doentes infectados pelo VIH, multi-experimentados.
 A entidade encarregue do processamento da informação é a Eurotrials, Consultores
 Científicos, S.A.
@@ -117,7 +117,7 @@ Dias úteis das 10 às 13 h 2 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS decisão, e ainda com as condições aqui fixada, autoriza-se o tratamento de dados, para a elaboração do presente estudo.
-Responsável pelo tratamento: Manuela Doroana
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional retrospectivo para avaliar a segurança e eficácia do
 Raltegravir®, associado a uma terapêutica de base optimizada, numa população de doentes infectados pelo VIH, multi-experimentados.
 Categoria de Dados pessoais tratados: código do doente, idade, sexo, teste de resistência para antiretrovíricos, CDC, existência de co-infecções, n° prévio de esquemas terapêuticos, início da terapêutica com Raltegravir®, descrição da terapêutica de base optimizada de base, parâmetros laboratoriais (RNA, VIH, TCD4, AST, ALT, CPK, hemoglobina, cratinina, colesterol,

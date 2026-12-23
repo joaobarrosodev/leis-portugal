@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34176-1944-200993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34176-1944-200993
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/26901/11691170.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ddff54a0294e2c514ad3d1772405090e150e3ecceb36e6d68291fa5f3d94c3b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:28Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34176
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/26901/11691170.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/26901/11691170.pdf)
+
+“Vendo em “vista o disposto no artigo 28." do Acto Colouial;
+
+* Vsando da taculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português e por motivo de urgência, nos termos do § 2.º do mesma artigo. o Ministro das Colónias decreta e eu promulgo o seguinte: oo
+
+Artigo 1.º E autorizado o governador geral da colónia de Angola a concede: a isenção referida no decreto n.º 30:286, de 1 de Fevereiro de 1940, aos prédios urbanos cuja constrição venha a ser iniciada é concluída ate 31 de Dezembro de 1949.-' '
+
+CM Sa ter re ee eee rare
+
+Art. 2.º Pode o Ministro das Colónias autorizar que aus cônsules estrangeiros nas colónias sejam concedidas as isenções aduaneiras que, em regime de Teciprocidade, sejam estabelecidas pelos governos dos respectivos países a favor dos cônsules de Portugal.
+
+5 único. As autorizações a que se refere 9 corpo dêste artigo serão concedidas por despacho, ouvido o Ministério dos Negócios Estrangeiros sôbre o regime de reciprocidade. - . .
+
+Art. 3.º As isenções de direitos a autorizar pelo Ministro das Colónias, nos termos do artigo 22.º do decreto n.º 31:715, de 8 de Dezembro de 1941, com referênucia à portaria ministerial n.º 5 publicada em Luanda em 8 de Setembro de 1939, podem ser extensivas aos materiais, móveis, roupas e outros objectos importados do estrangeiro, quando se verifique que não podem ser produzidos pela indústria nacional.
+
+Publique-se e cumpra-se como nêle ge contém.
+
+Para ser publicado no a Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 6 de Dezembro de 1944. — António Óscar DE Fragoso CARMONA — Antório de Oliveira Salazar — Marcelo José das Neves Alves Caetano.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/926-1914-488364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/926-1914-488364
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18000/09110911.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 691ae809a8ed1961c1bcb6871140fd31e4e398da39dac1341d70ce43ad0d42f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:38Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 926
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18000/09110911.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18000/09110911.pdf)
+
+Atendendo a que as casas bancárihs estrangeiras, encarregadas do pagamento dos coupons dos empréstimos de 4 !/a por cento de 1891 e 1896, tabacos, não poderão desempenhar-se dêsse serviço nos termos estabelecidos, em virtude dos acontecimentos que, presentemente, convulsionam a Europa;
+
+Considerando que o Govêrno Português, no empenho de manter o crédito do país e de prevenir embaraços futuros, pode em parte obviar ao inconveniente apontado c a outros que porventura surjam, ampliando os meios para satisfação dos juros e amortizações dêsses títulos ; , .
+
+« Considerando que, para a consecução dêste fim, se deve conceder ao Tesouro a faculdade de pagar no país os juros e amortizações dos títulos de que se trata;
+
+Sob proposta do Ministro das Finanças: hei por bem, tendo ouvido o Conselho do Ministros, decretar o seguinte : .
+
+Artigo 1.º É autorizado o Govêrno a pagar em moeda corrente portuguesá, pelo câmbio fixado nos termos do decreto n.º 886, de 24 de Setembro último, os coupons e títulos amortizados dos empréstimos de 4 4/a por cento do 1891 e 1896, tabacos, que lhe forem apresentados para ê&sse fim, devendo o pagamento realizar-se:
+
+Em Lisboa: —- Na Tesouraria do Banco de Portugal. Nas províncias: — Pelas inspecções de finanças das capitais dos distritos.
+
+* Art. 2.º Logo que as éircunstâncias o permitam, O Governo, de acordo com a Companhia dos Tabacos de Portugal, restabelecerá, integral ou parcialmente, o serviço de que se tinta nas praças estrangeiras. :
+
+Art. 3.º O Govêrno dará as providências que tiver. por convenientes para facilitar a execução deste decreto. E
+
+“Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério-o os Ministros de todas as - Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 3 de Outubro de 1914.== Manuel de Arriagá == Bernardino Machado == Eduardo Augusto de Sousa Mon-. teiro=t António dos Santos Lucas== António Júlio da Costa Pereira de Eça == Augusto Eduardo Neuparth = A. Freire de Andrade == João Mária de Almeida Lima== alfredo Augusto Lisboa de Lima = José de Matos Sobral

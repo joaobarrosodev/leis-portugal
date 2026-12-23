@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17308-1929-290797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17308-1929-290797
+  content_url: https://files.diariodarepublica.pt/1s/1929/09/20600/19551955.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 332a363d56db723ce8cd5d192cd41dc9154ef5a8d19fb82f1c3ac3f47b91fa64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:46Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17308
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/09/20600/19551955.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/09/20600/19551955.pdf)
+
+- Sendo necessário definir quais os vencimentos a que têm direito os funcionários adidos que tenham sido ou vierem a ser colocados nas vagas ocorridas nos diver-sos quadros do Estados.
+
+Usando: da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928: *
+
+Hei por bem decretar, para vhler como lei, o seguinte :
+
+Artigo 1.º-Os funcionários adidos que tenham sido ou vierem a ser colocados em vagas ocorridas nos diversos quadros do Estado apenas têm direito, a partir da data. da publicação dêste decreto, ao abono de vencimentos fixados para os cargos em que foram ou vierem a ser providos. =
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+- Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça -de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Repú-. blica, em 5 de Setembro de 1929. — AntóxIO ÔscAR DE Fragoso CARMONA — Artur Ivens Ferraz — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — - Bamilcar Barcínio Pinto — Luis António de Magalhães
+
+Correia— João Antunes Guimarães — Eduardo Augusto Marques — Franeisco Xavier da Silva Teles — Henrique “Linhares de Lima.

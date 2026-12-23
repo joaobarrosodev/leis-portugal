@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107104
 title: Autorização da CNPD n.º 7203/2017
 short_title: null
-summary: Luis Carrega Mateus — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Carrega Mateus'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 10837/ 2017
 AUTORIZAÇÃO N.º 7203/ 2017
-Luis Carrega Mateus, proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Largo de Santo António, 68 6005-015 Alcains
+[nome], proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de atendimento ao público/
 Há visualização das imagens em tempo real.
@@ -94,7 +94,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Luis Carrega Mateus
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

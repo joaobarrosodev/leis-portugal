@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/808-1916-258075
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/808-1916-258075
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22100/09890989.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2715956e66e2ecf8c87ace28dbc4a42313bb3658f52ea5799b06a0d7372db4cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:10Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 808
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22100/09890989.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22100/09890989.pdf)
+
+Suscitando-se dúvidas acêrea da forma de designação dos presidentes das Mesas nas assembleas eleitorais, para a eleição de juntas de freguesia, e quanto aos termos do artigo 51.º do Código Eleitoral que lhe sejam aplicáveis, como dispõe o artigo 4.º do decreto n.º 158, de 6 de Outubro de 1918;
+
+Atendendo a que o sorteio é a forma adoptada no referido Código, e a que, sem risco de não haver em muitas os precisos elementos, se não pode limitar à freguesia à lista dos cidadãos para o sorteio, nas condições do mencionado artigo 51.º, e considerando que à câmara municipal é enviado, nos termos do artigo 52.º do mesmo
+
+PSLLPILISLLDL 8 EL DL ADS DS da 0 IA por ser publicada, deixa de ficar arquivada:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, declarar que os presidentes das Mesas nas assembleas eleitorais, para a eleição de juntas de freguesia, são designados pela câmara municipal, por meio de sorteio, perante o seu presidente, com assistência do presidente da respectiva junta de freguesia e do representante da autoridade civil, observando-se em tudo, na parte aplicável, as disposições do artigo 52.º é seus parágrafos do Código Eleitoral, relativas ao sorteio dos presidentes nas restantes eleições.
+
+Paços do Govêrno da República, 1 de Novembro de 1916. — 0 Ministro do Interior, Brás Mowusinho de Albuquerque.

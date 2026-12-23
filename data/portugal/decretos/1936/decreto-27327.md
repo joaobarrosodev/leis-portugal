@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27327-1936-323571
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27327-1936-323571
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/29300/16431644.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:28:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b5a1e6e534ab5c7df392e3282943fe75c418a6e06e4bf40f1b7412d09d73874e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -117,18 +120,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:28:21Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27327
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/29300/16431644.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/29300/16431644.pdf)
+
+Tornando-se necessário fixar, de harmonia com o estabelecido no final do artigo 26.º do decreto n.º 26:341, de 7 de Fevereiro de 1936, os prazos para a realização das operações de processamento, liquidação e autorização de pagamento das despesas de um ano findo, no período de tempo de que trata o artigo 3.º do decreto-lei n.º 18:381, do 24 de Maio de 1930, alterado pela alfnea a) do artigo 5.º do decreto n.º 25:538, de 26 de Julho de 1935;
+
+Sendo indispensável regulamentar o disposto no citado artigo 26.º do decreto n.º 26:341, relativamente à remessa ao Tribunal de Contas dos mapas a que êsse artigo se refere;
+
+Usando da faculdade conferida pelo artigo 48.º do decreto-lei n.º 18:381, de 24 de Maio de 1930, e pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Termina no dia 15 do mês de Janeiro o prazo no qual os diferentes serviços do Estado podem enviar às competentes repartições da Direcção Geral da Contabilidade Pública as fôlhas e títulos de liquidação de despesas respeitantes ao ano findo em 31 de Dezembro anterior. Aquelas repartições devolverão as referidas fôlhas e títulos quando expedidos em contrário do acima determinado.
+
+— & único. O disposto neste artigo não prejudica o estabelecido na alínea c) do artigo 15.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 8.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Art. 2.º Às operações de conferência de folhas e títulos citados no artigo anterior, de verificação da legalidade das respectivas despesas e cabimento nas dotações orçamentais, de autorização de pagamento e de expedição para os serviços só podem ser efectuadas pelas repartições de contabilidade até 31l do mesmo mês de Janeiro, não sendo permitido àquelas repartições conceder, depóis dessa data, qualquer autorização de pagamento à não ser que se trate de fôlhas e títulos que tivessem sido devolvidos para rectificação.
+
+Art. 3.º Os mapas a que se refere o artigo 26.º do decreto n.º 26:341, de 7 de Fevereiro de 1936, deverão mencionar: :
+
+- a) As importâncias orçamentadas, as importâncias processadas e autorizadas para pagamento e as importâncias pagas, quando o serviço esteja sujeito à prestação de contas; :
+
+b) As importâncias orçamentadas e as importâncias : processadas e autorizadas para pagamento pelas competontes repartições de “contabilidade, quando se trate de serviços não abrangidos pela alínea anterior.
+
+§ único. Estes mapas serão organizados em harmonia com os modelos que publicar o Tribunal de Contas, devendo a sua remessa a êste Tribunal efectuar-se até ao dia 1 de Março de cada ano.
+
+Publique-se e campra-se como néle se contém.
+
+Paços do Govêrno da República, 15 de Dezembro de 1936.— AnTÓNIO OSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar. ?
+
+COS 2S COLODO SO DO DO ESSAS A ANA E:

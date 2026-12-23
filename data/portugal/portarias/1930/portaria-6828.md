@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6828-1930-533849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6828-1930-533849
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/09800/07810781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 237f4d71fda37032dd930a88222b9e3f8c3be0c31003ae6ef539f4d962ee0c9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:50Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6828
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/09800/07810781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/09800/07810781.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a lotação do transporte Gil Eanes, em estado de completo armamento, aprovada pelas pottarias n.º 4:864, de 27 de Abril de 1927, o n.º 6:161, de 24 de Maio de 1929, passe a ser constituída pelo pessoal seguinte :
+
+Oficiais
+
+Capitão de fragata
+
+Capitão-tenento. +... cc...
+
+Primeiros ou segundos tenentes. . . pa ts ga tes Fá Primeiro on segundo tenonte médico. .
+
+Primeiro tonente engenheiro maquinieta
+
+Segundo tenente ou guarda-marinha engenheiro maquinista. PP
+
+Segundo terente da administração naval . ja foi
+
+10
+
+Brigada de morinhoivos
+
+Sargento ajudante de manobra RR | Primeiros ou segundos sargentos do muuobra 3 Segundo sargento artífice carpinteiro. .. | Primeiro sargento enfermeiro . o. 1 Cabos de manobra . ... cc. 2 Marinheiros de manobra. 6 Grumetes de manobra . RE 25 Marinheiros sinaleiros . . . +... 2 Despenseiros. ....... q Cozinheiros . ... 3 Criados de câmara Es Padeiro cc A Clarim 1 51
+
+Brigada de artilheiros
+
+Primeiros ou segundos sargentos artilheiros. 3 Marinheiro artilheiro . ci. cc cc... 1 Grumetes artilheiros. . cc... 2 6
+
+Brigada de meciuicos
+
+Primeiros sargentos condutores de máquinas 4 Primeiro ou segundo sargento artífice serralheiro. ..clccllll
+
+Primeiro ou segundo sargento torpedeiro electricista +. Ver 1 Primeiro ou segundo sargento telegrafista 1 Cabos fogueiros . (cc... 2 Marinheiros fogueiros . ......... 13 Marinheiros telegrafistas. . . ...... 3 Marinheiros torpedeiros . . ...... 3 Grumetes fogueiros. . .... E, 38
+
+Total. . - 105 Observação. — Quando o navio seguir viagem para os bancos da Terra Nova será aumentada a lotação com: Primeiro ou segundo tenente . +... ...
+
+Primeiro ou segundo sargento de manobra
+
+- Primeiro sargento enfermeiro. . .... enns
+
+Segundo sargento condutor de máquinas .
+
+Marinheiros fogueiros . . ... 7
+
+Paços do Govêrno da República, 29 de Abril de 1930. —0 Ministro da Marinha, Luis António de Magalhães Correia.

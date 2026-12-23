@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5315-1919-204982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5315-1919-204982
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06300/04790480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b715cace38ab9a701328dab0396b1f50b45e87ddcf0e7edfcaae7ee9fdfd165a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:03Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5315
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04790480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04790480.pdf)
+
+Considerando que muitas praças de pré, desertoras do exército de terra e mar, se apresentaram por ocasião do último movimento insurreccional levado a efeito para restaurar a monarquia em Portugal, com o fim de combaterem êsse movimento; -
+
+Considerando que as referidas praças, com êste procedimento, deram uma grande prova de patriotismo e fé republicana; e .
+
+Usando da autorização concedida pela lei n.º 834, de 6 de Fevereiro de 1919;
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida amnistia para os crimas de deserção simples ou acompanhados de extravio de objectos militares, cometidos pelas praças de pré do exército e da armada que se apresentaram com o fim de tomar parte nas operações contra os revoltosos no último movimento monárquico, quer tenham, quer não, tomado “parte nas mesmas operações, não lhes contando como tempo de serviço, para efeito algum, aquele em que estiveram ausentes. '
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução dêste decreto com Ífórcça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contôm. ,
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 20 de Março de "1919. — João po Canto E CASTRO SILVA ANTUNES— José Relvas — Francisco Munuel Couceiro da Costa — António de Paiva Comes — António Maria de Freitus Soares — Tito Augusto de Morais — Júlio do Patrocinio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

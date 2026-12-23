@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56084
 title: Autorização da CNPD n.º 5655/2013
 short_title: null
-summary: MANUEL CORREIA DA LAGE — Video- Alvarães
+summary: '[nome] — Video- Alvarães'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL CORREIA DA LAGE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ Proc. n.° 7173/10
 Proc. 7173/10 1 /
 AUTORIZAÇÃO N.º 5'6 S'S 12013
 I. O Pedido
-Manuel Correia da Lage veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Av. Santa Cruz, n.º171, Alvarães, Deocriste em Viana do
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Castelo.
 Não existe comissão de trabalhadores.
 O sistema é constituído por 6 câmaras que abrangem as seguintes áreas: zona de atendimento, porta de entrada e zona de receção de encomendas.
@@ -108,7 +108,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel Correia da Lage 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

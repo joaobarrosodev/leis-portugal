@@ -341,7 +341,7 @@ vi) Não ofender a dignidade da pessoa e não colocar em perigo a saúde, sendo 
 
 60. Além dos dois leading cases já supra referidos, que versaram – embora em momento anterior à vigência da Lei n.º 5/2008 –, sobre a admissibilidade da recolha de bioamostras para finalidades de determinação de perfil genético, importa, ainda, salientar o mais recente Ac TC n.º 333/2018 (retificado pelo Ac. n.º 448/2018), que versou já sobre situação posterior à vigência de tal diploma, cuja fundamentação já consta amplamente do próprio acórdão recorrido e que nos dispensamos, aqui, de a reproduzir.
 
-61. O arguido Charles Moura indica, no seu recurso, com especial destaque, o virtual atentado da norma do art. 8.º, n.º 2 da Lei n.º 5/2008 ao princípio da proporcionalidade.
+61. O arguido [nome] indica, no seu recurso, com especial destaque, o virtual atentado da norma do art. 8.º, n.º 2 da Lei n.º 5/2008 ao princípio da proporcionalidade.
 
 62. Apreciemos a validade de tal argumentação.
 

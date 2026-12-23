@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2240-1920-630433
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2240-1920-630433
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/07800/05900590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7689f885c8e014a987d34997d49dd6a5c94108351fc81d8a7494e6303d45e155
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:59Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2240
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/07800/05900590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/07800/05900590.pdf)
+
+Havendo conhecimento de se terem dado algumas irregularidades na concessão de passagens em caminho de ferro a diverso pessoal da armada, e tornando-se necessário evitar a repetição de factos sempre prejudiciais ao Estado: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que se observe rigorosamente o seguinte:
+
+1.º Às requisições de transporte, modêlo n.º 30 do regulamento de fazenda naval, são modificadas nos termos já aprovados por despacho de 12 do mês findo, e começam a vigorar no dia 1 de Maio próximo.
+
+2.º Essas requisições serão numeradas seguidamente, encadernadas em maços de cem impressos e distribuídas antes da data acima.
+
+3.º No Arquivo Geral do Ministério, por onde é feito o fornecimento dêsses impressos, ficarão registados em livro especial os números das requisições entregues a cada navio ou estabelecimento.
+
+4.º As requisições, modelo n.º 30 do regulamento de fazenda naval, só serão fornecidas, de futuro, com próvia requisição e recibo das estações que fizerem os pedidos, com indicação da numeração dos impressos que receberem.
+
+5.º É absolutamente proibida a cedência ou empréstimo dêstes impressos duns a outros navios ou estações.
+
+6.º Os pedidos de transporte de pessoal só serio feitos nos respectivos impressos agora modificados (modêlo n.º 30 do regnlamento de fazenda naval).
+
+7.º Os navios e estabelecimentos que requisitarem transportes ficam obrigados ao exacto cumprimento das disposições dos decretos n.ºº 4:439 e 4:7º21, de 15 de Junho e de 6 de Agosto de 1918, bem como às instruções que constam do verso das requisições do modelo n.º 30, sendo da exclusiva responsabilidade dos requisitantes a falta de cumprimento dêsses preceitos legais.
+
+8.º Pela Repartição competente da 4.º Direcção Geral de Marinha se dará conhecimento às companhias de navegação e de caminhos de ferro do modêlo agora adoptado e da presente portaria.
+
+9.º Cessa desde a data indicada no n.º 1.º desta portaria o uso das anteriores requisições de transporte de pessoal.
+
+Paços do Govêrno da República, 15 de Abril de : 1920.— O Ministro da Marinha, Joaquim Pedro Vieira Júdice Bicker.

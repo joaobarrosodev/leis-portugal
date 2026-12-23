@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53246
 title: Autorização da CNPD n.º 2922/2013
 short_title: null
-summary: LUÍS MANUEL ROSA GOMES — Videovigilância - Instalações - Zona Industrial Coca Maravilhas - Portimão
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS MANUEL ROSA GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 5559/10
 AUTORIZAÇÃO N.° 292212013 1. O Pedido
-Luis Manuel Rosa Gomes veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. Dr. António Augusto da Silva Martim, n.º 509 em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Abrantes.
 Não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem as seguintes áreas: cozinha, caixa registadora e sala de refeições.
@@ -116,7 +116,7 @@ Proc. 5559/10
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2, e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Luis Manuel Rosa Gomes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens gravadas quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -139,7 +139,7 @@ DE PROTECÇAO DE DADOS 10. A recolha de imagens deve confinar-se ao perímetro d
 13. Mais acresce a câmara instalada na sala de refeições apenas pode captar imagens do acesso e da zona de pagamento.
 Notificada, a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA e a mesma nada tendo dito, determina-se converter o projeto de autorização de 29 de janeiro de 2013, na presente autorização.
 Lisboa, 9 de aSn. 1 de 2013
-Ana Roque, Carlos Lobo, Vasco Almeida, Luís Barroso (Relator), Luis Paiva de
+Ana Roque, Carlos Lobo, Vasco Almeida, [nome] Barroso (Relator), Luis Paiva de
 Andrade, Helena António
 Lile
 Filipa Calvão (Presidente)

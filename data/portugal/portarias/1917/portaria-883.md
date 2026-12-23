@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/883-1917-263029
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/883-1917-263029
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/02700/01110112.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3b9b046f3728ec7363cd6dc8e3da491315b362d063687fa8e7116ec190ba730
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:47Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 883
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02700/01110112.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02700/01110112.pdf)
+
+Atendendo ao que propôs o governador da provincia de Macau, ce à necessidade de ser moditicada a lotação da canhoncira Pátria, em vista do serviço determinado pelas actuais circunstâncias: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, aprovar, "para a referida canhoncira, a seguinto lotação do pessoal da Armada:
+
+Oficiais
+
+Comandante, capitão-tenonte . ..c.cc.c.... 1a Imediato, primeiro tenente . .....cco.. 1 Segundos tenentes .....cicccccc.. 3 Primeiro ou segundo tenente-médico . . .... 1 Encarregado da máquina, segundo tenente maquinista . cc cnc 1 Guarda-marinha maquinisty +... . 1 Segundo tenente ou guarda-marinha da administravãonaval ..cccllclclcl..c.. 1
+
+Corpo de marinheiros
+
+1.º Brigada
+
+Primeiro sargento artilheiro. . . ........ 1 Segundo sargento artilheiro ....... 1 Cabosartilheiros +... ..... 8 Primeiros artilheiros. . . .. cc... 10 Segundos artilheiros. . . ..ccc cocos 15
+
+2." Brigada
+
+Primeiros sargentos condutores de máquinas .
+
+Segundos sargentos condutores de máquinas .
+
+Cabos fogueiros . cc... gp ga OO a a Primeiros fogueiros . . .
+
+Segundos fogueiros . . «
+
+3º Brigada
+
+Primeiro sargento de manobra
+
+Sogundos sargentos de manobra ........
+
+Cabos marinheiros
+
+Primeiros marinheiros . .
+
+Primeiro marinheiro T. 8. DO GIO fd foi DO fd fed A Segundo marinheiro T. 3. +. +... ... uu.
+
+Grumetes
+
+Telegrafista naval de 1.º classe. . ..
+
+Telegrafista naval de 2.º classe. . . . .. +...
+
+4.» Brigada
+
+Cabo torpedeiro Lc icccccccro
+
+Primeiro torpodeito . . . cc cc. cc.
+
+Segundos torpedeiros
+
+5.º Brigada .
+
+Segundo sargento do S. &... .. .
+
+Primeiro ou segundo sargento enfermeiro. . ... 1 Artífice torpedeiro-electricista
+
+Corneteiro. . . .. o .. os.
+
+Paços do Govêrno da República, 22 de Fevereiro de 1917. — Q Ministro das Colónias, António José de Almeida.

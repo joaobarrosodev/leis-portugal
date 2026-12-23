@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39408-1953-649309
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39408-1953-649309
+  content_url: https://files.diariodarepublica.pt/1s/1953/10/24000/13521352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d183af217965844952070952fdb53f7d9a8822c7e8e35ee6a75bc73c4520ce9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:46:08Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39408
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/24000/13521352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/24000/13521352.pdf)
+
+Especialmente por virtude de circunstâncias internacionais, a cotação do sisal produzido nas províncias ultramarinas portuguesas sofreu forte descida, que já há bastante tempo se mantém.
+
+E desejo do (Governo, bem como do Governo-Geral de Angola, auxiliar os produtores de sisal na medida possível e justa, de modo a evitar que a presente crise comprometa o futuro das plantações.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, e nos termos do seu § 1.º, por motivo de urgência, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É alterada pela forma a seguir indicada a tributação estabelecida para os artigos 36 e 43 da pauta de exportação da província de Angola, aprovada pelo Decreto n.º 37 214, de 16 de Dezembro de 1948, qualquer que seja o destino dos produtos classificados por aqueles artigos, ou o porto por onde sejam exportados:
+
+Taxa. cce... 1 por cento ad valorem Sobretaxa . +... cc. 5 por cento ad valorem Art. 2.º Quando os valores F. O. B. dos produtos mencionados no artigo anterior forem iguais ou inferiores a ang. 7,00 por quilograma, cobrar-se-ão os direitos seguintes:
+
+a) Se os referidos valores forem iguais ou inferiores a ang. 5,00 por quilograma, a exportação dos mencionados produtos é isenta de direitos e mais imposições aduaneiras ;
+
+db) Se os citados valores forem de ang. 5,00 até ang. 6,00 por quilograma, aplicar-se-à apenas a taxa mencionada no artigo anterior;
+
+c) Quando aqueles valores forem iguais ou superiores a ang. 6,00 mas não superiores a ang. 7,00, aplicar-se-á, além da taxa, uma sobretaxa, pela forma seguinte : '
+
+Ang. 6,002 6,80. . cc. 1% Ang. 6,81 26,50... cc cc 2% Ang. 6,512 6,80... cc... cc... 3% Ang. 6,812 7,00. . cc. c cc. 4% § 1.º À Direcção dos Serviços Aduaneiros comunicará às alfândegas, nas próprias notas circulares respeitantes à fixação dos valores fiscais, as imposições que em cada mês deverão ser cobradas na exportação do sisal e das suas estopas.
+
+§ 2.º O adicional aos direitos de exportação criado pelo artigo 101.º do Decreto n.º 24 294, de 30 de Novembro de 1936, será apenas cobrado quando os valores forem superiores a ang. 6,00.
+
+Art. 3.º O regime estabelecido neste diploma pode ser tornado extensivo à província de Moçambique, por meio de portaria do Ministro do Ultramar.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Outubro de 1953. — Fraxcisco Hreixo Craveiro Lopes — António de Oliveira Sulazar — Manuel Maria Sarmento Rodriges.
+
+Para ser publicado no Boletim Oficial de Angola. — df. JM. Sarmento Rowrigues.

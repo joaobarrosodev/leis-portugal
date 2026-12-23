@@ -97,7 +97,7 @@ Desta decisão, recorreu o Ministério Público para este Tribunal, ao abrigo do
 
 Devolvido o processo a este Tribunal, constata-se que o crime pelo qual o arguido fora acusado foi declarado amnistiado por decisão de 28 de Fevereiro de 1992 do juiz do 3º Juízo do Tribunal de Instrução Criminal de Lisboa, decisão esta que transitou em julgado.
 
-4. Assim, tendo a responsabilidade criminal do arguido Francisco da Castro Pereira sido declarada extinta por efeito da aplicação da amnistia constante da al. e) do artº 1º da Lei no 23/91, de 4 de Julho, importa averiguar se se mantém o interesse na apreciação da questão de constitucionalidade, objecto do presente recurso.
+4. Assim, tendo a responsabilidade criminal do arguido [nome] sido declarada extinta por efeito da aplicação da amnistia constante da al. e) do artº 1º da Lei no 23/91, de 4 de Julho, importa averiguar se se mantém o interesse na apreciação da questão de constitucionalidade, objecto do presente recurso.
 
 5. Em jurisprudência constante e uniforme, tem este Tribunal Constitucional apontado a natureza da função instrumental do recurso de constitucionalidade. Como se escreveu no acórdão nº 86/90 (ainda inédito):
 

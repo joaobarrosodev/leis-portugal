@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/915-1914-491470
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/915-1914-491470
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/17800/09060906.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ad936dff8069756d5b1822d5c56dafa8339bab638cbdfb6a74e9e5e3e8db95d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:43Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 915
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/17800/09060906.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/17800/09060906.pdf)
+
+Sendo omisso o regulamento dos geradores e recipientes de vapor, apróvado por:decreto de 30 de Julho de 1884, no que respeita às águas minerais e à indústria metalúrgica que se exerça no local e como acessória das explorações ínineiras ;'
+
+Hei por bem, sob proposta do Ministro do Fomento, decretar o seguinte: É
+
+Artigo 1.º Competé aos engenheiros em serviço nas circunscrições mineiras, a: fiscalização e provas dos geradores, recipientes de vapor e motores empregados nas explorações das águas minerais, quer seja na sua captação, elevação, esterilização de garrafas e mais tratamento, quer seja nos usados no, serviço do estabeleciinento onde se faz a exploração daquelas águas.
+
+Art. 2.º Compete aos mesmos funcionários: mencionados no artigo anterior a fiscalização e provas dos geradores; recepientes de vapor e motores úsados na indústria metalúrgica exercida comó acessória e no local da exploração mineira. '
+
+Dado. nos Paços do Govêrno da República e publicado em 1 de Outubro de 1914. Manuel de Arriaga = João Maria.de Almeida Lima.
+
+ANADE
+
+IMPHENSA NACIONAL DE LISAOA

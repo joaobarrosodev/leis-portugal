@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:45189
 title: Autorização da CNPD n.º 4991/2012
 short_title: null
-summary: 'Marilin Cristina Martins Dias — Dar resposta aos objectivos do estudo que são, na perspectiva da mulher que vivencia
-  uma situação de perda gestacional: compreender as reacções da mulher/casal que vivencia uma perda gestacional; analisar
-  o significado pessoal dessa vivência (de perda ge…'
+summary: '[nome] — Dar resposta aos objectivos do estudo que são, na perspectiva da mulher que vivencia uma situação de perda
+  gestacional: compreender as reacções da mulher/casal que vivencia uma perda gestacional; analisar o significado pessoal
+  dessa vivência (de perda ge…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marilin Cristina Martins Dias'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 2446/2012
 AUTORIZAÇÃON.° 4991 12012
 I. Do Pedido
-Marilin Cristina Martins Dias e Vera Monteiro, no âmbito da sua Tese de Mestrado, notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a perda gestacional e o processo de luto da mulher e do casal.
+[nome], no âmbito da sua Tese de Mestrado, notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a perda gestacional e o processo de luto da mulher e do casal.
 O estudo pretende analisar a perspetiva da mulher/casal e dos profissionais de saúde que os acompanham, consistindo a participação no estudo na realização de uma entrevista aos participantes no estudo realizada pelas investigadoras.
 Assim, a amostra será constituída por enfermeiros a exercer funções nos Serviços de
 Obstetrícia/Sala de partos da maternidade Bissaya Barreto e por mulheres/casais que vivenciaram uma perda gestacional.
@@ -128,7 +128,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28º e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Marilin Cristina Martins Dias e Vera Monteiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar a perda gestacional e o processo de luto da mulher e do casal.
 Categoria de Dados pessoais tratados:
 - da mulher/casal: código do participante, dados sócio-demográficos (idade e sexo, nacionalidade, religião, estado civil, habilitações profissionais, profissão), motivação para a escolha daquele hospital/maternidade, quantas vezes esteve grávida, quantos filhos tem, qual a idade gestacional aquando da perda, planeia engravidar novamente, teve acompanhamento na sala de parto, quem, gravidez planeada, quem desejou a gravidez, consultas de vigilância (n.° e local), quando realizou a 1.ª consulta, fumou durante a gravidez, ingeriu bebidas alcoólicas, consumiu drogas proibidas, diagnóstico pré-natal., o que significou estar grávida, sentimentos aquando da notícia da morte do bebé, qual a atitude dos profissionais de saúde, o que esperava receber dos profissionais de saúde, que expressões a marcaram mais, foi dada a oportunidade de ver o bebé, o que gostaria que tivesse sido feito e como tem sido a sua vida desde então;

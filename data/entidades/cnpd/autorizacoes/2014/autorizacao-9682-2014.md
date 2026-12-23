@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:70032
 title: Autorização da CNPD n.º 9682/2014
 short_title: null
-summary: Cláudia Mariana Julião Bacatum — Estudo intitulado "Efetividade de um Programa de Prevenção do Excesso de Peso e
-  Obsidade em Crianças de idade Pré-Escolar.
+summary: '[nome] — Estudo intitulado "Efetividade de um Programa de Prevenção do Excesso de Peso e Obsidade em Crianças de
+  idade Pré-Escolar.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cláudia Mariana Julião Bacatum'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 9682/2014
 I. Pedido
-Cláudia Mariana Julião Bacatum, no âmbito da sua Tese de Doutoramento em
+[nome], no âmbito da sua Tese de Doutoramento em
 Enfermagem pela Universidade de Lisboa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Efetividade de um Programa de Prevenção do Excesso de Peso e Obesidade em Crianças de Idade Pré-escolar".
 O objetivo do estudo consiste em avaliar os hábitos e comportamentos alimentares de todas as crianças que frequentam duas instituições de ensino pré-escolar de um agrupamento de escolas da área metropolitana de Lisboa.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo) e não é excessiva.
 I. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Cláudia Mariana Julião Bacatum;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado Efetividade de um Programa de Prevenção do Excesso de Peso e Obesidade em Crianças de Idade Pré-escolar";
 Categoria de Dados pessoais tratados: código de participante; género; idade; medidas antropométricas; estado nutricional ao nascimento; hábitos e comportamentos alimentares; antecedentes familiares, características gerais da família (composição do agregado familiar; nível de instrução dos pais, situação profissional dos pais;
 rendimento mensal; tipo de habitação).

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38289-1951-625597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38289-1951-625597
+  content_url: https://files.diariodarepublica.pt/1s/1951/06/11400/03960396.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:23:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba440a0aee8ea9b67ecf83f831be30bcdcc3c878c4e1aa1a282d5cfc26b7570b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:23:24Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38289
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/11400/03960396.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/11400/03960396.pdf)
+
+Tornando-se de evidente necessidade dotar a colónia de Angola com as quantidades de moeda metálica divisionária que bastem à gradual substituição não só das cédulas que se vão inutilizando como também das notas ou cédulas da extinta Junta da Moeda de Angola;
+
+«Atendendo ao que propôs o Governo-Geral da mesma colónia ;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos * do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colônias decreta e eu promulgo, nos termos do & 2.º do artigo 80.º da Constituição, o seguinte: o
+
+Artigo 1.º E autorizada a emissão de moedas metálicas do valor facial de 10,00, 5,00, 2,50 e 1,00 angolares, destinadas à colónia de Angola.
+
+§ 1.º'0 montante da emissão é de 150:000 contos:
+
+3.000:000 de moedas de 10,00, no valor de 30:000 contos ; , 10.000:000 de 5,00, no valor de 50:000 contos; 16.000:000 de 2,50, no valor de +0:000 contos; 30.000:000 de 1,00, rio valor de 30:000 contos.
+
+§ 2.º As moedas de 10,00, 5,00 e 2,50 serão de prata e as de 1,00 de alpaca.
+
+Art. 2.º As moedas terão as seguintes características :
+
+Titulo Peso
+
+Diã-
+
+Valor metro legal diagra- Legal Tolerância Legal Tolerância “o mas Gramas
+
+10300 | 30 720 94 + 39 12,5 145% 5800 | 25 650 0 Es | 7 [ET 2850 | 20 6 EM 1% + 59% 85 1E 79%
+
+0/ Ni
+
+1400 | 26,8 | 81 CR E 51=16%]| 8 |+15%
+
+1
+
+Art. 3.º As moedas de prata serão serrilhadas e terão: de um lado, os distintivos aprovados para a Ordem do Império Colonial, com a legenda «República Portuguesa» e a era; do outro, as armas da colónia de Angola, com a legenda «Angola» e a designação ão valor.
+
+Art. 4.º As moedas de alpaca terão no anverso as armas da colónia de Angola, com a legenda «Angola» e a dosignação da era, e no reverso a legenda «República Portuguesa», com a designação do valor.
+
+Art. 5.º À medida que as moedas forem sendo recehidas o Governo-Geral da colónia de Angola pô-las-á à disposição do Banco de Angola, contra a entrêga de: notas do correspondente valor nominal ou comunicação | de que a respectiva importância foi creditada ao mesmo Governo. .
+
+S§ único: O governador-geral de Angola tornará pública, por portaria, a data a partir da qual as cédulas de 2,50 e 1,00 angolares, bem como as notas da antiga Junta da Moeda que porventura estejam ainda em circulação, deixam de ter curso legal.
+
+Art. 6.º Na Direcção dos Serviços de Fazenda da colónia será aberta uma conta de operações de tesouraria, sob a epigrafe «Cunhagem de moeda divisionária», pela qual serão satisfeitos todos os encargos resultantes do custo, fretes, despachos, seguro e despesas de amoedação, tendo como contrapartida as quantias recebidas do Banco de Angola nos termos do artigo antecedente.
+
+§ 1.º Será oportunamente publicada no Boletim Oficial da colónia de Angola uma conta definitiva das operações de tesouraria a que se refere este artigo.
+
+§ 2.º O Ministério das Colónias deverá ser informado, com a necessária pormenorização e dentro de sessenta dias, do encerramento dessa conta e seus resultados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da coló- nia de Angola.
+
+Paços do Governo da República, 7 de Junho de 1951. — Axróxio DE OLIVEIRA SALAZAR — Manuel Maria Sarmento Rodrigues.

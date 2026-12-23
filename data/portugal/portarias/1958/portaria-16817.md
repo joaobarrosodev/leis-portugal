@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16817-1958-352084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16817-1958-352084
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/17400/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d5e32b1cdaa50ff36931b888509c440a8aae6b170f307ee558fb724957651bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:24Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16817
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17400/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17400/08160816.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que, nos termos do § 4.º do artigo 48.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, os conselhos administrativos das unidades e estabelecimentos da Força Aérea a seguir indicados sejam autorizados a sacar em conta do capítulo 2.º do orçamento ondinário dos encargos gerais da Nação em vigor as importâncias que lhes vão indicadas:
+
+Artigo 84.º, n.º 3), alínea a):
+
+Base aérea n.º 4... ..cclccrccs 20.874$00 Base atrea n.º 6... ..ccccscras 8.924$70 Depósito Geral de Material da Força Aérea . . 869880 Grupo de detecção, alerta e conduta da intercepçõo n.º 1... 38.178$30 Aeródromo-base n.º 2 +... lc 8.180$00 Artigo 84.º, n.º 8), alínca .b):
+
+Base aérea n.º 4... cccccccc rc. 187.516$50 Base aérea n.º BG... cc cc. 14.147$10 Depósito Geral de Material da Força Aérea .. 4.140$10 Grupo de detecção, alerta e conduta da intercepção n.º L....ccccc 157.727$90 Aeródromo-base n.º 1. ...ccccccc . 1.858$50 Aeródromo-base n.º 2... Lc. 16.571$00 Artigo 84.º, n.º 8), alínea e):
+
+Depósito Geral de Material da Força Aérea . . 7.854$00 Presidência do Conselho, 9 de Agosto de 1958. — O Subsecretário de Estado da Aeronáutica, Kaulza Oliveira de Arriaga.

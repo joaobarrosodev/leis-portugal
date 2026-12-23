@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32980
 title: Autorização da CNPD n.º 6275/2011
 short_title: null
-summary: JOÃO GONÇALVES DE SOUSA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO GONÇALVES DE SOUSA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 8579/ 2011
 AUTORIZAÇÃO N.º 6275/ 2011
-JOÃO GONÇALVES DE SOUSA, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação CCS CAFE SNACK-BAR e endereço Rua do Arrabalde S. João de Fora
-Crasto Ribeira 4990-388 Ponte de Lima
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação CCS CAFE SNACK-BAR e endereço [morada]
 O sistema é composto por 5 câmaras, colocadas nos seguintes locais:
 Área de venda/ Zonas das caixas registadoras/ Armazéns/ Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -95,13 +94,11 @@ desenvolvida.
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável JOÃO GONÇALVES DE SOUSA
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ Só é possível o acesso as imagens que ficam no disco rígido através de uma password e dentro dentro de cerca de 24 horas , as gravações sobrepõe-se caso o sistema não seja posto em pausa,ou desliga-lo. ao responsável no seguinte endereço/contacto:Rua do Arrabalde
-S.João de Fora
-Crasto Ribeira 4990-388 Ponte de Lima
+Por solicitação Presencial/ Só é possível o acesso as imagens que ficam no disco rígido através de uma password e dentro dentro de cerca de 24 horas , as gravações sobrepõe-se caso o sistema não seja posto em pausa,ou desliga-lo. ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

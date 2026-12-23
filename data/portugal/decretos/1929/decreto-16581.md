@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16581-1929-358715
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16581-1929-358715
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05400/06200620.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a482ef0296d31fc623ebcd6f3f2cd1e5ccc74385bc86f10bdc11f299aa7a937
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:07Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16581
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05400/06200620.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05400/06200620.pdf)
+
+Atendendo ao que representou a Companhia de Mocambique;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro das Colônias:
+
+Hei por bem decretar :
+
+Artigo 1.º É autorizada a Companhia de Moçambique a cobrar no pôrto da Beira as seguintes tasas:
+
+Taxa de acostagem:
+
+458 (ouro) por dia de vinte e quatro horas, e por cada navio de longo curso,
+
+98 (ouro) por dia de vinte e quatro horas, e por cada lanchão ou pequena embarcação. Amarração a bóias:
+
+458 (ouro) por dia de vinte e quatro horas e por navio. . Art. 2.º A autorização a que se refere o artigo anterior é concedida sem prejuízo das medidas de protecção à, bandeira nacional já adoptadas ou que o venham a ser.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar.
+
+Para ser publicado no «Boletim Oficial» da co.
+
+lónia de Moçambique.
+
+Paços do CGovêrno da República, 7 de Março de 1929. — AnróxIO Óscar DE FRAGoso CARMONA — José Bacelar Bebiano.
+
+Imezansa NacronaL DE Lrgsos

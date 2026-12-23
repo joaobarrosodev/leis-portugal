@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17641-1929-290260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17641-1929-290260
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/26900/23882389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8f2a9553e169af3560f5784c296c86a2617a2da6ce50feb9d547cdb72692cb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:13Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17641
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/26900/23882389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/26900/23882389.pdf)
+
+4
+
+Considerando que pelo decreto n.º 17:280, publitado no Diário do Govêrno n.º 199, 1.º série, de 30 de Agosto último, foram definitivamente cedidos à Câmara Munici-" pal do concelho de Monforte os materiais o terreno da antiga igreja da Madalena, a fim de regularizar uma rua e aformosear um largo da povoação; ' .
+
+Considerando que o mesmo decreto consignou os prazos de três meses e um ano para, respectivamente, iniciar a demolição das ruínas do templo cedido e concluir as obras projectadas e que a Câmara cessionária represéntou, pedindo que tais prazos sejam ampliados para, também respectivamente, um e dois anos, visto que pretende aproveitar os materiais da antiga igreja na construção de prédios urbanos e assim remover êsses mate-. riais na devida altura para local próprio;
+
+Considerando que do novo destino a dar aos materiais cedidos nenhum prejuízo advém, ao Estado e atendendo a que é razoável a ampliação de prazos solicitada ;
+
+Usando da faculdade que me.confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26' de Novembro de 1626, por fôrça do disposto no artigo 1.º do decreto º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos e ouvida a Comissão Jurisdicional dos Bens Cultuais:
+
+Hei por bem decretar que a Câmara Municipal do concelho de Monforte, cessionária dos materiais o ter- reno da antiga igreja da Madalena, na vila de Monforte, seja” autorizada a aplicar os bens cedidos na 'construção de prédios urbanos, ampliando-so os prazos para demo- | lição das ruínas da i igreja e para conclúsão dos edifícios, respectivamente, para um e dois anos, contados da publicação deste decreto, que fica sem efeito se a Camara cessionária exceder êsses prazos ou der. destino diverso “aos bens cedidos.
+
+(0) Ministro da Justiça e dos Cultos assim o tenha en-. tendido e faça executar. Paços do Govêrno da Repúbli. ca, 20 de Novembro de 1929. AntÓxIO ÓSCAR DE FRA-Goso, Carmona — Lets Maria Lopes da Fonseca,

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33208-1943-257426
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33208-1943-257426
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/24400/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bab2462d3406b4d7a4b8e7061e5c8b34a5e6e9bf2e26b0d0fbab5a5d62f67286
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:00Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33208
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/24400/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/24400/07420742.pdf)
+
+Continuando a verificar-se as circunstâncias que levaram à publicação do decreto-lei n.º 31:677, de 22 de Novembro de 1941, pelo qual foi resolvido suspender a execução do resgate, pela Câmara Municipal do Pôrto, da concessão do serviço público de transportes colectivos de passageiros explorada pela Companhia Carris de Ferro do Pôrto;
+
+Tendo-se a Câmara e a Companhia manifestado no sentido da conveniência da prorrogação do prazo da suspensão, nos termos do § único do artigo 1.º do refezido decreto-lei; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É prorrogado por dois unos, a partir de 22 de Dezembro de 1943, o prazo a que se refere o «artigo 1.º do decreto-lei n.º 31:677, de 22 de Novembro de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Novembro de 1943. — AxtóxiIO Óscar DE Fragoso CarMONA — António de Oliveira Salazar — Duarte Pacheco.

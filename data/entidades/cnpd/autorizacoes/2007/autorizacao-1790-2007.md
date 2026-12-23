@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1369
 title: Autorização da CNPD n.º 1790/2007
 short_title: null
-summary: ELIZABETH BENITO-GARCIA — Estudo epidemiológico
+summary: '[nome] — Estudo epidemiológico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELIZABETH BENITO-GARCIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 2418/05
 AUTORIZAÇÃO N.°| 790/2007
-Elizabeth Pinto Benito-Garcia, médica, notificou à CNPD um tratamento de dados pessoais com que consistirá na criação de uma base de dados dos doentes com artrite reumatóide(AR) em Portugal, com a finalidade de efectuar um estudo epidemiológico, com o objectivo de determinar as consequências da doença, designadamente mortalidade por causas específicas incapacidade para o trabalho, toxicidade dos medicamentos, patologias concomitantes, custos directos e indirectos associados e qualidade de vida.
+[nome], médica, notificou à CNPD um tratamento de dados pessoais com que consistirá na criação de uma base de dados dos doentes com artrite reumatóide(AR) em Portugal, com a finalidade de efectuar um estudo epidemiológico, com o objectivo de determinar as consequências da doença, designadamente mortalidade por causas específicas incapacidade para o trabalho, toxicidade dos medicamentos, patologias concomitantes, custos directos e indirectos associados e qualidade de vida.
 Os médicos assistentes dos doentes, na generalidade reumatologistas, convidam os doentes com diagnóstico de AR a participar no estudo. Se o doente consentir, o médico preenche um questionário com os contactos do doente e melhor hora para ser contactado, data do diagnóstico e primeiros sintomas da doença. Essas informações são enviadas à responsável pelo tratamento, que contactará o doente telefonicamente dando uma explicação detalhada do projecto e marca uma entrevista pessoal para a aplicação do primeiro questionário (baseline). No dia da entrevista o doente assina o documento do consentimento informado, que fica na pose da investigadora.
 A partir desse momento é atribuído um código identificador do doente que passará a ser aposto nos questionários. A chave de descodificação fica na posse da responsavel.
 Após a resposta ao primeiro questionário, com a periodicidade semestral será aplicado novo questionário ao doente, que poderá ser respondido na Internet, para acompanhar a evolução da doença, as terapêuticas utilizadas e eventuais intercorrências, patologias concomitantes e custos associados ao tratamento. É também solicitado ao médico assistente que informe sobre a actividade da doença.
@@ -100,7 +100,7 @@ Deliberação.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explicitas e legítimas (cf. al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 O fundamento de legitimidade é o consentimento do titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Elizabeth Pinto Benito-Garcia
+Responsável pelo tratamento: [nome]
 Finalidade: criação de uma base de dados dos doentes com artrite reumatóide (AR)
 em Portugal, com a finalidade de efectuar um estudo epidemiológico, com o objectivo de determinar as consequências da doença,.
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

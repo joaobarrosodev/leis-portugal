@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38339-1951-583061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38339-1951-583061
+  content_url: https://files.diariodarepublica.pt/1s/1951/07/14500/05920593.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:22:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 574ab7e52b91482356bb2d2c769d457878c44e7e1cdd3f1fb906251f6289dddc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:22:03Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38339
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14500/05920593.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14500/05920593.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do Decreto n.º 16:670. de 27 de Março de 1929, no artigo 37.º do Decreto n.º 18:381, de 24 de Maio de 1930, na alinea a) do artigo 33.º e nas alíneas a), db) e c) do artigo 35.º do referido Decreto n.º 18:381 e no artigo 2.º e seu § único do Decreto-Lei n.º 24:914, de 10 de Janeiro de 1935, em execução dos Decretos-Leis n.º 38:244, de 9 de Maio de 1951, e 38:265, de 25 de Maio de 1951, mediante propostas aprovadas pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do Decreto-Lei n.º 22:470, de 11 de Abril de 1933, e nos do aludido artigo 2.º do Decreto-Lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º São transferidas as quantias adiante indicadas dentro dos orçamentos dos seguintes Ministérios:
+
+Ministério das Finanças
+
+Do capítulo 10.º, artigo 161.º, n.º 2) «Serviços de sindicância». . cc... cc... Co — 8.500$00 Para o capitulo 10.º, artigo 158.º, n.º 1) «Serviços clínicos e de hospitalização» . ..... + 3.500$00 . Ministério do Interior
+
+Do capitulo 2.º, artigo 13.º, n.º 1) «Móveis» +... — 860500 Para o capitulo 2.º, artigo 14.º, n.º 2) «De móveisd, cce ecc 860500
+
+Ministério da Justiça
+
+Do capitulo 4.º, artigo 248.º, n.º 1) «Para pagamento de todos os encargos com os destacamentos da Guarda Nacional Republicana ...» . +. — 874500 Para o capítulo 4.º, artigo 245.º, n.º 2) «Telefones» —- 874800
+
+Ministério da Educação Nacional
+
+Do capitulo 5.º, artigo 770.º, n.º 1) Móveis» . +. — 43.270$00 Para o capítulo 5.º, artigo i71.º, nº 1) «De imóveis», alínea a) «Prédios urbanos — Escola de
+
+Artes Decorativas Soares dos Reis» . . ... + 43.270$00 Do capitulo 7.º, artigo 867.º, n.º 1) «De semoventes», alínea a) «Veiculos com motor» . . . — — 7.000$00 Do capitulo 7.º, artigo 868.º, n.º 2) «Artigos de expediente...» . cc cclcc cc. — — 6.000$00 Para o capitulo 7.º, artigo 867.º, n.º 2) aDe moveis». .cccrcccrcrcrrcrc a + — 13.000$00 Art. 2.º São abertos no Ministério das Finanças, a favor dos Ministérios a seguir designados, créditos especiais no montante de 110:104.770$60, destinados quer a reforçar verbas insuficiontemente dotadas, quer a prover à realização de despesas não previstas no Orçamento Geral do Estado em vigor:
+
+Ministério das Finanças
+
+Capitulo 1.º «Encargos da dívida pública»:
+
+Artigo 1.º «Juros», n.º 2), alínea a) «Amortizável interna: 2 3/, por cento de
+
+1947 (empréstimo de renovação da marinha mercante)» . 916.666$70
+
+Capitulo 3.º «Presidência do
+
+Conselho — Secretariado Nacional da Informação, Cultura Popular e Turismo»:
+
+Artigo 96.º «Outros encargos», n.º 5) «Despesas com a instalação do Museu de
+
+Arte Popular». +... 283.152$40 Capítulo 12.º «Serviço de contribuições — Direcções de finanças distritais e secções concelhias» :
+
+Artigo 226.º «Remunerações certas ao pessoal em exercício», n.º 3) «Pessoal contratado não pertencente aos quadros», alinea a)
+
+«Para pagamento a individuos a contratar nos termos do Decreto-Lei n.º 38:265, de 25 de Maio de 1951»:
+
+Remunera-
+
+- ções 196.000$00
+
+Suplemento 156.800$00 59.800 800 Capítulo 25.º «Companhia dos aminhos de Ferro Portugueses»:
+
+Artigo 382.º «Execução do

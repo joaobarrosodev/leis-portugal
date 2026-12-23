@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2455-b-1916-668488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2455-b-1916-668488
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/12101/00010001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:10:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23513fdef777d46945035e03fd54ce51307841731312063aa32ae8f53938dd48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:10:44Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2455-B
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12101/00010001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12101/00010001.pdf)
+
+Sob proposta do Ministro do Fomento, com fundamento na lei n.º 373, de 2 de Setembro de 1915, e tendo ouvido o Conselho de Ministros: hei por bem decretar que a verba consignada ao Ministério do Fomento no mapa n.º 3 anexo à lei n.º 372, de 31: de Agosto do mesmo sno, sob a epígrafe «Despesas resultantes de quaisquer outras providências exigidas pela situação anormal criada pela guerra», verba que se acha reduzida a 100.000$ em virtude de despacho ministerial aprovado em Conselho de Ministros, de 19 de Novembro último, publicado no Diário do Gosêrno n.º 250, de 7 de Dezembro, tambêm último, seja discriminada nas contas públicas sob aquela rubrica pela forma seguinte:
+
+Guarda e conservação da Fábrica de Adubos e Produtos Químicos da Póvoa de
+
+Santa Iria, desde o dia 10 de Novembro de 19H. cc cc ccc cc... 0... 3.000$00 Construção e reparação de estradas, solicitadas pelo Ministro da Guerra . + + 97.000$00 O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Junho de 1916. — Bernardino Machado — António José de Almeida — Brás Mousinho de Albuquerque — Luts de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Fernandes Costa — Joaguim Pedro Martins — António Maria da Silva. Êste suplemento é distribuído com o «Diário do Govêrno» de 24 de Junho de 1946. Do naa, EL DDD SSL SDS A cao pag o o pa

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16018-1956-297786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16018-1956-297786
+  content_url: https://files.diariodarepublica.pt/1s/1956/10/23600/17261726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:38:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4886537395510ddec9ef6b0ed1f075d2cfbe5c168328192a1865000b554fa915
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:38:09Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16018
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/23600/17261726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/23600/17261726.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, nos termos do § único do artigo 61.º do Decreto n.º 28 211, de 23 de Novembro de 1937 (Estatuto dos Oficiais da Armada), adoptar as seguintes letras para indicar a habilitação com cursos recentemente criados ou frequentados, no País e no estrangeiro :
+
+(AA) — Curso de artilharia antiaérea.
+
+(CAS) — Curso táctico A/S para comandantes. (GAS) — Curso de guerra A/S.
+
+ASAN) — Curso de táctica A/S aeronaval.
+
+M) —— Curso de rocega de minas.
+
+(MDM) — Curso de minas e rocega de minas. (DCM) -— Curso de defesa contra minas.
+
+(DP) ' — Curso de defesa de portos.
+
+(GE) | — Curso de guerra electrónica.
+
+(MET) — Curso de oficiais de material electrónico.
+
+(DG) — Curso de desmagnetização.
+
+(CIC) — Curso de informações de combate. (NCSO) — Curso de habilitação em contrôle naval de navegação. ,
+
+(NCSA) — Curso de habilitação em contrôle naval de navegação (auxiliares).
+
+(104) — Curso de informação de operações anfibias.
+
+(08) — Curso de habilitação para comandantes de submarinos.
+
+(TG) — Curso de turbinas de gás.
+
+(APC) — Curso de análise e provas de combustíveis.
+
+(ABC) —Curso de defesa atómica, biológica e química.
+
+(ABCD) — Curso de defesa atômica, biológica e química e de limitação de avarias. (AMGR) — Curso de aspectos médicos da guerra radiológica.
+
+Ministério da Marinha, 31 de Outubro de 1956. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

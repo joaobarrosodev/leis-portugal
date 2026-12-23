@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97447
 title: Autorização da CNPD n.º 11357/2016
 short_title: null
-summary: Vanessa Sofia Falé Rosado — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vanessa Sofia Falé Rosado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 11351/2016
 I. Pedido
-Vanessa Sofia Falé Rosado notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado "Obesidade e Gravidez".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado "Obesidade e Gravidez".
 Trata-se de estudo não interventivo que tem como objetivo principal estudar a relação entre obesidade pré-concepcional e complicações obstétricas, assim esclarecendo de que forma a intervenção nutricional e medicamentosa pode prevenir complicações.
 O estudo decorrerá no Serviço de Medicina Materno-fetal da Maternidade Dr. Alfredo da
 Costa e terá como participantes todas as grávidas no 1.° trimestre com obesidade acompanhadas nesse serviço.
@@ -139,7 +139,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.° 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Vanessa Sofia Falé Rosado
+Responsável pelo tratamento: [nome]
 Finalidade: estudo clínico sem intervenção intitulado "Obesidade e Gravidez",
 Categoria de Dados pessoais tratados: código de participante; idade; raça; IMC;
 Pressão arterial; parâmetros analíticos; antecedentes pessoais e obstétricos; evolução clínica e analítica de peso; "outcome" obstétrico;

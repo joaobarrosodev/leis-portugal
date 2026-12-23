@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45943
 title: Autorização da CNPD n.º 5641/2012
 short_title: null
-summary: LUÍS JOSÉ DA SILVA PERES (BAR LP) — Videovigilância - Bar LP - Rua João Pedro Iça, 60
+summary: '[nome] (BAR LP) — Videovigilância - Bar LP - Rua João Pedro Iça, 60'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUÍS JOSÉ DA SILVA PERES (BAR LP)'
+- 'Entidade: [nome] (BAR LP)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 2804/09
-AUTORIZAÇÃO N.º56 41/2012 1. Luís José da Silva Peres (Bar LP) veio notificar o tratamento de videovigilância.
+AUTORIZAÇÃO N.º56 41/2012 1. [nome] (Bar LP) veio notificar o tratamento de videovigilância.
 (Rua João Pedro Iça, nº60)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmara na porta de entrada.
@@ -98,7 +98,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.º n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.9 n.º 2 e 28.9 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Luís José da Silva Peres (Bar LP).
+1. Responsável pelo tratamento - [nome] (Bar LP).
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

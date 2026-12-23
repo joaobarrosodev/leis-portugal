@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1377-1915-284936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1377-1915-284936
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04100/02170217.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8f6bda4f2c199cba03be98fab94e82b01f00f195979c5340cb60895f4be87d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:56Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1377
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04100/02170217.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04100/02170217.pdf)
+
+(Publicado em suplemento ao Diário n.º 40, de 2 de Março)
+
+| Tendo o Govêrno conhecimento de que alguns funcionários públicos, câmaras municipais e juntas de paróquia não tem cumprido o decreto n.º 1:352, de 24 de Fevereiro último, com o pretêxto de que êsse decreto é in-. sonstitucional ;
+
+Considerando que só ao Poder Judicial foi atribuída ompetência para, nos feitos submetidos a julgamento c quando qualquer das partes impugnar a validade das leis ou dos diplomas emanados do Poder Executivo ou das torporações. com autoridade pública, que tiverem sido invocadas, apreciar a sua legitimidade constitucional ou conformidade com a Constituição Política da República Portuguesa e princípios nela consagrados ;
+
+. Considerando que atribuir a qualquer funcionário público ou aos representantes das autarquias locais competência para julgar da constitucionalidade dos decretos smanados do Poder Executivo scria estabelecer a anarquia no País ;
+
+Considerando que o próprio Poder Exccutivo não tem competência para, promulgada que seja uma lei, julgar da sua constitucionalidade ;
+
+Considerando que algumas das disposições do citado decreto de 24 de Fevereiro tem prazo para 0 seu cumprimento e que subsistem as razões que determinaram o Govêrno a usar da faculdade conferida pelo decreto n.º 275, de 8 de Agosto de 1914;
+
+Considerando que as atribuições que competem às câmaras municipais c juntas dc paróquia na matéria de recenseamento político interessam directamente ao Es-. tado; .
+
+Considerando que as providências a adoptar contra os funcionários públicos e membros dos corpos administrativos, que não cumpriram o citado decreto de 24 de Feverciro, não se compadecem com a exccução dessas disposições dentro dos prazos referidos:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, o usando da faculdade que me é conferida pelo decreto n.º 275, de 8 de Agosto de 1914, decretar o seguinte:
+
+Artigo 1.º Os administradores de concelho incumbirão os respectivos secretários da revisão -do recenseamento político se os secretários das câmaras municipais se recusarem a inscrever os cidadãos que o requeiram, ou os constantes dos mapas a que sc refere o artigo 4.º do deereto n.º 1:352, de 24 de Fevereiro dêste amo, e a realizar qualquer outra operação do recenseamento.
+
+Art. 2.º Em Lisboa e Pôrto scrão incumbidos, no mesmo caso, da revisão do recenscamento, os secretários gerais dos governos civis.
+
+Art. 3.º Os secretários das administrações de concelho e os dos governos civis requisitarão dos administradores e governadores civis respectivos o pessoal que fôr necessário.
+
+§ único. As despesas com o recenseamento serão pagas pelas câmaras municipais, segundo a legislação em vigor.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério ce Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 2 de Março de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro — Pedro Gomes Teixeira — Guilherme Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito — José Jerónimo Rodrigues Monteiro — José Nunes da Ponte— Teófilo José da Trindade — Mantel Goulart de Medeiros. — Deco

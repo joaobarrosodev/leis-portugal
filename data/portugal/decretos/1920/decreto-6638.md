@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6638-1920-348275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6638-1920-348275
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f164ade2371734779f9cd482807f628af0dcee80dbb520ade9bb25fd7a1c40b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:18Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6638
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf)
+
+Atendendo ao disposto nos artigos 96.º e 97.º do de-: ereto n.º 4:249, de 8 de Maio de 1918, que organizou o Ministério da Agricultura;
+
+Considerando que foram observadas as prescrições exaradas no artigo 103.º e & único do mesmo decreto ;
+
+Tondo em aténção que o Estado possui nos subúrbios de Bragança uma propriedade denominada a Quinta da Terejinha, adquirida por contrato de arrendamento por um período de cinco anos, prorrogáveis, e que se presta para instalação de serviços agricolas oficiais ;
+
+Existindo na proposta orçamental para o ano económico corrente a verba de 25.100$, consignada 30 custeio dos postos agrários móveis;
+
+Sob proposta de Ministro da Agricultura:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º E criado um posto agrário na Quinta da Terejinha, subúrbios de Bragança, sede da 8.º SubRegião Agrícola,
+
+Art. 2.º O pôsto agrário a que se refere o artigo precedente denominar-se há Pôsto Agrário de Bragança é será destinado à criação de viveiros de árvores frutiferas e de amoreiras, exemplificação de adubações, de alfaia agrícola e culturas aperieiçoadas. .
+
+Art. 3.º As despesas já realizadas e a do seu custeio serão pagas pela verba de 25.100$ do capítulo 2.º, artigo 10.º, da proposta orçamental do ano econômico de 1919-1920, sob a rubrica «Postos móveis».
+
+O Ministro da Agricultura assim o tenha entendido é faça executar. Paços do Govêrno da República, 25 de Maio de 1920. — AnTÔNnIO José DE ALMEIDA -— João Luis Ricardo.

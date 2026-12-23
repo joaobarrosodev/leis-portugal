@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15978
 title: Registo da CNPD n.º 50/1999
 short_title: null
-summary: ANA PAULA DA SILVA ANDORINHA — marketing
+summary: '[nome] — marketing'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA PAULA DA SILVA ANDORINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10889-1925-324134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10889-1925-324134
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/14301/07310731.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:29:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b277ba49125c49b7d284a3500797ca92912134ce0bb238443362412de645e3c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:29:03Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10889
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/14301/07310731.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/14301/07310731.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 2.º do artigo 34.º da lei de 9 de Setembro de 1908 e de harmonia com o artigo 11.º da lei n.º 1:424, de 15 de Maio de 1923:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: .
+
+É aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 624.000$, sendo a quantia de 5:000$ destinada a roforçar a verba de 200.000$ inscrita no capítulo 1.º, artigo 8.A da proposta orçamental do Ministório das Finanças do presente ano económico, sob a rubrica «Despesas preparatórias a realizar pela Direcção Geral da Fazenda Pública pela efectivação do empréstimo interno consolidado de 6 4/2 por cento ouro, autorizado pela lei n.º 1:424, de 5 de Maio de 1923, e a de 619.000$ a inscrever na aladida proposta orçamental no capítulo 13.º, em novo artigo numerado 57.º-A, sob a rubrica «Junta do Crédito Público — Material e diversas despesas — Despesas com a emissão de títulos do fundo interno consolidado de 6 4/a por cento, ouro, criado pela lei n.º 1:424, de 15 de Maio de 1923».
+
+Este crédito foi registado na Direcção Geral da Cona tabilidado Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da altnea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 2 de Julho de 1925. — MANUEL TEixErRA GonNEs — Vitorino Máximo de Carvalho Guimardes — Vitorino Henrique Godinho — Adolfo Avgusto de Oliveira Coutinho -- Fernando Augusto Pereira da Silva — Joaquim Pedro Martins — Francisco António Ferreira de Simas — Henrique Monteiro Correia da Silva -— Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Reis.

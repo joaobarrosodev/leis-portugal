@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16305-1957-277156
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16305-1957-277156
+  content_url: https://files.diariodarepublica.pt/1s/1957/05/12300/05550555.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:22:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6125001de9d85e2dd53c498f9e2d11c132868e11cdc2fee00545a11a106a12a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:45Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/12300/05550555.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/12300/05550555.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Justiça, que, nos termos do artigo 38.º do Estatuto Judiciário, seja aumentado o quadro do pessoal da secretaria-geral dos tribunais judiciais de Lisboa com dois lugares de chefe de secção e um de escriturário de 2.º classe e extinto o primeiro lugar de escriturário de 1.º classe que vagar na mesma secretaria.
+
+Os vencimentos correspondentes aos lugares de chefe de secção são os fixados nos artigos 186.º do Código das Custas Judiciais e 4.º do Decreto-Lei n.º 35 977, de 23 de Novembro de 1946.
+
+Ministério da Justiça, 28 de Maio de 1957.— O Ministro da Justiça, João de Matos Antunes Varela.

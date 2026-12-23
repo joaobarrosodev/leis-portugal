@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17822
 title: Autorização da CNPD n.º 307/2003
 short_title: null
-summary: MÁRIO RUI FLORES DE OLIVEIRA COSTA (MÉDICO ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet
+summary: '[nome] (MÉDICO ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MÁRIO RUI FLORES DE OLIVEIRA COSTA (MÉDICO ADESÃO AO NETMÉDICO)'
+- 'Entidade: [nome] (MÉDICO ADESÃO AO NETMÉDICO)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 2246/2002
 AUTORIZAÇÃO N. 307 /2003 1. A NETSAÚDE - Gestão e Prestação de Serviços na Area da Saúde Via INTERNET,
-SA e o Dr. José António Costa Ribeiro vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
+SA e o Dr. [nome] vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
 A NetSaúde pretende proporcionar aos seus clientes (médicos) uma plataforma aplicacional capaz de responder às necessidades profissionais de natureza médica e posterior gestão técnica do armazenamento das bases de dados por eles criadas". A
 NetSaúde permite aos médicos subscrever um serviço que consiste no fornecimento de ferramenta e gestão de todos os suportes técnicos que permitem ao médico introduzir os dados pessoais (administrativos e ficha clínica) dos seus doentes.
 Cada médico - através da Internet - preenche as fichas dos seus doentes, podendo aceder às respectivas fichas mediante autenticação com certificado digital.
@@ -130,7 +130,7 @@ DE PROTECÇAO DE DADOS
 Alexande fonadinhei
 Alexandre Pinheiro
 Luís Durão Barroso
-Mário Varges Gomes
+[nome] Varges Gomes
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° — 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

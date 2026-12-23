@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51615
 title: Autorização da CNPD n.º 1334/2013
 short_title: null
-summary: José Fernando de Oliveira Moreira — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Fernando de Oliveira Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 11896/12 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° / 334 12013
-José Fernando de Oliveira Moreira veio notificar o tratamento de videovigilância a realizar no estabelecimento «Sucatas Moreira» sito na Rua de Vila Nova, 810, 4615-098 Santa Cristina - Figueiró.
+[nome] veio notificar o tratamento de videovigilância a realizar no estabelecimento «Sucatas [nome]» sito na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras no escritório, entrada e saída de viaturas e zona de pesagem na balança exterior e interior.
 Há visualização de imagens em tempo real.
@@ -103,7 +103,7 @@ LPD.
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens no interior do escritório.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2, e 28.°, n.° 1, alínea a) da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Fernando de Oliveira Moreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -116,8 +116,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n° 11896/12 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS despacho fundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.
-5. Forma de exercício do direito de acesso - Por solicitação presencial ao responsável no seguinte endereço: Rua de Vila Nova, 810, 4615-098 Santa
-Cristina (Figueiro).
+5. Forma de exercício do direito de acesso - Por solicitação presencial ao responsável no seguinte endereço: [morada] (Figueiro).
 6. Interconexões - Não há 7. Fluxo transfronteiriço para países terceiros - Não há.
 8. Conservação de dados - 90 dias (artigo 2.° n.º4 da Lei n.º 54/2012, de 6 de setembro).
 9. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho.

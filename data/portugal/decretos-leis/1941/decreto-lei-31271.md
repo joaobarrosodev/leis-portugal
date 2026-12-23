@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31271-1941-328670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31271-1941-328670
+  content_url: https://files.diariodarepublica.pt/1s/1941/05/11300/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8d9b119e343077c8897287ccfde4b75391350800c5d24f44261710d2e634eda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -108,18 +111,76 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:49Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31271
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/11300/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/11300/04310432.pdf)
+
+Prosseguindo na política, já definida na legislação em vigor, de concentrar no Ministério das Obras Púbhicas e Comunicações a execução de todas as obras de edifícios públicos e monumentos nacionais, mas reconhecendo-se haver vantagem em que pequenas obras eventuais de conservação ou reparação em prédios do Estado possam ser efectuadas directamente pelos organismos dos diferentes Ministérios nêles instalados;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da. Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A competência do Govêrno em matéria de obras de construcão. ampliação, restauro e conservação de 24-13-1924, têm 40 por conto de abatimento. de edifícios públicos e monumentos nacionais no continente « ilhas adjacentes, mesmo em relação ao património adstrito aos serviços autónomos, exerce-se por intermédio do Ministério das Obras Públicas e Comunicações. :
+
+Art. 2.º As verbas destinadas pelo Estado à construção, ampliação e restauro de edifícios públicos e monumentos nacionais serão obrigatôriamente inscritas no orçamento do Ministério das Obras Públicas e Comunicações, sendo expressamente proibido a todos os .serviços dos outros Ministérios aplicar quaisquer importâncias das suas dotações àqueles fins.
+
+Art. 3.º As obras de conservação em edifícios públicos e monumentos nacionais serão executadas pelo Ministério das Obras Públicas e Comunicações por conta das verbas inscritas no orçamento dêste Ministério, mas os serviços de outros Ministérios podem executar directamente nos edifícios que ocupem obras eventuais de pequena conservação ou reparação, ou de simples arranjo, por conta de dotações consignadas a êsses fins, atribuídas nos seus orçamentos próprios ou resultantes de distribuição de verbas globais inscritas no orçamento do respectivo iMinistério, desde que os encargos correspondentes não excedam, em cada ano, os limites esta-Lelecidos para cada edifício ou grupo de edifícios.
+
+1.º Os limites referidos neste artigo não poderão exceder 50.000$$ e constarão de tabela a organizar pela Direcção Geral dos Edifícios e Monumentos Nacionais, sob proposta dos diversos serviços do Estado, a qual será publicada no Diário do Govêrno depois de aprovada pelo Ministro das Obras Públicas e Comunicações.
+
+§ 2.º Se as obras de simples arranjo a executar nos termos dêste artigo alterarem de qualquer forma as plantas ou o aspecto das fachadas dos edifícios, deverão os respectivos projectos ser submetidos prêviamente à aprovação do Ministério das Obras Públicas e Comunicações.
+
+Art 4.º Exceptuam-se do disposto nos artigos anteriores: ;
+
+a) Até à reorganização dos serviços de obras públicas dos distritos autónomos das ilhas adjacentes, as obras em edifícios públicos naqueles distritos, actualmente a cargo das juntas gerais ou do Ministério da Marinha;
+
+b) As obras de faróis, do Ministério da Marinha, e as casas de guarda das matas nacionais e pequenas construções necessárias à exploração agrícola de propriedades do Estado, a cargo do Ministério da Economia, cujos orçamentos completos não excedam 50.000 no primeiro caso e 30.000$ no segundo.
+
+§ 1.º As obras referidas neste artigo só poderão ser executadas por conta das dotações orçamentais expressamente destinadas a essa aplicação.
+
+§ 2.º Os projectos das obras indicadas na alínea b) e na 2.º parte da alínea a) que respeitem a construções de novos edifícios e tenham orçamento superior a 15.000$ carecem de aprovação do Ministério das Obras Fúblicas e Comunicações.
+
+Art. 5.º Para os efeitos das disposições dos artigos anteriores é expressamente proibida a divisão das obras em partes.
+
+Art. 6.º Até 31 de Março de cada ano os serviços dos diversos Ministérios enviarão ao Ministério das Obras Públicas e Comunicações nota das despesas feitas no ano económico anterior em obras de conservação ou de simples arranjo executadas directamente e por conta das suas dotações próprias, discriminadas por edifícios e com indicação da natureza das obras. Igualmente procederão os Ministérios da Marinha e da Economia pelo que respeita às obras a que se referem as alíneas a) e b) do artigo 4.º
+
+Art. 7.º Serão punidos com uma multa correspondente a 10 por cento das despesas efectuadas os funcionários que tenham ordenado a execução de obras em contravenção do disposto neste decreto.
+
+§ 1.º As infracções às disposições do § 1.º do artigo 4.º continuam a ser punidas nos termos das leis em vigor.
+
+§ 2.º A importância da multa entrará nos cofres do Estado como receita do Tesouro.
+
+§ 3.º No caso de reincidência será aplicada aos funcionários responsáveis a pena de suspensão de exercício e vencimento das respectivas funções durante seis meses, pena que será agravada para a de demissão se a reincidência voltar a verificar-se.
+
+Art. 8.º As repartições de contabilidade dos Ministérios e serviços não podem dar andamento a nenhuma requisição de fundos ou pagamentos de despesas referentes a obras executadas em contravenção do presente decreto.
+
+Art. 9.º O Ministério das Obras Públicas e Comunicações poderá, por intermédio das repartições competentes, embargar quaisquer obras que sejam executadas com desrespeito das disposições do presente decreto, devendo comunicar aos Ministérios respectivos os factos que tiver averiguado, para efeitos da aplicação das penalidades previstas no artigo 7.º e seus parágrafos.
+
+Art. 10.º Ficam expressamente revogadas todas as disposições legais, embora de carácter especial, que autorizem a intervenção de quaisquer organismos do Estado em obras de construção, ampliação, restauro e conservação de edifícios públicos € monumentos nacionais em termos que se não harmonizem com as disposições dêste decreto-lei.
+
+§ único. As comissões administrativas de obras em edifícios públicos criadas por lei especial fora do Ministério das Obras Públicas e Comunicações poderão ser mantidas até à conclusão das obras a seu cargo, ficando porém directamente subordinadas àquele Ministério. '
+
+Art. -11.º Mediante prévio acôrdo com o Ministério das Obras Públicas e Comunicações, o Ministério da Guerra poderá designar anualmente para estagiarem nas obras em curso ou na elaboração dos respectivos projectos oficiais de engenharia em número aconselhado pelas circunstâncias.
+
+§ único. No final do estágio será prestada informação confidencial acêrca da competência e zêlo revelados pelos estagiários.
+
+Art. 12.º O Govêrno, pelos Ministérios das Finanças e das Obras Públicas e Comunicações, promoverá as medidas complementares necessárias à perfeita e integral execução dêste decreto-lei, de modo que todas as suas disposições estejam em pleno vigor até 1. de Janeiro de 1942.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Maio de 1941. — AnTóNIO ÓsCAR DE FraGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+———DCE—————

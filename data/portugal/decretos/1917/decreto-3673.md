@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3673-1917-510996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3673-1917-510996
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22200/13891389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e19821ce17c4107c0ee31928b742456ed32efcbd362e5e1e3b2281a11965d542
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:09Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3673
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22200/13891389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22200/13891389.pdf)
+
+Atendendo à necessidade que ha de modificar o quadro do pessoal da polícia de investigação de Lisboa, pela insuficiência manifesta do número de agentes em serviço, (30), que levou os governos transactos a utilizarem-se de indivíduos sem idoneidade bastante para o desempenho das delicadas funções que exercem esses agentes;
+
+Atendendo à necessidade que ha de evitar que se reincida nos passados erros que tem trazido em sobresalto constante a população de Lisboa, laboriosa e sofredora, mercê dum bando de desvairados arruaceiros que acobertados com a autoridade civil e investidos em funções de polícia irregular, perseguiam, vexavam não só os adversários políticos da situação que estava, mas tambem cidadãos que não se emiscuiam nas latas partidárias;
+
+Atendendo à necesidade que há de colocar à frente da policia de investigação, não só quem saiba orientar o trabalho dos agentes mas tambêm quem lhes incuta sentimentos de disciplina e ordem, que a instituição policial mais que a nenhuma outra cumpre observar;
+
+E, atendendo à necessidade que há de não exceder as verbas orçamentais para não sôbrecarregar ainda mais o tão onerado Tesouro Público;
+
+O Govêrno da República Portuguêsa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º A direcção da polícia de investigação poderá ser exercida por um oficial do exército, tendo como adjunto um bacharel formado em direito.
+
+Art. 2.º" Na polícia de investigação haverá um corpo de polícia preventiva, tom um chefe e quarenta agentes que serão nomeados pelo director da polícia de investigação.
+
+Art. 3.º Os vencimentos do director da polícia de investigação serão os que por lei pertencem aos oficiais do exército em serviço na polícia cívica de Lisboa;-e os de 990 diários, respectivamente.
+
+Art. 4.º Da verba consignada no artigo 2.º da lei n.º 220, de 30 de Junho de 1914, e que figura no artigo 30.º, capitulo 4.º, do orçamento de despesa dêste Ministério, será aplicada a quantia de 7.222$ para a execução do presente decreto com fôrça de lei.
+
+Art. 5.º Fica revogada a legislação em contrário, Determina-se portanto que todas as autoridades, a quem o cumprimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram ce façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Interior o faça publicar. Paços do Govêrno da República, 20 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto — António dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes Magalhães — José Feliciano da Costa Júnior.

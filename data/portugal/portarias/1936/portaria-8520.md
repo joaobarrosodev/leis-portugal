@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8520-1936-364563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8520-1936-364563
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/20700/10641064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b139e6e6f411db5a1e8cfae5c7cd9f55bbec2e1c19698481d26d328bf1ab3bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:29Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8520
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/20700/10641064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/20700/10641064.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, ao abrigo da autoriza: ção conferida pelo decreto-lei n.º 26:700, de 17 de Junho de 1936, que se observem as seguintes disposições na distribuição e venda da obra Le Portugal Hydrologique et Climatique:
+
+1.º É autorizada a Direcção Geral de Minas o Servigos Geológicos a pôr à venda:
+
+a) O 1.º volume da obra a 258;
+
+b) O 2.º volume a 158; 1 c) Cada um dos volumes seguintes a 54.
+
+2.º A venda pode f:zer-se directamente ao público ou por intermédio das livrarias, às quais será concedido o bónus usual de 20 por cento sôbre aquele preço.
+
+3.º A Direcção Geral de Minas e Sarviços Geológicos continuará, como para as suas outras publicações, autorizada a fornecer gratuitamente o mesmo número de exemplares desta obra quo habitualmente envia para as entidades oficiais e fancionários nacionais e para os serviços de troca internacionais e de propaganda.
+
+4.º Cada um dos autures indicados no verso do frontispício da obra, que gratuitamente colaboraram na sua elaboração, tem direito a receber vinte exemplares, como oferta.
+
+5.º As condições de distribuição aos estabelecimentos de ensino, congressos internacionais e os casos não previstos nesta portaria serão resolvidos por despacho do Ministro do Comércio e Indústria.
+
+Ministério do Comércio e Indústria, 3 de Setembro de 1936. — O Ministro do Comércio e Indústria, Pedro Teotónio Pereira,

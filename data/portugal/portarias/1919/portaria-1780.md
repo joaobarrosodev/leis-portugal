@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1780-1919-271464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1780-1919-271464
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09805/09780978.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 317e05d037160330815502b447584090457dc19c76a44ae426c0edbf3d1f2a4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:46Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09780978.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09780978.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro dos Abastecimentos, publicar o seguinte:
+
+O açúcar branco próprio para consamo imediato que fôr importado das colónias, e o procedente da Madeira e Açgõres, será requisitado pelo Ministério dos Abastecimentos e pago ao preço de 946 o quilograma, depois de despachado.
+
+O açúcar em rama importado das colónias é 0 proveniento da Madeira e Açôres em navios nacionais será requisitado pelo Ministério dos Abastecimentos, pago aos preços e condições actuais e distribuído pelos refinadores do modo seguinte:
+
+Se o açúcar vier consignado, dn se provar que per-“tence a um refinador manusl oh mecânico, será entregue a &sse refinador desde que a quantidade respectiva não exceda a capacidade da laboração mensal da sua fá-“brica. A parte excedente será rateada pelos refinadores manuais 6 mecânicos em conformidade com a capacidado produção das respectivas fábricas de refinação.
+
+Se 6 consignatário ou proprietário do açúcar não fór refiaadoir será êssê açúcar rateado pelos refinadores manuais é mecânicos, proporcionalmento às capacidades de produção da sua fábrica. -
+
+O açúcar colonial em rama que fôr importado por qualquer refinador, em navio estrangeiro, será entregue ao seu proprietário.
+
+Todo o açúcar estará refinado dentro de trinta dias depois de finda a descarga.
+
+Paços do Govêrno da República, 10 de Maio de 1919. —0 Ministro dos Abastecimentos, Luis de Brito Guimarães.

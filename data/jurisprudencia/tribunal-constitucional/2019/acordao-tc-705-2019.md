@@ -277,7 +277,7 @@ Termos em que se requer a V. Exas. a revogação do despacho do Supremo Tribunal
 
 5. Com vista nos autos, o Digno Magistrado do Ministério Público pronunciou-se no sentido do indeferimento da reclamação, tendo-o feito nos seguintes termos:
 
-«1. Catarina Raquel Pereira Figueiredo Gonçalves interpôs recurso para o Supremo Tribunal de Justiça do acórdão da Relação de Guimarães, que, por sua vez, negara provimento ao recurso interposto do despacho que, em primeira instância, indeferira um requerimento no qual se pedia que a pena de 6 anos de prisão fosse cumprida em regime de permanência na habitação com vigilância eletrónica.
+«1. [nome] interpôs recurso para o Supremo Tribunal de Justiça do acórdão da Relação de Guimarães, que, por sua vez, negara provimento ao recurso interposto do despacho que, em primeira instância, indeferira um requerimento no qual se pedia que a pena de 6 anos de prisão fosse cumprida em regime de permanência na habitação com vigilância eletrónica.
 
 2. Como o recurso não foi admitido, reclamou para o Senhor Presidente do Supremo Tribunal de Justiça, nos termos do artigo 405.º do CPP.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96563
 title: Autorização da CNPD n.º 10447/2016
 short_title: null
-summary: José Francisco Nunes Guilherme — Gestão de Alunos Dra. Raquel em 09/09/2016 Inicialmente estava autuado como Registo
+summary: '[nome] — Gestão de Alunos Dra. Raquel em 09/09/2016 Inicialmente estava autuado como Registo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Francisco Nunes Guilherme'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 1044+ 12016
 Pedido
-José Francisco Nunes Guilherme, no âmbito de Doutoramento em Psicologia pela
+[nome], no âmbito de Doutoramento em Psicologia pela
 Faculdade de Ciências Sociais e Humanas da Universidade do Algarve, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Condição Física, Auto-perceção,
 Motivação para a Aprendizagem, Práticas Parentais e Rendimento Escolar em
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.° 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: José Francisco Nunes Guilherme;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Condição Física, Autoperceção, Motivação para a
 Aprendizagem, Práticas Parentais e Rendimento Escolar em Adolescentes";
 Categoria de Dados pessoais tratados: código de participação; questionário de dados sociodemográficos e familiares (escola; ano; sexo; idade; localidade onde vive; idade, escolaridade, profissão e situação laboral dos pais; situação familiar; com quem vive;

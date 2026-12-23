@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91858
 title: Autorização da CNPD n.º 5768/2016
 short_title: null
-summary: Rosa Maria Pinto dos Santos Ribeiro — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rosa Maria Pinto dos Santos Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5768 12016
 I. Pedido
-Rosa Maria Pinto dos Santos Ribeiro notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Estudo de Sepsis Abdominal: epidemiologia das causas e dos resultados".
 Trata-se de um estudo observacional prospetivo cujo objetivo consiste «...melhor caracterizar a doença e os efeitos do seu tratamento».
 A população alvo do estudo serão pessoas, maiores de 18 anos, com patologia de infeção abdominal.
@@ -107,7 +107,7 @@ Os titulares dos dados, previamente ao consentimento (que deve ser informado, li
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Rosa Maria Pinto dos Santos Ribeiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Estudo de Sepsis Abdominal: epidemiologia das causas e dos resultados";
 Categoria de Dados pessoais tratados: n.º do participante no estudo, data de nascimento, idade, sexo, peso, altura, datas de Internamento e alta do serviço e hospitalar, tipo de admissão, diagnóstico principal e secundários, comorbilidades, índices de gravidade de doença, data do diagnóstico, resultados microbiológicos, tipo e duração da terapêutica antimicrobiana administrada, tipo de intervenção cirúrgica realizada, terapêutica adjuvante administrada, resultado do tratamento efetuado;
 Entidades a quem podem ser comunicados: Não há;

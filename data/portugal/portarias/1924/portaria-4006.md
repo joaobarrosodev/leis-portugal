@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4006-1924-545419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4006-1924-545419
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10100/06200620.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 304eefda8e6d5bd03af1df9bb8549ae93e7d0d6aa9e54e68e1550b7dec2d506c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:59Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4006
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06200620.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06200620.pdf)
+
+Tendo sido publicado o decreto n.º 9:591, de 14 de Abril de 1924, que estabeleceu os emolumentos do funcionário na passagem da cédula e bem assim a quantia fixa que reverte a favor do Estado, levantou-se a dúvida se êste serviço estava abrangido pelo artigo 51.º do C6digo do Registo Civil o ássim se o funcionário tinha de descontar 10 por cento para o Estado do emolumento * recebido e a respectiva contribuição industrial;
+
+Considerando que o artigo 11.º do citado decreto n.º 9:591 expressamente declara que a parte que pertence ao Estado é de 1550, evitando-se assim que na cédula de uso cotidiano sejam colados selos que, pelo seu número, inutilizem os dizeres do próprio documento ;
+
+Considerando que o artigo 40.º da lei de 10 de Julho de 1912 estabelece taxativamente a percentagem dos 10 por cento de contribuição industrial sómente nos registos e certidões:
+
+Manda o Govêrno da República Portuguesa, pelo Mi-* aistro da Justiça e dos Cultos, que o único emolumento a cobrar pelo Estado é de 1350, não pagando o funcionário nenhuma outra importância ao Estado.
+
+Paços do Govêrno da República, 8 de Maio de 1924. — g Ministro da Justiça e dos Cultos, José Domingues dos

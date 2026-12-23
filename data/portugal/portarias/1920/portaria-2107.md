@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2107-1920-209789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2107-1920-209789
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/00600/00350035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:31:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8540c09044b4c1c26b6ee1677822f96db8d34f9580bd12399b85cb82e9a289ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:31:14Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/00600/00350035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/00600/00350035.pdf)
+
+Tendo em atenção o solicitado pela Câmara Municipal de Miranda do Douro, para que à Escola de Artes o Ofícios, com sede na mesma vila, fósse dado o nome de Escola de Artes e Ofícios de Lopes Cardoso, como homenagem aos relevantes serviços prestados àquele e demais concelhos do distrito de Bragança pelo actual Mi-Cardoso: manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que a Escola criada em Miranda do Douro em virtude do disposto no artigo 2.º da lei n.º 879, de 15 de Setembro do ano findo, seja denominada Escola de Artes e Ofícios de Lopes Cardoso.
+
+Paços do Govêrno da República, 8 de Janeiro de 1920. —O Ministro do Comércio e Comunicações, Ernesto Júlio Navarro.
+
+Por ter saido com inexactidões a portaria n.º 2:093, publicada no Diário do Govêrno n.º 253, de 12 de Dezembro findo, novamente se publica:

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52733
 title: Autorização da CNPD n.º 2208/2013
 short_title: null
-summary: MICAEL ROLO MALDONADO — Videovigilância - Instalações - Rua Cidade de Tokushima - Leiria
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MICAEL ROLO MALDONADO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ Processos n° 7377/08 1 /
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2Z08 12013 1 - O Pedido
-Micael Rolo Maldonado veio notificar um tratamento de dados de videovigilância. (Rua
-Cidade de Tokushima, Lote 26 e/c Dto., 2400-119 Leiria)
+[nome] veio notificar um tratamento de dados de videovigilância. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na zona de entrega e zona de preparação e confeção dos alimentos.
 Na sequência desse pedido, a Comissão Nacional de Proteção de Dados (CNPD)
@@ -117,7 +116,7 @@ DE PROTECÇAO DE DADOS excessiva para os direitos dos titulares, face à finalid
 Contudo a entidade requerente veio, em resposta ao projeto de autorização, esclarecer que não há captação de postos de trabalho naquelas areas e que as câmaras captam apenas a zona de receção aos clientes. Assim sendo, a CNPD, admite a recolha de imagens nas áreas de reparação e pintura desde que se capte apenas locais de armazenagem de materiais sem que se capte nunca trabalhadores no exercício da sua atividade profissional.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - Micael Rolo Maldonado.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

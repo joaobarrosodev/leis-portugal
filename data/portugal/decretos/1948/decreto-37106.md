@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:251210:por'
     detail: Revogado pelo(a) Portaria n.º 458/77 - Diário da República n.º 171/1977, Série I de 1977-07-26
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37106-1948-372192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37106-1948-372192
+  content_url: https://files.diariodarepublica.pt/1s/1948/10/24200/10681068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:39:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d41dc6e39f18ff3e66ae963d3fb397ce4fc897df4820e6b42955d8cb9a0e368d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:39:34Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37106
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/24200/10681068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/24200/10681068.pdf)
+
+A natureza é a diversidade dos serviços prestados ao público pelos CTT dão, por vezes, origem a erros fortuitos de taxação ou de cobrança, ocasionando prejuízos ou ao Estado ou aos usuários.
+
+A fim de obviar estes inconvenientes, providencia-se neste diploma para que as taxas a pagar pelos usuários correspondam exactamente aos serviços prestados pelos CTT, em conformidade com as tabelas em vigor anunciadas ao público e patentes nas estações.
+
+Estabelece-se, por isso, que, sempre que se encontre qualquer erro, deverão os CTT averiguar as suas causas, promover o recebimento das taxas cobradas a menos ou o reembolso das diferenças encontradas a mais e punir os seus funcionários, consoante a sua responsabilidade na errada aplicação daquelas tabelas.
+
+Nestes termos, de acordo com o disposto no artigo 28.º do Decreto-Lei n.º 24:890, de 9 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Quando nos serviços dos CTT se verifiquem deficiências de cobrança por erro de taxação a Administração-Geral, examinadas as circunstâncias em que o facto se deu e ponderado o grau de responsabilidade dos funcionários, poderá :
+
+a) Exigir dos usuários o pagamento das diferenças de taxa;
+
+b) Compelir os funcionários responsáveis a pagar as diferenças, no todo ou em parte, em conformidade com o que prescreve o artigo 56.º do Decreto-Lei n.º 36:155, de 10 de Fevereiro de 1947.
+
+§ único. As diferenças inferiores a 14 serio normalmente suportadas pelos funcionários.
+
+Art. 2.º Se os usuários não pagarem voluntâriamente as importâncias que lhes tenham sido exigidas, nos termos do artigo anterior, a Administração-Geral promoverá a sua cobrança coerciva pelo processo das execuções fiscais, de acordo com o preceituado no Decreto-Lei n.º 30:418, de 4 de Maio de 1940.
+
+Art. 3.º Se, por qualquer motivo, a cobrança não tiver podido efectuar-se, nos termos do artigo 2.º, deverão as diferenças ser suportadas pelos funcionários responsáveis, nas condições estabelecidas na alínea b) do artigo 1.º
+
+Art. 4.º As importâncias cobradas a mais por exros dos funcionários taxadores serão restituídas aos usuários, dispensando-se o pedido destes quando o erro for de valor igual ou superior a 13. Estas restituições, quando inferiores a 2350, podem efectuar-se em selos postais. -
+
+S único. Quando não seja possível restituir aos usuários quaisquer importâncias cobradas a mais, deverão estas reverter para as obras sociais dos CTT, nos termos da alínea d) do artigo 50.º do Decreto-lei n.º 36:155, de 10 de Fevereiro de 1947.
+
+Art. 5.º É reduzido de quarenta para trinta dias o prazo para reclamação de reembolso de taxas estabelecido no corpo do artigo 266.º do Regulamento dos Serviços das Correspondências Telegráficas, aprovado pelo Decreto n.º 8:069, de 18 de Março de 1922. .
+
+Art. 6.º Ficam revogados o artigo 91.º e o n.º 3.º do artigo 261.º do citado Decreto n.º 8:069, de 18-de Março de 1922.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Outubro de 1948. — Axróxio Oscar DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Manuel Gomes de Araújo.

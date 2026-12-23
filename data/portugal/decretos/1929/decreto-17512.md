@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17512-1929-289636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17512-1929-289636
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/24500/22402240.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:52:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c4dfd6498cf04d665b3bcb547e9a1482cba599c67f0a00fbb09ab3c731fddf4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:04Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24500/22402240.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24500/22402240.pdf)
+
+Considerando que, por-virtude da publicação do deereto n.º 9:333, foi criado em Lisboa o Instituto. Português para o Estudo do Cancro, reconhecido de utilidade pública; o
+
+“Considerando que o menciónado Instituto tem prestado ao País apreciáveis serviços, tanto sob o ponto de vista de investigação scientífica, como elínico, no trata, mento de rumerosos doentes que ali têm procurado assistência médica;
+
+Considerando que alguns dos importantes e complexos “serviços de tam útil instituição só podem ser eficazmente desempenhados por pessoal médico competente, dadas as suas funções de carácter técnico e scientifico especializadas, devendo portanto êsse pessoal ser condignamente remunerado; o o o
+
+Considerando que, tal como se encontrain, descritas na tabela orçamental as diferentes verbas destinadas a remunerar o seu pessoal assalariado, essas remunerações estão sujeitas à redução legal no caso de acumulação com outros lugares; ““ Vo -" Considerando que, pelos motivos expostos, às remunerações ao pessoal médico se deve dar o carácter de gratificações, o que se torna urgente remediar, a fim de os servicos do Instituto poderem fúncionar-com toda a regularidade; o
+
+Usando da faculdade conferida no n.º 2.º do ar: tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381-de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repurtições : .
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º As remunerações ao pessoal médico do Instituto Português para o Estudo do Cancro, criado» pelo decreto n.º 9:338, de 29 de Dezembro de 1928, descritas na tabela orçamental do presente“ano económico, capitulo 3.º, artigo 421.º, têm, para todos o5 efeitos legais, o carácter de gratificações.
+
+Art. 2.º As aludidas gratificações serão abonadas ao pessoal médico em serviço no mesmo Instituto desde a data da publicação dêste decreto.
+
+Art. 8.º Fica revogada a legislação em contrário, entrando êste decreto imediatamente em vigor.'
+
+Determina-se portanto a todas as autoridades a quem c conhecimento e execução do presente decreto .com fôrça de Jei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam impri-' mir, publicar e correr. Dado nos Paços do Govêrno da República, em 25 de Outubro de 1929. — Luís Maria Lopes da Fonseca — Antônio de Oliveira Salazar — Hamilcar Barcínio Pinto — Luis António de Magalhães Correia — João Antunes Guimarães — Eduardo Augusto Marques — Eduardo da Costa Ferreira — Henrique Linhares

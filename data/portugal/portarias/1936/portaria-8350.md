@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8350-1936-686019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8350-1936-686019
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02100/01010102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2395912c3ec5f0a9af9dbc0ac8f3cbfba0d33e5a84ca8f0df14a2365d940ccd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:32Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02100/01010102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02100/01010102.pdf)
+
+Tendo com vista o parecer da comissão do heráldica da Associação dos Arqueólogos Portugueses e atendendo ao que representou a comissão administrativa da Câmara Municipal do Cadaval: manda o Govêrno da República Portugnesa, pelo Ministro do Interior, que a constituição heráldica da bandeira, armas e sêlo daquele Município seja a seguinte:
+
+Bandeira : esquartelada de amarelo e de púrpara. Cordões e borlas de ouro o de púrpura. Haste e lança douradas.
+
+Armas: de prata com um cacho de uvas de púrpura, folhado e troncado de verde. Bordadura de negro, com oito espigas seguidas de ouro, folhadas do mesmo. Coroa mural de prata de quatro tórres. Listel branco com os dizeres «Vila do Cadaval», a negro. '
+
+“ Selo: circular, tendo ao centro as peças das armas sem indicação dos esmaltes. Em volta, dentro de círculos concôntricos, os dizeres «Câmara Municipal do Cadaval».
+
+Ministério do Interior, 25 de Janeiro de 1936. — O Ministro do Interior, Henrique Linhares de Lima.

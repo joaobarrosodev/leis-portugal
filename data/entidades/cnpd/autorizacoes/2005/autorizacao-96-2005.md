@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7716
 title: Autorização da CNPD n.º 96/2005
 short_title: null
-summary: VITOR MANUEL NOBRE FAZENDA - (MCDONALD'S ALBUFEIRA) — Videovigilância, Restauração
+summary: '[nome] - (MCDONALD''S ALBUFEIRA) — Videovigilância, Restauração'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VITOR MANUEL NOBRE FAZENDA - (MCDONALD''S ALBUFEIRA)'
+- 'Entidade: [nome] - (MCDONALD''S ALBUFEIRA)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

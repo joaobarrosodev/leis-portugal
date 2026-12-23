@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39534-1954-215550
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39534-1954-215550
+  content_url: https://files.diariodarepublica.pt/1s/1954/02/02900/00590059.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6168cde37c5d50b38ee4a9762765180f8a319cc55d2d7ae4c0ed404753c599e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:24Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39534
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/02900/00590059.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/02900/00590059.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artiszo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica o Instituto Nacional de Estatística autorizado a recrutar os indivíduos julgados indispensáveis à execução dos trabalhos relativos à obtenção dos elementos da estatística agrícola necessários ao cálculo do rendimento e do capital nacionais e do nível de consumos de produtos alimentares.
+
+§ único. À admissão e a exoneração dos indivíduos a que se refere o corpo deste artigo serão efectuadas por simples despacho ministerial e com dispensa de todas as formalidades legais, incluindo o visto do Tribunal de Contas.
+
+Art. 2.º Os indivíduos admitidos ao abrigo deste decreto-lei serão abonados duma remuneração mensal, variável conforme os trabalhos a que forem destinados, mas nunca superior à dos aspirantes do quadro do Instituto Nacional de Estatística. :
+
+§ único. Aqueles que, por possuírem competência para tal, sejam cometidas funções de direcção ou orientação poderá ser atribuída uma gratificação mensal.
+
+Art. 3.º Aos agentes recenseadores, aos regedores e aos funcionários das câmaras municipais e dos grémios da lavoura e suas delegações que sejam encarregados da tecolha e centralização dos boletins de inquérito serão também atribuídas remunerações.
+
+Art. 4.º Os abonos referidos nos artigos 2.º e 3.º deste decreto-lei serão, sob proposta do director do Instituto, fixados pelo Ministro da Presidência, mediante prévio acordo do Ministro das Finanças.
+
+Art. 5.º Todas as despesas resultantes de inquéritos para obtenção dos elementos da estatística agrícola necessários ao cálculo do rendimento e do capital nacionais e do nível de consumos de produtos alimentares serão processadas e mandadas pagar de conta da verba global especialmente inscrita para esse fim no orçamento do Ministério das Finanças.
+
+Art. 6.º É aplicável o disposto neste decreto-lei às despesas da mesma natureza Já efectuadas.
+
+Art. 7.º Este decreto-lei entra imediatamente em vigor. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Fevereiro de 1954. — FrancISCo HriGrmNco Craveiro Lores— An tónio de Oliveira Salazar— João Pinto da Costa Leite— Fernando dos Santos Costa — Joaquim Trigo de Negretros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich— Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo— José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

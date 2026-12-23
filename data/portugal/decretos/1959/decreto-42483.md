@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42483-1959-429263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42483-1959-429263
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/20000/10231023.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9896b9e8c1696947a8c8b64439cd323bd0d5472d9a74c051deb302eff736afb0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:52Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42483
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20000/10231023.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20000/10231023.pdf)
+
+O artigo 14.º do Decreto n.º 32 708, de 16 de Março de 1943, estabelece que a classificação do aproveitamento e das qualidades militares dos alunos dos cursos de aplicação e para alistamento é feita de acordo com o estabelecido no artigo 140.º do Regulamento da Escola Naval. O artigo 15.º do mesmo decreto fixa as condições em que os referidos alunos rêeprovam nos cursos ou nos anos lectivos. |
+
+Considerando que o Regulamento da Escola Naval a que se refere o Decreto n.º 32 708 deixa de vigorar logo que todos os cursos da mesma Escola sejam abrangidos pelo disposto no Decreto-Lei n.º 41 881, de 26 de Setembro de 1958; |
+
+Atendendo à conveniência de a matéria a que se referem os artigos 14.º e 15.º do Decreto n.º 32 708 ser regulada por portaria do Ministro da Marinha;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e éu pro: mulgo o seguinte: DESSAS
+
+Artigo 1.º Fica revogado o disposto nos artigos 14.º e 15.º do Decreto n.º 32 708, de 16 de Março .de 1943.
+
+Art. 2:º A classificação do .aproveitamento. e das qualidades militares dos sargentos e Praças nos cursos, que frequehtam na Armada e as condições em que ficam reprovados serão reguladas por portaria do Ministro da Marinha. | i
+
+Publique-se e cumpra-se como nele se contém,- -Paços do Governo da República, 1 de Setembro de 1959. — AMÉérICO Deus RoprIGUES THOMAZ— António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Fernando Quintanilha Mendonça Dias.

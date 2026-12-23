@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13576-1927-467419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13576-1927-467419
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09500/07190719.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05ad092a58413ca5c4b3e9fe44b53df94b4935d7db3890e22af6830adc2f8605
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:23Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13576
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09500/07190719.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09500/07190719.pdf)
+
+Tendo o artigo 32.º do decreto-lei n.º 13:00t, de 12 de Janeiro último, estabelecido a taxa única do2 centavos para os cheques passados e pagáveis no continente da República ou nas ilhas adjacentes ;
+
+Atendendo a que na expressão «passados e pagáveis» se não devem considerar compreendidos os cheques passados em Portugal para serem pagos em praças estrangeiras ou vice-versa ;
+
+Considerando que, para boa interpretação do mencionado artigo 32.º, convém modificar a redacção dos artigos 44.º e 45.º da tabela do imposto do sêlo vigente:
+
+Usando da faculdade que me confere o n.º 2.º do ar- tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: .
+
+Artigo 1.º Os artigos 44.º e 45.º da tabela geral do imposto do sêlo aprovada pelo decreto n.º 10:039, de 26 de Agosto de 1924, passam a ter a seguinte redacção :
+
+Artigo 44.º Cheques passados e pagáveis no continente da República ou nas ilhas adjacentes . «cc cc caca... s02
+
+(Ficam isentos os cheques emitidos pela ou sôbre a Caixa Geral de Dopósitos).
+
+Artigo 45.º Cheques passados no continente da República on nas ilhas adjacentes para serem pagos em praças estrangeiras ou nas colónias portuguesas . Cera 806
+
+(Ficam isentos os cheques emitidos pela
+
+Caixa Geral de Depósitos).
+
+Artigo 45.A Cheques ou livranças, de qualquer natureza, passados em praças estrangeiras para serem pagos em Portugal:
+
+De 18502 205 . ... cc... ... 4083 De mais de 205 a 1008. Co 815 Cada 1008 a mais ou fracção desta quantão cc BIS Os cheques. passados em praças estrangeiras para serem pagos em praças estrangeiras ficam sujeitos ao sêlo dêste artigo quando tenham de ser negociados em Portugal.
+
+(Ficam isentos os cheques ou livranças emitidos pela Agência Financial de Portugal no Rio de Janeiro).
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+-Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 10 de Maio de 1927. — AnTÓNIO OSCAR DE . Fracoso CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José “llfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

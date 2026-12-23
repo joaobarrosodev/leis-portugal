@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7962-1922-524800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7962-1922-524800
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/00201/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:05:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b98a42148252d56a743bc706dc0e0dc342cb75cdd77f5b768a4249a500e31c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:05:32Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00201/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00201/00130013.pdf)
+
+Tendo examinado com a mais escrupulosa atenção o que sôbre a actual situação política me foi representado pelo Presidente do Ministério, em nome do Govêrno; e
+
+Considerando que o decreto n.º 7:940, publicado no Diário do Govêrno de 20 de Dezembro de 1921, que dissolveu as Câmaras Legislativas, fixou o dia 8 de Janeiro do corrente ano para a reiúnião dos. colégios eleitorais; .
+
+Considerando, porém, que após a publicação daquele decreto, circunstâncias imprevistas e de extrema gravidade agitaram por tal forma o espirito público que sérios inconvenientes poderia trazer a realização do acto eleitoral no dia primitivamente designado; E - Considerando que a existência desses sérios inconvenientes acabou por ser reconhecida pelos legítimos representantes das variadas correntes. de opinião; .
+
+Considerando que está evidentemente no espírito e até SUPLEMENTO na própria letra do § 5.º do artigo 47.º da Constituição Política da República Portuguesa a faculdade de poder ser alterado o dia primitivamente designado para a reinião dos colégios eleitoraís, contanto que tal reúnião não.venha a ter lugar fora do prazo dos quarenta dias a que o citado & 5.º se refere; '
+
+Considerando que, embora o decreto n.º 7:940 tenha a data de 19 de Dezembro de 1921, foi no emtanto publicado no Diário do Govêrno de 20 do mesmo mês, e é desde o dia da publicação que nos termos do menciónado. § 5.º se conta o prazo daqueles quarenta dias;
+
+Usando da atribuição que me confere o n.º 10.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É designado o dia 29 do corrente mês para a reinião dos colégios eleitorais.
+
+- Art. 2.º Tiste decreto entra imediatamente em vigor, e por êle fica revogada a legislação em contrário.
+
+O Presidente do. Ministério e Ministro do Interior, e os Ministros das outras Repartições assim o tenham entendido e façam excentar. Paços do CGovêrno da República, 5 de Janeiro de 1922. — AnrÓNnIO JOSE DE ÁL-MEIDA — Francisco Pinto da Cunha Leal — António - Abranches Ferrão — Vitorino Máximo de Carvalho Guimarâães — Fernando Sugusto Freiria — João Manuel de Carvalho — Júlio Dantas — Franciseo da Cunha Rêgo Chaves — Alberto da Cunha Rocha Suraiva — Augusto Joaquim Alves dos Santos — Mariano Martins.
+
+MR O MA PIAS DDD a a DADA RO DO DO 0

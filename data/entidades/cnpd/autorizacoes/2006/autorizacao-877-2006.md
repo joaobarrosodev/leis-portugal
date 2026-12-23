@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5102
 title: Autorização da CNPD n.º 877/2006
 short_title: null
-summary: TIAGO JOSÉ DE ANDRADE PINTO BORGES DA COSTA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TIAGO JOSÉ DE ANDRADE PINTO BORGES DA COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2172/05
-AUTORIZAÇÃO N°8}→2006 1. Tiago José de Andrade Pinto Borges da Costa veio notificar o tratamento de videovigilância em funcionamento na sua loja de arranjos de costura ("5 à
+AUTORIZAÇÃO N°8}→2006 1. [nome] veio notificar o tratamento de videovigilância em funcionamento na sua loja de arranjos de costura ("5 à
 FIL'").
 O requerente declara que não existe Comissão de Trabalhadores.
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,8 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º° 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Tiago José de Andrade Pinto Borges da
-Costa 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informa as pessoas sobre a recolha de som e imagem.

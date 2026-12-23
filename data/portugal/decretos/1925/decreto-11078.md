@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11078-1925-210261
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11078-1925-210261
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/19700/11571158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d70b35e3340e7ea8b9beb251cc5fa4217eaff9c9022b7fbf1fe85029bb1217f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:39Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19700/11571158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19700/11571158.pdf)
+
+Atendendo a que se encontra vigonte ainda a autorização concodida ao (Govêrno na parte final da base 1) da lei do 25 de Abril de 1925, para satisfazor, por forma diversa da importação e por prazo não superior a-noventa dias, o consumo público nacional de fósforos; é
+
+- Considerando que, não obstanto terem decorrido já quási quatro meses depois da publicação da referida lei, nenhuma emprêsa, individual ou colectiva, se apresentou a habilitar-se ao exercício da indústria do fabrico de fósforos nos termos legais vigentes; ,
+
+Considorando ainda que de, tal facto resulta a paralização dum ramo de trabalho nacional de importante valorteconómico o, consequentemente, o sacrifício dos operários a que o funcionamento da mesma indústria pode dar ocupação, e, ao mesmo tempo, a perda irremediávie 1158 , dos conhecimentos técnicos e perícia profissional pelos mesmos operários adquiridos nos longos anos em que trabalharam ao serviço da Companhia Portuguesa de Fósforos;
+
+Considerando, outrossim, que aos princípios funda. mentais que universalmento dominam a vida económica dos Estados repugna a cessação do quaisquer indústrias;
+
+Considerando que no actual momento se desenha uma crise de inlabor que dos Poderes Públicos reclama as mais acuradas atenções e toda a possível protecção à indústria e trabalho nacionais;
+
+Considerando que o regime em quo seguidamento vamos vivendo de importação total de fósforos implica uma saída constanto de ouro, om extremo prejudicial à valorização da nossa moeda;
+
+Considerando que os preços oferecidos no último concurso para a adjudicação dos fósforos a importar foram de tal maneira superiores aos ânteriores que o regime da importação, a continuar, não daria ao Estado as receitas necessárias para garantir a renda que legitimamente deve receber do exercício da indústria ou comércio dos fósforos e cobrir os pesados encargos que assumiu perante o pessoul da antiga Companhia dos Fósforos;
+
+Considerando que é necessário baratear o preço dos fósforos sem ofender os princípios da lei n.º 1:770, de 25 de Abril de 1925, antes usando da expressa faculdade que a parte final da sua Base D contere ao Govêrno : ,
+
+Hei por bem, sob proposta do Ministro das Finanças, consultada a Procuradoria Geral da República e ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º É autorizado o fabrico de fósforos de madeira do tipo tltimamente pôsto à venda pela Companhia Portuguesa de Fósforos, nas seguintes condições:
+
+1.º O prazo a que diz respeito esta autorização 6 de noventa dias, conforme o estabelecido pela parte final da base D da lei n.º 1:770, e começará a contar-se do dia em que as fábricas comecem a laboração;
+
+2.º As emprêsas em nomy individual ou colectivo que se aproveitarem do disposto neste decreto pagarão ao Estado o juro preferencial de 8 por cento, fixado na base A da lei n.º 1:7T70, sôbre 25 por conto do seu capital social;
+
+3.º Cada “caixinha conterá quarenta palitos com a tolerância, para mais, de 10 por cento, e será vendida ao público por preço não superior a 815;
+
+4.º Nos termos da lei n.º 1:770 e.seu regulamento, cada caixinha pagará ao Estado o imposto de 805. Emquanto não houver selos, será pago o imposto nos primeiros quinze dias de cada mês por meio da guia passada pela Inspecção Goral dos Fósforos e abrangendo o número de caixinhas saídas no mês anterior ;
+
+5.» Os fabricantes de fósforos que queiram aproveitar-so desta autorização serão obrigados a recrutar o seu pessoal entre o antigo pessoal das fábricas da Companhia Portuguesa de Fóstoros, ficando a cargo da Inspecção Geral dos Fósforos velar pelo cumprimento desta condição e sendo a sua não observância motivo para o encerramento imediato da fábrica em que ela so verifique.
+
+art. 2.º Consideram-se em vigor,.em relação ao presente regime transitório, as disposições com carâcter de protecção industrial contidas na lei n.º 1:770, de 25 de Abril, e decreto n.º 10.838, de 9 de Janho últimos, e à importação de matérius primas destinadas ao fabrico de fósforos, incluindo a madeira em bruto e em obra para palitos e caixinhas, serão aplicadas as pautas mínimas dos respectivos direitos aduaneiros, qualquer que seja a sua procedência.
+
+Art. 3.º Deverão as emprêsas que vierem a aproveitar-se da antorização contida neste diploma requisitar à Inspecção Geral dos Fósforos 0s agentes de que necessitarem, devendo os vencimentos e ajudas de custo dassos agentes ser pagos pelas emprêsas requisitantes.
+
+Art. 4.º Do exercício do regime transitório prescrito . por êste decreto não poderão em caso algum advir direitos de indemnização ou quaisquer outras compensações para as emprêsas que dêle se utilizarem.
+
+Art. 5.º O Govêrno expedirá pelo Ministério das Fi. nuanças as instruções necessárias para a boa cxecução do disposto neste decreto e salvaguarda dos princípios da lei n.º 1:7%0.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Setembro de 1925. — ManveL Teixeira GOMES — Domingos Leite Pereira — Augusto Cusimiro Alves Monteiro— Antônio Alberto Torres Garcia — lirnesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva— Vasco Borges — Nuno Simões — Isidoro Pedro Leger Pereira Leiite— João José da Conceição Camoesas — Fran-" cisco Alberto da Costa Cabral — Munuel Gaspar de Lemos.
+
+TESTSDIDLIDIDSDSDSDSDSDSS SOS

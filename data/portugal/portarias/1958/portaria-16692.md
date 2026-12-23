@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16692-1958-302751
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16692-1958-302751
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/09500/03040304.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aefd17c766485f6b12634ff2ab7dccb3a876edc5f03f72e9cd46608f11d6fceb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:15Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16692
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/09500/03040304.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/09500/03040304.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos dos artigos 11.º, alínea h), 13.º e 16.º do Decreto n.º 35 770, de 29 de Julho de 1946, conjugados com o artigo 5.º do Decreto n.º 40 712, de 1 de Agosto de 1956, que o Governo de Cabo Verde abra, tomando como contrapartida igual quantia do empréstimo autorizado pelos Decretos-Leis n.º 39 194 e 40 379, respectivamente de 6 de Maio de 1958 e 15 de Novembro de 1955, um crédito especial, de 45:600.612$71, destinado a:
+
+1.º Reforçar, com as quantias que se indicam, as seguintes verbas da tabela de despesa extraordinária do orçamento geral em vigor:
+
+Capítulo 12.º, artigo 248.º «Plano de Fomento — Programa de execução da 1.º fase, 1958 (Leis n.º 2058 e 2077, respectivamente de 29 de Dezembro de
+
+1952 e 27 de Maio de 1955)»:
+
+N.º 1) «Aproveitamento de recursos e povoamento:
+
+| Alimea a) «Melhoramentos hidroagricolas, florestais e pecuários» ....ccc... 5:351.074$67 Alínea b) «Sondagens hidrogeológicas e abastecimento de água a povoações» . .... 2:901.946$24 N.º 2) Comunicações e transportes:
+
+Alinea a) «Porto de S. Vicente, porto Novo (Carroeiros) e sua ligação com o Norte da lhav. . cc cc. 35:837.011$35 2.º Suportar os encargos com «Plano de Fomento — Programa de execução da
+
+1.º fase, 1958 (Leis n.º 2058 e 2077, respectivamente de 29 de Dezembro de
+
+1952 e 27 de Maio de 1955) — Comunicações e transportes — Aeródromos» . . 1:510.580$45
+
+45:600.612$71 Ministério do Ultramar, 6 de Maio de 1958. — Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Cabo
+
+Verde. — Carlos Abecasis.
+
+—eete rei AD eee are

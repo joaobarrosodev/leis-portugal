@@ -145,7 +145,7 @@ Perante V. Exas., o que faz nos termos e com os seguintes fundamentos:
 
 23.º Para além de se demonstrar inconformado com o Acórdão proferido pelo Tribunal da Relação de Lisboa e pelo Supremo Tribunal de Justiça, que mantiveram integralmente a sua condenação, o Recorrente também revela a sua indignação com a separação de processos, ordenada no Despacho proferido no dia 12/07/2024 (Ref: 21574638), que determinou a separação de processos dos arguidos presos preventivamente dos demais coarguidos.
 
-24.º O próprio advogado do arguido, ora Recorrente, já teve a oportunidade de recorrer e até reclamar da Decisão de separação dos processos, inclusive em representação das arguidas Gilmara Torres Marinho e também Adriana Rodrigues Ferreira (Referências: 704356, 707319 e 704491, no âmbito do Processo n.º 670/20.3JGLSB.L1).
+24.º O próprio advogado do arguido, ora Recorrente, já teve a oportunidade de recorrer e até reclamar da Decisão de separação dos processos, inclusive em representação das arguidas [nome] e também Adriana Rodrigues Ferreira (Referências: 704356, 707319 e 704491, no âmbito do Processo n.º 670/20.3JGLSB.L1).
 
 25.º A Decisão Judicial proferida no dia 12/07/2024 (Referência n.º 21574638, no âmbito do Processo n.º 670/20.3JGLSB.L1), repercutiu uma grave inconstitucionalidade, por violação ao contraditório prévio, uma vez que nenhum dos arguidos foi previamente notificados da intenção do Tribunal da Relação de Lisboa de separar os processos e julgar separadamente recursos.
 
@@ -249,7 +249,7 @@ Perante V. Exas., o que faz nos termos e com os seguintes fundamentos:
 
 74.º Os demais arguidos, pouco ou nada, interagiam com o Recorrente.
 
-75.º A verdade é que o ora Recorrente foi apontado como um dos cabecilhas, porque o coarguido Francisco Esdras, nunca foi encontrado e foi julgado à revelia, pelo que o Tribunal preferiu considerar que seria o arguido um dos cabecilhas, situação que é despida de qualquer suporte probatório.
+75.º A verdade é que o ora Recorrente foi apontado como um dos cabecilhas, porque o coarguido [nome], nunca foi encontrado e foi julgado à revelia, pelo que o Tribunal preferiu considerar que seria o arguido um dos cabecilhas, situação que é despida de qualquer suporte probatório.
 
 76.º O tipo objetivo do crime de falsidade informática previsto no n.º 1 do artigo 3.º, da Lei n.º 109/2009, de 15 de setembro, é integrado pela introdução de dados informáticos ou por qualquer outra forma de interferência num tratamento informático de dados, de que resulte a produção de dados ou documentos não genuínos, consumando-se o crime apenas com a produção deste resultado (dados ou documentos não genuínos).
 

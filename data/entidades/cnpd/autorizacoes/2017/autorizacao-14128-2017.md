@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:114101
 title: Autorização da CNPD n.º 14128/2017
 short_title: null
-summary: Marcelo Jose de Faria Feio — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marcelo Jose de Faria Feio'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,13 +81,13 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 14128
 /2017
 I - Pedido:
-Marcelo José de Faria Feio, que desenvolve a atividade de psiquiatria, notificou à Comissão
+[nome], que desenvolve a atividade de psiquiatria, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
 Os dados pessoais objeto de registo são os seguintes: nome, residência, telefone, números da segurança social, número de cartão do cidadão, número de identificação fiscal, profissão, data de nascimento, diagnóstico, fotografia e história clínica.
 Os dados são recolhidos de forma direta, presencialmente.
 Não existe comunicação de dados a terceiros.
 Não existem interconexões de tratamentos nem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, na morada Rua António Enes, n.° 25, 1050 - 023 Lisboa.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, presencialmente, na morada [morada].
 São apenas indicadas medidas de segurança físicas.
 Pretende-se a conservação dos dados pelo prazo máximo de 10 anos.
 II - Apreciação:
@@ -121,7 +121,7 @@ LPDP);
 c) Devem ser adotadas medidas de segurança que impeçam o acesso à informação a pessoas não autorizadas. A informação de saúde deverá ser de acesso restrito aos médicos ou, sob a sua direção e controlo, a outros profissionais de saúde obrigados a segredo profissional (cf. artigo 7.° n.° 4 da LPDP).
 III - Decisão:
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Marcelo José de Faria Feio;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, residência, telefone, números da segurança social, número de cartão do cidadão, número de identificação fiscal, profissão (facultativo), data de nascimento, diagnóstico, fotografia (facultativo) e história clínica.
 Comunicação de dados: não há;
@@ -132,8 +132,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 11642/2016 2v.
-Forma de exercício do direito de acesso e retificação: presencialmente na Rua António
-Enes, n.º 25, 1050 - 023 Lisboa;
+Forma de exercício do direito de acesso e retificação: presencialmente na [morada];
 Interconexão de dados: não se verifica;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados:

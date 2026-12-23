@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27063
 title: Autorização da CNPD n.º 300/2011
 short_title: null
-summary: PEDRO BUGALHO BARREIROS — Videovigilância - Instalações - Vila Praia de Âncora
+summary: '[nome] — Videovigilância - Instalações - Vila Praia de Âncora'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO BUGALHO BARREIROS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 4370/08
-AUTORIZAÇÃO N.° 300 /2011 1. Pedro Bugalho Barreios veio notificar os tratamentos de videovigilância. (Av.
+AUTORIZAÇÃO N.° 300 /2011 1. [nome] veio notificar os tratamentos de videovigilância. (Av.
 Av. Ramos Pereira n°121 - Vila Praia de Âncora)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na cozinha, sala da cafetaria, balcão e interior da loja de artigos de desporto.
@@ -101,7 +101,7 @@ De igual modo não se autoriza a recolha de imagens na sala de cafetaria, já qu
 Contudo a CNPD ressalva a possibilidade de captação de imagens nos acessos aos locais supra citados, bem como nos locais de pagamento existentes na sala de cafetaria.
 Contempla-se ainda a possibilidade de captação de imagens nos locais supra citados fora do horário normal de funcionamento do estabelecimento.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Pedro Bugalho Barreios.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

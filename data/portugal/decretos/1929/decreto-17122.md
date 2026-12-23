@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17122-1929-294293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17122-1929-294293
+  content_url: https://files.diariodarepublica.pt/1s/1929/07/15900/17101710.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:02:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d6603e95955baee7becbbdc9f32da1e24ee6cd8eccd32a5499afc5d16c693bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:02:04Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/15900/17101710.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/15900/17101710.pdf)
+
+Atendendo a que pelo decreto n.º 16:172, de 27 de Novembro de 1928, foi autorizada a fusão da Previdência do Ferroviário do Sul e Sueste com a Previdência do Ferroviário do Minho e Douro ; h
+
+Atendendo a que tal fusão soria considerada efeetiva na data em que tivessem sido cumpridas integralmente as disposições do artigo 4.º do citado decreto;
+
+Atendendo a que se torna indispensável no mais curto prazo proceder a tal fusão, no interôsse dos respectivos contribuintes e ainda porque a mesma vem trazer o progresso e o desenvolvimento de uma tam útil instituição ;
+
+Atendendo a que, por serem instituições congéneres, “têm a mesma finalidade, visto o auxílio mútuo que prestam aos respectivos associados;
+
+Atendendo a que as disposições reguladoras da vida dossas instituiçõos são bastante similares, o que mais as unifica e lhes dá uma íntima conexão;
+
+Atendendo por isso à conveniência de estabelecer uma uniformidade, uma vez que tal fusão se vai dar;
+
+Atendendo a que, por disposições em vigor reguladoras do fancionamento destas instituições, delas últimamente fazem parte ferroviários de diferentes emprêsas;
+
+Atendendo a que a fusão destas instituições, ampliando-se nos seus efeitos a todos os ferroviários do continente, vem assim dar satisfação a uma justa e legítima aspiração desta classe, o que obriga a que a sua denominação traduza o sentimento que & inspirou;
+
+Atendendo finalmente que as instituições cuja fusão se vai estabelecer têm os seus estatutos respectivamente aprovados pelos decretos n.º 10:558, de 14 de Fevereiro de 1925, e 11:752, de 22 de Maio de 1926;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto D.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro do Comércio.e Comunicações :
+
+Hei por bem decretar:
+
+Artigo 1.º É denominada Previdência do Ferroviário Portaguês a instituição resultante da fusão da Previdência do Ferroviário do Sul e Sueste com a Previdência do Ferroviário do Minho e Douro, a qual fica tendo a sua sede na Direcção Geral do Caminhos de Ferro.
+
+Art. 2.º Esta instituição, emquanto não forem aprovadas as novas disposições reguladoras da mesma, reger-se há pelos estatutos aprovados pelo decreto n.º 10:558, de 14 de Fevereiro de 1925, e pelos n.º 5.º do artigo 8.º, § único do artigo 9.º, § 1.º do artigo 16.º dos estatutos aprovados pelo decreto n.º 11:752, de 22 de Maio de 1926.
+
+Art. 3.º À fusão a que se refere o artigo 1.º do pre-: sente decreto produzirá todos os seus efeitos legais a partir da data da sua publicação, tornando-se obrigatória, por parte das referidas instituições, a entrega no prazo de quinze dias de todos os fundos, arquivos é documentos de-expediente e contabilidade na sede desta institnição.
+
+Art. 4.º A Previdência do Ferroviário Português terá uma comissão administrativa, um conselho fiscal e a mesa da assemblea geral, com a composição fixada nos artigos 1.º e 2.º do decreto n.º 13:936, de 11 de Julho de 1927.
+
+Art. 5.º Para a cidade do Pôrto será nomeado, pela comissão administrativa, um delegado, como representanto desta instituição, o qual ficará com as atribuições. que a referida comissão administrativa lhe fixar.
+
+Art. 6.º Este decreto entra imediatamente em vigor, revoga a legislação em contrário e em especial as disposições do decreto n.º 11:752, de 22 de Maio de 1926,. na parte aplicável,
+
+O Ministro do Comércio e Comunicações assim o te nha entendido e faça executar. Paços do Govêrno da República, 29 de Junho de 1929. — ANTÓNIO ÓSCAR DE. Fragoso CarMoNA — José Vicente de Freitas.

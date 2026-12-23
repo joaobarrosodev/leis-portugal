@@ -30,6 +30,9 @@ legal_status: unknown
 notes:
 - A 1.ª série n.º 141 é de quinta-feira 26 de Junho de 1924, e não quarta-feira 26 de Junho de 1924, como, por lapso, foi
   publicado.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4109-1924-543345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4109-1924-543345
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14100/08980898.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cadd17cac8375543a5ecd41095cf1cb102cb9e67b8f23b9dd7d76507d90e6e00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:30Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08980898.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08980898.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro, interino, do Comércio e Comunicações, que a partir da data da publicação da presente portaria, c até o dia 8 de Agosto próximo futuro, seja isenta do franquia a correspondência que fôr expedila pelas sub-comissões da Comissão Organizadora do 3.º Congresso Geral Agricola, a realizar em Braga, nos dias 28 a 31 do próximo mês de Jalho, as quais funcionam em Lisbuva e Braga.
+
+A reforida correspondência só pode tratar do assuntos que interessem ao: mesmo Congresso, devendo circular aberta pelo correio.
+
+Paços do Govêrno da República, 26 de Junho de 1924. — O Ministro, interino, do Comércio e Comunicações, Helder Armando dos Santos Ribeiro.
+
+COSDSOGSOCOIDICTOS AIDS

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26201-1936-687832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26201-1936-687832
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/01000/00600061.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:31:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1181c1752791d6c0590f78c2ca597d0ec7553c7bc728cccc885f863fe0fae7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:31:48Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26201
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01000/00600061.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01000/00600061.pdf)
+
+Pelo decreto n.º 26:120, de 24 de Novembro de 1985, que reorganizou os serviços da Administração Central de Marinha, foram criados algons cargos na armada o extintos outros, tornando-se necessário que para aqueles se estabeleçam distintivos pessoais, honras e salvas a que têm direito.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O distintivo do major general da armada é o n.º 9, competindo-lhe as honras é salva designadas no n.º 2.º do artigo 198.º da Ordenança do Serviço Naval, ,
+
+Art. 2.º O distintivo do chefe do estado maior naval é o n.º 8, competindo-lhe as honras e salva que já lhe competiam anteriormente.
+
+Art. 3.º O distintivo do superintendente dos serviços da armada é o n.º 12, competindo-lhe as honras e salva designadas no n.º 3.º do artigo 198.º da Ordenança do. Serviço Naval.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Janeiro de 1936. — Axróxio Óscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Anibal de Mesquita Guimarãis.

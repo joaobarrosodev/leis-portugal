@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1426-1915-286128
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1426-1915-286128
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/05700/02620262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bebdc2d29cf440d106d8d12f76f852c68cedf86e595bc3cd9898a32adc12b54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:47Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1426
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05700/02620262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05700/02620262.pdf)
+
+Tendo sido mandados, com" as expedições às colónias, vinte oficiais veterinários ; o existindo oito vagas no quadro, que ficaram por preencher no último concurso; e não havendo, na guarnição da capital, oficiais veterinários, para a assistência clínica aos animais o outros sorviços da especialidade; e considerando os clevados efectivos em solípedes actualmente existontes nas diversas: unidades ; “e considerando indispensável contratar voterinários civis para o desempenho do mesmo serviço; v considerando mais que o decreto dc 28 de Novembro de 1907 estabelece a quantia de 152000 réis, para remuneração dos mesmos votcrinários o que nas actuais circunstâncias é insuficiente e nenhum o tem aceitado devido ao número elevado de unidades e ostabelecimentos militares a que cada um é chamado a prestar serviço e às grandes distâncias a percorrer; o considerando a faculdade concedida ao Poder Executivo pela lei n.º 275, de 8 de Agosto ide 1914, mandada continuar em vigor pela lei n.º 292, de 15 de Janciro de 1915: hei por bem, usando da faculdade que me concode o artigo 47.º da Constituição Política do País, decretar que: a remuneração dos voterinários civis chamados a prestar serviço nas diferentes unidades e estabelecimentos militares seja clevada até a lá diário, sendo esta despesa paga por conta dos créditos abertos para despesas de preparação para a guerra.
+
+Os Ministros de todas as Repartições assim o tonham entendido e façam executar. Dado nos Paços do Govêrno da, República em 6,.e publicado cm 23 de Março de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro — Pedro (tomes ileireira— (iuilherme Alves Moreira — José Jerónimo .Rodriques Monteiro — José Joaquim Navier de Brito — José Nunes da Ponte — 1eófilo José da Trindade — Manuel Goulart de Medeiros.

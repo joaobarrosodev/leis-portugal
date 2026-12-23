@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79186
 title: Autorização da CNPD n.º 6460/2015
 short_title: null
-summary: DAÍSA GOMES DO ROSÁRIO — Estudo intitulado "O desenvolvimento da formação humana a partir do ensino e da dança".
+summary: '[nome] — Estudo intitulado "O desenvolvimento da formação humana a partir do ensino e da dança".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DAÍSA GOMES DO ROSÁRIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 6460 12015
 I. Pedido
-Daísa Gomes do Rosário, no âmbito de Doutoramento em Estudos Culturais na
+[nome], no âmbito de Doutoramento em Estudos Culturais na
 Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "O desenvolvimento da formação humana a partir do ensino e da dança".
 O objetivo do estudo consiste em analisar em que medida o ensino e a aprendizagem da dança e do teatro nas instituições educacionais contribuem para o processo de formação humana dos educandos a partir de um estudo comparativo entre as realidades culturais de belém (Brasil) e Braga (Portugal).
 O estudo é qualitativo, sendo utilizadas metodologias qualitativas para recolha de dados, designadamente entrevistas semi-estruturadas, questionários abertos e e respetiva vídeo-gravação, para posterior transcrição.
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Daísa Gomes do Rosário;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "O desenvolvimento da formação humana a partir do ensino e da dança"
 Categoria de Dados pessoais tratados: voz; imagem; opiniões sobre o ensino e a aprendizagem da dança e do teatro.
 Entidades a quem podem ser comunicados: Não há.

@@ -169,7 +169,7 @@ Dado como NÃO PROVADO — [Sentença, fls. 14]
 
 3.9. A prova testemunhal colhida foi inequívoca e contraditória em relação à existência de juros, como demonstra o depoimento do representante do próprio Exequente:
 
-"Combinámos que não havia juros. Nunca esteve em questão pagar juros." - [Depoimento de Luís Miguel Pinheiro, representante do Exequente]
+"Combinámos que não havia juros. Nunca esteve em questão pagar juros." - [Depoimento de [nome], representante do Exequente]
 
 3.10. As instâncias, contudo, aplicaram presunções legais relativas à existência de juros, com base nos artigos 1145.º e 458.º do Código Civil, sem atender à prova real produzida nos autos.
 
@@ -257,7 +257,7 @@ Tal omissão de pronúncia, ao abrigo de fundamento estritamente formal, viola o
 
 "Não se provou que os executados tenham assinado o cheque dado à execução e o tenham entregue ao exequente para garantir o pagamento de qualquer dívida." - [Sentença, fls. 14]
 
-5.4. O próprio representante legal do exequente, Luís Miguel Pinheiro, prestou depoimento em audiência que elide diretamente qualquer presunção de juros, ao declarar:
+5.4. O próprio representante legal do exequente, [nome], prestou depoimento em audiência que elide diretamente qualquer presunção de juros, ao declarar:
 
 "Combinámos que não havia juros. Nunca esteve em questão pagar juros." - [Auto de audiência]
 

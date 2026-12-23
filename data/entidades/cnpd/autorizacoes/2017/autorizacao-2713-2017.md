@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:102583
 title: Autorização da CNPD n.º 2713/2017
 short_title: null
-summary: Leonel Lusquinhos de Sousa Oliveira — Investigação no âmbito de Doutoramento em Estudos da Criança, especialidade
-  de Saúde Infantil, do Instituto de Educação da Universidade do Minho…
+summary: '[nome] — Investigação no âmbito de Doutoramento em Estudos da Criança, especialidade de Saúde Infantil, do Instituto
+  de Educação da Universidade do Minho…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Leonel Lusquinhos de Sousa Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 2713 12017
 I. Pedido
-Leonel Lusquinhos de Sousa Oliveira, no âmbito de Doutoramento em Estudos da Criança, especialidade de Saúde Infantil, do Instituto de Educação da Universidade do Minho, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iPromoção e Educação para a Saúde em
+[nome], no âmbito de Doutoramento em Estudos da Criança, especialidade de Saúde Infantil, do Instituto de Educação da Universidade do Minho, notificou à Comissão Nacional de Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iPromoção e Educação para a Saúde em
 Meio Escolar: das Políticas (de Saúde e Educação) às Práticas".
 O estudo tem como objetivo geral conhecer como os setores da saúde e da educação se articulam, quer ao nível da legislação e diretrizes ministeriais, quer ao nível das práticas de
 Promoção e Educação para a Saúde em meio escolar - PEpS-ME.
@@ -114,7 +114,7 @@ Processo n.º 16880/2016 2
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Leonel Lusquinhos de Sousa Oliveira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Promoção e Educação para a Saúde em Meio Escolar: das
 Políticas (de Saúde e Educação) às Práticas";
 Categoria de dados pessoais tratados: voz;

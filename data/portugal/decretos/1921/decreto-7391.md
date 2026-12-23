@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7391-1921-361947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7391-1921-361947
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/04900/02930294.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d39b3a3a999d7491f2d50e64ab299d154d9c5bb23c523021ee82a0bc136bb909
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:21Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7391
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04900/02930294.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04900/02930294.pdf)
+
+Sendo necessário alterar o regulamento da Escola Superior de Medicina Veterinária, aprovado pelo decreto n.º 5:015, de 28 de Junho de 1919, para poderem ter execução as disposições do decreto n.º 7:042, de 18 de Outubro findo, e respectivas rectificações, publicadas em 2 de Novembro igualmente findo; e atendendo ao que “uesse sentido propôs o respectivo Conselho Escolar;
+
+Ouvido o Conselho de Ministros e por proposta do Presidente do Ministério e do Ministro da Agricultura:
+
+Hei por bem decretar, usando da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, o seguinte:
+
+Artigo 1.º A redacção dos artigos abaixo designados, do citado regulamento da Escola Superior de Medicina Veterinária, aprovado pelo decreto n.º 5:015, de 28 de Junho de 1919, fica modificada pcla forma que se segue:
+
+8 2.º do artigo 18.º: As ajudas de custo serão de 105 para os professores e para os assistentes, 84 para os alunos, 6550 para os preparadores e enfermeiros, e 3800 para os serventuários e tratadores.
+
+Artigo 66.º: A direcção da Escola Superior de Medicina Veterinária constituirá encargo de um dos seus professores ordinários, eleito trienalmente por maioria absoluta de votos, e será comunicada à eleição ao Govêrno a fim de êste proceder à respectiva nomeação. . .
+
+a) do artigo 120.º: Um primeiro oficial, chefe dos serviços administrativos e de contabilidade.
+
+Artigo 135.º Para a melhor execução do ensino haverá as seguintes secções técnicas por especialidades:
+
+1.2 Secção. Anatomia descritiva, topografia e respectivos laboratórios, museus, etc.
+
+2.º Secção. Histologia normal, anatomia patológica, fisica biológica e médica, microscopia 6 respectivos laboratórios e museus, etc.
+
+8.º Secção. Fisiologia comparada, química biológica e médica, toxicologia e respectivos laboratórios, museus, etc.
+
+4: Secção. Bacteriologia, higiene, análise dos produtos alimentares de origem animal e respectivos laboratórios, museus, etc.
+
+5.º Secção. Farmacologia, terapêutica oxperimental, horto médico e forraginoso e respectivos laboratórios, museus, etc.
+
+6.º Secção. Patologia externa, obstectrícia, podologia, propedêutica cirúrgica, medicina operatória e respectivos laboratórios, museus, etc.
+
+7.2 Secção. Patologia interna, propedêutica médica e respectivos laboratórios, museus, etc.
+
+8.º Secção. Zootecnia, ezoognosia e respectivos laboratórios, museus, etc.
+
+9.º Secção. Patologia exótica, zoologia, parasito-.
+
+logia e respectivos laboratórios, museus, etc. .
+
+10.º Secção. Clínica de doenças contagiosas e respeetivas enfermarias, laboratórios, museus, ete.
+
+11.º Secção. Clinica médica, necrotério o respectivas enfermarias, laboratórios, museus, ete.
+
+12.2 Secção. Clínica cirúrgica e respectivas enfermarias, laboratórios, museus, etc.
+
+Artigo 136.º Cada uma destas secções técnicas fica sob a direcção do professor a que respeita e regular-se há por instrações aprovadas pelo Conselho
+
+Escolar.
+
+§ único. Quando algum professor estiver impedido de reger, o professor mais antigo que o substitua ná regência de cadeira ou curso assumirá a direcção da respectiva secção e perceberá, durante o impedimento, a parte correspondente da gratificação que por lei é atribuída.
+
+8 único do artigo 206.º: Além das verbas destinadas ao pagamento do pessoal do quadro serão desig-
+
+EAR MDA RP AU LS DUNAS UND nd nadas mais as correspondentes às seguintes rubricas: serviço extraordinário proveniente de acumulações de regência, 4.500$; ensino, 12.000$; ajnda de custo e despesa de transporte, 1.500$; excursões de professores ao estrangeiro, 1.000$; excursões de alunos ao estrangeiro, 5008; Ilospital Veterinário e suas dependências, 12.000$. Estas importâncias deverão ser ampliadas quando as necessidades do ensino assim o exigirem.
+
+Artigo 285.º: Quando um professor substituir ontro temporâriamente, na regência duma cadeira ou eurso, receberá por cada lição ou serviço escolar equivalente a cota parte que lhe competir, dentro da importância anual de 4508, devendo essa cota parte ser paga pela verba destinada a acumulações de regência.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura e bem assim o Ministro das Finanças o façam publicar e executar. Paços do Govêrno da República, 1 de Março de 1921. — AxróxiIO José DE ALMEIDA — Liberato Damião Ribeiro Pinto — João Gongalves.

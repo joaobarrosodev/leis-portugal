@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8896
 title: Autorização da CNPD n.º 657/2004
 short_title: null
-summary: ANTÓNIO MARIA GOMES - (HFN SISTEMAS DE SEGURANÇA) — Videovigilância
+summary: '[nome] - (HFN SISTEMAS DE SEGURANÇA) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MARIA GOMES - (HFN SISTEMAS DE SEGURANÇA)'
+- 'Entidade: [nome] - (HFN SISTEMAS DE SEGURANÇA)'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 201/02
 AUTORIZAÇÃO N°657/04
-I. 1. António Maria Gomes veio notificar a CNPD dos tratamentos de videovigilância com vista à segurança das suas instalações e protecção de pessoas e bens.
+[nome] veio notificar a CNPD dos tratamentos de videovigilância com vista à segurança das suas instalações e protecção de pessoas e bens.
 2. As câmaras a instalar abrangem a entrada exterior e interior do seu estabelecimento de discoteca, o "hall",
 ', a pista, os 3 bares e o 1° andar.
 II - Apreciando e Decidindo:

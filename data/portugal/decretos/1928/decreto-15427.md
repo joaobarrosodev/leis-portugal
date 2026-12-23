@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15427-1928-592092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15427-1928-592092
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/10100/10951095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:38:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2bd9fafb72948f76efc5af60e5e43bb02ac9f9bbc8d4a63e6780f87d671fab4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:38:51Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15427
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10100/10951095.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10100/10951095.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do ar-“tigo 2.º do decreto n.º 12:740, de 26 de Novembro de . 1926, sob proposta do Ministro da Justiça e dos Cultos, ouvida a Comissão Jurisdicional dos Bens Cultuais: hei -por bem decretar, nos termos do artigo 104.º da lei de 20 de Abril de 1911, que à Junta de Freguesia de Belver, concelho de Gavião, distrito de Portalegre, seja de-finitivamente cedida, para aí construir o edifício das escolas de ensino primário geral, a antiga residênera paroquial, em ruínas, sita na Rua da Paliteira, da referida -freguesia, mediante a indemnização única, para os efeitos do citado artigo 104.º, de 2503, que serão pagos à - Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua delegada no concelho de Gavião, logo após a publicação dêste diploma.
+
+O presente decreto deverá ser anulado, sem que à entidade cessionária seja devida indemnização ou restituição, se ao prédio cedido fôr dado destino diverso do -aqui consignado ou se a construção do edifício escolar - não começar e concluir nos prazos, respectivamente, de seis meses e de dois anos, contados da publicação dôste decreto.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Governo da República, 24 de Março de 1928. — ANTÓNIO OSCAR DE F'EAgoso Carmona — Manuel Rodrigues Júnior.
+
+GOCO GDE DCD

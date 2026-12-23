@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:7744
 title: Autorização da CNPD n.º 68/2005
 short_title: null
-summary: NORA ALEJANDRA PIRES ALMEIDA CAVACO — Mestrado, projecto de investigação, questionário educadores de infância que
-  intrevêm junto de crianças com autismo…
+summary: '[nome] — Mestrado, projecto de investigação, questionário educadores de infância que intrevêm junto de crianças
+  com autismo…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NORA ALEJANDRA PIRES ALMEIDA CAVACO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 130/05
 AUTORIZAÇÃO N.°68/05
-I. Os factos 1. Nora Alejandra Pires Almeida Cavaco solicitou à Comissão Nacional de
+[nome] solicitou à Comissão Nacional de
 Protecção de Dados (CNPD) que lhe fosse concedida autorização para efectuar um tratamento de dados pessoais no âmbito do seu projecto de investigação de mestrado em
 Psicologia da Educação. Esse projecto, subordinado ao tema "O desenvolvimento do educador de infância a nível pessoal e profissional e as suas implicações na intervenção junto da criança autista", pressupõe a realização de entrevistas e o preenchimento de questionários por parte de educadores de infância do Algarve.
 Do projecto de questionário junto ao processo constam, entre outras, questões com o seguinte teor: "O que sente emocionalmente quando se depara com uma criança com a problemática do autismo?", "Sente dificuldades em trabalhar com estas crianças?
@@ -118,7 +118,7 @@ Em razão do exposto, a CNPD delibera o seguinte:
 a) ser legítimo o tratamento de dados pessoais nos termos e condições infra indicadas:
 1.
 2.
-Responsável: Nora Alejandra Pires Almeida Cavaco;
+Responsável: [nome];
 Categorias de dados pessoais tratados: nome, local de trabalho e demais dados constantes do projecto de questionário junto ao processo;
 Finalidade: investigação científica inscrita num projecto de mestrado da requerente;
 Entidades a quem podem ser comunicados os dados: não há;

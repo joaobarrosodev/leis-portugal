@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2294-1916-611143
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2294-1916-611143
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/05500/02730273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:09:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 702d3a07f45c4a76b084488b3626d65886f89f7618a03bb5b6a31a90acc5b882
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:09:07Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2294
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05500/02730273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05500/02730273.pdf)
+
+Sendo indispensável aumentar, desde já, o número de praças que na 3.º brigada do corpo de marinheiros da armada constituem a secção de timoneiros sinaleiros, em vista da crescente necessidade de praças desta classe nos navios da marinha de guerra e da marinha colonial: hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º O efectivo das praças que constituem a seccão de timoneiros sinaleiros da 3.º brigada do corpo de marinheiros passa a ser a seguinte:
+
+Cabos marinheiros .....cccccccc... 10 Primeiros marinheiros. . ....t..2.... 50 Segundos marinheiros . . ............ 50
+
+Art. 2.º Este efectivo devo fazer parte do quadro geral das praças da 3.º brigada do corpo de marinheiros.
+
+Art 3.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 23 de Março de 1916. — Bernardino Machado — Vitor Ilugo de Azevedo Coutinho. am

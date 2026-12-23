@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13820-1927-689015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13820-1927-689015
+  content_url: https://files.diariodarepublica.pt/1s/1927/06/13000/11321132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:34:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a33956d26757f29a0c7ccc07fc1ebec625ffc88071cd23650b65f53405adfaa9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:34:39Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13820
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/13000/11321132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/13000/11321132.pdf)
+
+A verba calculada para pagamento de melhorias no orçamento do Ministério do Comércio e Comunicações em vigor para o actual ano económico atingiu 31:713$.067815, mas apenas se inscreveu a de 25:442.453$58, por se prever que seria suficiente, em virtude de existirem vacaturas e acumulações de cargos.
+
+- À economia prevista não foi porém atingida, não só porque novos encargos vieram a ser custeados pela referida dotação, como também porque as vacaturas deixaram de subsistir, por ter sido autorizado o provimento das vagas existentes, como convinha à boa ordem dos serviços.
+
+Assim, neste momento o saldo existente é insuficiente para ocorrer ao pagamento dos encargos ainda a satis- | fazer, pelo que é indispensável o refôrço da dotação. - Nestes termos, hei por bem decretar, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, e
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740. de 26 de Novembro de 1926, para valex como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do do Comércio e Comunicações, um crédito especial de 2:500.000$, que reforçará a dotação do capítulo 18.º é artigo 154.º do orçamento do segundo dos referidos Ministérios em: vigor para o actual ano económico.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Junho de 1927. — Antóxio Óscar DE Fkagoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Álves Pedrosa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52888
 title: Autorização da CNPD n.º 2447/2013
 short_title: null
-summary: António Ribeiro Gonçalves — Videovigilância - Instalações -Hospital Pediátrico - Coimbra
+summary: '[nome] — Videovigilância - Instalações -Hospital Pediátrico - Coimbra'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Ribeiro Gonçalves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1945/13
 AUTORIZAÇÃO N° 2447 12013
-António Ribeiro Gonçalves veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Zona Industrial de Castelo Branco, Rua 1, Lote 135 em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Castelo Branco.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras que abrangem as seguintes áreas: portão de entrada, lateral e traseira do pavilhão, zona de entrada e de circulação do pavilhão.
@@ -105,7 +105,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Ribeiro Gonçalves.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Zona Industrial de Castelo Branco, Rua I, Lote 135 em
@@ -141,7 +141,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Lisboa, 19 de murço de 2013
 Ana Roque, Luís Paiva de Andrade, Carlos Lobo, Vasco Almeida (Relator), Helena
-António
+[nome]
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

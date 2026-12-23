@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40748-1956-232939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40748-1956-232939
+  content_url: https://files.diariodarepublica.pt/1s/1956/08/18500/13401340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 703d42b3380129f639af9a55b8f147819d8d31cd92b71ca7619d2bdcdb7718a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:41Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40748
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/18500/13401340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/18500/13401340.pdf)
+
+Com fundamento no § único do artigo 1.º do Decreto-Lei n.º 37 925, de 1 de Agosto de 1950, e tendo em atenção a necessidade que por vezes ocorre de distribuir o pessoal dos quadros da Comissão dos Explosivos de uma maneira mais vantajosa para o bom andamento dos "serviços ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte :
+
+Artigo único. Fica o Ministro da Economia autorizado a deslocar, por simples despacho e independentemente de qualquer formalidade, o pessoal da secretaria da Comissão dos Explosivos para as suas delegações e o destas para aquela, conforme as necessidades do serviço e sob proposta do presidente da referida Comissão.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 31 de Agosto de 1956. — AntÓnxiO DE OLIVEIRA SALAZAR — Ulisses Cruz de Aguiar Cortês.

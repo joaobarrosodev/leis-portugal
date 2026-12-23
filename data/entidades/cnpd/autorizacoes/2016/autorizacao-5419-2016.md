@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:91664
 title: Autorização da CNPD n.º 5419/2016
 short_title: null
-summary: 'Ana Maria Mota Soares — Ensaios clínicos (intervencionais) Instalações em: Processo de Autorização de investigação
-  clínica:Investigação clínica criado em substituição do processo 0/0…'
+summary: '[nome] — Ensaios clínicos (intervencionais) Instalações em: Processo de Autorização de investigação clínica:Investigação
+  clínica criado em substituição do processo 0/0…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Maria Mota Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. n.º 7375/2016 |
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorização n. 954/9/2016
-Ana Maria Mota Soares notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo
 Clínico sem Intervenção, denominado PIAH - Planeamento Integrado de Alta
 Hospitalar.
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
@@ -105,7 +105,7 @@ Proc. n.º 7375/2016
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.° da LPD, bem como do n.º 3 do artigo 1.° e do n.° 9 do artigo 16.° ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável - Ana Maria Mota Soares
+Responsável - [nome]
 Finalidade - Estudo Clínico sem Intervenção, denominado PIAH - Planeamento
 Integrado de Alta Hospitalar
 Categoria de dados pessoais tratados - Código do participante; idade/data de nascimento; género; dados antropométricos; sinais vitais; composição do agregado familiar sem identificação dos membros; dados da história clínica; dados de exame físico; dados de meios complementares de diagnóstico; medicação prévia concomitante; dados de cuidadores/acompanhantes (apenas os relacionados com as necessidades do participante; dados de qualidade de vida/efeitos psicológicos;

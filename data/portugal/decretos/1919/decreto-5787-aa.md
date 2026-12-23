@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-aa-1919-274601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-aa-1919-274601
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a1fc29277984aa3f68745a6e074c3ec6d561b5433f184036ce8197df3b390e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:33Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-AA
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf)
+
+Atendendo aos serviços prestados durante o periodo da guerra europeia pelos auxiliares de Defesa Marítima, admitidos em harmonia com os decretos n.º 2:375, de 8 de Maio, e n.º 2:876, de 30 de Novembro de 1916; e
+
+Considerando que, se (na hipótese de outra guerra) houvesse necessidade de os tornar a chamar 40 serviço, não seria justo que fóssem obrigados a servir numa eituação com graduações inferiores às que já tiveram ;
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valgr como lei, o seguinte:
+
+Artigo 1.º O pessoal admitido na Secção de Auziliaros de Defosa Marítima, em harmonia com os decretos, n.º 2:315 e 2:876, supracitados, será todo licenciado, sem direito a vencimentos e à medida que forem dispensáveis. os seus serviços, ficando sujeito a todas as leis o regulamentos que dizem respeito aos militares na situar cão de reserva.
+
+§ único Poderão ser abatidos definitivamente do serviço da armada os auxiliares de Defesa Maritima a quem não convenha a situação a que se refere êste artigo.
+
+Art. 2.º Éisto decreto entra imediatamente em vigor é revoga as disposições em contrário.
+
+Determina-se portanto a todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Paços do Govêrno da República, 10 de Maio de 1919. — João po Canto E Castro SILVA ANTUNES—* . Domingos Leite Pereira — Antônio Joaquim Granjo—
+
+Amil ar da Silva Ramada Curto — Autónio Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares— Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

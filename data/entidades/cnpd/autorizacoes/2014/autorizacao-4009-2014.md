@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:64271
 title: Autorização da CNPD n.º 4009/2014
 short_title: null
-summary: Fernando M Ramos Marcelino — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando M Ramos Marcelino'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 5568/ 2014
 AUTORIZAÇÃO N.º 4009/ 2014
-Fernando M Ramos Marcelino, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FMOURO e endereço Estrada Marquês de
-Pombal Fitares Shopping Loja 1.28 Rinchoa 2635-304 Rio de mouro
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FMOURO e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Zonas de exposição de artigos/
 Não há visualização das imagens em tempo real.
@@ -94,7 +93,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Fernando M Ramos Marcelino
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

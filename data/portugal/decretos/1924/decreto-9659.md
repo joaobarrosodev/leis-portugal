@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9659-1924-545416
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9659-1924-545416
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10100/06230624.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 341631aaa595c89572ca9bdc3f032955ea4651dc6ef4ec609bf9dfaacde02e73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,94 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:25Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9659
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06230624.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06230624.pdf)
+
+Considerando que pelas disposições sôbre indústrias insalubres, incómodas, perigosas e tóxicas, a que se referem os decretos n.º 4:351 e 8:364, respectivamente de 29 do Maio de 1918 6 25 de Agosto de 1922, foram as mesmas indústrias divididas em três classes, atendendo apenas aos seus inconvenientes, sujeitando-se por isso, dentro da mesma classe, às mesmas normas é emolumentos, seja qual fôr a sua grandeza, capacidade de trabalho ou número de operários empregados, o que não é justo nem equitativo; .
+
+Convindo remodelar e actualizar algumas das disposições dos mesmos decretos, com o fim de promover o seu devido cumprimento a bem da higiene, da salubridade e da segurança públicas:
+
+Hei por bem, ouvido o Conselho de Ministros, tendo em vista o artigo 1.º da lei n.º 1:545, do 7 de Fevereiro de 1924, e nos-termos do n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa, decretar 0 seguinte:
+
+Artigo 1.º Os emolumentos a satisfazer pelos interessados no licenciamento e nos demais trâmites legais a que estão sujeitas as indústrias insalubres, incómodas, perigosas ou tóxicas, segundo o respectivo regulamento de 25 de Agosto de 1922 e as disposições do presente decreto, serão os constantes da tabela junta.
+
+Art. 2.º Aquele que explorar qualquer indústria éompreendida nas tabelas do mesmo regulamento, de 25 de Agosto de 1922, cuja licença tenha sido recusada, incorre na multa de 5008 se o estabelecimento fôr de area mermo e em eee 1.º classe, 3008 so fôr de 2.º e 1008 se for de 3.º, e será intimado a encerrar o estabelecimento.
+
+Art. 8.º Aquele que se recusar a apresentar 0 alvará de licença e as prescrições escritas aconselhadas ou imostas pela fiscalização técnica, impedir o exame dêsses iplomas, ou de qualquer forma puser obstáculos ao cum- . rimento das obrigações dos funcionários encarregados fiscalização das disposições regulamentares sôbre indústrias insalubres, incómodas, perigosas ou tóxicas, será punido com a multa de 100% a 5008, independentemente de qualquer outro procedimento criminal.
+
+Art. 4.º À vistoria complementar a que se refere o artigo 13.º e seu § único do citado regulamento das indústrias insalabres, incómodas, perigosas ou tóxicas passará a sor custeada pelos interessados, nos mesmos termos em que é feita a vistoria do local.
+
+Art. 5.º Por cada requerimento de pedido de licença para instalação ou alteração de estabelecimentos insalabres, incômodos, perigosos ou tóxicos, ou para qualquer outro fim, será passada uma nota de recepção em troca do requerimento pela qual o interessado pagará em dinheiro o emolumento constante da tabela anexa ao pregente decreto.
+
+Art. 6.º Aos emolumentos cobrados nas circunscrições industriais nos termos do artigo anterior será aplicado o disposto no & 2.º do artigo 49.º do regulamento das indústrias insalubres, incômodas, perigosas ou tóxicas. - Art. 7.º Far-se hão ao abrigo da legislação anterior o licenciamento ou quaisquer operações legais cujos processos tenham sido originados por documentos com data anterior à da publicação do presente decreto.
+
+Art. 8.º Fica revogada a legislação em contrário, especialmente designada nos artigos 6.º, 13.º, 36.º e seus parágrafos.
+
+O Presidente do Ministério o Ministro das Finanças e o Ministro do Trabalho assim o tenham entendido e fãcam exeentar. Paços do Govêrno da República, 8 de Maio de 1924. — ManuEL TEIXEIRA Gomes — Alvaro Xavier de Castro — Júlio Ernesto de Lima Duque.
+
+dra DT eesemi
+
+Tabela a que se refere o presente decreto sôbre indústrias insalubres, incómodas, perigosas ou tóxicas
+
+I— Emolumentos para o alvará pagos em estampilhas fiscais:
+
+1.º Fábricas ou oficinas:
+
+a) Quando nelas laborem até 10 operários ou tenham
+
+5 cavalos de fôrça motriz instalada :
+
+De L.'classe. . . . cc. cc... 503800 - De2rclasse. ..... cre. .- 30800
+
+De 3.º classe... .«cace rc... 10300 d) Por cada mais 10 operários ou mais 5 cavalos de fôrça motriz instalada, ou fracção dêstes números, mais :
+
+De 1.º classe. +. . .. cc o o 25800 De 2.º classe... cc cc o o 15800 De Biclasse, cc cr cr o 5800 2º Depósitos de substâncias ou de animais :
+
+a) Até as quantidades designadas nas tabelas como limite inferior:
+
+Deli classe. cc. uc cc 5080 De 2º classe. Lc rcccrcs co
+
+DeS.ºclasse. E. .ccccncc. o. .
+
+b) Por cada vez que o limite inferior, no todo ou em parte, fôr excedido dentro da mesma classe da respectiva tabela, mais:
+
+De l!classe. .. cr. o 25400 De 2.º classe. . . ... e... ... sl.
+
+De3.ºclasse. .. «... crase 5200 8.º Amplia es nos tormos da portaria n.º 3:657, de
+
+6 de Julho de 1923:
+
+Pagamento da diferença entre o emolamento já pago e o que compete na alteração re-
+
+"querida.
+
+H — Emolumentos pagos a dinheiro:
+
+Pela nota de apresentação de requerimentos de pedido de licença para instalações ou alteração de estabelecimentos insalubres, incómodos, perigosos ou tóxicos, requerimentos on certidões para qualquer outro fim. . .» “5800 Averbamento dealvarás . . .. ... ecra. 10300: Por cada lauda de certidão. +... 2350
+
+III — Honorários” pagos em dinheiro :
+
+A cada perito; por dia de serviço ou sua fracção e por cada vistoria :
+
+De estabelecimentos de 1.º classe . +... . c .c 0.
+
+De estabelecimentos de 2.º classe . . .
+
+De estabelecimentos de 3.º classe . +. . +... Ve...
+
+Paços do Govêrno da República, 8 de Maio de 1924. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque.

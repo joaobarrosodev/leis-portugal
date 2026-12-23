@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1527-1915-287127
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1527-1915-287127
+  content_url: https://files.diariodarepublica.pt/1s/1915/04/07900/03920392.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcb3e256741b5051e5b6b8b7d24011eddc009a1985321a15eeeee319cf7f6224
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:33Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1527
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07900/03920392.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07900/03920392.pdf)
+
+Sendo insuficientes, para ocorrer ao pagamento de encargos resultantes da crise económica, os créditos inscritos na despesa extraordinária do orçamento do Ministério do Fomento para o corrente ano económico-de 1914-1915; . ,
+
+Tornando-se, portanto, necessário e urgente reforçar as verbas que constituem o artigo 83.”, capítulo 16.º, do aludido orçamento: . N
+
+Hei por bem, sob proposta do Ministro do Fomento, com fundamento na lei n.º 275, de 8 de Agosto de 1914, e decreto n.º 1:309, de-10 de Feveroiro último, e tendo ouvido o Conselho de Ministros, decretar que a favor do citado Ministério seja aberto no das Finanças um crédito extraoriinário da quantia de 1:500.000$, que será adicionado aos já descritos no citado artigo 83.º
+
+“O Presidente do Ministério o Ministro da Guerra c os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrna da República, em 21, c publicado em 22 de Abril de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castrôó— Pedro Gomes Teixeira — Guilherme Alves Moreira— José Jerónimo Rodrigues Monteiro — José Joaquim Xavier de Brito — Teófilo José da Trindade — José Nunes da Ponte— José Muria Teixeira Guimardes — Manuel Goulart de Medeiros. os

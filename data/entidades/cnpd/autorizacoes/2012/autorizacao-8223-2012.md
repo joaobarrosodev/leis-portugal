@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48386
 title: Autorização da CNPD n.º 8223/2012
 short_title: null
-summary: Rui Manuel Correia de Almeida — Prescirção electrónica
+summary: '[nome] — Prescirção electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Manuel Correia de Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º: 10136/2012 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8223 / 2012 1. Pedido de autorização
-Rui Manuel Correia de Almeida notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
@@ -155,7 +155,7 @@ DE PROTECÇAO DE DADOS
 Deste modo, a CNPD autoriza o tratamento de dados - cf. artigos 7.° n.º4, 28.° n.º 1 al.
 a), 23.° n.º 1 al. b) e 30° da Lei n.° 67/98, de 26 de Outubro - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Rui Manuel Correia de Almeida 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.
@@ -182,7 +182,7 @@ Deve ser dado conhecimento da presente autorização a todos os intervenientes n
 Esta Autorização é emitida no pressuposto de que o software em questão foi certificado pela ACSS.
 Lisboa, 09 de Outubro 2012
 Ana Roque, Helena Delgado António, Carlos Campos Lobo (Relator), Luís Barroso,
-Luís Paiva de Andrade, Vasco Almeida
+Luís Paiva de Andrade, Vasco [nome]
 Filipa Calvão (Presidente da CNPD)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

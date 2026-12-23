@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47500
 title: Autorização da CNPD n.º 7362/2012
 short_title: null
-summary: Antonio José Macedo Cordeiro — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Antonio José Macedo Cordeiro'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 9842/ 2012
 AUTORIZAÇÃO N.º 7362/ 2012
-Antonio José Macedo Cordeiro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação A.J.M.Cordeiro e endereço Rua Azores Parque, n.º 104 -armazem1.15/1.18
-S.roque 9500-794 Ponta Delgada
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação A.J.M.[nome] e endereço [morada]
 O sistema é composto por 7 câmaras, colocadas nos seguintes locais:
 Zonas internas de circulação/ Recepção/ Zonas e balcões de atendimento/ Armazém/
 Há visualização das imagens em tempo real.
@@ -95,11 +94,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Antonio José Macedo Cordeiro
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação ao responsável no seguinte endereço/contacto:Rua Azores Parque, n.º 104 -armazem1.15/1.18 S.roque 9500-794 Ponta Delgada
+Por solicitação ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

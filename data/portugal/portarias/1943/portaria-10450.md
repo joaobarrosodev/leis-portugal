@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10450-1943-398981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10450-1943-398981
+  content_url: https://files.diariodarepublica.pt/1s/1943/07/15300/04710471.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:01:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e489b6631ae645753be0bfe815a29a49fa6b2d8b6ca6270b80e5bc19bf0c6a93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:01:37Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10450
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/15300/04710471.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/15300/04710471.pdf)
+
+Considerando que se têm suscitado dúvidas na aplicação dos juros de mora no caso de dívidas pur custas 0 selos contados em processos que correm seus termos perante os tribunais e autoridades fiscais e administrativas; .
+
+Considerando que essas custas e selos se destinam total ou parcialmente ao Estado, revestindo-se, portanto, das características de qualquer receita eventual; ' riamente que lhes dar tratamento igual ao de outras dívidas similares;
+
+Tendo em atenção o disposto no artigo 9.º do decreto-“lei n.º 28:220, de 24 de Novembro de 1937, e § único do artigo 1.º do decreto-lei n.º 29:660, de 6 de Junho de 1939; -
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças: , d.º Que os juros de mora de que trata o artigo 139.º do decreto n.º 16:731, de 13 de Abril de 1929, incidam sôbre a totalidade das dívidas por custas e selos contados em processos de qualquer natureza, incluindo os de quaisquer tribunais judiciais, fiscais ou administrativos, a partir da data em que tenham expirado os prazos intimados para o seu pagamento, ou o que o devedor tenha para contestar a transgressão, conforme os casos, revertendo êsses juros integralmente para o Estado.
+
+2.º Que dos processos e das certidões dêles extraídas, para efeitos executivos, devem constar, em caracteres bem visíveis, as datas em que se começam a vencer aqueles juros, a fim de o funcionário competente para a sua liquidação os calcular com rigor.
+
+Ministério das Finanças, 23 de Julho de 1943, — Pelo Ministro das Finanças, Luiz Supico Pinto, Sub-Secretário de Estado das Finanças.
+
+DIV DOOU LDO DUO GOO MOO O COCO OO

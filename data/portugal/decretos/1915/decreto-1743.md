@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1743-1915-410325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1743-1915-410325
+  content_url: https://files.diariodarepublica.pt/1s/1915/07/13600/06300630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:09:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8830d09e93892dc2e877ee84dca7fc25b56fa2032ba61f7fefb73a9824287c27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:09:33Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1743
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/13600/06300630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/13600/06300630.pdf)
+
+-- Tendo o' decreto n.º 1:637, de 11 de Junho último, criando o curso especial de educação feminina -anexo ao
+
+“Liceu de Maria Pia, em Lisboa, tornado facultativa para as futuras alunas do. curso de instrução secundária a frequência nas aulas do 4.º.e do 5.º ano daquele curso ;
+
+Considerando que é de toda a justiça tornar extensivas às actuais alunas, sem maior prejuízo para o ensino, algumas disposições do citado decreto;
+
+Usando das atribuições que me conferc'o n.º 3.º do artigo 47.º da Constituição Política da República Portuuega:
+
+8 Hei por bem, sob proposta do Ministro de Instrução Pública, decretar que às actuais alunas da 4.º e da 5.º elasso do curso de instrução secundária, professado no Liceu de Maria Pia, sejam relevadas, desde já, as notas de frequência numa das disciplinas privativas estabelecidas pelo decreto de 31 de Janeiro de 1906, quando dessas notas tenha resultado a impossibilidade de admissão à 5.º classe e ao exame da 5.º classo.
+
+-« O Ministro de Instrução Pública assim o tenha enten-“dido c faça executar. Dado nos Paços do Govêrno da República, e publicido em 15 de Junho de 1915. —- Joaquim Teófilo Braga -— João Lopes da Silva: Martins Jinigr,
+
+PRA LSD LDSLSLDLS LIES SD DIS DAS

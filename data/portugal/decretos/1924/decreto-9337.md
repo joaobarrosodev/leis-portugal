@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9337-1924-236317
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9337-1924-236317
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00300/00050006.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc9f49c1f5eea4aca0337b17ce01259ed44214b36a12e316d3a2db76e1cbcb7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:02Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9337
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00300/00050006.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00300/00050006.pdf)
+
+Com fundamento no artigo 46.º da lei n.º 1:355, de 16 de Setembro de 1922, e em virtudo do decreto n.º 9:275, de 6 de Dezembro de 1922, que manda aplicar as disposições das leis n.º 1:355, 1356 e 1:452 a todas as pensionistas que se encontravam sob o regime das ajudas de custo de vida ou de subvenções diferenciais, sob proposta do Ministro da Guerra, tendo ouvido o Conselho de Ministros e com as prescrições da alínea a) do n.º 2.º do artigo 10.º do regimento do Conselho Superior de Finanças: hei por bem decretar que no Ministério das Finanças seja aberto um crédito especial da quantia de 370.000$ a favor do Ministério da Guerra, o qual será registado na Direcção Geral da Contabilidade Pública e inscrito na despesa extraordinária do orçamento do segundo daqueles Ministérios para o ano econômico corrente, como refórço à verba que no capítulo 4.º se acha designada como segue «Para pagamento de ajudas de custo às pensionistas viúvas e órfãos de oficiais».
+
+ste decreto foi julgado nos termos de ser decretado pelo Conselho Superior de Finanças.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Janeiro de 1924. —ManveL Teixeira Gomes — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — António Germano Ribeiro de Carvalho-— Fernando Augusto Pereira da Silva — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca— Mariano Martins — António Sérgio de Sousa — Júlio Ernesto de Lima Duque — Mário de Azevedo Gomes.

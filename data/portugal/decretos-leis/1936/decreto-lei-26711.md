@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26711-1936-360712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26711-1936-360712
+  content_url: https://files.diariodarepublica.pt/1s/1936/06/14400/07000701.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 704d21e98c010e53ea9d45a0817c3d89538bdd97316521b94590bef586c2ef7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:42Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26711
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14400/07000701.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14400/07000701.pdf)
+
+Tendo o Grémio dos Industriais de Transportes em Automóveis solicitado do Govêrno urgentes providôências no sentido de ser limitado o número de automóveis — 22 DE JUNHO DE 1936 ligeiros de aluguer para o transporte de passageiros, a fim de se atenuar a grave crise que essa indústria atravessa, especialmente em Lisboa;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Até à publicação de disposições legais destinadas a regulamentar o exercício da indústria dos transportes em automóveis ligeiros ficam suspensas na Câmara Municipal de Lisboa a aferição e selagem de aparelhos taxímetros destinados aos automóveis ligeiros de aluguer, para o transporte de passageiros, que à data da publicação dêste decreto-lei não sejam utilizados na exploração daquela indústria com taxímetros aferidos e selados pela referida Câmara Municipal. '
+
+8 único. Exceptuam-se do disposto neste artigo os aparelhos taxiímetros para automóveis ligeiros, para O transporte de passageiros, destinados ao serviço de aluoguer :
+
+1.º Que à data da publicação dêste decreto-lei estejam encomendados sob contrato fechado, desde que os seus compradores o provem perante a Direcção Geral dos Serviços do Viação, dentro do prazo de cinco dias, com um atestado passado pela Câmara Sindical dos Importadores de Automóveis e Indústrias Anexas de Lisboa, autenticado com as assinaturas de dois dos seus directores devidamente reconhecidas por notário, e os. registem em qualquer das direcções de viação ató 31 de Julho de 1936;
+
+2.º Que venham substituir outros automóveis de aluguer, desde que os seus proprietários requeiram o cancelamento dos registos dos veículos substituidos ou o averbamento dêstes para o serviço particular.
+
+Art. 2.º E proibido fazer praça na área da Câmara Municipal de Lisboa com automóveis munidos de taxímetros que não estejam aferidos e selados nesta Câmara Municipal, sob pena de 508 de multa.
+
+Art. 3.º À Direcção (Geral dos Serviços de Viação enviará à Câmara Municipal do Lisboa uma relação dos automóveis abrangidos pelas disposições do § único do artigo 1.º dêste decreto-lei.
+
+Art. 4.º Éste decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Junho de 1936. — AntTÓNIO ÓscCcAR DE Fragoso CaRMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Munuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

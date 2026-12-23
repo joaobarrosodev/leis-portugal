@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39214
 title: Autorização da CNPD n.º 12374/2011
 short_title: null
-summary: Rui André Quadros Bebiano da Providência e Costa — estudo observacional para rastreio para patologia cardiovascular
-  de risco a ser realizado na população jovem de Coimbra…
+summary: '[nome] — estudo observacional para rastreio para patologia cardiovascular de risco a ser realizado na população
+  jovem de Coimbra…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui André Quadros Bebiano da Providência e Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 13817/2011
 AUTORIZAÇÃO N. 123 74 12011
 I. Do Pedido
-Rui André Quadros Bebiano da Providência e Costa, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para rastreio para patologia cardiovascular de risco a ser realizado na população jovem de Coimbra.
 Serão incluídos no estudo 20.000 jovens entre os 18 e os 35 anos de idade, estudantes da
 Universidade de Coimbra e do Instituto Politécnico de Coimbra, assim como jovens envolvidos na prática desportiva ou em outros ramos de actividade, sendo os locais de colheita as
@@ -110,7 +110,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Rui André Quadros Bebiano da Providência e Costa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para rastreio para patologia cardiovascular de risco a ser realizado na população jovem de Coimbra.
 Categoria de Dados pessoais tratados: código do participante, dados sócio-demográficos (idade, sexo e profissão e curso - se estudante), prática de exercício físico, desmaios, epilépsia, taquiarritmias, dor no peito, medicação, doença cardíaca conhecida, antecedentes familiares, resultado do eletrocardiograma e eventual ecocardiograma transtorácico.
 Entidades a quem podem ser comunicados: Não há.

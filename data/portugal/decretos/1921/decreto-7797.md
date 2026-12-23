@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7797-1921-573971
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7797-1921-573971
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22700/13421342.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:13:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 10f4a6a66295baa198681b563d0f1bd48790a724cd70c23bf4d2b5a554bbea48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:13:16Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7797
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22700/13421342.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22700/13421342.pdf)
+
+Tendo em atenção o disposto no decreto com fôrça de lei n.º 5:683, de 10 de Maio de 1919, que garante às diplomadas com o curso do magistério secundário o exercício exclusivo do ensino nos liceus femininos, nos termos fixados nos regulamentos, do mesmo modo que lhes é vedado o exercício do magistério nos liceus masculinos;
+
+Considerando que às vagas que oeorrem nos liceus masculinos das cidades de Lisboa, Pôrto e Coimbra pertencem,. de preferência, aos professores do sexo masculino dos liceus femininos, nos termos do artigo 8.º do citado decreto, independentemente das formalidades consignadas no artigo 270.º do decreto n.º 7:558, de 18 de Junho de 1921;
+
+Convindo dar pronta cfectivação ao disposto naquele artigo, por forma a garantir os direitos legítimos das senhoras diplomadas, que actualmente vêem indevidamente ocupados os lugares por professores do sexo masculino, pertencendo-lhcs um número de vagas limitado tanto no quadro dos professores efectivos como no de agregados ;
+
+Sendo certo que a avultada frequência dos liceus masculinos naquelas cidades determina a chamada de professores agregados para satisfazer as necessidades do ensino, o Govêrno, tendo em atenção que o presente decreto não traz qualquer aumento de despesa e vem dar imediato cumprimento a um princípio consignado nas leis; e
+
+Usando da faculdade que lhe confere o artigo 8.º da lei n.º 891, de 22 de Setembro de 1919, decreta o seguinte:
+
+Artigo 1.º Para imediata execução dos artigos 5.º é 8.º do decreto com fôrça de lei n.º 5:683, de 10 de Maio de: 1919, poderão ser desde já transferidos para os Iiceus masculinos de Lisboa, Pôrto e Coimbra, os professores efectivos dos liceus femininos das respectivas cidades.
+
+Art. 2.º A distribuição dos professores efectivos dos liceus femininos de Lisboa, Pôrto e Coimbra compete ao Govêrno, em harmonia com as necessidades do ensino e medianto proposta da Direcção Geral do Ensino Secundário, ouvidos os reitores dos respectivos liceus.
+
+Art..3.º Os quadros dos liceus para que forem transferidos estes professores consideram-se provisdriamente aumentados no número de lugares necessário para & efectivação do disposto nos- artigos anteriores.
+
+Art. 4.º As vagas de professores efectivos que acorrerem nos liceus femininos por virtude da transferência dêstes professores só serão preenchidas à medida que os professores efectivos nas condições dos artigos anteriores ingressem definitivamente no quadro do respectivo liceu, ou quando por qualquer outro motivo ocorrer vaga no respectivo quadro, nos termos regulamentares.
+
+Art. 5.º Para pagamento dos vencimentos dos professores transferidos, nos termos dêste decreto, serão anualmento inscritas nos orçamentos dos liceus para os quais estas transferências se efectuarem, e sob rabricas especiais, as verbas necessárias, cujas respectivas totalidades serão deduzidas nas correspondentes dotações orçamentais dos liceus femininos.
+
+S único. À inscrição de verbas a que se refere êste artigo far-se há em relação a cada grupo liceal, de harmonia com o número de professores que à data de cada inserição excederem o actualmente existente no respectivo grupo.
+
+Art. 6.º Quando ocorrer qualquer vaga nos grupos do quadro definitivo dos liceus masculinos de Lisboa, Pórto e Coimbra, o preenchimento da referida vaga far-se há nos termos do artigo 8.º do decreto n.º 5:683, de 10 de Maio de 1919.
+
+Art. 7.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 do Novembro de 1921. — António Josk DE ALMEI-DA— Manuel Lacerda de Almeida.

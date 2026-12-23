@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40952-1956-293549
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40952-1956-293549
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/28200/20592059.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 78b46cfa4b8fad109b2b81c55b02cf57b54d1cfceb0e8feb8093187d3b2e63d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:58Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28200/20592059.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28200/20592059.pdf)
+
+Mostrando a experiência que para a cabal apreciação das provas públicas dos candidatos à 1.º e 2.º classes de todas as categorias do pessoal técnico superior do quadro do Laboratório Nacional de Engenharia Civil é conveniente a inclusão de especialistas estranhos ao Laboratório nos júris dos concursos;
+
+Com fundamento no disposto no 8 único do artigo único do Decreto-Lei n.º 39 402, de 26 de Outubro de 1953;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta 6 eu promulgo o seguinte:
+
+Artigo único. Nos concursos para a promoção à 1.º e 2.º classes das diversas categorias do pessoal técnico superior é aplicável o disposto no § único do artigo 5.º do Regulamento dos Concursos de Provimento e Promoção do Pessoal Técnico Superior do Laboratório Nacional de Engenharia Civil, que faz parte integrante do Decreto-Lei n.º 39 402, de 26 de Outubro de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Dezembro de 1956. — Francisco Hreixo CravEIRO LoPpEs — António de Oliveira Salazar — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira.

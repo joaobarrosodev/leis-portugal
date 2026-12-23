@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:105354
 title: Autorização da CNPD n.º 5459/2017
 short_title: null
-summary: manuel francisco barros pessoa — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: manuel francisco barros pessoa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 5459/2017
 
 Processo n.º 8111/ 2017
-AUTORIZAÇÃO N.º 5459/ 2017 manuel francisco barros pessoa, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação bar belem e lotação de 65 lugares, localiza-se no seguinte endereço rua gaspar gois n 16 7220-421 portel
+AUTORIZAÇÃO N.º 5459/ 2017 [nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação bar belem e lotação de 65 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento.
 Não há visualização das imagens em tempo real.
@@ -95,11 +95,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável manuel francisco barros pessoa
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:rua gaspar gois n 16 7220-421 portel
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.
@@ -108,7 +108,7 @@ Fora destas condições não pode o responsável comunicar as gravações.
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há
 Conservação dos dados 30 dias, decorridos os quais as gravações são destruídas.
-Qualquer pessoa abrangida pela gravação (titular dos dados) tem o direito de a elas aceder (artigo 11.
+Qualquer [nome] abrangida pela gravação (titular dos dados) tem o direito de a elas aceder (artigo 11.
 º, n.º1, da LPD), salvo se as mesmas estiverem a ser utilizadas no âmbito de investigação criminal, situação em que o pedido do titular deve ser endereçado à CNPD (n.º 2 do mesmo artigo).
 Ao disponibilizar as imagens ao titular dos dados, o responsável deve adotar as medidas técnicas necessárias para ocultar as imagens de terceiros que possam ter sido abrangidos pela gravação.
 De modo a garantir o direito de informação consagrado no artigo 10.º da LPD, deverão ser

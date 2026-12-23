@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16159-1957-655099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16159-1957-655099
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/02900/00910092.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46cb95b2cb009370db56999791c90ba925c333733618e60de9fce119cf084915
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:11Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16159
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/02900/00910092.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/02900/00910092.pdf)
+
+Tendo em atenção as disposições do Decreto-Lei º 35 395, de 26 de Dezembro de 1945, e em execução do disposto no artigo 11.º, n.º 7.º, do mesmo decreto-“lei, sob proposta da Junta de Investigações do UlItramar:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º É criada a missão de estudos das minorias étnicas do ultramar português.
+
+2.º Compete à missão:
+
+a) Estudar as minorias étnicas do ultramar português e a sua repercussão na cultura portuguesa;
+
+b) Contribuir para a realização dos fins do Centro de Estudos Políticos e Sociais da Junta, enunciados na Portaria n.º 15 737, de 18 de Fevereiro de 1956;
+
+c) Elaborar os seus planos anuais de trabalho, para serem apreciados pela Junta e submetidos a aprovação superior ;
+
+d) Organizar relatórios anuais dos trabalhos e estudos realizados, os quais deverão ser presentes à Junta com o parecer do Centro de Estudos Políticos e Sociais;
+
+e) Redigir trabalhos para publicação, baseados em resultados dos estudos que tenha efectuado,
+
+3.º A missão será constituída, além do chefe, pelo pessoal nomeado, contratado ou subsidiado que for Julgado conveniente para a execução do plano de trabalhos.
+
+4.º O pessoal tem direito aos vencimentos, subsídios, ajudas de custo e abonos estabelecidos no regulamento aprovado pela Portaria n.º 1% 215, de 26 de Dezembro de 1947, com as alterações que lhe foram introduzidas pela Portaria n.º 12 276, de 5 de Fevereiro de 1948.
+
+§ único. Os subsídios diários e de campo serão fixados por despacho ministerial.
+
+5.º O pessoal da missão que pertença aos serviços do Estado conservará os vencimentos próprios dos seus cargos, pagos pelos serviços a que pertencer, percebendo mais por conta do orçamento da missão a diferença entre esses vencimentos e os que lhe competirem nos termos do número anterior.
+
+6.º A missão terá a duração de quatro anos, podendo este período ser prorrogado, se assim for determinado superiormente .
+
+7.º As épocas de campanha são fixadas por despacho ministerial, não podendo a sua duração ser superior a seis meses em cada ano.
+
+Ministério do Ultramar, 6 de Fevereiro de 1957. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura,
+
+Para ser publicada no Boletim Oficial de Mocambique, Angola e Guiné. — &. Ventura.

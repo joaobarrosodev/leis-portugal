@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7016
 title: Autorização da CNPD n.º 887/2005
 short_title: null
-summary: JOSÉ CARLOS OLIVEIRA RODRIGUES - (CALOTEIROS DE PORTUGAL) — "Caloteiros de Portugal", montra virtual, dívidas, Não
-  autorizado
+summary: '[nome] - (CALOTEIROS DE PORTUGAL) — "Caloteiros de Portugal", montra virtual, dívidas, Não autorizado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ CARLOS OLIVEIRA RODRIGUES - (CALOTEIROS DE PORTUGAL)'
+- 'Entidade: [nome] - (CALOTEIROS DE PORTUGAL)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.° n.° 12030/835/04 887
 Autorização n.°
-/2005 1-José Carlos Oliveira Rodrigues solicitou à Comissão Nacional de Protecção de Dados (CNPD) autorização para, enquanto empresário em nome individual, proceder a um tratamento de dados com a finalidade de colocação na montra virtual de maus pagadores, caloteiros e burlões de Portugal. Perante um projecto de autorização negativa desta Comissão, vem o requerente responder, nos termos do artigo 100.º do
+/2005 1-[nome] solicitou à Comissão Nacional de Protecção de Dados (CNPD) autorização para, enquanto empresário em nome individual, proceder a um tratamento de dados com a finalidade de colocação na montra virtual de maus pagadores, caloteiros e burlões de Portugal. Perante um projecto de autorização negativa desta Comissão, vem o requerente responder, nos termos do artigo 100.º do
 CPA que:
 - Em todas as denúncias haverá o consentimento bem expresso por parte do lesado, prestado aquando da celebração do contrato que dá origem à dívida:
 - Inclusão de uma referência nos contratos à possibilidade de divulgação dos dados por parte das empresas já lesadas.

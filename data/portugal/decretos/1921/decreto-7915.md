@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7915-1921-579681
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7915-1921-579681
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25300/15331533.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70553b7f0473392ca8e059318c6e25fbbd69d2890565b18affa1ff63c6f3cf8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:17Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7915
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25300/15331533.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25300/15331533.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei constitucional n.º 891, de 22 de Setembro de 1919: hei por bem autorizar o Conselho Administrativo do Arsenal do Exéreito a contrair com a Caixa Geral de Depósitos, nos termos do artigo 253.º do respectivo regulamento de 9 de Dezembro de 1909, um empréstimo da importância aproximada de 312.000$, amortizável em doze prestações mensais, destinado a adiantamentos ao pessoal fabril do aludido Arsenal.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Dezembro de 1921. — António José DE ÁLMEIDA — Francisco Xavier Peres Trancoso.

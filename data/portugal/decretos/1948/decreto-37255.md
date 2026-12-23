@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37255-1948-355144
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37255-1948-355144
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/30000/17171718.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4292e39128a95a1082dcc2ad3c2a294c85449b2cadf2e33de1f02b2034623586
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:24Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30000/17171718.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30000/17171718.pdf)
+
+" Atendendo ao que foi proposto pelo governador da colónia de Macau, depois de ouvido o Conselho do Governo da mesma colónia;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência ;
+
+Usando . da faculdade conferida pelo artigo 28.º do Acto Colonial, o Governo decreta e eu promulgo o seguinte : .
+
+Artigo 1.º Fica o Governo da colónia de Macau autorizado :
+
+1.º A fixar em 5 por cento a taxa de sisa devida pela transmissão de imobiliários por título oneroso sitos dentro da área peninsular da colónia ;
+
+2.º A fixar em 3 por cento a mesma taxa quanto à transmissão de imóveis sitos na área insular da colônia.
+
+Art. 2.º Fica igualmente o Governo da colónia de Macau autorizado :
+
+1.º A conceder a isenção de contribuição predial pelo período de doze anos aos prédios que em todo o território da colónia forem construídos em alvenaria depois de 1 de Julho de 1948 e estejam em condições de ser habitados ou utilizados até 31 do Dezembro de 1949; e pelos períodos de oito e seis anos aos prédios construídos nas mesmas condições, respectivamente até 31 de Dezembro de 1950 e 31 de Dezembro de 1951;
+
+2.º A conceder a isenção de contribuição predial pelo período de quinze anos aos prédios que, destinados à instalação de fábricas ou estabelecimentos fabris, em todo o território da colónia forem construídos em alvenaria depois de 1 de Julho de 1948 e estejam concluídos até 31 de Dezembro de 1949; e pelos períodos de doze e nove anos aos prédios construídos nas mesmas condições, respectivamente até 31 de Dezembro de 1950 e 31 de Dezembro de 1951;
+
+8.º A fixar as taxas de sisa a seguir indicadas, para a primeira transmissão onerosa de que forem objecto os prédios referidos nos n.º 1.º e 2.º deste artigo, desde que essa transmissão se opere dentro do prazo de dois anos, contado a partir da data em que os mesmos tenham sido oficialmente declarados habitáveis ou utilizáveis:
+
+2 por cento para os prédios sitos dentro da área peninsular da colónia ;
+
+1 por cento para os situados na sua parte insular. 8 1.º São abrangidos pelas isenções referidas nos n.º 1.º e 2.º é pelo benefício constante do n.º 3.º deste artigo os prédios que resultarem de reconstrução total, em alvenaria, de ontros prédios urbanos, velhos ou deficientemente construídos,
+
+8 2.º À isenção de contribuição mencionada no n.º 2.º deste artigo e o benefício referido no seu n.º 3.º, quanto aos prédios destinados à instalação de fábricas ou estabelecimentos fabris, subsistirão, desde que estes se encontrem em laboração.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Macau.
+
+Paços do Governo da República, 28 de Dezembro de 1948. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Teófilo Duarte.

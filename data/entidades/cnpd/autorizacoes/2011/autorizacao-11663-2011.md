@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38490
 title: Autorização da CNPD n.º 11663/2011
 short_title: null
-summary: José Manuel Mendes Nunes — estudo observacional para avaliar a prevalência de doentees com sintomas fisicos mas sem
-  explicação médica...
+summary: '[nome] — estudo observacional para avaliar a prevalência de doentees com sintomas fisicos mas sem explicação médica...'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Manuel Mendes Nunes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 10593/2011
 AUTORIZAÇÃON: 1663 12011
 I. Do Pedido
-José Manuel Mendes Nunes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a prevalência de doentes com sintomas físicos mas sem explicação médica para os mesmos em cuidados primários de saúde, bem como as representações que estes doentes têm sobre os seus sintomas e resposta dos serviços de saúde.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a prevalência de doentes com sintomas físicos mas sem explicação médica para os mesmos em cuidados primários de saúde, bem como as representações que estes doentes têm sobre os seus sintomas e resposta dos serviços de saúde.
 Serão incluídos no estudo 600 indivíduos aleatoriamente seleccionados, inscritos na Unidade de Saúde Familiar de São Julião.
 A USF de São Julião, aquando do envio de uma carta para actualização das moradas dos utentes, irá enviar uma explicação e declaração de consentimento informado para participação no estudo, bem como o questionário do estudo e um envelope pré-pago, que serão devolvidos pelos utentes que tencionem participar no presente estudo.
 A declaração de consentimento será, posteriormente, entregue ao investigador, que as conservará em lugar de acesso reservado.
@@ -108,7 +107,7 @@ II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: José Manuel Mendes Nunes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a prevalência de doentes com sintomas físicos mas sem explicação médica para os mesmos em cuidados primários de saúde, bem como as representações quês estes doentes têm sobre os seus sintomas e como os serviços de saúde abordam os seus problemas.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (ano de nascimento, sexo, estado civil, situação profissional e n.° de elementos do agregado familiar),
 Rua de São Bento, 148-3° • 1200-821 LISBOA

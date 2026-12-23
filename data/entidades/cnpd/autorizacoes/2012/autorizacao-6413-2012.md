@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:46597
 title: Autorização da CNPD n.º 6413/2012
 short_title: null
-summary: Filipa da Silva Pereira — Investigação Científica no âmbito do projecto de Doutoramento em Psicologia Aplicada -
-  Unidade de Investigação Aplicada em Justiça e Violência…
+summary: '[nome] — Investigação Científica no âmbito do projecto de Doutoramento em Psicologia Aplicada - Unidade de Investigação
+  Aplicada em Justiça e Violência…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filipa da Silva Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 6413 12012
 I. Do Pedido
-Filipa da Silva Pereira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "Ciberstalking: Comportamento e atitudes na adolescência".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "Ciberstalking: Comportamento e atitudes na adolescência".
 O estudo pretende analisar os padrões de comportamento dos adolescentes, aquando da utilização das novas tecnologias e conhecer a prevalência dos comportamentos de vitimização e perpetração dos adolescentes portugueses, bem como os comportamentos encetados pelos encarregados de educação face aos media digitais e padrões de comportamento dos seus educandos.
 Serão incluídos no estudo adolescentes de ambos os sexos entre os doze e os dezasseis anos de idade, de escolas do ensino basico e secundário de todo o país, assim como os seus encarregados de educação.
 A participação no estudo consistirá no preenchimento pelos alunos e pelos seus encarregados de educação de um questionário, no qual serão apostas as iniciais do nome do adolescente, e na realização de uma discussão com alguns dos alunos.
@@ -116,7 +116,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento dos titulares dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Os próprios menores devem ser ouvidos, e prestar o seu consentimento atendendo à sua idade e maturidade. O estudo deve ter em conta o superior interesse da criança.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n° 1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Filipa da Silva Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre o tema "Ciberstalking: Comportamento e atitudes na adolescência".
 Categoria de Dados pessoais tratados: iniciais do nome, sexo, idade, escolaridade, país onde nasceu, hábitos de utilização de media digitais, segurança on-line, supervisão, perceção do uso dos media, escala de avaliação de ciberstalking e voz.
 Entidades a quem podem ser comunicados: Não há.

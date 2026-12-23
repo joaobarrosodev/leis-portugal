@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:66267
 title: Autorização da CNPD n.º 5974/2014
 short_title: null
-summary: Isabel Maria da Costa Soares — Estudo observacional sobre o desenvolvimento emocional e de autorregulação em crianças
-  prematuras e a qualidade da interação mãe-criança.
+summary: '[nome] — Estudo observacional sobre o desenvolvimento emocional e de autorregulação em crianças prematuras e a qualidade
+  da interação mãe-criança.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Maria da Costa Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º 489/2014 1 Je
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 5974 12014 1.
-Pedido 1.1. Isabel Maria Costa Soares, professora catedrática na Escola de Psicologia da
+[nome], professora catedrática na Escola de Psicologia da
 Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo observacional que tem por objetivo avaliar o desenvolvimento emocional e de autorregulação em crianças prematuras, bem como a qualidade da interação mãe-criança.
 O estudo será realizado com crianças entre os 4 e os 5 anos de idade, nascidas prematuramente (37 semanas de gestação), e as respetivas mães, com os seguintes objetivos específicos: (i) examinar se a relação entre fatores de stress diários e as dificuldades de regulação da mãe na interação com a criança nascida prematura é moderada pela presença de genes plásticos na mãe; (ii) explorar se as relações entre as competências de regulação materna e a autorregulação e representação de vinculação na criança nascida prematura são moderadas pela presença de genes plásticos na criança; (iii) avaliar marcadores epigenéticos na criança nascida prematura, em particular padrões de metilação em genes de interesse (i.e., gene da oxitocina e do seu recetor e gene do recetor dos glucocorticoides) que possam estar associados à prematuridade, e que ajudem a explicar a qualidade da vinculação, bem como as competências de autorregulação na criança.
 1.2.
@@ -166,7 +166,7 @@ Sublinha-se que as amostras colhidas para um propósito científico específico 
 Tendo em conta que a recolha do material biológico será efetuada mediante a existência de consentimento expresso dos titulares e seus representantes legais, considerando ainda a confidencialidade do tratamento e as medidas de segurança referidas no formulário de notificação, designadamente os controlos a que se reporta o artigo 15° da LPD, a CNPD admite o tratamento dos supracitados dados genéticos.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, e da Lei n.º 12/2005, de 26 de janeiro, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Isabel Maria da Costa Soares
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o desenvolvimento emocional e de autorregulação em crianças prematuras e a qualidade da interação mãe-criança.
 Categoria de dados pessoais tratados: a) Dados relativos aos pais: imagem da mãe, idade dos pais, grau de escolaridade, estado civil, número de filhos e profissão; b)
 Dados relativos à criança: imagem, idade, data de nascimento, posição na fratria, se já

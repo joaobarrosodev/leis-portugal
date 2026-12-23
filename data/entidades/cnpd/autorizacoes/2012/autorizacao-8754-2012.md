@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48944
 title: Autorização da CNPD n.º 8754/2012
 short_title: null
-summary: FERNANDO MANUEL PINTO FERREIRA DOMINGOS — Prescrição Eletrónica
+summary: '[nome] — Prescrição Eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO MANUEL PINTO FERREIRA DOMINGOS'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMISSÃONACIONAL
 DEPROTECÇÃO DEDADOS
 AUTORIZAÇÃO N°
 I. Pedidodeautorização
-Fernando Manuel Pinto Ferreira Domingos notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação noprocesso clínico eletrónico detoda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações emtodos ossectores eetapas deatendimento doutente, nasquais seincluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação noprocesso clínico eletrónico detoda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações emtodos ossectores eetapas deatendimento doutente, nasquais seincluem:
 a) Registoclínico;
 b) Prescrição medicamentosa atravésdereceitaeletrónica;
 c) Gestão deconsultas;
@@ -140,7 +140,7 @@ III. Decisão
 Deste modo, aCNPD autoriza otratamento dedados- cf. n.o2,en.04doartigo 7.°,aI.
 a)do n.o1do 28.°, aI.b)don.o1do23.° eart.30° da Lein.o67/98, de 26 de Outubro-com ascondições acima referidas.
 Termos dotratamento:
-1.Responsável: Fernando Manuel Pinto Ferreira Domingos 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
+1.Responsável: [nome] 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
 SI/Passaporte/Carta deCondução, NIF, n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobreos medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados demarcação deconsultas edefaturação.
 3. Finalidade: Gestão doprocesso clínico eprescrição medicamentosa eletrónica.
 4. Entidades aquem podem sertransmitidos:

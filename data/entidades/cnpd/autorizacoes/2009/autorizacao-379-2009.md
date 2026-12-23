@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14119
 title: Autorização da CNPD n.º 379/2009
 short_title: null
-summary: JOSÉ DINIZ — ensaio clinico - Protocolo GEN205
+summary: '[nome] — ensaio clinico - Protocolo GEN205'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ DINIZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

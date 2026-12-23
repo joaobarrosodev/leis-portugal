@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19735-1931-525860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19735-1931-525860
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/11000/08530853.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:08:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 014ec8e2030bc8711d5152266306fe9ea17a952fb2980b12fb98923fc3ac8a2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:08:27Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19735
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/11000/08530853.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/11000/08530853.pdf)
+
+Não permitindo o artigo 3.º do decreto n.º 11:462, de -23 de Janeiro de 1926, que regulamenta o estabelecimento e exploração das instalações eléctricas em casas de espectáculos, a distribuição de energia eléctrica em. alta tensão; - - Do
+
+Atendendo a que a técnica: actual da cinematografia
+
+858. - sónora e. dos reclames luminosos. ntiliza corrente de alta tensão, embora com fracas potências”;
+
+Convindo fixar as condições de segurança a que devem satisfazer 0. estabelecimento e a exploração destas instalações;
+
+- Considerando que a disposição do citado artigo 8.º do decreto n.º 11:462 tinha por fim impedir o abuso que “ então se esboçcava de distribuir energia de alta tensão pata a iluminação geral das casas de espectáculos ;
+
+Considerando o que propõe a Inspecção Geral dos Espectáculos e a Direcção dos Serviços Eléctricos ;
+
+Ouvido o Conselho Superior de Electricidade ;
+
+Usando da faculdade que me confere 0 n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1,º do decreto. n.º 15:331, de 9 de Abril de 1928:
+
+Hei por bem, sob proposta dos Ministros do Interior e do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º E permitido o emprêgo de energia eléctrica em alta tensão nas casas de espectáculos quando a sua instalação satisfaça às prescrições gerais do regulamento de segurança para a montagem de instalações eléctricas com correntes fortes e às especiais seguintes:.
+
+1.º Os receptores em que fôr utilizada a energia de alta tensão devem estar fora do alcance do público ;
+
+2.º Os transformadores elevadores e os aparelhos acessórios dos circuitos sob alta tensão devem ficar inacessíveis, encerrados em caixas metálicas cuja abertura seja impossível sem que, por meio apropriado, se interrompam os circuitos. de modo a anular as correntes de alta tensão. Os transformadores devem ser colocados na imediata vizinhança dos aparelhos utilizadores ; o "8.2 Todas as peças metálicas de protecção dos aparelhos e circuitos sob alta tensão, e todas as estruturas que a sustentam, devem estar ligadas à terra por cabo de cobre de secção não inferior a 10 milímetros quadrados, isolados a cauchu e protegidos nos locais onde haja a, . recear deteriorações mecânicas;
+
+4.2 A resistência de terra não deve ser superior à 10 ohms; os - 52 A corrente de alta tensão deve ser anulada, por “interrupção dos circuitos de baixa. tensão, quando fôr feita a manobra do inversor de socorro, ou por manobra de um interruptor de segurança acessível, em caso de sinistro, ao pessoal dos serviços de socorros públicos:
+
+Art. 2.º Fica revogada a legislação em contrário é nomeadamente o artigo 8.º do decreto n.º 11:462, de 22 de Janeiro de 1926..
+
+O Presidente do Ministério e os Ministros do Interior; da Justiça, das Finanças, do Comércio e Comunicações “e da Instrução Pública assim o tenhâm entendido e façam executar. — Paços do Govêrno da República, 12 de Maio de 1981.-— AxtóNiO ÓSCAR DE FRAGOSO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio = António de Oliveira Salazar — João Antunes Guimarães — Gustavo Cordeiro Ramos.

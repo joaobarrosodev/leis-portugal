@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21910-1932-597114
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21910-1932-597114
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/27700/22932294.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:50:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 913f5563f7baba208be79ef5dd38e7777ef615e189721b1cb09231ab2a39ad33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:50:39Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21910
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27700/22932294.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27700/22932294.pdf)
+
+Tendo-se reconhecido que a forma estabelecida pelo artigo 2.º e respectivo parágrafo do decreto n.º 13:051, de 18 de Janeiro de 1927, para o licenciamento dos fornos de padaria é causa de inconvenientes e demoras para os serviços e transtornos para os interessados ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórçga do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo único. É modificado o artigo 2.º do decreto n:º 13:051, de 18 de Janeiro de 1927, nos termos abaixo mencionados, com o adicionamento de mais um parágrafo :
+
+Artigo 2.º O licenciamento, pela Inspecção Técnica das Indústrias e Comércio Agrícolas, das padarias com forno, a que se refere o artigo anterior, só. será permitido depois da apresentação do respectivo alvará para o fórno, passado pela Direcção Geral das Indústrias.
+
+§ 1.º Quando se trate de novos fornos, construidos ao abrigo do & 1.º do artigo 1.º do decreto n.º 20:407, de 20 de Outubro de 1931, ou nos termos do artigo 5.º do decreto n.º 17:406, de 1 de Outubro de 1929, o alvará só será concedido mediante a aprovação de construção de nova padaria, ou de novo forno, concedido pela Inspecção Técnica das Indústrias e Comércio Agrícolas.
+
+8 2.º Para conveniente execução dêste artigo a Direcção Geral das Indústrias enviará sempre à Inspecção Técnica das Indústrias e Comércio Agrícolas nota dos alvarás para fornos de padaria, logo que estas licenças forem concedidas.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento 6 execução do presente decreto com fórça
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

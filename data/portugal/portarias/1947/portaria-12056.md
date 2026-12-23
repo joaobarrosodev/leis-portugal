@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12056-1947-638489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12056-1947-638489
+  content_url: https://files.diariodarepublica.pt/1s/1947/10/23100/09660966.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 219625a1736ab835f99e1c623802e32be8e5d8f887da094bc4b790e5a908dae5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:42Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12056
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23100/09660966.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23100/09660966.pdf)
+
+Reconhecendo-se à conveniência de fixar as características técnicas dos automóveis de aluguer para serviço de instrução : A
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, que se observe o seguinte:
+
+1.º Só poderão ser averbados para serviço de aluguer em regime de instrução os veículos automóveis que satisfaçam às seguintes condições técnicas :
+
+A) Motociclos:
+
+Os motociclos simples devem ter cilindrada não inferior a 250 ce. e. e os motociclos com esrro lateral eilindrada não inferior a 350 c. c.
+
+B) Automóveis:
+
+Os automóveis devem ter travão de mão ao alcance do instrutor e comando duplo para o travão de pé, engate e acelerador e limpa-vidros duplo. '
+
+Os veículos deverão possuir uma chapa com a palavra «Instrução», em letras pretas sobre fundo branco, à frente o à retaguarda, e com dimensões de 0",46><0",10, sendo a altura das letras de 70 milímetros e a largura de 45 milímetros, a espessura uniforme do traço de 10 - milímetros e o espaço livre entre as letras de 5 milímetros.
+
+Os automóveis de passageiros devem ser de caixa fechada e ter uma lotação mínima de vinte e oito Ingares os de tipo pesado e de quatro lugares, incluindo o condutor, os de tipo ligeiro.
+
+Os automóveis pesados de carga devem ter cabina fechada e uma lotação mínima de livrete de 3:500 quilogramas.
+
+2.º Para os veículos averbados actualmente em serviço de instrução que não obedeçam às condições tócnicas fixadas no n.º 1.º não serão autorizadas transferências de propriedade mantendo o mesmo serviço. .
+
+3.º Nos livretes dos carros de instrução deverá ,substituir-se o averbamento de «Aluguer-instrução» por «Instrução».
+
+Ministério das Comunicações, 4 de Outubro de 1947. — O Ministro das Comunicações, Manuel Gomes de Aratjo.

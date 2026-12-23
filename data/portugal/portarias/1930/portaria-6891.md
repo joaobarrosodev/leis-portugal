@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6891-1930-659322
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6891-1930-659322
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/18700/16491649.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:16:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 818459f07707f5076c6feb0f7f7251b3506e6b7760fa4aac0ae9f7ec448db6cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:16:03Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6891
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/18700/16491649.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/18700/16491649.pdf)
+
+Tendo transitado para a Direcção Geral do Trabalho, pelo decreto n.º 9:277, de 7 de Dezembro de 1923, os serviços que competiam à Direcção Geral de Saúde, para execução das disposições sôbre os estabelecimentos em que se manipulam, armazenam ou vendem substâncias ou corpos explosivos, de que trata o regulamento aprovado por decreto n.º 2:241, de 29 de Fevereiro de 1916; .
+
+Tendo passado para a Direcção Geral das Indústrias, pelo decreto n.º 11:267, de 25 de Novembro de 1925, todos os serviços e atribuições que competiam à extinta Direcção Geral do Trabalho; e
+
+Tendo assim transitado para o Ministério do Comércio e Comunicações, ao qual a Direcção Geral das Indús- trias pertênce, as referidas atribuições ;
+
+Continuando alguns interessados a instruir os seus requerimentos com o documento justificativo de haverem efectuado os seus depósitos provisórios à ordem do Ministério do Interior, baseando-se no disposto nos artigos 9.º a 12.º:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que seja esclarecido - que todas as disposições e atribuições que se referiam ou competiam ao Ministério do Interior pelo regulamento sôbre substâncias explosivas, aprovado por decreto n.º 2:241, de 29 de Fevereiro de 1916, relativamente a depósito e levantamento de: cauções, pertencem ao Ministério do Comércio e Comunicações, por intermédio da Direcção Geral das Indústrias.
+
+Paços do Govêrno da República, 6 de Agosto de 1980. — O: Ministro do Comércio'e Comunicações, Jod Antunes Guimarães. ,

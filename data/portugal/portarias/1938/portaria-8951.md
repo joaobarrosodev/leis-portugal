@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8951-1938-230151
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8951-1938-230151
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06300/05770577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:43:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 780e3172e16584ea048b5f541a1bc07fcb25419237dd449a5eaf3303d94722d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:43:31Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06300/05770577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06300/05770577.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, nos termos do § único do artigo 61.º do decreto n.º 28:211, de 23 de Novembro de 1937 (Estaínto dos Oficiais da Armada), adoptar as seguintes letras para indicar a habilitação com cursos não mencionados no artigo 61.º do mesmo decreto:
+
+(1. M. P.) para o curso de instrutor de metralhadoras pesadas ; |
+
+(1. 1.) para o curso de instrutor de infantaria;
+
+(T. Esg.) para o curso de instrutor de esgrima;
+
+([. E.) para o curso de instrutor de educação física; (G. F.) para o curso de gases e fumos;
+
+O. À.) para o curso de observador aeronáutico;
+
+« O.) para o curso de motores de combustão interna.
+
+Ministério da Marinha, 18 de Março de 1938.-— O Ministro da Marinha, Manuel Ortins de Bettencourt.

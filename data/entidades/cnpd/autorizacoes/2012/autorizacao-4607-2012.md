@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44760
 title: Autorização da CNPD n.º 4607/2012
 short_title: null
-summary: Catarina de Sousa Certal Martins — Estudo observacional com finalidades académicas
+summary: '[nome] — Estudo observacional com finalidades académicas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina de Sousa Certal Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 15032/2011
 AUTORIZAÇÃO N.° 4607 12012 1. Do Pedido
-Catarina de Sousa Certal Martins, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Educação pelos pares para a sustentabilidade sócio-cultural: uma investigação centrada na prevenção do VIH/SIDA em alunos do 8.º ano de escolaridade".
 O estudo visa desenvolver, implementar e avaliar um programa de educação pelos pares orientado para a ação na prevenção do VIH/Sida.
 Após a validação do questionário num estudo piloto, a participação no estudo consiste no preenchimento de um questionário sobre os lideres de opinião, no qual é pedido que se identifiquem pelo nome e turma, os quatro colegas que são líderes de opinião.
@@ -118,7 +118,7 @@ III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Catarina de Sousa Certal Martins
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre a "Educação pelos pares para a sustentabilidade sócio-cultural: uma investigação centrada na prevenção do VIH/SIDA em alunos do 8.° ano de escolaridade".
 Categoria de Dados pessoais tratados: sexo, idade, elenco dos pares líderes de opinião.
 Entidades a quem podem ser comunicados: Não há.

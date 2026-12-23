@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21122-1932-523847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21122-1932-523847
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/09200/06740674.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:02:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fab798817b1b6577a0f697fbeb9306356932c743d832d8a24dead5d519a58c3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:02:43Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/09200/06740674.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/09200/06740674.pdf)
+
+Considerando que o n.º 1.º do artigo 46.º da Convenção Postal Universal autoriza a franquia das correspondências por meio de impressão de máquinas de franquiar;
+
+Considerando que uma grande parte dos países da Europa tem aproveitado essa faculdade e que algumas emprêsas de maior importância no nosso País têm reclamado o uso de máquinas para franquiarem as suas correspondências;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928:
+
+Hei por bem, sob proposta do Ministro do Comércio o Comunicações, decretar 0 seguinte:
+
+Artigo 1.º E permitido o uso de máquinas de franquiar correspondência postal tanto nacional como internacional.
+
+Art. 2.º Em harmonia com as disposições da Convenção Postal Internacional, as máquinas só poderão funcionar sob a fiscalização imediata da Administração Geral dos Correios e Telégrafos, pela forma que fôr prescrita no regulamento respectivo.
+
+Art. 2.º Ao Ministro do Comércio o Comunicações compete a escolha do tipo ou tipos de máquinas a adoptar, sob proposta da Administração Geral dos Correios e Telógrafos, bem como a aprovação do regulamento para execução dêste decreto.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da * República, 18 de Abril de 1932. —Axtónio ÓscaR DE
+
+Fragoso CarmoNa — João Antunes Guimaráis.
+
+Direcção Geral de Minas e Serviços Geológicos

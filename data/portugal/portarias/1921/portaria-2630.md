@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2630-1921-361689
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2630-1921-361689
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03600/01510152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5cb57535bfece067b89b73f1d2aaa415bd3771bd7ae157ce0730687be35d9722
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:47Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2630
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01510152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01510152.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 5:782, de 10 de Maio de 1919, e ao abrigo do disposto no artigo 2.º do decreto-lei n.º 5:174, de 26 de Fevereiro do mesmo ano, manda o CGovêrno da República Portuguesa, pelo Ministro do Trabalho:
+
+1.º Que, pela verba destinada, no artigo 33.º, capítulo 15.º, do orçamento de despesa extraordinária do Ministério do Trabalho, para o corrente ano económico, ao pagamento de subsídios e despesas de materiais e ontras relativas à crise de trabalho, sejam concedidos os seguintes subsídios :
+
+Câmara Municipal da Pampilhosa da
+
+Serra :
+
+Para reparações:no cemitério . . . +... 500800 e
+
+Junta da freguesia do Casal do Ermio
+
+(concelho da Lousã): :
+
+Para conclusão do cemitério ...: ... 500800
+
+Junta da freguesia de Miranda do Corvo
+
+(concelho de Miranda do Corvo):
+
+Para reparações de pavimentos no lugar de
+
+-. Espinho... cce er aa 500800
+
+Junta da freguesia de Ervedal da Beira
+
+(concelho de Oliveira do Hospital):
+
+Para exploração de águas e construção de uma fonte na povoação de Vila Franca. . 2.000$00
+
+Junta da freguesia de Lagares da Beira
+
+(concelho de Oliveira do Hospital):
+
+Para obras de exploração de águas e construção de uma fonte no sítio da Feira - 1.000$00
+
+Total ......c... 4.500$00 2.º Que as referidas importâncias sejam processadas pela Repartição da Secretaria Geral do Ministério do Trabalho, nos termos da portaria n.º 1:796, de 27 do referido mês de Maio.
+
+3.º Que sejam remetidos mensalmente à 11.º Repartição da Direcção Geral da Contabilidade Pública os documentos justificativos da aplicação das importâncias dos mencionados subsídios.
+
+Paços do Govêrno da República, 19 de Fevereiro de 1921. — O Ministro do Trabalho, José Domingues dos Santos.

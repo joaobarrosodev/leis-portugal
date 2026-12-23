@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25439
 title: Autorização da CNPD n.º 4260/2010
 short_title: null
-summary: FARMÁCIA MOTA DE DRA. MARIA IRENE DE J.MOTA — Videovigilância - Farmácia - Estrada Nacional - Meirinhas em Pombal
+summary: FARMÁCIA MOTA DE DRA. [nome] — Videovigilância - Farmácia - [morada]
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA MOTA DE DRA. MARIA IRENE DE J.MOTA'
+- 'Entidade: FARMÁCIA MOTA DE DRA. [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 2688/10
 AUTORIZAÇÃO N.º 4260 12010
 I. O Pedido
-A Farmácia Mota da Dra. Maria Irene de J. Mota, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada Nacional, n.°1, Meirinhas em Pombal.
+A [nome], veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 8 câmaras que abrangem as seguintes áreas: zona de atendimento, sala de atendimento personalizado/cuidados farmacêuticos, zona das gavetas dos medicamentos, laboratório e zona de recepção de encomendas.
 II. Análise
@@ -114,7 +114,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Farmácia Mota da Dra. Maria Irene de J. Mota.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres:

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/820-1916-258697
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/820-1916-258697
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23000/10361037.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d466f268312c724e555f0fd17bdb30d2f8ed2c3a17044828db278e26817d7eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:51Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 820
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23000/10361037.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23000/10361037.pdf)
+
+Tendo sido suspensa, por portaria de 26 de Agosto de 1910, a execução do decreto de 27 de Agosto de 1909, que aprovou o plano de arborização e exploração das matas do Sobral, Braçal e Cabeça Gorda, sujeitas, por utilidade pública, 20 regime -florestal parcial, por decreto da mesma data, até que fôsse definitivamente resolvido, pelo Poder Judicial, a questão que se suscitara entre a Câmara Municipal da Lousã e a Junta de Paróquia de Serpins, sôbre a posse de parte daquelas matas;
+
+Tendo em vista que a resolução daquele pleito tem demorado mais do que se supusera;
+
+Considerando que, tendo sido reconhecido de utilidade pública a inclusão no regime florestal parcial das referidas matas, por da sua arborização e boa exploração depender a correcção do regime das águas do Rio Ceira, que, atravessando terrenos de fácil desagregação, acarreta no seu caudal numerosos detritos que muito contribuem para o assoreamento do Mondego, de forma alguma convêm sobrestar por mais tempo, na execução do referido plano de arborização e exploração;
+
+Atendendo a que, reconhecidos que venham a ser os direitos que a referida Junta de Paróquia de Serpins
+
+Dm Le O DLL LL LIDOS DLL DAS Dr possa, porventura, ter à parte das referidas matas, sempre será tempo de os atender:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Fomento, que fique sem efeito a portaria de 26 de Agosto de 1910, e se dê imediato cumprimento ao plano de arborização e de exploração das matas do Sobrai, Braçal e Cabeça Gorda, sitas no distrito de Coimbra, concelho e comarea de Lousã, freguesia de Serpins, como foi determinado pelo deereto de 27 de Agosto de 1909.
+
+Paços do Govêrno da República, 15 de Novembro de 1916. — O Ministro do Fomento, Francisco José Fernandes Custa.

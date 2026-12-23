@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2070-1919-350082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2070-1919-350082
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/23700/24262426.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: afb67f462ddae8105efbe4ced4e304a7c2ba9a6b19cd8e5b19bacb12c4ceb209
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:56Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23700/24262426.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23700/24262426.pdf)
+
+Tendo so reconhecido na prática quo o prazo determinado pela portaria do 21 .de Ontubro do 1915, para a remessa das cópias das contas é orçamontos das instituições do assistência do país, é insuficienté por às- Juntas Gerais do Distrito não terem ainda aprovado vs orçãmentos relativos ao ano céonómico quo corre, até 31 do Ontubro: manda o Govêrno da República Portuguesa, pelo Ministro do *frabalho, que todas as instituições de assistôncia do país façam, até o fim do mês de Dezembro do cada ano, a remessa. a. quo-são obrigadas pelo artigo 3.º do decreto de 27 de Janeiro de 1914, a qual deverá ser feita dircectamento à Direcção dos Serviços de Inspecção, Estatistica o Cadastro da Assistência, do Institnto de Seguros Sociais Obrigatórios e do Providência Geral.
+
+Paços do Gov êrno da República, 20 do Novembro de 1919. — O Ministro do Trabalho, José Doming ques dos Santos.

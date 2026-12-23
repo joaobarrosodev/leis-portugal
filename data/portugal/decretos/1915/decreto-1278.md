@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1278-1915-284479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1278-1915-284479
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/01300/01050105.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc606c687b9b05aea5fa5bc5b5b2f89b6305d63b5a980efede174879d4440bc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:51Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1278
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01300/01050105.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01300/01050105.pdf)
+
+Sob proposta do Ministro das Finanças e de harmonia com o disposto no artigo 4.º da lei de 29 de Abril de 1913: hei por bem decretar, tendo ouvido o Conselho de Ministros, que no Mihistério das Finanças, guardadas as prescrições consignadas no artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, seja aberto um crédito especial da quantia de 3.376$63, devidamente registado na e Direcção Geral da Contabilidade Pública, correspondente à receita cobrada na' Delegação da Alfândega do Pórto em Viana do Castelo, nos meses de Julho a Novembro de 1914, e que, nos termos do artigo 2.º da lei n.º 216, de 30 de Junho de 1914, compete à Junta Autónoma das Obras de Viana, devendo a referida importância ser inserita no capítulo 5.º, artigo 22.º do orçamento de 1914-1915, sob a rubrica de «Junta Autónoma das Obras do Porto de Viana e do Rio Lima, nos termos do artigo 2.º da lei n.º 216, de 30 de Julho de. 19142.
+
+O Conselho Superior da Administração Financeira do Estado julgou êste crédito nos termos legais de ser decretado. '
+
+O Presidente do Ministério e Ministro da Marinha e os Ministros de todas as Repartições assim o tenham . entendido e façam executar. Dado nos Paços do Govêrno da República, em 2, e publicado em 18 de Janeiro de 1915. — Manuel de Arriaga— Vitor Hugo de Azevedo Coutinho — Alexandre Braga — José Maria Vilhena Barbosa de Magalhães — Álvaro de Castro — Joaquim Basilio Cerveira e Sousa de Albuquerque e Castro — Augusto Soares — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Frederico Antônio Ferreira de Simas.

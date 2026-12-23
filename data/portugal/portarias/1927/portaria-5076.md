@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5076-1927-677414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5076-1927-677414
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/24900/21832184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83ef9c56577626fa552b2975afaa634ac098634d51fe740b1cb476ef249ab49e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:33Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24900/21832184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24900/21832184.pdf)
+
+Sendo indispensável determinar as entidades que devom servir de delegado do Procurador da República e de coritador e distribuidor no juízo criminal e das transgressões da comarca de Coimbra, criado pelo § 4.º do artigo 6.º do Estatuto Judiciário; e
+
+Considerando que no § 3.º do artigo 201.º do mesmo Estatuto se determina quo nas comarcas onde houver só um juízo civel e um juízo criminal servirá um delegado junto dos dois juízos;
+
+Considerando que na comarca de Coimbra existem dois juízos cíveis (citado § 4.º do artigo 6.º do Estatuto), funcionando um delegado do Procurador da República junto de cada um dôles;
+
+Considerando que ao juízo criminal e das transgressões de Coimbra não foi atribuido contador e distribui. dor privativo (tabela anexa ao decreto n.º 13:917, de 17 de Julho de 1927); e
+
+Atendendo à proposta do Consclheiro Presidente da Relação de Coimbra:
+
+Manda o Govêrno da Ropública Portuguesa, pelo Ministro da Justiça e dos Cultos, que as atribuições de delegado do Procurador da República o de contador e distribuidor judicial do juízo eriminal e das transgressõos da comarca de Coimbra sejam exercidas pelos das duas varas cíveis da mesma comarca, alternadamente e por turnos mensais, sendo o primeiro turno constituído pelo delegado do Procurador da República e pelo contador e distribuidor da 1.º vara e findando em 30 do corrente mês de Novembro.
+
+Paços do Govêrno da República, 10 de Novembro de ' 1927. — 0 Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.
+
+” Di 2 o ce]
+
+Administração e Inspecção Geral das Prisões

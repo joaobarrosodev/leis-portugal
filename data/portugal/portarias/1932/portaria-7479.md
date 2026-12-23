@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7479-1932-597485
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7479-1932-597485
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/28600/23872387.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:14:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 523165954a4232730ccb930a1fa25b8ec5f6a46e0f3592429b2193297ccc271b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:14:43Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28600/23872387.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28600/23872387.pdf)
+
+Estabelece o regulamento aprovado por decreto n.º 20:365, de 3 de Outubro de 1931, e decreto n.º 20:442, de 20 de Outubro de 1931, imposto de tonelagem para navios de passageiros inferior ao que é aplicado aos navios de carga. A simples interpretação dos papéis de bordo nem sempre é suficiente para a aplicação de um critério justo, por isso que tais documentos não obedecem a legislação uniforme, podendo daí resultar o contra-senso de ser considerado de passageiros o navio que à face da nossa legislação não altançaria tal classificação. Oferecer-se-ia assim à navegação nacional de navios de carga a absurda situação de ter maiores impostos em portos portugueses do que navios estrangeiros, considerados de passageiros pelas respectivas autoridades, que à face da nossa lei seriam simplesmente tratados como navios de carga.
+
+Nestas condições:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros das Finanças e da Marinha, que sejam considerados navios de passageiros, para efeito de pagamento de taxas e impostos, os que satisfaçam às condições estabelecidas para o transporte de mais de doze passageiros, quer na lei interna, quer na Convenção Internacio-nal para a salvaguarda da vida humana no mar (1929), quando se trate de condições comuns, ou só na lei interna, quando haja que apreciar preceitos excluídos da
+
+Convenção. A autoridade aduaneira ou a maritima servir-
+
+-se-ão, em geral, para a classificação de navios de passageiros, dos certificados em vigor existentes a bordo, e recorrerão, nos casos de dúvida, ao parecer da Direcção da Marinha Mercante, que será em todos os casos definitivo, dêle não podendo haver recurso. O procedimento das autoridades aduaneira e marítima deve ter em vista critério uniforme para navios nacionais e estrangeiros, por forma a se evitar que navios estrangoiros tenham menores imposições marítimas do que navios nacionais em idênticas condições.
+
+Paços do Govêrno da República, 2 de Dezembro de
+
+1932. - O Ministro das Finanças, António de Oliveira
+
+Salazar. —O Ministro da Marinha, Aníbal de Mesquita
+
+Guimardis.
+
+Imprensa Nacroxat DE LIBBOA

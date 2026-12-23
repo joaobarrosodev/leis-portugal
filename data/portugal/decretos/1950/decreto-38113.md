@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38113-1950-489203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38113-1950-489203
+  content_url: https://files.diariodarepublica.pt/1s/1950/12/26700/13571357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 388893f2cfddc4877d3fc23da4e35e1517d24efa86936bc1d6a250dcff4e4471
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:37Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/26700/13571357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/26700/13571357.pdf)
+
+Tornando-se necessário elaborar contrato para a coustrução e fornecimento de uma vedeta para transporte de pessoal militar e civil;
+
+Com fundamento no § único do artigo 4.º do Decreto-Lei n.º 27:03, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo q seguinte:
+
+Artigo único. É autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Direcçãodos Serviços Marítimos, a celebrar contrato com a firma Sociedade Argibay de Construções Navais, L.ºº, para construção e formecimento de uma vedeta para transporte de pessoal militar e civil, cujos encargos, no montante de 3:382.000$, serão satisfeitos pela seguinte forma: 845.500$ no ano económico de 1950, pela verba da despesa extraordinária destinada a «Aquisição de navios de guerra e outras embarcações, armamento e equipamento para navios, torpedos, aquisição e fabrico de minas, munições e material de defesa anti-submarina e radiotelegráfico; aquisição, instalação e transformação de radiofaróis, de faróis marítimos e aeromarítimos e de sinais sonoros, material de balizagem, incluindo as despesas com missões de estudo e fiscalização, transporte e direitos alfandegários, aquisição de terrenos, construções e indispensíveis instalações dos serviços, compreendendo a aquisição do respectivo material», do orçamento do Ministério da Marinha; 2:530.500$ no ano económico de 1951, pela verba que no respectivo orçamento corresponder àquela. |
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Dezembro de 1950. — Axtóxio Óscar DE FRAGOSO CARMONA — Antómo de Oliveira Salazar — Artur Aguedo de Oliveira — Américo Deus Rodrigues Thomaz.

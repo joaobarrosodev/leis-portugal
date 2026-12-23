@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68531
 title: Autorização da CNPD n.º 8149/2014
 short_title: null
-summary: Maria Ana de Carvalho Veríssimo — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Ana de Carvalho Veríssimo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 8149 /2014
 I. Pedido
-Maria Ana de Carvalho Veríssimo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito da sua tese de Mestrado Integrado em Medicina Dentária denominado " Avaliação do Síndrome de Burnout numa População Médica".
 Uma das consequências do stress laboral é a síndrome de Burnout, conceito tridimensional caracterizado por exaustão emocional, despersonalização e baixa realização pessoal e que identifica problemas de ordem física e psicológica dos profissionais que oferecem serviços assistenciais.
 Assim, o objectivo principal do estudo consiste em conhecer as alterações motivadas pelo exercício da Medicina em diferentes especialidades
@@ -120,7 +120,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Ana de Carvalho Veríssimo;
+Responsável pelo tratamento: [nome];
 Finalidade: um estudo de Mestrado Integrado denominado " Avaliação do Síndrome de
 Burnout numa População Médica";
 Categoria de Dados pessoais tratados: estado civil; número de filhos; prática de exercício físico; especialidade; número de anos de exercício da profissão; número de horas de trabalho por semana; número de locais de trabalho por dia; serviços de urgência; Maslach burnout Inventory-general Survey, frequência de sintomas associados à síndrome;

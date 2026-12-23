@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10451-1925-246798
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10451-1925-246798
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/00900/00460046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 905fde7959302ec189956fcf47639e43b6c83b82e8ca8a8e8923f11594f11303
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:44Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00900/00460046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00900/00460046.pdf)
+
+Atendendo à impossibilidade de bem se regularizarem os serviços dependentes da Direcção Geral do Ensino Primário e Normal dentro dos escassos organismos em que actualmente se executam ;
+
+Considerando que, sem novos encargos para o Estado, se pode melhorar a organização que ora existe para à execução dêsses serviços;
+
+Usando da faculdade que me confere o n.º 8.º do axtigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º Os serviços referentes às Escolas Normais Primárias, Escolas Primárias Superiores é Escolas Móveis. actualmente a cargo da 1.º Repartição da Direcção Geral do Ensino Primário e Normal, passam a ser 6xecutados por uma 3.º Repartição da mesma Direcção Geral.
+
+§ único. Esta Repartição é organizada com pessoal actualmente existente no Ministério da Instrução Pública, sem' novos encargos para o Estado.
+
+Art. 2.º fisto decreto entra imediatamento em vigor é rovoga a legislação em contrário.
+
+O Ministro da Instrução Pública assim 0 tenha entendido e faça executar. Paços do Govêrno da República, 13 de Janeiro do 1925. — MANUEL TEIXEIRA GOMES — Antônio Joaquim de Sousa Júnior.

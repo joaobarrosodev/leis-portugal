@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2930-1917-227854
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2930-1917-227854
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/00500/00290030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d623e0a9f1b9c1b7d39aa6d095ac498b00b3613a4338133bf499ec254d825105
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:05Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00500/00290030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00500/00290030.pdf)
+
+“Pela lei n.º 598, de 12 do Junho de 1916, foi determinado que com o pessoal em sorviço na Escola Elementar de Comércio de Ferreira Borges, à data da promulgação da citada lei, descrito no capítulo 6.º, artigos 61.º e 64.º do orçamento do Ministério de Instrução Pública, fósse constituído o quadro efectivo do pessoal menor da mesma Escola.
+
+Reconhecendo-se, porêm, pelo respectivo processo organizado pelo Ministério de Instrução Pública e apresentado em Conselho do Ministros, a inexequibilidade da referida lei sem aumento de despesa, e não havendo disponibilidades orçamentais que permitam o reforço da verba consignada para a constituição do referido quadro: hei por bem decretar, sob proposta do Ministro das Finanças e com fundamento no artigo 2.º da lei do lô de Março de 1913, que a execução da lei n.º 593, de 12 de Junho do 1916, fique suspensa até ulterior resolução do Congresso da República.
+
+Os Ministros das Finanças o de Instrução Pública assim o tenham entendido e façam executar. Paços do Govêrno da República, 9 de Janeiro de 1917. — BERNARDINO MacHaDO — Afonso Costa — Joaquim Pedro Martins.
+
+Rectificação
+
+No Diário do Govêrno, 1.º série, n.º 112, de 6 do Junho de 1916, na 2.º col. da p. 563, na lin. 14.º, onde se 18: «títulos da dívida flutuante interna», deve ler-se: «títulos da divida fundada interna».
+
+Secretaria Geral.do Ministério das Finanças, 8 de Janeiro de 1917. — O Secretário Geral, M. M. A. da Silva Bruscla. — mote
+
+Direcção Geral das Contribuições e Impostos

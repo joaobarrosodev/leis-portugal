@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12180-1926-162419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12180-1926-162419
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18500/11281129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de9e9fa5edaee3f868b85f69f286017a854ce594a6276c21dfbd63e9f5d18618
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:20Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12180
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18500/11281129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18500/11281129.pdf)
+
+Tornando-se necessário habilitar a Comissão de Viticultura da Região do Douro:a satisfazer os encargos A et tr Ro et metem mesultantes dos serviços que lhe incambem, principalmente os que dizem respeito à fiscalização da produção -e comércio dos vinhos do Pôrto, acrescidos ainda em consegiiência das atribuições que à mesma Comissão foram conferidas pelos diplomas recentemente promulgados, êspecialmente os decretos com fôrça de lei n.º 11:881 e 12:007, respectivamente de 12 e 31 de Julho último, e para cuja execução são insuficientes os recursos de que a mesma Comissão pode dispor nos termos da legislação vigente :
+
+Em nome da Nação, o Govérno da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E a Comissão de Viticultura da Região do Douro autorizada a elevar, até o limite de 1$ por hectolitro de vinho generoso ou comum produzido na região demarcada do Douro e que dela saia com qualquer destino, a taxa de 820 e 810 por hectolitro, respectivamente de vinho generoso e de vinho comum, estabelecida pela lei n.º 881, de 16 de Setembro de 1919.
+
+Art. 2,º À receita por esta forma obtida será destimada aos fins referidos na mesma lei é à execução das "demais atribuições e serviços nela não especificados e que à referida Comissão de Viticultura competem nos termos da legislação actualmente em vigor.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 23 de Agosto de 1926. — António Óscar -de Fragoso Carmona — Manuel Rodrigues Júnior, — João «José Sinel de Cordes — Jaime Afreixo — António Maria "de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa— João Belo—Artur Ricardo Jorge — Felisberto Alves Pedrosa. . DECS SSD DEDE)

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7160-1920-395081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7160-1920-395081
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23800/16241624.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3a3472dc0e3d86ad6b536570990b56800c2772e5c263e7bb462050d43b2a94d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:40Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7160
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23800/16241624.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23800/16241624.pdf)
+
+Sob proposta do Ministro das Finanças, baseada no parecer do Conselho do Serviço Técnico Aduaneiro, que julgou omisso na pata um navio-tanque para depósito de óleos: hei por bem, nos termos do n.º 6.º do artigo 1.º do decreto n.º 4:560, de 8 de Julho de 1918, decretar que seja modificada a redacção dos artigos n.ºº* 406 e 408 da pauta de importação, substituindo no primeiro as palavras «ou de vapor» pelas palavras «e as não especificadas», e no segundo as palavras «de vapor» pelas palavras «não especificadas».
+
+O Ministro das Finanças o faça publicar. Paços do Govêrno da República, 19 de-Novembro de 1920. — An-TÓxIO JOSÉ DE ALMEIDA — Inocêncio Camacho Rodrigues.

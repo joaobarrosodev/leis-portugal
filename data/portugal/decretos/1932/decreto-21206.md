@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21206-1932-557841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21206-1932-557841
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/10500/08110812.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:50:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 412f5c937e7f3182415695cc61814a73c2981b077019ff122da3a637f6eb31f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:50:59Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21206
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10500/08110812.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10500/08110812.pdf)
+
+Tendo em vista o disposto no artigo 10.º do decreto n.º 19:410, de 5 de Março de 1981;
+
+Usando da faculdade que me confere o n.º. 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, do 9 de Abril de 1928, sob proposta do Ministro do Interior:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O artigo 34.º do decreto n.º 15:998, de 3 de Outubro de 1928, passa a ter a seguinto redacção:
+
+Artigo 34.º Em cada estabelecimento de ensino dependente da Direcção Geral de Assistência haverá um conselho escolar composto do director ou directora, que presidirá, do ajudanto dêstes e dos professores em efectivo serviço, quando o seu número seja superior a dois.
+
+Art. 2.º O n.º 1.º do artigo 2.º do decreto n.º 19:904, de 19 de Junho de 1931, fica redigido pela seguinto forma:
+
+1.º Orientar os serviços pedagógicos de harmonia com os programas oficiais dos ensinos e resoluções dos conselhos escolares.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de Maio de 1982. — AnróNIO Óscar DE FRAGUSO CARMONA — Mário Pais de Sousa.
+
+ESLESLDCTCACCACCASO ICAO

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:41927
 title: Autorização da CNPD n.º 1712/2012
 short_title: null
-summary: José Carlos Silva Mendes — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Carlos Silva Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 16456/2011
 AUTORIZAÇÃO N.º (712 12012 1. Do Pedido
-José Carlos Silva Mendes, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre os iFatores determinantes no ajustamento psicológico ao desfiguramento facial: importância da auto-regulação, representação cognitiva, emoções e autoconceito".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre os iFatores determinantes no ajustamento psicológico ao desfiguramento facial: importância da auto-regulação, representação cognitiva, emoções e autoconceito".
 Pretende-se compreender a possível construção de "uma nova identidade" perante um desfiguramento facial adquirido (trauma ou doença), perceber o impacto que tem na vida e o ajustamento a essa identidade.
 O estudo consiste no preenchimento de uma avaliação realizada longitudinalmente onde serão aplicados os instrumentos, Escala de Satisfação com o Suporte Social (ESSS), Inventário
 Clinico de Autoconceito (ICAC), Appearance Schemas Inventory-Revised (ASI-R), Inventário de
@@ -123,7 +123,7 @@ da informação, as quais deverão ser mantidas em local apenas acessível ao ad
 Independentemente das medidas de segurança adoptadas pelo responsável pelo tratamento, é a este que cabe garantir o resultado da efectiva segurança da informação.
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º ° da Lei de Protecção de Dados, autoriza-se o tratamento nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: José Carlos Silva Mendes
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

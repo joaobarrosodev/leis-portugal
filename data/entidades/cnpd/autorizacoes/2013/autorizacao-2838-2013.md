@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:53282
 title: Autorização da CNPD n.º 2838/2013
 short_title: null
-summary: Carlos Alberto da Costa Caldas Ribeiro, Cabeça de casal da Herança de — Videovigilância - Instalações - Centro de
-  Abate VFV Quinta de Funde Vila (Rodoviária de Covas) - Guimarães…
+summary: '[nome], Cabeça de casal da Herança de — Videovigilância - Instalações - Centro de Abate VFV Quinta de Funde Vila
+  (Rodoviária de Covas) - Guimarães…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Alberto da Costa Caldas Ribeiro, Cabeça de casal da Herança de'
+- 'Entidade: [nome], Cabeça de casal da Herança de'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 1979/13
 AUTORIZAÇÃO N° 28 38 12013
-Carlos Alberto da costa Caldas Ribeiro veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Centro de Abate VFV na Quinta de Fundevila (Rodovia de Covas), Apartado 1029 em Guimarães.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Centro de Abate VFV na Quinta de Fundevila (Rodovia de Covas), Apartado 1029 em Guimarães.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras que abrangem as seguintes áreas: exterior do estabelecimento e entrada principal.
 A entidade declara que não existe captação permanente de trabalhadores ou da via pública.
@@ -106,7 +106,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Alberto da costa Caldas Ribeiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Quinta de Fundevila (Rodovia de Covas),

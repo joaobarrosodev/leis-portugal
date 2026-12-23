@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48443
 title: Autorização da CNPD n.º 8119/2012
 short_title: null
-summary: Rui Afonso de Sousa Nunes Castelo — Videovigilância - Instalações - Rua Teresa de Jesus Pereira 18A - Torres Vedras
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Afonso de Sousa Nunes Castelo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 Processo n° 7170/12 Pa
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-AUTORIZAÇÃO N° 8119 12012 1. Rui Afonso de Sousa Nunes Castelo veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Teresa de Jesus Pereira 18 A, 2560-364 Torres Vedras)
+AUTORIZAÇÃO N° 8119 12012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara nos na entrada da loja.
 Não há visualização em tempo real.
@@ -105,10 +105,10 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Rui Afonso de Sousa Nunes Castelo.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
-4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Rua Teresa de Jesus Pereira 18 A, 2560-364 Torres Vedras.
+4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: [morada].
 5. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, deve enviar à autoridade judiciária ou ao (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

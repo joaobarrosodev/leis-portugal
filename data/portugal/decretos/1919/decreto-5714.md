@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5714-1919-274990
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5714-1919-274990
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11301130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d565433953cec02a50af37bcb45881c9ddca7ab665d619d45d9cf543d3c6ac8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:48Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11301130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11301130.pdf)
+
+Considerando que o decreto n.º 5:258, de 10 de Março de 1919, tornou extensivas aos ex-governadores do ul-. tramar, que passaram a constituir um quadro honorário do Ministério das Colónias, as disposições relativas aos uniformes dos governadores das colónias em exercício ;
+
+Considerando que o mesmo decreto estabelece que 08 governadores das províncias ou distritos do ultramar, émquanto não exonerados, gozem, tanto na metrópole como nas colónias, as honras que lhes são fixadas nas bases 8.º e 33.º, incritas no artigo 4.º do decreto n.º 4:027, de 1 de Julho de 1918;
+
+Considerando que a referida base 8.º determina que os governadores gerais tenham as honras de Ministro das Colónias e os de provincia as de general comandante - de divisão e de vice-almirante comandante de esquadra, mas apenas no território da respectiva colónia;
+
+Considerando que a base 33.º dispõe que o goverdador de distrito goze, tam sómento na área do seu distrito, as honras que competem aos generais e contra-almirantes ;
+
+Considerando que num regime democrático não se justifica a existência de governadores honorários;
+
+Considerando que as honras militares conferidas aos governadores do ultramar não podem ser gozadas na metrópole sem grave prejuízo para a disciplina militar ;
+
+Ouvido o Conselho de Ministros; e
+
+Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portauesa :
+
+8 Hei por bem, sob proposta do Ministro das Colónias, decratar o seguinte:
+
+Artigo 1.º É declarado nulo e de nenhum efeito o decreto n.º 5:258, de 10 de Março de 1919. '
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido o faça executar. — Paços do Govêrno da República, 10 de Maio de 1919. — João po CaxTo E CASTRO SILVA ÂNTUNES — João Lopes Soares. .

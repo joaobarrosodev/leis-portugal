@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1972-1919-360517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1972-1919-360517
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/17800/19381938.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0260eb99358834049f7aef028c393deb7cdc08bd4a6912393c819fd1bf7ba06d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:53Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1972
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/17800/19381938.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/17800/19381938.pdf)
+
+Atendendo ao que represeutaram as corporações do Santíssimo Sacramento e Nossa Senhora do Rosário da freguesia de Ferreiros, concelho e distrito de Braga, pedindo autorização para levantarem dos seus fundos, cada “uma, à quantia de 5008, a fim de completarem as obras da igreja matriz da referida freguesia;
+
+Vistas as informações oficiais e a aprovação das respectivas assembleas gerais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder a autorização solicitada, caso as corporações impetrantes satisfaçam as exigências estabelecidas nos 88 1.º e 4.º do artigo 1.º do decreto de 22 de Fevereiro de 1918.
+
+Paços do Govêrno da República, 5 de Setembro de 1919. — O Ministro do Trabalho, José Domingues dos

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11385-1926-242571
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11385-1926-242571
+  content_url: https://files.diariodarepublica.pt/1s/1926/01/00500/00090010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:50:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ab876e4261232afad6bcaae135b7e544f575124863e108d0609dbc5c10ef3fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:50:29Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11385
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/00500/00090010.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/00500/00090010.pdf)
+
+Considerando que a taxa de 800(5) fixada no artigo 29 da pauta de exportação em vigor para «Cortiça enguiada, calibre de treze a dezassete linhas, etc.», é igual à que foi fixada no artigo 26 para o mesmo produto, quando da publicação da pauta de 17 de Junho de 1924, anteriormente em vigor; .
+
+Considerando que a taxa do artigo 26 desta pauta tinha sido rectificada de 400(5) para 505 no Diário do Govêrno n.º 145, 1.º série, de 1 de Julho de 1924;
+
+Considerando que a Comissão Revisora de Pautas não propôs alteração da taxa de 405 que estava em vigor para o referido produto:
+
+Hei por bem, sob proposta do Conselho de Ministros e nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+A taxa do artigo 29 da pauta de exportação promulgada por decreto n.º 11:236, de 13 de Novembro de 1925, é alterada para 405 por quilograma. O Presidente do Ministério e Ministro do Intérior e os Ministros das demais Repartições assim o tenham entondido e façam executar. Paços do Govêrno da República, 6 de Janeiro de 1926. — BeRNARDINO MACHADO — António Maria da Silva — João Catanho de Meneses —- Armando Marques Guedes — Jusé Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Vasco Borges — Manuel Gaspar de Lemos — Ernesto Maria Vieira da Rocha — Eduardo Ferreira dos Santos Silva— António Alberto Tôrres Garcia.

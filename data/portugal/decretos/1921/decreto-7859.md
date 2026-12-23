@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7859-1921-579147
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7859-1921-579147
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a217fc1fc0e8abdfb83a97b44ef6d5b02fd101c58a4f4774294ba49595eb0684
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:57Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7859
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+
+Tendo a prática demonstrado que, por deficiência do material naval, não podem os sargentos condutores de máquinas da armada que tenham sido reprovados no exame da aula de condutores da Escola Naval dar cumprimento ao exarado no § 2.º do artigo 58.º do regulamento para a execução da lei de 21 de Julho de 1899, que estipula que os condutores referidos necessitam estar dois anos embarcados fora dos portos do continente para lhes ser permitida, novamente, a frequência da referida aula; e .
+
+Convindo ser modificada a referida disposição em harmonia com as necessidades de serviço, e tendo em atencão as condições actuais do material naval:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo *.º Aos segundos sargentos condutores de máquinas da armada que, por efeito da aplicação das disposições do artigo 58.º do regulamento para a execução da lei de 21 de Julho de 1899, tenham cumprido dois anos de embarque em navios da marinha de guerra on da marinha colonial, no estado de completo armamento, e feito, pelo menos, sessenta derrotas, conceder-se há, quando o requeiram, permissão para fregientarem novamente a instrução preparatória ou a aula de condutores de máquinas da armada, e se não lograrem aprovação ou tiverem má fregiência nalgum dos apuramentos parciais ou ainda se se inabilitarem por faltas regressarão ao serviço de embarque e não poderão jamais ser promovidos a primeiros sargentos condutores de máquinas da armada.
+
+Art. 2.º Fica revogada-a legislação em contrário. Paços do Govêrno da República, 2 do Dezembro de 1921. — AxtÓxiO JOSÉ DE ALMEIDA — João Manuel de Carvalho.
+
+CDSDSSSESSCDCSSDOSSS SS COCO CO SS CSS CO SDS

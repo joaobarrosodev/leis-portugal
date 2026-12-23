@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33264
 title: Autorização da CNPD n.º 6622/2011
 short_title: null
-summary: Elisa Ângela Monteiro Pereira — Estudo Observacional - Tese de mestrado em psicologia da saúde
+summary: '[nome] — Estudo Observacional - Tese de mestrado em psicologia da saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elisa Ângela Monteiro Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 7783/2011
 AUTORIZAÇÃO N.° 06Z2 12011
 I. Do Pedido
-Elisa Ângela Monteiro Pereira, no âmbito da sua Tese de Mestrado em Psicologia da Saúde, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a história de vida de jovens com diferentes percursos.
+[nome], no âmbito da sua Tese de Mestrado em Psicologia da Saúde, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a história de vida de jovens com diferentes percursos.
 Este estudo é um prolongamento de um projecto de investigação, designado por "Psicopatia, queixas de saúde e comportamento de risco em jovens com e sem história de maltrato, identificada na infância", já apreciado pela CNPD na Autorização n.° 1853/2009, de 4 de Maio de 2009, respeitante ao Proc. N.° 9663/2008.
 A amostra neste estudo será composta pelos participantes no estudo anterior. Cada Comissão de Protecção de Crianças e Jovens irá contactar os jovens participantes no estudo já autorizado pela CNPD, através de uma convocatória por carta, convidando os interessados em continuar a sua colaboração neste estudo a deslocarem-se às instalações da Comissão de
 Protecção de Menores, com vista à realização de uma entrevista com a investigadora.
@@ -105,7 +105,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Elisa Ângela Monteiro Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar a história de vida de jovens com diferentes percursos.
 Categoria de Dados pessoais tratados: dados sócio-demográficos (sexo, idade, com quem vive, com que vivia durante a infância, tem irmãos, qual a sua actividade, tem filhos, de que idade, os seus pais trabalham, quais as suas profissões), percurso escolar, tempos livres, relação com os pares/família, experiências com consumo de álcool, drogas e tabaco, queixas físicas de saúde, terapêuticas, apoios, cuidados na infância, relação familiar e rotinas diárias.
 Entidades a quem podem ser comunicados: Não há.

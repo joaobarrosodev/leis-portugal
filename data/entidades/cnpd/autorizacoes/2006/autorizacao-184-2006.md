@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6351
 title: Autorização da CNPD n.º 184/2006
 short_title: null
-summary: ANTÓNIO MANUEL MOREIRA GARCIA RIJO — Registo de Condóminos
+summary: '[nome] — Registo de Condóminos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL MOREIRA GARCIA RIJO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 694/02 184
-AUTORIZAÇÃO N.° /2006 1. António Manuel Moreira Garcia Rijo, empresário em nome individual cuja actividade consiste na administração de condomínios, veio notificar os seus tratamentos à CNPD. A finalidade do tratamento é o "registo de condóminos relativamente a condomínios em que o requerente é administrador, para registar o cumprimento de encargos e permitir as convocações para as
+AUTORIZAÇÃO N.° /2006 1. [nome], empresário em nome individual cuja actividade consiste na administração de condomínios, veio notificar os seus tratamentos à CNPD. A finalidade do tratamento é o "registo de condóminos relativamente a condomínios em que o requerente é administrador, para registar o cumprimento de encargos e permitir as convocações para as
 Assembleias Geraisi
 Os dados consistem no nome do proprietário, identificação da fracção autónoma, NIF, morada para envio de correspondência, contactos de telecomunicações "que sejam voluntariamente concedidos" e são recolhidos de forma directa, junto dos titulares, por impresso, ou por forma indirecta, junto da
 Conservatória do Registo Predial territorialmente competente.
@@ -95,7 +95,7 @@ E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável: António Manuel Moreira Garcia Rijo 2. Categorias de dados pessoais tratados: nome do proprietário, identificação da fracção autónoma, NIF, morada para envio de correspondência, contactos de telecomunicações que sejam voluntariamente concedidos".
+DE PROTECÇAO DE DADOS 1. Responsável: [nome] 2. Categorias de dados pessoais tratados: nome do proprietário, identificação da fracção autónoma, NIF, morada para envio de correspondência, contactos de telecomunicações que sejam voluntariamente concedidos".
 3. Finalidade: gestão de condomínios.
 5. Forma de exercício do direito de acesso e rectificação: por escrito junto do responsável.
 6. Eventuais interconexões : Não há.

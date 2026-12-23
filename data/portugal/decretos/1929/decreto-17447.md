@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17447-1929-289871
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17447-1929-289871
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/23400/21642164.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:52:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cdab4e130fab6cccb1e3220f7c56119aee1e2fa74815f132b0f6c6166745ef7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:55Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17447
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/23400/21642164.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/23400/21642164.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928: hei por bem, seb proposta do Ministro do Interior o de harmonia com o artigo 438.º do Código Administrativo de 1896, aprovar ' o quadro do pessoal da Misericórdia de Coimbra, e bem “assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+lcartorário . . clic cc. 600800 1 amanuense. +... cc. 875800 1 continuo. +... cc. 270800 1 tesoureiro informador . +... .. 375800 I capelão . cc cc... 112350 Il capelão +... cc. 112550 1 facultativo. +. cc. 300800 1 facultativo. +... cc... 300500 1 facultativo substituto . «cc 100800 1 facultativo do Banco... . 240500 1 administrador. . 3155800 1 praticante .. Cree 300300 1 praticanto .. cce: o 240800 l criado. . .. 84300 1 banheiro. ..cccccc cc. 300800 Í banheira. cc. 240500 1 fogueiro. +... e. 84800 lreitor. .... A Ce 800300 1 professor de instrução primária. .. 225500 1 professor de desenho , 108800 1 professor de;música o canto 150800 . 1 cabeleireiro PE 96800 1 porteiro e sacristão . .. + 96500 Icriado. .. cc cc... “84800 l-criada. +. 845800 Il regente... cc. “225800 1 professora de instrução primária. . 180300 1 directora da rouparia e'enfermeira. . 150800 1 directora da cozinha. +... ... 150800 2 cozinheiras, cada uma com. +... 845090 2 criadas, cada uma com. +... cc. 84500 “1 mestre de sapateiro. . .. 480500 1 mestre de alfaiate. . .. 480800 O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Outabro de 1929. — AntrónxiO OséAr DE Fragoso CaR-MONA — Artur Ivens Ferraz.

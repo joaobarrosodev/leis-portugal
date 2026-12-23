@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107985
 title: Autorização da CNPD n.º 8048/2017
 short_title: null
-summary: Sofia de Figueiredo Ribeiro — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sofia de Figueiredo Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,13 +80,13 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 8048 12017
 I - O Pedido
-Sofia de Figueiredo Ribeiro notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: nome, n.º de telefone, email, n.º de utente do SNS, idade, data prevista de partida (dia/mês/ano) duração prevista da viagem (dias) destinos das viagens incluindo escalas, motivo da viagem, concelho habitual de residência em Portugal, antecedentes pessoais
 Os dados são recolhidos de forma direta, pela internet (http://www.consultadoviajante.com/marcar).
 Não se verifica comunicação de dados a terceiros.
 Não existem interconexões de tratamentos nem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito para o endereço Rua António Nunes Sequeira, n.° 36, 5ª, 2735-056
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito para o endereço [morada]
 Agualva-Cacém.
 Pretende-se a conservação dos dados por 2 anos.
 II - Apreciação
@@ -129,12 +129,11 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h
 
 Processo n.º 9944/2017 2v.
-Responsável: Sofia de Figueiredo Ribeiro;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, n.º de telefone, email, n.° de utente do SNS, idade, data prevista de partida (dia/mês/ano) duração prevista da viagem (dias) destinos das viagens incluindo escalas, motivo da viagem, concelho habitual de residência em Portugal, antecedentes pessoais, dados de saúde.
 Comunicação de dados: não se verifica;
-Forma de exercício do direito de acesso e retificação: por escrito para o endereço Rua
-António Nunes Sequeira, n.º 36, 5ª, 2735-056 Agualva-Cacém;
+Forma de exercício do direito de acesso e retificação: por escrito para o endereço [morada];
 Interconexão de dados: não se verifica;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados:

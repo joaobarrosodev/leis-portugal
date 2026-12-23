@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52871
 title: Autorização da CNPD n.º 2583/2013
 short_title: null
-summary: CARLOS ALBERTO TAVARES SEBASTIÃO — Videovigilância - Instalações - Rua dos Valados, 80 Relva - Ponta Delgada
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS ALBERTO TAVARES SEBASTIÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 7978/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 2583/2013 1 - O Pedido
-Carlos Alberto Tavares Sebastião veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua dos Valados, 80 Relva, 9500-652 Ponta Delgada)
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras nos escritórios, armazéns e zonas de venda de ferragens e carpintarias manual e mecânica e zona de estaleiro de madeira.
 Na sequência desse pedido, a Comissão Nacional de Proteção de Dados (CNPD)
@@ -120,7 +120,7 @@ Contudo a entidade requerente veio, em resposta ao projeto de autorização, esc
 Face ao supra exposto a CNPD, entende autorizar a captação na zona de atendimento a clientes, contudo alerta que não é permitida a captação de imagens sobre postos de trabalho permanentes que existam em zonas ditas de escritórios onde não há qualquer contacto com o público.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Alberto Tavares Sebastião.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciaria competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

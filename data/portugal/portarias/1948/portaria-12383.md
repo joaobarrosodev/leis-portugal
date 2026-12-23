@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12383-1948-388263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12383-1948-388263
+  content_url: https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:57:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba35d4e1f64e564d1b581d2dbbf9de4817c8c819c3b4d0fd57069f700ba699a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:57:03Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf)
+
+Considerando a necessidade de facilitar a importação e legalizar o emprego de adubos não incluídos nas tabelas do regulamento aprovado pelo decreto n.º 21:204, de 4 de Maio de 1932, com o fim de substituírem alguns produtos habitualmente usados e que não tem sido possível adquirir em mercado estrangeiro, e atendendo ao exposto pela Comissão Reguladora dos Produtos Quimicos e Farmacêuticos: manda o Governo da República Portuguesa, pelo Ministro da Jiconomia, que seja incluído na tabela dos adubos químicos compostos do artigo 4.º do regulamento dos serviços fiscais de importação, fabrico, preparação e venda de adubos agricolas acima referido o adubo seguinte:
+
+Estado Minimo Nome e designação - Elementos de assimilação de porcentagem comercial fertilizadores dos elementos dos elementos fertilizadores fertilizadores Nítrico .... 7,5
+
+Nitro-cal-amônio | Azoto . . À âmoniaoal 15 o.
+
+Ministério da Economia, 5 de: Maio de 1948. — O Ministro da Economia, Daniel Maria Vieira Barbosa.

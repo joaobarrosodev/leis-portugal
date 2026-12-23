@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10220-1924-559015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10220-1924-559015
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/24000/15581559.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:54:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f2c221e621a44fc01599203e73f71c7a653eb57d50ee17804d08ab8e7ec315f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,160 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:54:10Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10220
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24000/15581559.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24000/15581559.pdf)
+
+Considerando que q artigo 1.º da lei n.º 1:663, de 30 de Agosto último, autoriza o Govêrno a introduzir nas propostas orçamentais da despesa dos diversos Ministórios para Q corrente ano econômico as alterações resultantes da execução das leis e decretos publicados posteriormento à apresentação das mesmas propostas go Congresso da República.
+
+Considerando que em relação ao Ministério do Trabalho se torna absolutamente indispensável usar daquela autorização, em. virtude de terem sido promulgados o decreto publicado no Diário do Govêrno n.º 85, 2.3 sério, de 12 de Abril de 1924, que transferiu do Ministáro da Agricultura para o Ministério do Trabalho um terceiro oficial do quadro especial, os decretos n.º 9:799, de 14 de Junho de 1924, que aumenton as taxas das ajudas de custo e dos subsídios de marcha, n:º 10:112, de 24 de Setembro de 1924, que elevou os preços das três séries do Diário do Govêrno e doutras publicações e impressos da Imprensa Nacional de Lisboa, bem como da lei n.º 1:662, de 4 de Setembro de 1924, que aumentou as rendas de casas: e
+
+- Hei por bem decretar, tondo ouvido o Conselho de Ministros, e sob proposta do Ministro do Trabalho, que à proposta orçamental da despesa do Ministério do Trabalho para o ano económico de 1924-1925 seja adicionada a quantia de 102.810$, a qual reforça as dotações seguidamente designadas:
+
+Despesa ordinária
+
+CAPÍTULO 2.
+
+Serviços Internos
+
+Artigo 4.º
+
+Importâreia do refârço Ajudas de custo e despesas de transportes. . ... 1.600$00
+
+Artigo 5.º
+
+Impressos e publicações das Imprensas do Estado:
+
+Gabinete do Ministro é Serviços Interfrnos ........ raca. 500800
+
+11. Repartição da Direcção Geral da
+
+Contabilidade Pública ....... 8.500$00 4.000$00
+
+CAPÍTULO 3.º ,
+
+Direcção Geral do Trabalho
+
+Artigo 8.º
+
+Ajudas de custo e despesas de transportes :
+
+Serviços Internos da Direcção Geral do
+
+Trabalho... ic... 0.0... 2000800
+
+Inspecção do Trabalho. . ...... 10.000$00 12.000$00
+
+Artigo 9.º
+
+Impressos e publicações das Imprensas do Estado :
+
+Serviços Internos da Direcção Geral do alho. ..c..c...c.c.. 4.000$00
+
+Inspecção do Trabalho ....... 1.000$00 5.000$00-
+
+Artigo 10.º
+
+Rendas de propriedades :
+
+Inspecção do Trabalho. . ...... 35.000$
+
+Serviços de Pesos e Medidas . .... 7.200$00 42200800
+
+CAPÍTULO 4.º
+
+Direcção Geral de Minas e Serviços Geológicos
+
+Artigo 14.º
+
+Ajudas de custo e despesas de transportes :
+
+Demais pessoal dependente da Direeção Geral de
+
+Minas e Serviços Geológicos . ......... 7.900$00
+
+Artigo 15.º
+
+Impressos e publicações das Imprensas do Es-
+
+Demais serviços dependentes da Direcção Geral de
+
+Minas e Serviços Geológicos . . .......s 2.000$00-—«m [a ———ee—————"—— ooo ma eme
+
+CAPÍTULO 5.º
+
+Direcção Geral de Saude
+
+Artigo 18.º
+
+Ajudas de custo e despesas de transportes 1. 0. o.
+
+Artigo 19.º
+
+Impressos e publicações das Imprensas do Esado :
+
+Serviços Internos da Direcção Geral de Saúde. ...... enc 1.000$00
+
+- Inspecção Sanitária do Trabalho”. . 800800
+
+Delegações de Saúde ... ..... 1200800
+
+Serviços Sanitários do Pôrto de Lisboa 1.000$00
+
+Serviços Sanitários do Pôrto de LeizÕeS cce rvc cce. .. 800400
+
+Estações de Saúde .....c... 1.000$00
+
+Pôsto de Desinfecção Pública de Lis-
+
+" boa ..clccis cc. 500800
+
+Pôsto de Desinfecção Pública do Pôrto 700500
+
+Enfermaria de Meretrizes do Pôrto . . 500800
+
+Hospital de Joaquim Urbano. . ... 1.000$00
+
+8.000$00
+
+Artigo 20.º
+
+Rendas de propriedades :
+
+Delegações de Saúdo ...... e 10.450$00
+
+Estações de Saúde ......... 6.060$00
+
+16.510$00
+
+SPL II AP Pa
+
+CAPÍTULO 7.º
+
+Pessoal além dos quadros
+
+Artigo 24.º-A
+
+Vencimentos do pessoal do quadro especial:
+
+lterceiro oficial ........... . . 600300
+
+Total ....... 102.810$00 O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 do Outubro de 1924. MAnuEL Teixerra Gomes — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — Álvaro António de Bulhão Pato — António de - Abranches Ferrão — Rodolfo Xavier da Silva— Antônio Alberto Torres. Garcia.
+
+(Anotado pelo Conselho Superior de Finanças em
+
+24 de Outubro de 1924). -

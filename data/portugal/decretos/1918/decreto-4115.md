@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4115-1918-404291
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4115-1918-404291
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08400/04350436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f50ce9c3f57d03905b791a6572a743c5927903871164c437f06e097f97ba0c3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:40Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08400/04350436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08400/04350436.pdf)
+
+A lei orçamental de 9 de Setembro de 1915, fazendo reverter para o Estado os emolumentos cobrados nas secretarias dos governos civis e fixando aos respectivos - funcionários vencimentos certos, acarretou para os daqueles onde é intenso o movimento de passaportes e onde são mais“elevados os emolumentos de outras proveniéncias, atenta a acumulação de serviço, os mais sensíveis e injustos prejuízos.
+
+O «ue nesse diploma se adoptou para melhorar a situação de uns fez criar para os outros uma situação mais precária do que aquela em que se encontravam, visto que a receita consignada à satisfação dos encargos resultantes do aumento de vencimento daqueles foi produzida à custa duma notável diminuição de proventos desses, lesando assim antigos e legítimos direitos «ne deviam ter sido respeitados o mantidos.
+
+Assim e porque os mais simples princípios de direito -e de justiça impõem a necessidade de se remediar sem perda de tempo a iniquidade praticada; mas ponderando que não pode cessa providência agravar de modo algum as condições financeiras do Estado e que a tabela dos emolumentos administrativos gue ainda sc acha em vigor e susceptível do aumento, por isso que, tendo sido aprovada por carta de let de 23 de Agosto de 1887, as verbas fixadas nela não se harmonizam com as actuais condições de vida e com as modernas exigências dos serviços burocráticos das repartições públicas, sobretudo nas capitais de distrito:
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º São clovadas ao dôbro as taxas dos emolumentos fixadas no capítulo 4.º da tabela aprovada por carta de Iei de 23 de Agosto de 1887, excepto a respeitante à concessão de passaportes a nacionais, que será a fixada na mesma tabela.
+
+Art. 2.º Metade de todos estes emolumentos constituirá receita do Estado, e a outra metade será distribuida pelos secretários gerais, chefes e sub-chefes de repartição, uficiais e amanucnses do quadro efectiva das secretarias dos governos civis, onde respectivamente forem cohrados, na proporção dos seus ordenadas. *
+
+Art. 3.º À cobrança da parte dos emolumentos pertencentes ao Estado será feita por meio de selos com rubrica cadministrativo», colados nos respectivos documentos. o
+
+Art. 4." São declaradas sem efeito as disposições respeitantes a êmolumentos de passapórtes, a que se refere à loi de 25 de Abril. de 1907, continuando em vigor as relativas às taxas pertencentes ao Estado.
+
+Art. 5.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento c execução do presente dereto com fôrea do lei pertencer, o cumpram e façam cumprir e euardar tam inteiramente como nele se contêm,
+
+O Ministro do Interior o os das demais Repartições o facam publicar. Paços do Govérno da República, 20 de Abril de 1918. — Sidónio Pais — Elenrique Forbes de Bessa -— Murtinho Nobre de Belo — Francisco Xavier Esteves — José Carlos da Maia -— Menuel José Pinto Osório João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães -— José Feliciano da Costa Jáator — Eduardo Fernandes de Oliveira — Antônio Meria de Azevedo Machudo Santos.

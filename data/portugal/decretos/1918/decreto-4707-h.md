@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4707-h-1918-240058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4707-h-1918-240058
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/16801/1514C1514C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 528a7b4b8fc68200174e7ee7c98fa1ea0d91f94e75b41af021818c6c864af2de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:54Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4707-H
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/16801/1514C1514C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/16801/1514C1514C.pdf)
+
+Hei por bem decretar, sob proposta do Secretário de
+
+Estado, interino, das Finanças, com fundamento na alinea a) do artigo 16.º da lei de 30 de Junho de 1913 e de harmonia com o artigo 4.º da léi de 29 de Abril de
+
+1913, e tendo-se cumprido o disposto no artigo 1.º do decreto n.º 4:291, de 21 de Maio de 1918, o seguinte:
+
+1 aberto na Secretaria de Estado das Finanças, e a seu favor, um crédito especial da quantia de 30.281$20, a fim de se ocorrer ao pagamento das importâncias em divida à Camara Municipal do Pórto, provenientes do excesso de cobrança, no ano económico de 1917-1918, do imposto de consumo sôbre o vinho, geropiga, etc., entrados na cidade do Póôrto, em relação à respectiva previsão orçamental, devendo a referida quantia de
+
+NEPAL E ENA 6 DINA DINDA SA NIASSA DSO NINA ct
+
+1514-C 30.281$20 ser adicionada à verba de 250.000$ descrita no capítulo 5.º, artigo 22.º do orçamento da dita Secretaria de Estado, aprovado para o aludido ano económico, sob a rubrica de: «Subsídios variáveis — À Câmara Municipal do Pórto (pelo imposto especial sôbre o vinho, etc., entrado para o consumo na cidade do Pôrto)».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894 e examinado e visado pelo Conselho Superior da Administração Financeira do Estado, nos da alinea a) do n.º 2.º do artigo 13.º do regimento do mesmo C'onselho, de 17 de Agosto de 1915.
+
+O Secretário de Estado, interino, das Finanças, o faça. publicar. Paços do Govêrno da República, 30 de Julho de 1918. — Sipóxio Pars — .Joaguim Mendes do Amaral.

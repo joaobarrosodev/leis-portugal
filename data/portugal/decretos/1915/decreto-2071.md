@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2071-1915-417987
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2071-1915-417987
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23900/12821282.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 629c5b2035a6152e6abb727ebb3e3c20019ed5926e916a410d085133cd56088d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:10Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2071
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23900/12821282.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23900/12821282.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, o nos termos do artigo 104.º do decreto com fôrça de lei de 20 de Abril:de 1911: hei por bem decretar que seja cedida definitivamente à Junta de Paróquia da freguesia de Bodiosa, concelho e distrito de Viseu, uma tira de terreno do respectivo passal, contígua ao cemitério paroquial, para o alargamento do mesmo, com a área de 10 metros quadrados, mediante a indemnização única, a pagar por uma só vez, de 68, que serão entregues adiantadamente à Comissão Central de Execução da Lei da Separação do Estado das Igrejas, por intermédio da sua delegada; no: referido concelho, obrigando-se aquele corpo administrativo a vedar o passal pelo lado do cemitério com um muro apropriado e com dimensões não inferiores ao que actualmente ali existe. =
+
+Dado nos Paços do Govêrno da República em 13, c publicado em 20 de Novembro de. 1915. — Bernardino Machado — João Catanho de Meneses.

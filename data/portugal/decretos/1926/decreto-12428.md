@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12428-1926-159711
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12428-1926-159711
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/22100/14801480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 106f457b71f0f94d63a7c99f3feb3d4f77ac21247b05196bdaa30ed31ca27681
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:14Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12428
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22100/14801480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22100/14801480.pdf)
+
+Considerando que caducou há muito o disposto no deereto n.º 3:773, que limitou a dispensa do franquia dos
+
+Imramina NACIONAL DE LISBOA jornais ao tempo do estado de guerra e até seis meses depois de assinado o tratado de paz:
+
+Em nome da Náçio, o Govêmo da República Portnguesa decreta, para valer como lei, O seguinte:
+
+Artigo 1.º A partir do dia 11 do mês de Outubro próximo futuro cessa a dispensa de franquia postal dos jornais e outras publicações periódicas concedida pelo decreto n.º 3:773, de 259 de Janeiro de 1918.
+
+Art. 2.º No regime de avença a que se refere o artigo 15.º o segnintes do regulamento para os serviços dos correios, aprovado por decreto de 14 de Junho de 1902, haverá uma redução de franquia proporcional ao número de jornais até 402 correspondente a 10:000 ou mais jornais.
+
+Art. 3.º A avença será estabelecida por meses completos. ]
+
+Art. 4.º A Administração Geral dos Correios e Telégrafos é reservado o direito de recusar avenças para jornais publicados e a distribuir na mesma localidade . quando reconheça que de tal serviço possa resaltar perturbação no serviço normal de entrega das demais correspondências.
+
+Art. 5.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer q cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêârno da - República, em 29 de Setembro do 1926. — António Uscar - de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Abílio Augusto Vaidês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

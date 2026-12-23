@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36152-1947-414182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36152-1947-414182
+  content_url: https://files.diariodarepublica.pt/1s/1947/02/03000/01110111.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7118a87750ab54ebeab8e7767ecf7e9a19db6aa532c134b8131acc02ae4c748b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:54Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36152
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/03000/01110111.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/03000/01110111.pdf)
+
+Considerando que as observações 19.º e 25.º à tabela 1 de rações das praças da armada, aprovada pelo decreto n.º 20:101, de 30 de Junho de 1931, concedem em navios fundeados, respectivamente, o abono do suplemento n.º 2 aos cabos, marinheiros e grumetes, das classes de fogueiros e de torpedeiros-electricistas, quando fazem quartos nas caldeiras ou na condução de dínamos e seus motores, e o abono, por uma só vez, durante a noite, de 10 gramas de café e 15 de açúcar às sentinelas, vigias e cabos de quarto, sempre que a temperatura do meio exterior seja inferior a 8º centígrados;
+
+Atendendo a que é justo que idêntico pessoal em serviços análogos dos estabelecimentos, estações e outras dependências do Ministério da Marinha beneficie de iguais concessões ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. São aplicáveis a idêntico pessoal em serviços análogos dos estabelecimentos, estações e outras dependências do Ministério da Marinha as disposições contidas nas observações 19.º e 25.º à tabela 1 de rações das praças da armada, aprovada pelo decreto n.º 20:101, de 30 de Janho de 1931, relativas a pessoal embarcado em navios fundeados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Fevereiro de 1947. — António Oscar DE Fragoso CARMONA — Antómo de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

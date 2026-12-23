@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52123
 title: Autorização da CNPD n.º 1854/2013
 short_title: null
-summary: Pedro Miguel Agrelos Ferreira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Miguel Agrelos Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 1859 12013
 I. Do Pedido
-Pedro Miguel Agrelos Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do impacto de uma consulta diferenciada de insuficiência cardíaca.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do impacto de uma consulta diferenciada de insuficiência cardíaca.
 O estudo tem um caráter prospetivo e pretende caraterizar a população que frequenta a consulta de insuficiência cardíaca, assim como avaliar o impacto de uma abordagem diferenciada na capacidade funcional e na frequência e duração de hospitalizações.
 Serão incluídos no estudo todos os indivíduos com diagnóstico de insuficiência cardíaca, admitidos na consulta diferenciada da Unidade Local de Saúde - Hospital
 Pedro Hispano entre março de 2013 e março de 2015.
@@ -108,7 +108,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Pedro Miguel Agrelos Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação do impacto de uma consulta diferenciada de insuficiência cardíaca.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

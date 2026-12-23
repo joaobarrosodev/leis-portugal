@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11537-1946-150112
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11537-1946-150112
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/23900/09780978.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1a01c1ac68d42721847838a4e8741e09f16454eac32068b0d693407bd3b7dca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:42Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11537
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/23900/09780978.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/23900/09780978.pdf)
+
+Ao abrigo do disposto no decreto-lei n.º 31:565, de 10 de Outubro de 1941, o na alínea +) do artigo 14.º do decreto-lei n.º 35:846, de 2 de Setembro de 1946: manda o Governo da República Portuguesa, pelo Ministro da Economia, que as graduações alcoólicas mínimas dos vinhos comuns maduros, de pasto ou de consumo vendidos ou expostos à venda na campanha vinícola que se inicia em 11 de Novembro próximo sejam as seguintes:
+
+a) 11 graus centesimais na área de Lisboa do Grémio dos Armazenistas de Vinhos;
+
+b) 11,5 graus centesimais na área do distrito de Lisboa não abrangida pelo disposto na alínea anterior e nos distritos de Beja, Evora, Portalegre e Setúbal;
+
+c) 10,5 graus centesimais na área da delegação do Grémio dos Armazenistas de Vinhos do Porto;
+
+d) As graduações estabelecidas pelo decreto-lei n.º 23:889, de 22 de Maio de 1934, com o limite mínimo estabelecido na alínea 2) do artigo 14.º do decreto-“lei n.º 35:846, de 2 de Setembro de 1946, nos demais concelhos.
+
+Ministério da Economia, 21 de Outubro de 1946. — O Ministro da Economia, Clotário Luiz Supico Ribeiro Pinto.

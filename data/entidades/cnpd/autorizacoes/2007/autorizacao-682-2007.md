@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2782
 title: Autorização da CNPD n.º 682/2007
 short_title: null
-summary: VITOR FERNANDO PENEDO DAS VIRTUDES MACHADO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VITOR FERNANDO PENEDO DAS VIRTUDES MACHADO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. n° 3361/06
 AUTORIZAÇÃO N.
 682,2007
 I. Pedido
-Vítor Fernando Penedo das Virtudes Machado veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
 elaborou o projecto de autorização de 08 de Janeiro de 2007, no sentido de não autorizar a recolha e visionamento de imagens na frente da moradia, ressalvando a possibilidade de captação de imagens através da referida câmara, se a mesma fosse recolocada de forma a não captar a via publica. Tendo sido o requerente notificado do referido projecto, através do ofício n.º 210, de 10 de Janeiro de 2007, nos termos e para os efeitos do disposto no artigo 100.° do Código do Procedimento Administrativo.
 Em sede de resposta à audiência dos interessados, o requerente veio aos autos solicitar a revisão do referido projecto, sustentando que "não existe qualquer visionamento da via pública através da câmara frontal, apenas o logradouro da moradia, que é a entrada da mesma e o local onde se registam os actos de vandalismo e os furtos registados pela
@@ -110,8 +110,7 @@ DE PROTECÇAO DE DADOS
 No entanto, o requerente considerou que a pretendida câmara tem como finalidade prevenir, em efeito dissuasor, a intrusão na entrada da moradia, captando apenas imagens do logradouro da moradia. Assim, atendendo aos factos agora indicados pelo requerente, a CNPD admite a instalação da câmara na frente da moradia, captando a entrada da mesma e o logradouro interior.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Vítor Fernando Penedo das Virtudes
-Machado.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

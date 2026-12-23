@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20893-1932-523451
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20893-1932-523451
+  content_url: https://files.diariodarepublica.pt/1s/1932/02/03900/03270328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:01:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73656c03744cfbcd6af403217cb4a2c612e4835690cb01ded56b3b47eb790da2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:01:26Z'
+  checked_at: '2026-12-23T14:48:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/02/03900/03270328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/02/03900/03270328.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:831, do 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valor como lei, o seguinto:
+
+Artigo 1.º O § 7.º do artigo 41.º do decreto n.º 18:17, de 27 de Julho de 19380, passa a tor a seguinte redicção:
+
+8 7.º Aos professores universitários é contado, para todos os cfeitos legais, incluindo a aposentação e concossão de diuturnidades,jo tempo de serviço público prestado como membros do Poder Executivo, bom como directores gerais, chefe de repartição do Ministério da Instrução Pública ou na situação de chefe de gabinete de Ministório, cujos serviços tenham relação com as matérias das cadeiras compreendidas no grupo a que o professor pertencer.
+
+Art. 2.º Aos professores auxiliares, na situação de estagiários, chamados a desempenhar quaisquer das funções indicadas no artigo anterior poderá ser dispensada a contagem do tempo preceituada no artigo 50.º do decreto n.º 18:717, do 27 de Julho de 1980, se o conselho escolar da respectiva Faculdade, em faco dos trabalhos anteriores e do mérito do candidato, assim o propuser superiormente.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com Íôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 13 de Fevereiro de 1932. — AxTónIO Ós-CAR DE FRAGosO CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correia — João Antunes Guimardis — Armindo fodrigues Monteiro — Q'ustavo Cordeiro Ramos — Henrique Linhares de Lima.

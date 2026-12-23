@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:49926
 title: Autorização da CNPD n.º 9766/2012
 short_title: null
-summary: 'Laura Gomes Costa Almeida — Estudo Observacional sobre a "Educação para a sustentabilidade da água: Uma abordagem
-  com alunos do 2º Clico o ensino básico…'
+summary: '[nome] — Estudo Observacional sobre a "Educação para a sustentabilidade da água: Uma abordagem com alunos do 2º
+  Clico o ensino básico…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Laura Gomes Costa Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9766 12012
 I. Do Pedido
-Laura Gomes Costa Almeida, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Educação para a sustentabilidade da água: Uma abordagem com alunos do 2.° ciclo o ensino básico".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Educação para a sustentabilidade da água: Uma abordagem com alunos do 2.° ciclo o ensino básico".
 O estudo pretende implementar um conjunto de atividades, consciencializando os alunos participantes para a sustentabilidade da água e medir o impacto desse projeto no consumo de água do agregado familiar.
 A investigadora pretende aplicar questionários antes e após a aplicação da ação de sensibilização na turma, bem como filmar as atividades de consciencialização desenvolvidas na turma.
 Serão convidados a participar no estudo os alunos de uma turma do 6.° ano, na qual a investigadora leciona.
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7.°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.° 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Laura Gomes Costa Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Educação para a sustentabilidade da água:
 Uma abordagem com alunos do 2.° ciclo o ensino básico".
 Categoria de Dados pessoais tratados: código de participante, género, idade, composição do agregado familiar, questionários sobre comportamentos de sustentabilidade em casa, os consumos diários, mensais e anuais de água com o autoclismo e com banhos e filmagens do envolvimento nas atividades das aulas.

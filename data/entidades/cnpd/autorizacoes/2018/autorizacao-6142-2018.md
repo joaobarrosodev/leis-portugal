@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:120520
 title: Autorização da CNPD n.º 6142/2018
 short_title: null
-summary: Mário Augusto Morais Ribeiro — Finalidade Gestão de Processos Clínicos
+summary: '[nome] — Finalidade Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mário Augusto Morais Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,13 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 6142/2018
 I - Pedido
-Mário Augusto Morais Ribeiro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processos clínicos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: gestão de processos clínicos.
 Os dados são recolhidos de forma direta, presencialmente, por telefone, e por impresso.
 Não se verifica comunicação de dados a terceiros.
 Existem interconexões de tratamentos: «esclarecer um caso clínico com algum colega de profissão, etc.»
 Não existem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito e presencialmente, no endereço: Largo Padre Joaquim Pereira dos
-Santos, n.º 304, 1.°, 4460 - 446 Matosinhos.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito e presencialmente, no endereço: [morada].
 Pretende-se a conservação dos dados por 10 anos.
 Não são indicadas medidas de segurança física, nem lógica.
 II - Apreciação
@@ -124,7 +123,7 @@ c) Devem ser adotadas medidas de segurança que impeçam o acesso à informaçã
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Decisão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável pelo tratamento: Mário Augusto Morais Ribeiro;
+Responsável pelo tratamento: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, morada, contactos, NIF, data de nascimento e dados de saúde.
 Comunicação de dados: não se verifica;
@@ -135,8 +134,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h
 
 Processo n.º 17198/2017 2v.
-Forma de exercício do direito de acesso e retificação: presencialmente, no endereço: Largo
-Padre Joaquim Pereira dos Santos, n.º 304, 1.°, 4460 - 446 Matosinhos;
+Forma de exercício do direito de acesso e retificação: presencialmente, no endereço: [morada];
 Interconexão de dados: não se verifica;
 Transferência de dados para países terceiros: não há;
 Conservação dos dados:

@@ -273,7 +273,7 @@ Como ponderou o Prof. Antunes Varela (Das Obrigações em Geral, vol. II, 4ª ed
 
 Resta-nos confirmar a já decidida improcedência de recurso, com a consequente confirmação do Acórdão recorrido».
 
-Diamantino Carvalho interpôs recurso para o Tribunal Constitucional do acórdão do Supremo Tribunal de Justiça, ao abrigo do disposto na alínea b) do nº 1 do artigo 70º da Lei nº 28/82, de 15 de Novembro, pretendendo a “declaração” de inconstitucionalidade dos artigos 12º, 13º, 410º, nº 3, e 442º, nºs. 2 e 3, do Código Civil, bem como do artigo único do Decreto-Lei nº 379/86, de 11 de Novembro, “quando interpretados nos termos em que o fez o acórdão referido, por violação dos artigos 2º, 18º, 202º, nº 1, 203º e 204º, todos da Constituição da República Portuguesa”.
+[nome] interpôs recurso para o Tribunal Constitucional do acórdão do Supremo Tribunal de Justiça, ao abrigo do disposto na alínea b) do nº 1 do artigo 70º da Lei nº 28/82, de 15 de Novembro, pretendendo a “declaração” de inconstitucionalidade dos artigos 12º, 13º, 410º, nº 3, e 442º, nºs. 2 e 3, do Código Civil, bem como do artigo único do Decreto-Lei nº 379/86, de 11 de Novembro, “quando interpretados nos termos em que o fez o acórdão referido, por violação dos artigos 2º, 18º, 202º, nº 1, 203º e 204º, todos da Constituição da República Portuguesa”.
 
 Notificado para uma cabal explicitação da matéria objecto do recurso, veio dizer o seguinte:
 

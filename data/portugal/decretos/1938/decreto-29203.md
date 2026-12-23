@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29203-1938-350146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29203-1938-350146
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28000/15641564.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:00:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a1143241da59829bfa50ac6e62dd8c75f92f72b691b625e077ba04cbbe4969e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:00:09Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28000/15641564.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28000/15641564.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O número de agentes ou comissários privativos que as firmas exportadoras de frutos secos do Algarve podem matricular, nos termos do artigo 2.º do decreto n.º 28:729, de 2 de Junho de 1938, será limitado nos seguintes termos:
+
+«) Os exportadores que possuam um movimento comercial até 1 por cento do movimento total da exportação poderão matricular até dois agentes ou comissários privativos;
+
+b) O número de agentes ou comissários privativos para as firmas com movimento superior a 1 por cento será o estipulado na alínea anterior acrescido de um agente ou comissário por cada 1 por cento ou fracção a mais que lhe corresponda no movimento total de exportação, até ao limite máximo de quinze agentes ou comissários privativos. .
+
+§ 1.º Para o cálculo do número de agentes ou comissários privativos será adoptada a tabela das percentagens do movimento comercial referente ao ano anterior.
+
+8 2.º O Ministro do Comércio e Indústria pode modificar, por portaria, o número mínimo de agentes ou comissários privativos fixado neste artigo.
+
+Publique-se e cumpra se como nêle se contém.
+
+Paços do Govârno da República, 3 de Dezembro de 1938. — AxtóxiO Óscar DE Fraçoso CARMONA — An tónio de Oliveira Salazur — João Pinto da Costa Leite.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9871
 title: Autorização da CNPD n.º 11/2002
 short_title: null
-summary: FARMÁCIA RIBEIRO / VITOR DANIEL MORGADO RIBEIRO — Videovigilância
+summary: FARMÁCIA [nome] / [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA RIBEIRO / VITOR DANIEL MORGADO RIBEIRO'
+- 'Entidade: FARMÁCIA [nome] / [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,13 +79,13 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1013/2001
 AUTORIZAÇÃO N.º 11 /2002
-Vitor Daniel Morgado Ribeiro, proprietário da Farmácia Ribeiro, vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens no referido estabelecimento.
+[nome], proprietário da Farmácia [nome], vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens no referido estabelecimento.
 As imagens são recolhidas por 3 câmaras (fixas), sendo feita a gravação pelo período de 30 dias e sem que haja qualquer tratamento posterior. As imagens só poderão ser utilizadas nos termos previstos na lei.
 A recolha e tratamento de dados faz-se nos termos da lei (DL 231/98, de 22 de Julho), sendo necessário assegurar o direito de informação, nos termos estabelecidos no artigo 12.° n.º 3 do referido diploma, através da inclusão de um texto - em local bem visível -com os seguintes dizeres: «Para sua protecção este local encontra-se sob vigilância de um circuito fechado de televisão».
-No prazo de 30 dias, Vitor Daniel Morgado Ribeiro deverá informar esta Comissão da afixação destes avisos (cf. ponto n.º 12 do formulário).
+No prazo de 30 dias, [nome] deverá informar esta Comissão da afixação destes avisos (cf. ponto n.º 12 do formulário).
 Verificado este requisito, a CNPD autoriza o tratamento (cf. art. 4.° n.º 4, 27.° n.º 1, 28.° n.º 1 al. a) e 29.° da Lei 67/98, de 26 de Outubro), consignando-se o seguinte:
-1. Responsável: Vitor Daniel Morgado Ribeiro 2. Categorias de dados pessoais tratados: Gravação de imagem na sala de público da
-Farmácia, na Rua Dr. Flávio de Resende, 10 Loja, CP 2780-109 Oeiras.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Gravação de imagem na sala de público da
+Farmácia, na [morada]
 3. Finalidade: Segurança das instalações e protecção de pessoas e bens.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados. Os dados só podem ser utilizados «nos termos da lei penal».
 Rua de São Bento, 148 - 3.° — 1200 - 821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

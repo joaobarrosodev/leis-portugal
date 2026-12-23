@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32662-1943-594934
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32662-1943-594934
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/03400/01070108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:46:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b3a32385aad046215f4244db9312b77816b309714c1ff02989c48f3a29cb4e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:46:18Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/03400/01070108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/03400/01070108.pdf)
+
+Considerando que foram adjudicadas à firma A Construtora de Cantanhede, Limitada, as obras de tôsco de dois asilos;
+
+Considerando que para: a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos e oitenta dias, que abrange donetual ano económico e parte do ano económico de 1944; .
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Comissão de Obras da Leprosaria Nacional Rovisco Pais a celebrar contrato com a firma A Construtora de Cantanhede, Limitada, para a execução da empreitada de tôsco de dois asilos pela quantia de 1:450.000$.
+
+Art. 2.º No ano económico corrente não pode ser despendida para pagamento dos encargos provenientes da execução das obras referidas no artigo anterior quantia superior a 1:225.000$, satisfazendo-se no ano económico de 1944 a quantia de 225.000$ ou o saldo que se apurar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Fevereiro de 1943. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Duarte Pacheco.

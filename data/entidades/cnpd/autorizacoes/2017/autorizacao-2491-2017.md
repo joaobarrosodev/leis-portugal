@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:102360
 title: Autorização da CNPD n.º 2491/2017
 short_title: null
-summary: 'Carlos Alberto Vitoria Moniz — Protecção de Pessoas e Bens Instalado em: Ribeira Grande'
+summary: '[nome] — Protecção de Pessoas e Bens Instalado em: Ribeira Grande'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Alberto Vitoria Moniz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,12 +79,12 @@ Processo n.° 3217/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorização n. ° 2491 /2017
-Carlos Alberto Vitoria Moniz, atividades agropecuárias, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em gramas de Cima, 9600-000 Ribeira Grande, Açores.
+[nome], atividades agropecuárias, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em [morada].
 Foi proferido o Projeto de Autorização n.º 83/2016, de 29 de novembro de 2016, que, como sentido provável de decisão final, determinava que não autorizaria a captação de imagens no escritório porquanto se trata de restrição à liberdade individual e à privacidade e aos direitos dos trabalhadores, inadequada, desnecessária e excessiva em relação à finalidade de proteção de pessoas e bens, desrespeitando o disposto na alínea c) do artigo 5.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, Lei da Protecção de Dados Pessoais (LPD).
 Notificado para se pronunciar, no âmbito do exercício do direito de audiência prévia, nos termos dos artigos 100.° e 101.° do Código do Procedimento Administrativo aprovado pelo Decreto-Lei n.° 442/91, de 15 de novembro e revisto pelo Decreto-Lei n.º 6/96, de 31 de janeiro, o responsável nada disse.
 Deste modo, a CNPD vem proferir decisão final, sob a forma de Autorização.
 Pedido
-Carlos Alberto Vitoria Moniz, atividades agropecuárias, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em gramas de Cima, 9600-000 Ribeira Grande, Açores
+[nome], atividades agropecuárias, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em [morada]
 O sistema de videovigilância é composto por 4 câmaras, a abranger as seguintes zonas: sala de ordenha, tanque de reserva de leite, escritório, exterior da exploração.
 Há visualização de imagens em tempo real.
 Não há Comissão de Trabalhadores.
@@ -113,7 +113,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Conclusão
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.°, n.° 2, 28.°, n.º 1, alínea a) e 30.°, n.° 1, da LPD, nos seguintes termos:
-Responsável: Carlos Alberto Vitoria Moniz
+Responsável: [nome]
 Finalidade: Proteção de pessoas e bens
 Categoria de dados pessoais tratados: imagens captadas pelo sistema de videovigilância
 Forma do exercício do direito de acesso: presencialmente na sede do responsável.

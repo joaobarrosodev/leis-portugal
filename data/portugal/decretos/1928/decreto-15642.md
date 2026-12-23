@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15642-1928-589968
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15642-1928-589968
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14600/14211421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:35:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 49ff80793fd33bcee909678bca10316096a3852ef618a7facaa52525d963a121
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:35:10Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15642
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14600/14211421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14600/14211421.pdf)
+
+Com fundamento no artigo 3.º do decreto com fôrça de lei n.º 14:908, de 18 de Janeiro de 1928;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, 0 seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Guerra, um crédito especial da quantia de 133.000$, quantia esta que será inscrita no orçamento da despesa ordinária do segundo daqueles Ministérios, no capítulo 7.º, artigo 39.º, sob a rubrica se-' guinte: «Comissão de assistência aos militares tuberculosos», despesas a efectuar por conta das receitas arrecadadas nos termos do decreto com fôrça de lei n.º 14:908, de 18 de Janeiro de 1928 «Assistência aos militares tuberculosos».
+
+Art. 2.º No orçamento das receitas será descrita igual importância (1383.0008), com a epígrafe seguinte: «Ministério da Guerra — Comissão de assistência aos militares tuberculosos — Receitas desta assistência».
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém..
+
+Os Ministros de todas as Ropartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Jonho de 1928. — AnTÓNIO ÓsCaR DE FRAGOSO CARMONA -— José Vicente de Freitas — José da Silva Monteiro— Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimardes — Antônio Maria de Bettencourt Rodrigues — José Dias de Araújo Correia—.José Bacelar Bebiano—: Duarte Pacheco Joaquim Nunes Mexia, '

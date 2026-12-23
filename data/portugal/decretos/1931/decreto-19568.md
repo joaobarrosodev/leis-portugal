@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19568-1931-272397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19568-1931-272397
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/08001/05870588.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ee4eb38233f75e49f0a3536aaf6eda7328df2b235717105c73dfddcabf74d620
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:48Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19568
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/08001/05870588.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/08001/05870588.pdf)
+
+Havendo necessidade de enviar ao arquipélago da Madeira fórças de terra e mar destinadas a sufocar a rebelião militar que se deu na cidade do Funchal;
+
+Considerando que se torna necessário fixar aos oficiais e praças que façam parte dessas fôrças as ajudas de custo, subsídios e outros vencimentos suplementares que lhes devem ser abonados;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, 0 se» guinte:
+
+Artigo 1.º Os oficiais e sargentos e seus equiparados - do exército que fazem ou venham a fazer parte dos con-“588 a rt e e De E O er 0 ra mt rm tingentos que vão operar no arquipélago da Madeira, com o fim de sufocar a rebelião militar ali existente, receberão, além de todos os vencimentos a que têm direito quando em serviço de guarnição na capital, a ajuda de custo a que se refere o decreto n.º 9:799, de 14 de Junho de 1924, acreséida de 50 por cento.
+
+Art. 2.º Aos oficiais e sargentos da armada que facam parte das fórças destinadas ao mesmo fim será abonado, além dos subsídios e auxílio para rancho a que têm direito, quando em serviço nas ilhas adjacentes, conforme a sua situação, mais 50 por cento dos referidos vencimentos.
+
+Art. 8.º Aos cabos e soldados e seus equiparados do exército será abonado, além de todos os seus vencimen-. tos de guarnição na capital, o subsídio diário de 1850, quando casados ou sejam o amparo da familia, e de 18, quando solteiros sem encargos de família.
+
+Art. 4.º As praças da armada de graduação inferior à segundo sargento serão abonados subsídios iguais aos mencionados no artigo anterior.
+
+Art. 5.º Estes abonos terão lugar desde o dia da par- tida até ao da chegada ao continente.
+
+Determina-se portanto a todas as autoridades à quem o conhecimento e execução do presente decroto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. -
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Abril de 1931. — António OsCAR DE Fragoso CarmoNA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Adberto de Sousa Schiappa de Azevedo — Luts António de Magalhães Correia — Fernando Augusto Branco— João Antunes Guimarães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

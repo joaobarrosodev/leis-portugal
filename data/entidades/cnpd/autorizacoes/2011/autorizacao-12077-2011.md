@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38907
 title: Autorização da CNPD n.º 12077/2011
 short_title: null
-summary: Elizabeth Benito Garcia — estudo observacional para caracterizar e detectar a incidência de linfomas cutâneos a nível
-  nacional…
+summary: '[nome] — estudo observacional para caracterizar e detectar a incidência de linfomas cutâneos a nível nacional…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elizabeth Benito Garcia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 11109/2011
 AUTORIZAÇÃO N.° / 20 77 12011 1. Do Pedido
-Elisabeth Benito Garcia notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar e detectar a incidência de linfomas cutâneos a nível nacional.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar e detectar a incidência de linfomas cutâneos a nível nacional.
 O estudo será constituído por doentes com a patologia, que constem nos registos médicos da
 Consulta Multidisciplinar de Linfomas Cutâneos do HSA/CHP, da Consulta de Grupo de
 Linfomas Cutâneos do IPOFG-L e das consultas das instituições de saúde portuguesas que aderirem ao Registo.
@@ -103,7 +102,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, nos termos do artigo 28°, n.º1, alínea a), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Elisabeth Benito Garcia
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar e detectar a incidência de linfomas cutâneos a nível nacional.
 Categoria de Dados pessoais tratados: Código de identificação do doente, dados sócio-demográficos (data de nascimento e sexo), dados clínicos, diagnóstico, mortalidade, tratamento e seguimento médico.
 Entidades a quem podem ser comunicados: Não há.

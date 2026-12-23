@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50756
 title: Autorização da CNPD n.º 59/2013
 short_title: null
-summary: FARMÁCIA LINO - MARIA DE LURDES DE SÁ PEREIRA LINO — Videovigilância - Instalalções - Rua da Amizade - loja 7 - Escapões
+summary: FARMÁCIA [nome] - [nome] — Videovigilância - Instalalções - Rua da Amizade - loja 7 - Escapões
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA LINO - MARIA DE LURDES DE SÁ PEREIRA LINO'
+- 'Entidade: FARMÁCIA [nome] - [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 767910
 AUTORIZAÇÃO N.° SO /2013
 I. O Pedido
-Farmácia Lino - Maria de Lurdes de Sá Pereira Lino veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua da Amizade, 167, loja 7,
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Edifício Girassol em Escapães.
 Não existe comissão de trabalhadores.
 O sistema é constituído por 3 câmaras que abrangem a zona de atendimento.
@@ -105,8 +105,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Farmácia Lino - Maria de Lurdes de Sá Pereira
-Lino.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 
 Proc. 7679/10 3

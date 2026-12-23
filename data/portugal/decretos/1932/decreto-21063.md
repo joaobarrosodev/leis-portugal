@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21063-1932-524211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21063-1932-524211
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/08200/05790579.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3df6e52f52113ff8cf87febcfa360c3cb76a6f8d1332db1f1dd9f77da14acc5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:04:00Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21063
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08200/05790579.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08200/05790579.pdf)
+
+Prosseguindo na orientação de deminuir as restrições impostas à livre circulação dos capitais e de acôrdo com o Banco de Portugal, nos termos do artigo 24.º das bases do contrato, aprovadas pelo decreto n.º 19:870, de 9 de Junho de 1931;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, doe 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O limite fixado no artigo 16.º do decreto n.º 10:071, de 6 de Setembro de 1924, para aquisição livro de cambiais é elevado a £ 100 ou seu equivalente noutras divisas à paridade do dia.
+
+Art. 2.º E elevado ao limite de 10,0008 o valor das amostras e mercadorias a que se refere a alínea q) do artigo 35.º do decreto n.º 8:439, de 21 de Outubro de 1922.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com.fórça tam inteiramente como nêle ge contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Abril: de 1932. — AnTÓNIO ÓsCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antônio Lopes Mateus — Luiz Antônio de Magalhais Correia — Fernando Augusto Branco — João Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,
+
+[9 00750 Gn 6 o A A A

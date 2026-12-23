@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/672-1916-619550
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/672-1916-619550
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/09900/04710471.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:31:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6be750a04d8b703d7bbab376c5fb034de3ef3c547f04f69c91cd66947aeaa38f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:31:58Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09900/04710471.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09900/04710471.pdf)
+
+Tornando-se necessário autorizar a exportação de farinha de trigo da metrópole para abastecimento das colônias, mas atendendo à que o Estado está actualmente fornecendo trigo às fábricas de moagem ao preço de 808(8) por quilograma Cif Tejo, preço muito inferior ao custo do referido cereal, não sendo portanto justo que aquela exportação venha agravar ainda mais o prejuízo do Estado: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que mensalmente seja determinado, por despacho ministerial, qual a sobretaxa ao direito de exportação da farinha de trigo que deve ser paga para compensar o Estado da diferença entre o preço por que o trigo é vendido às fábricas de moagem e o custo do mesmo trigo, a fim de, mediante o pagamento da mencionada sobretaxa, poder ser permitida a exportação da dita farinha para as colónias.
+
+Paços do Govêrno da República, 20 de Maio de 1916. — O Ministro das Finanças, Afonso Costa.

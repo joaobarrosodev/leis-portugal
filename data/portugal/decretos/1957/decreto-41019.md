@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41019-1957-652908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41019-1957-652908
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/04500/01940194.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:54:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7526add3a637db499901d45f64ee82017787bbd3fe146a9ab14efff37ce9b74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:54:04Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41019
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04500/01940194.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04500/01940194.pdf)
+
+À extinção da Companhia de Moçambique como companhia majestática e a criação do Secretariado-Geral da Defesa Nacional, ocorridas após a publicação do actual Estatuto dos Oficiais da Armada, aconselham a revogação do § 3.º do artigo 39.º e a modificação do corpo do artigo 40.º do mesmo estatuto.
+
+Nestas circunstâncias :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º É revogado o 8 8.º do artigo 39.º do Decreto n.º 28 211, de 23 de Novembro de 1937 (Estatuto dos Oficiais da Armada).
+
+Art. 2.º O corpo do artigo 40.º do mesmo decreto passa a ter a seguinte redacção:
+
+Art. 40.º Estão em comissão especial os oficiais que desempenhem funções estranhas ao serviço da Marinha noutros Ministérios ou organismos do Estado. Designadamente, consideram-se comissões especiais :
+
+1.2 A de Presidente da República;
+
+2. A de Ministro ou de Subsecretário de qualquer pasta não militar;
+
+3.º As de autoridades administrativas no continente e ilhas adjacentes;
+
+4.º As de altos-comissários, governadores-gerais, governadores de província, governadores de distrito, secretários provinciais e outras autoridades administrativas das províncias ultramarinas;
+
+5.º As desempenhadas no serviço diplomático, em missão ordinária, ou de serviço consular por oficiais que não pertençam aos quadros do Ministério dos Negócios Estrangeiros ;
+
+6.º As de nomeação, por decreto ou portaria, para funções estranhas ao serviço da Marinha que não possam ser desempenhadas conjuntamente com as do Ministério da Marinha;
+
+7.º As de carácter civil ou militar estranhas à Marinha exercidas no ultramar e cuja remuneração esteja a cargo da respectiva provincia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Fevereiro de 1957. — Fraxcisco Higino Craveiro LopEs — António de Oliveira Salazar — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43556
 title: Autorização da CNPD n.º 3365/2012
 short_title: null
-summary: VICTOR MANUEL PESSOA BRANCO DE OLIVEIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VICTOR MANUEL PESSOA BRANCO DE OLIVEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 4163/ 2012
 AUTORIZAÇÃO N.º 3365/ 2012
-VICTOR MANUEL PESSOA BRANCO DE OLIVEIRA, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação OURIVESARIA GODINHO e endereço RUA DE ALMACAVE 132 5100-109 LAMEGO
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação OURIVESARIA GODINHO e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Balcão/ Zonas de exposição de artigos/ Montras/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -93,12 +93,11 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável VICTOR MANUEL PESSOA BRANCO DE OLIVEIRA
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: RUA DE ALMACAVE 132 5100-109
-LAMEGO
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.
@@ -107,7 +106,7 @@ Fora destas condições não pode o responsável comunicar as imagens.
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há
 Conservação dos dados 30 dias
-Qualquer pessoa abrangida pela gravação das imagens (titular dos dados) tem o direito de a elas aceder (n.º 1 do artigo 11º da Lei n.º 67/98), salvo se as imagens estiverem a ser utilizadas no âmbito de investigação criminal, situação em que o pedido do titular deve ser endereçado à
+Qualquer [nome] abrangida pela gravação das imagens (titular dos dados) tem o direito de a elas aceder (n.º 1 do artigo 11º da Lei n.º 67/98), salvo se as imagens estiverem a ser utilizadas no âmbito de investigação criminal, situação em que o pedido do titular deve ser endereçado à
 CNPD (n.º 2 do mesmo artigo).
 Ao disponibilizar as imagens ao titular dos dados, o responsável deve adoptar as medidas técnicas necessárias para ocultar as imagens de terceiros que possam ter sido abrangidos pela gravação.
 Deverão ser afixados, em locais bem visíveis, avisos informativos da existência de videovigilância, nos termos exigidos pelo n.º 3 do artigo 13º do Decreto-lei n.º 35/2004, de 21 de Fevereiro.

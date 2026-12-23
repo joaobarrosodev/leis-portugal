@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16047-1928-605527
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16047-1928-605527
+  content_url: https://files.diariodarepublica.pt/1s/1928/10/24000/21522152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:01:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a6417aebc2d0901f74e6de051e75ab74b9c6472830edb1390c3b507185d77dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:01:42Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16047
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/10/24000/21522152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/10/24000/21522152.pdf)
+
+Considerando que se impõe a necessidado de gradual.
+
+monte pôr em prática todos os meios que permitam reduzir a despesa com os vários serviços do exército [sem deminuir a sua eficiência ;
+
+Considerando que, por efeito das medidas de salvação pública que vêm sendo adoptadas, se encontra bastante reduzido o emprêgo de transportes automóveis pelas várias unidades e serviços do exército o ainda pelos diferentes serviços do Estado, do forma tal que até na 3.º companhia de trem automóvel — única até hoje de cxistência justificada pelas necessidades do movimento— ôste so tornou muito deminuto;
+
+"Considerando quo o recenseamento, a inspecção o a mobilização do material automóvel existente no Pais é bem assim a inspecção o a mobilização das brigadas aue eee pe merem
+
+Tyenenss Nacioxar DE LisBoa tomobilistas podem ser executadas pola inspecção das tropas de comunicação, tal como se acha preceituado para os serviços tôlegráficos, telefônicos e de caminhos de ferrg e respectivas brigadas;
+
+Considerando que, pela redução acima apontada dos transportes automóvois, só a concentração de todo o pessoal de serviço automóvel militar numa única unidade. encarregada da sua instrução c da execução do serviço de movimento, poderá garantir ao mesmo pessoal algum treino permanente, pelo sou emprêgo no cnquadramento da instrução, ao mesmo tempo quo reduz a despesa com esta, pelo facto de, a breve trecho, poderem praticar no movimento os recrutas com carta civil sem deixarem de frequentar a instrução;
+
+Considerando que esta concentração permite, além da supressio imediata de despesas orçamentadas, reduzir em proporções notáveis o pessoal do serviço automóvel militar, o qual, excedendo actualmente 300 cabos e soldados, não atingirá de futuro 200;
+
+Considerando que o batalhão de automobilistas so encontra provido de oficinas, às quais o orçamento do ano económico de 1927-1928 destinou a vorba do 39.500$;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro do 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguintç:
+
+Artigo 1.º São extintas as actuais trôs companhias do trem automóvel.
+
+Art. 2.º O batalhão de automobilistas terá a seu cargo os serviços a que se referem as alíneas «), b) e d) do artigo 82.º do decreto n.º 13:851, de 29 do Junho de 19327, além dos serviços do instrução que já lhe competiam pelo mesmo decreto.
+
+Art. 3.º A execução do recenseamento, inspecção o mobilização do material automóvel existente no País e o recenscamento, inspecção, mobilização das brigadas automobilistas e respectivo expediento ficam a cargo da inspecção das tropas de comunicação, que terá para êsse fim delegados nas áreas das circunscrições civis, os quais farão parte das comissões técnicas de automobilismo, ondo substituirio os actuais comandantes das companhias do trem automóvel.
+
+§ único. Ficam igualmento a cargo da inspecção das tropas de comunicação os depósitos quo dependiam das companhias do trêm automóvel a que se refero o 8 4.º do artigo 72.º e alinea e) do artigo 82.º do decreto n.º 13:351.
+
+Art. 4.º O número de praças abrangidas pelo decreto n.º 15:782, de 25 de Julho de 1928, passa a ser limitado para o batalhão automobilista a quinzo chauffeurs e seis motociclistas.
+
+Art. 5.º Fica revogada a legislação em contrário. Dotermina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam inteiramonte como nele se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 18 de Outubro de 1928. — AxTÔNIO OSCAR DE Fragoso Carmona — José Vicente de Freitas — José da Silva Monteiro— António de Oliveira Saluzar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimariães — Antônio Maria de Bettencourt Rodriques—José Dias de Araújo Correia— José Bacelar Bebiano — Duarte Pacheco — Joaquim Mendes do Amaral.

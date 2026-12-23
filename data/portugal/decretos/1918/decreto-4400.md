@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4400-1918-172113
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4400-1918-172113
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7db7a3156a2f13f7cceb0f20f7ee97cc307baece1902a919f586a5d773aa0410
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:21Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4400
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf)
+
+Hei por bem decretar, sob proposta do Secretário de Estado, interino, das Finanças, com fundamento no n.º 6.º do artigo 34.º da terceira das cartas de lei de 9 de Setembro de 1908 e de harmonia com o § único do artigo 4.º da lei de 29 de Abril de 1913, e tendo-se cumprido o disposto no artigo 1.º do decreto n.º 4:291, de 21 de Maio de 1918, o seguinte:
+
+E aberto na Secretaria de Estado das Finanças e à seu favor um crédito especial da quantia de 20.000$, destinado ao pagamento de «Restitulções de direitos e rendimentos indevidamente cobrados pelo Estado», devendo a referida quantia ser adicionada à que se encontra descrita no capítulo 6.º, artigo 23.º, do orçamento do ano económico de 1917-1918. | ste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior da. Administração Financeira do Estado, nos da alinea a) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915.
+
+O Secretário de Estado, interino, das Finanças o faça publicar. Paços do Govêrno da República, 6 de Junho de 1918. — Smónio Pars—.Joaguim Mendes do Amaral.

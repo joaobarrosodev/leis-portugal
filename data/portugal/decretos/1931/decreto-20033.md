@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20033-1931-530597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20033-1931-530597
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15600/14131414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:17:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2ef7cf1a177b95f2c0bc4c85335f09c8e75770f968d0eb006faa80340105871
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:17:27Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15600/14131414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15600/14131414.pdf)
+
+A polícia de informações do Ministério do Interior vem de há anos dando a cota parte do seu esfórço patriótico à causa da ordem, base de todo o engrandecimento e progresso que a Ditadura Nacional vem realizando em Portugal.
+
+Reconhece o Govêrno o papel, marcadamente proveitoso para 0 País, levado a cabo pela mesma polícia desde a sua criação, especialmente no tocante a movimentos revolucionários que surpreendeu e fez abortar.
+
+Merecem a maior consideração os relevantes serviços prestados pela polícia de informações na descoberta em alguns pontos do País de verdadeiros arsenais de bombas, de manejos comunistas e na prisão dos culpados de crimes contra a organização do Estado e da própria so” ciedade.
+
+É conhecida a sua acção recente na prisão dos bombistas que alarmaram Lisboa com o lançamento de alguns petardos nos pontos mais concorridos da cidado.
+
+Mas a acção da polícia de informações no exercício das suas funções tem provocado protestos e originado especulações de vária ordem, embora, na maioria dos casos, sem qualquer fundamento.
+
+Assim:
+
+E considerando que o Ministério do Interior tem na sua polícia de segurança pública meios de eficazmente mantor a ordem em todos os campos da actividade nacional; '
+
+Atendendo a que a acção pr eventiva e repressiva contra os crimes sociais e políticos pode ser proficuamente cometida à mesma polícia de segurança pública;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: . .
+
+Artigo 1.º É dissolvida a polícia de informações dó “Ministério do Interior.
+
+Art. 2.º A repressão dos crimes de natureza política e social, a descoberta dos criminosos, a sua detenção, interrogatório e formação dos autos. respectivos, ficam compotindo à polícia de segurança pública, segundo os trâmites das leis em vigor e instruções fornecidas pelo Ministro do Interior.
+
+'§ único. Os autos levantados e as investigações realizadas nos termos dêste decreto fazem fé em juízo o valem como corpo de delito.
+
+ee peçam mana mm ————+—— >
+
+Art. 3.º As quantias necessárias para fazer faco às despesas que terão de ser efectuadas pola polícia do segurança pública, no desempenho das funções que por êsto decreto lhe são cometidas, sairão da verba orçamentada do Ministério do Interior, sob a rubrica «Despesas imprevistas de ordem pública». .
+
+Art. 4.º Íiste decreto entra imediatamente em vigor é revoga toda a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decroto com fôrça ' de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 3 de Junho de 1981. — Antóxio Oscar -DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luiz Antônio de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimarâis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Limo.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35771-1946-155235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35771-1946-155235
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/16800/06860686.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:33:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f65532b3b35cbc8ec774c27bf8391f68894e3daa9343dc3fb2cfa90df142a2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:33:11Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35771
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16800/06860686.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16800/06860686.pdf)
+
+Considerando que os inspectores dos serviços aduaneiros estão, pela natureza das funções que exercem, em especiais condições de intervir nos assuntos da competência do Conselho Superior Técnico das Alfândegas Coloniais e da Comissão Revisora das Pautas Aduaneiras Coloniais, quando, nos termos do artigo 5.º do decreto n.º 35:231, de 8 de Dezembro de 1945, tenham sede oficial no Ministério das Colónias;
+
+Convindo regular a substituição do chefe da Repartição das Alfândegas Coloniais nas suas faltas e impedimentos ;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Pode o Ministro das Colónias determinar, por despacho, que um dos inspectores dos serviços aduaneiros com sede oficial no Ministério das Colónias exerça as funções de vogal do Conselho Superior Técnico das Alfândegas Coloniais e da Comissão Revisora das Pautas Aduaneiras Coloniais, o qual será substituído nas suas faltas ou impedimentos pelo outro inspector, se se encontrar em serviço na metrópole.
+
+§ 1.º Quando se der o caso previsto no corpo deste artigo, deixará de fazer parte do Conselho Superior Técnico das Alfândegas Coloniais o professor da cadeira de Direito Aduaneiro da Escola Superior Colonial.
+
+§ 2.º A delegação a que se refere a parte final do corpo do artigo 15.º do decreto-lei n.º 33:583$, de 21 de Fevereiro de 1944, poderá recair no inspector dos serviços aduaneiros que for vogal do Conselho Superior Técnico das Alfândegas Coloniais.
+
+Art. 2.º O chefe da Repartição das Alfândegas Coloniais será substituído nas suas faltas ou impedimentos pelo inspector dos serviços aduaneiros com sede oficial no Ministério das Colónias que for designado por despacho ministerial.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Governo da República, 29 de Julho de 1946. — ANTÓNIO ÓscaR DE FraGoso CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

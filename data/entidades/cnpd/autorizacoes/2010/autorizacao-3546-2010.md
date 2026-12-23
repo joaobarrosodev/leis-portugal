@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24592
 title: Autorização da CNPD n.º 3546/2010
 short_title: null
-summary: MANUEL DA SILVA PEDRO — Videovigilância - Gasolineira - Cumeira de Cima - Juncal
+summary: '[nome] — Videovigilância - Gasolineira - Cumeira de Cima - Juncal'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL DA SILVA PEDRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 1272/08
 AUTORIZAÇÃO N.° 35 46/2010
 I. O Pedido
-Manuel da Silva Pedro veio notificar o tratamento de videovigilância nas suas instalações sitas na Cumeira de Cima, no Juncal (Posto de Abastecimento).
+[nome] veio notificar o tratamento de videovigilância nas suas instalações sitas na Cumeira de Cima, no Juncal (Posto de Abastecimento).
 O responsável pelo tratamento declarou que não existe comissão de trabalhadores, no entanto, os trabalhadores tomaram conhecimento da existência do sistema de videovigilância.
 Pretende-se colocar 3 câmaras que abrangem as seguintes áreas: interior do estabelecimento (balcão de atendimento e zona de mesas) e zona de abastecimento de combustíveis.
 II. Análise
@@ -101,7 +101,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 Considera no entanto, a CNPD que se apresenta como excessiva - por violar a «liberdade de movimentos» e a privacidade dos clientes - a colocação de câmaras na zona das mesas do café. Efectivamente, em termos de proporcionalidade, entende-se que a recolha de tais imagens naqueles locais é susceptível de invadir a reserva da vida privada na medida em que permite ao responsável uma intromissão desproporcionada nos movimentos dos clientes no interior das instalações. Deste modo, a câmara deve ser direccionada apenas para a entrada/saída do espaço sem captar imagens dos clientes que se encontram nas mesas e no balcão a tomar as suas refeições. A câmara instalada atrás do balcão de atendimento apenas pode captar imagens da caixa de pagamento. Caso tal não seja possível as câmaras devem ser retiradas.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel da Silva Pedro 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares
 Rua de São Bento, 148-3° • 1200-821 LISBOA

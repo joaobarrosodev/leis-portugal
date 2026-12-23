@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37380-1949-386192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37380-1949-386192
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/08400/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7419de00d504915713f96a12ef0d8a5d13ccc1515dcaa4036846a976465d30c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:33Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37380
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08400/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08400/02860286.pdf)
+
+Tornando-se necessário restabelecer a instrução de mergulhadores e de guias de mergulhador, que era ministrada na extinta brigada de mecânicos ;
+
+Convindo que a inspecção de todo o material de mergulhador da Armada e o serviço de salvação estejam a cargo da mesma entidade ;
+
+Reconhecendo-se estar a Direcção do Serviço de Submersíveis naturalmente indicada para exercer todas essas funções ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Compete à Direcção do Serviço de Submersíveis a instrução de mergulhadores, destinada a preparar oficiais, sargentos e praças para mergulhadores e guias de mergulhador, a selecção do pessoal a instruir, a inspecção de todo o material de mergulhador pertencente à Armada e o serviço de salvação.
+
+S único. Para esse fim será criada naquela Direcção uma Secção de Mergulhadores e de Salvação, abreviadamente S. M. S.
+
+Art. 2.º A Secção de Mergulhadores e de Salvação será chefiada por um oficial da classe de marinha da Direcção do Serviço de Submersíveis, de preferência primeiro-tenente especializado em submersíveis, mergulhador ou, não o sendo, com prática do tanque de salvação.
+
+1.º A nomeação deste oficial é feita pela Superintendência dos Serviços da Armada, mediante proposta do director do Serviço de Submersíveis.
+
+8 2.º O referido oficial terá como auxiliares dois mergulhadores e dois guias, o mais antigo dos quais desempenhará as funções de fiel do material.
+
+Art. 3.º Além do pessoal referido no artigo anterior, presta também serviço na Secção de Mergulhadores e de Salvação o médico da Direcção do Serviço de Submersíveis, ao qual compete especialmente a inspecção dos candidatos a mergulhadores, o preenchimento das respectivas fichas de observação e a inspecção periódica, nos termos do respectivo regulamento, do pessoal permanente da Secção e dos alunos durante o curso.
+
+8 1.º Compete igualmente ao médico da Direcção instruir os mergulhadores e guias, na parte que respeita, aos seus conhecimentos profissionais, é assistir a todas as instruções em que a sua presença seja julgada indispensável.
+
+§ 2.º Para este fim deverá o médico da Direcção ser devidamente inspeccionado quanto à sua aptidão para suportar compressões, com o objectivo de poder prestar os seus serviços na câmara de pressões, em caso de acidente.
+
+Art. 4.º O Ministro da Marinha publicará em portaria o Regulamento do Serviço de Mergulhadores da Armada, no qual serão fixadas, não só as condições de admissão, selecção e ordenamento do pessoal, mas também as que se refiram ao escalonamento da instrução e aos deveres e direitos dos mergulhadores.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Abril de 1949. — Axróxio Oscar DE Fragoso CARMONA— Antónto de Oliveira Salazar — Américo Deus Rodrigues Tho-

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16929-1929-295986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16929-1929-295986
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/12400/12891290.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7137a3c8ec61ea64adf638e0cf6c24e480bb1805bf4d2139304f1f5768375259
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:35Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16929
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12400/12891290.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12400/12891290.pdf)
+
+Tendo se constatado que, em virtude do aumento, sempre crescente, da população infantil dos diversor estabe-Jecimentos depondentes da Direcção Geral de Assistência, se não pode prescindir de um médico oftalmoloista ;
+
+8 Tendo em vista o que dispão o § 1.º da base 1.º do decreto n.º 12:911, de 15 de Dezembro do 1926; e
+
+Usando da faculdade que me contere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Presidente do Ministério e Ministro do Interior:
+
+Hei por bem decretar o seguinte :
+
+Artigo 1.º É criado no Asilo Nun'Álvares, depenpendente da Direcção Geral de Assistência, o lugar de médico oftalmologista com vencimento, pago pelo mesmo Asilo, idêntico ao dos restantes médicos dos outros estabelecimentos. ,
+
+Art. 2.º O lugar criado pelo artigo anterior é provido por contrato, nos mesmos termos em que 0 são os outros empregados, em médico de reconhecida competência na especialidade oftalmológica.
+
+8 único. O médico oftalmologista que fôr contratado obriga-se a exercer a sua acção clínica especial nos outros estabelecimentos de menores dependentes: da Direcção Geral de Assistência, com excepção da Casa Pia do Lisboa, podendo ser lhe arbitradas ajudas de custo, pa;. gas por êsses estabelecimentos, pelos serviços que nêles desempenhar.
+
+Art. 3.º Íiste decreto entra imediatamente em vigor e revoga à legislação em contrário.
+
+O Presidento do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Junho de 1929. — AxTóxio scAR DE Fragoso CARMONA — José Vicente de Freitus.

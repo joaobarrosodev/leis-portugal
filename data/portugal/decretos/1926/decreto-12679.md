@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12679-1926-160718
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12679-1926-160718
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25800/19151915.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c1fcca98cf265c4ba40a5d584d5d7ca39bd1c243653f63de360cf534eafe65a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:54Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12679
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25800/19151915.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25800/19151915.pdf)
+
+Considerando que os princípios de equidade e de justiça obrigam a que os preceitos sôbre vencimentos de creto n.º 11:944 se tornem igualmente extensivos aos empregados da Imprensa Nacional de Lisboa a quem cabe a categoria de funcionários públicos :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Aos funcionários, aposentados ou que 0 vierem a ser, do quadro da Direcção Geral, da secretaria e da tesouraria da Imprensa Nacional de Lisboa são extensivas, a contar de 1 de Julho último, todas as disposições que regularem a aposentação dos funcionários civis com pensão paga pela Caixa do Aposentações, criada pelo decreto n.º 1 de 17 de Julho de 1886.
+
+Art. 2.º Às pensões de aposentação dos fancionários de que trata o artigo 1.º continuam sendo pagas pela Caixa de Socorros da Imprensa Nacional de Lisboa e as respectivas melhorias pelo Tesouro Público.
+
+- Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 18 de Novembro de 1926. — António Oe- car de Fragoso Carmona —José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodri-” gues — Abilio Augusto Valdês de Passos e Sousa —João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa. DOCS COLGLDSSSSODDSSDDSDDDID CAL CDL

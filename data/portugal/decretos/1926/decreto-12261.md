@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12261-1926-164825
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12261-1926-164825
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/19600/12611262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dafd748543f22ab9f5e3c2bab21986585389e06d760eb523eafb9b7582a759ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:27Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12261
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12611262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12611262.pdf)
+
+O decreto n.º 12:214, de 21 de Agosto de 1926, insere no seu artigo 15.º e seu parágrafo disposições relativas a imposições a lançar nas colónias sôbre os vinhos, licores e aguardentes que ali sejam importados ;
+
+Considerando porém que, nos termos da base 922.º da lei n.º 278, de 15 de Agosto de 1914, a iniciativa de lançamento ou alteração de taxas e impostos no território das colónias compete exclusivamente a estas ;
+
+Considerando também que, nos termos da Convenção de Saint Germain-en-Laye, de 10 de Setembro de 1919, regulando a importação de bebidas espirituosas e destiladas no continente africano, que foi por Portugal assinada e ratificada por carta de 16 de Julho de 1922, a importação de bebidas destiladas 6, além doutras restricões, sujeita a um imposto mínimo de 800 francos por hectolitro ;
+
+Considerando que aquelas restrições e o elevado imposto têm como objectivo a protecção aos aborígenes :
+
+Em nome da Nação, O Govêrno da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É anulado o artigo 15.º e o seu parágrafo do decreto n.º 12:214, de 21 de Agosto de 1926.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com ea ea eae terre e ta remontam fórça de lei pertencer o cumpram é façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 4 de Setembro de 1926. —- António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Vuldês de Passos e Suusa— Juão Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+e mm
+
+Direação Geral dos Serviços Centrais

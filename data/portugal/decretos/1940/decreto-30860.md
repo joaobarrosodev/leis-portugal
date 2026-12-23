@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30860-1940-201443
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30860-1940-201443
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/26100/12911291.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d442f5cd65e8c809dffeaa455189ca5ef9616e854c26a76d23a070e14bd26192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:58Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26100/12911291.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26100/12911291.pdf)
+
+- Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 3t.º do decreto n.º 18:381, de 24 de Maio de
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promuigo o seguinte:
+
+Artigo único. É transferida no orçamento do Ministório da Educação Nacional para o ano económico de 1940 a seguinte verba:
+
+CAPÍTULO 3,º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instrução universitária
+
+Universidade de Coimbra
+
+Reitoria, Secretaria e Tesouraria .
+
+Despesas com o material :
+
+Do artigo 47.º «Despesas de conservação e aproveitamento do material»:
+
+1) De imóveis:
+
+a) Prédios urbanos +... cc. cs. 5.000$00 Para o artigo 48.º «Material de consumo corrente:
+
+2) «Artigos de expediente e diverso material não especificado». . cc cc. 5.000$00 Êste decreto foi registado na Direcção Geral da Contabilidado Pública, nos termos da parte final do artigo 87.º do decreto n.º 13:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como néle se contém,
+
+Paços do Govêrno da República, 9 de Novembro de 1940. — ANTÓNIO USCAR "DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Mário de Figueiredo.

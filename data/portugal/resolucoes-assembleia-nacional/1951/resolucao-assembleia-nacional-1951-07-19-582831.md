@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1951-582831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1951-582831
+  content_url: https://files.diariodarepublica.pt/1s/1951/07/15000/06090609.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:31:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c0a2f87feaf57d1329afc5c5be72d2c0af1717283a3141e459b1fcbd8b9401f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:31:05Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução da Assembleia Nacional
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/15000/06090609.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/15000/06090609.pdf)
+
+Resolução sobre as contas da Junta do Crédito Público relativas ao ano económico de 1949
+
+Em nome da Nação, a Assembleia Nacional decreta e eu promulgo, nos termos do § 2.º do artigo 80.º da Constituição, a resolução seguinte : :
+
+A Assembleia Nacional:
+
+Considerando que a dívida pública sofreu, durante a gerência de 1949, um aumento de 262:037.546$$67, determinado exclusivamente pela continuação da política do Governo no sentido de fomentar e desenvolver a economia do País e enriquecer o património nacional;
+
+Considerando que o produto das emissões feitas foi aplicado sômente na satisfação de despesas extraordinárias de fomento económico;
+
+Resolve:
+
+1.º Reconhecer que a política do Governo, em relação à dívida pública, obedeceu inteiramente aos preceitos da Constituição e, visando de um modo especial o fomento económico do País, correspondeu à orientação administrada Nação;
+
+2.º Aprovar as contas da Junta do Crédito Público relativas à mesma gerência, bem como as directrizes constantes do seu relatório quanto aos interesses da dívida confiada à sua administração.
+
+Publique-se e cumpra-se como nela se contém.
+
+Paços do Governo da República, 19 de Julho de 1951.-— ANTÓNIO DE OLIVEIRA SALAZAR.

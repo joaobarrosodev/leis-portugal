@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20038-1931-530602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20038-1931-530602
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15600/14311432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:17:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98ea45d4df4d64cc0573a674591da0c3680b4f9436d91d59c12d44f4c333cd0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:17:32Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20038
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15600/14311432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15600/14311432.pdf)
+
+A lei n.º 1:591, de 21 de Abril de 1924, mandou cobrar sôbre o tabaco manipulado, importado dentro do rêógime de direitos aduaneiros que então vigorava, uma taxa de imposto de sêlo de 10 por cento sóbre.o preço da venda até 31 de Maio do mesmo ano, e de 20 por cento de 1 de Junho segainte em diante.
+
+O decreto n.º 9:610, de 21 de Abril do mesmo ano, regulamentou a cobrança dêsse imposto e declargu-o aplicável no continente da República e ilhas adjacentes.
+
+Alterados os direitos dos tabacos no continente pelo decreto n.º 9:972, de 6 de Agosto de 1924, deixou de cobrar-so, de harmonia com a lei n.º 1:591, o imposto reforido nas Alfândogas de Lisboa e Pôrto.
+
++ Nas ilhas adjacentes não houve álteração nos direitos . " dos tabacos.
+
+À pauta de 1929, posta” em vigor pelo decreto n.º 17:823, de 31 de Dezembro do mesmo ano, apenas englobou nas taxas pantais diversos encargos que já se arrecadavam, tais como emolumentos consulares, imposto de selo, adicional de 2,5 por cento e outros, não tendo havido portanto alteração de direitos pautais.
+
+Não sendo-o selo de que se trata um adicional mas sim um imposto especial, certo é também que não foi abolido pelo disposto na alínea d) do artigo 8.º do citado decreto n.º 17:823.
+
+É assim nenhum fundamento legal existe para que doixe de cobrar-se o referido imposto, mas tendo a êsse | respeito surgido dúvidas;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fórga do disposto no artigo 1.º do decreto” n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º J)- expressamênte declarado em vigor nas - ilhas adjacentes o imposto especial estabelecido pela lei n.º 1:591, de 21 do Abril de 1924, o regulamentado pelo decreto n.º 9:610, de 21 do mesmo mês e ano, cumprindo às respectivas alfândegas arrecadá-lo e liquidar imediatamento os depósitos que hajam sido feitos por motivo de dúvida na sua cobrança.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decrêto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como -nêle se contém.
+
+- Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 8 de Julho de 1931. — AxTóxio ÔOs-CAR DE FRrAGoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimardis — Armindo rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de

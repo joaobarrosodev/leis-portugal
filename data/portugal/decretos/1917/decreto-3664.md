@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3664-1917-511604
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3664-1917-511604
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/21300/13651365.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:53:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72d3f16d6ce03b84d5c310f1846c4baced6bb424796d5aa5f3a40ada019fab99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:53:21Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3664
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/21300/13651365.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/21300/13651365.pdf)
+
+Atendendo a que não tem sido possível no estado de guerra fazer os exames para telegrafistas para a marinha mercante nacional, de que trata o artigo 21.º do regulamento de 29 de Agosto de 1913, e sendo inconveniente para o serviço terem os ditos telegrafistas um certificado válido sómente para uma travessia como determina o § único do artigo 20.º do mesmo regulamento;
+
+Usando da faculdade que me conferem as leis n.º* 373, de Ê. de Setembro de 1915 e 491, de 12 de Março do 191
+
+Hei por bem, sob proposta do Ministro da Marinha, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Emquanto durar o estado de guerra os certificados provisórios de que trata o artigo 20.º, § único, do regulamento de 29 de Agosto de 1913 serão válidos por um ano, podendo ser revalidados sucessivamente por igual prazo de tempo sempre que os indivíduos a quem digam respeito satisfaçam às-condições do § único acima citado.
+
+Art. 2.º Fica revogado a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham
+
+: 1365 entendido e façam executar. Paços do Govêrno da Bepública, O de Dezembro de 1917. — BerNaRDINO MAcHADO — José Mendes Ribeiro Norton de Matos — Artur 'R. de Almeida Ribeiro—José António Arantes Pedroso — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena— José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

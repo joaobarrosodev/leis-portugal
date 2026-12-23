@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:54722
 title: Autorização da CNPD n.º 4367/2013
 short_title: null
-summary: Daniela Armanda Gonçalves Ferreira — Estudo Observacional para analisar a Erradiação de Helicobacter pylori - Estratégias
-  Terap~euticas numa Era de Resistência Antibiótica Crescente…
+summary: '[nome] — Estudo Observacional para analisar a Erradiação de Helicobacter pylori - Estratégias Terap~euticas numa
+  Era de Resistência Antibiótica Crescente…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniela Armanda Gonçalves Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.9: 5107/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 4367-12013 1. Do Pedido
-Daniela Armanda Gonçalves Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar a
 Erradicação de Helicobacter pylori - Estratégias Terapêuticas numa Era de
 Resistência Antibiótica Crescente".
 A amostra do estudo será constituída pelos doentes seguidos no serviço de
@@ -109,7 +109,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Daniela Armanda Gonçalves Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar a "Erradicação de Helicobacter pylori-
 Estratégias Terapêuticas numa Era de Resistência Antibiótica Crescente".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género), motivo para a erradicação do Helicobacter pylori, n.° de infeções respiratórias e urinárias no último ano, índice de massa corporal, achados endoscópicos, resultados do teste cultural do H. pylori e do teste de sensibilidade aos

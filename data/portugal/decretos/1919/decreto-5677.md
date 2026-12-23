@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5677-1919-271630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5677-1919-271630
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10761077.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 849e65d6d83d1b8ee056e30a8d4b0fa7675ed8cc83cb3d3bcee2fe7e12e3e4d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:10Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5677
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10761077.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10761077.pdf)
+
+Determinando o artigo 2.º do decreto com fôrça de lei n.º 5:267, de 13 de Março de 1919, que o Conselho Superior de Instrução Pública será constituído pelos di-Tectores gerais do Ministério, representantes do profossorado superior, secundário e primário, um representante da Federação Académica, um represente do ensino particular o de mais cinco vogais nomeados pelo Govêrno ;
+
+Considerando que o Conselho Superior de Instrução Pública deve ser dividido em secções autónomas, quando tratem de assuntos de carácter pedagógico do ensino do grau correspondente ;
+
+Considerando que a representação artística nio pode ficar reduzida ao respectivo director geral ou ao acaso da nomeação pelo Govêrno de uma pessoa que possa re-' *presentá-la; .
+
+* Considerando que o ensino particular, pola sua importância e pela especificação om primário, secundário o artístico, precisa tambêm de mais representantes no Consolho : .
+
+Em nome da Nação, o CGovêrno da República Portuguesa decreta, ce cu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º. O Conselho Superior de Instrução Pública será constituído pelos directoros gorais do Ministério, representantes do professorado primário, secundário, superior e artístico, representantes do ensino particular, um representante da Federação Académica e por mais cinco vogais nomeados pelo' Govêrno. ;
+
+§ único. Às suas deliberações terão um carácter moramente consultivo, salvos os casos expressamento declarados no seu regulamento especial.
+
+Art. 2.º Aos vogais do Consolho, que não tenham em Lisboa residôneia oficial, será abonada a gratificação de 205 por sessão, alêm das despesas de viagem.
+
+§ único. Não podorá ser superior a seis o número anual de sessões remuncradas.
+
+Art. 3.º Aos vogais que tenham em Lisboa residência oficial e não sejam funcionários do Ministério da Instrução Pública será abonada a gratificação de 58 por sessão, sendo aplicável a esta gratificação a doutrina do § único do artigo anterior.
+
+Art. 4.º Fica assim substituído o artigo 2.º do decreto com força do lei n.º 5:267, do 13 do Março de 1919.
+
+Determina-se portanto quo todas as autoridades, a quem o conhecimento o à exceução do preseuto decreto com fôrça de lei pertencor, o cumpram c façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar.: Paços do CGovêrno da República, 10 do .Maio do 1919. — João po Caxto E Castro SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Muria Baptista— Vitor José de Deus de Mucedo Pinto — Xuvier da Silva Júnior — Júlio do Patrocínio Martins — João Lopes Soares —Leonurdo José Coimbra -—Jorge de Vasconcelos Nunes— Luis de Brito Guimarães,

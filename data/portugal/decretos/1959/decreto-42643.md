@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42643-1959-438937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42643-1959-438937
+  content_url: https://files.diariodarepublica.pt/1s/1959/11/26200/14501450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65da7bc568568b6f95016571b0764cc3753fbe795781000dcf1b6e5a10541076
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:53Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/26200/14501450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/26200/14501450.pdf)
+
+Atendendo ao que representaram os alunos do Instituto de Medicina Tropical, no sentido de, anãlogamente ao que se passa em estudos similares, ser permitida anualmente segunda época de exames;
+
+Tendo em consideração o parecer favorável do respectivo conselho escolar ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O artigo 28.º do Regulamento do Instituto de Medicina Tropical, aprovado pelo Decreto n.º 40 055, de 5 de Fevereiro de 1955, passa a ter a se-. guinte redacção:
+
+Haverá uma só época para cada exame de frequência, marcada pelo conselho escolar, e duas de exames finais, que serão em Junho e Novembro, logo após a abertura das aulas.
+
+Art. 2.º A admissão à segunda época de exames obedece a condições análogas às estabelecidas para o efeito nas Faculdades de Medicina, inclusive a propina adicional.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Novembro de 1959. — Américo Deus Roprieues THomaz — António de Oliveira Salazar — Vasco Lopes Alves.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:95834
 title: Autorização da CNPD n.º 9658/2016
 short_title: null
-summary: Maria Filomena da Costa Gonçalves Ferreira — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Filomena da Costa Gonçalves Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 9658 12016
 Pedido
-Maria Filomena da Costa Gonçalves Ferreira, no âmbito de Mestrado em Ciências da
+[nome], no âmbito de Mestrado em Ciências da
 Educação pela Universidade Católica do Porto, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "As Atividades de Enriquecimento Curricular na(s)
 Perspetiva(s) dos seus Atores*.
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Filomena da Costa Gonçalves Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "As Atividades de Enriquecimento Curricular na(s)
 Perspetiva(s) dos seus Atores";
 Categoria de Dados pessoais tratados:

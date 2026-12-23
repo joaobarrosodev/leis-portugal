@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8982-1923-319558
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8982-1923-319558
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/14700/07450746.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07a3344cacf1a8bde98a19a1510e70c13b27fe0e46a5a2befe585a5b596126c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:03Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/14700/07450746.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/14700/07450746.pdf)
+
+Considerando que, por decreto publicado no Diário do Govêrno n.º 169, 1.º série, de 25 de Agosto de 1915, foi cedido à Câmara Manicipal de Bragança o edifício do antigo pago episcopal, com excepção da parte destinada a biblioteca, para instalação dos serviços do registo civil e predial, da guarda nacional republicana e de outros de interôsse público, mediante a renda anual de 1208; .
+
+Considerando que a Caixa Geral de Depósitos pediu a cedência, a título de arrendamento, de duas salas situadas no rés-do-chão, ao lado esquerdo do vestíbulo do mesmo paço, e de parte de uma varanda envidraçada do “primeiro andar, do lado posterior do edifício, compreendida entre o extremo esquerdo da referida varanda e a ombreira da porta que comunica com o mencionado vestíbulo, destinando 'estes compartimentos à instalação de serviços da sua filial em Bragança;
+
+TAG
+
+Tendo a Câmara Municipal dêste concelho concordado com a cedência, mas recebendo em troca, para instalar a Conservatória do Registo Predial, duas salas do primeiro andar, não abrangidas no decreto de 25 de Agosto do 1915, precisamente por cima das que, agora, a Caixa Geral de Depósitos pede a cedência;
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril do 1911:
+
+Hei por bem decretar o seguinte:
+
+1.º Que sejam cedidas à Caixa Geral de Depósitos,. para instalar serviços da sua filial em Bragança, duas salas do rés-do-chão ao lado esquerdo do vestíbulo o parte da varanda, envidraçada do primeiro andar do lado posterior do edifício do antigo paço episcopal de Bragança, compreendida entre o extremo esquerdo da mesma e a ombreira da porta que comunica com o mencionado vestíbulo, mediante a renda anual de 1808;
+
+2.º Que sejam cedidas à- Câmara Municipal do concelho de Bragança, para instalação da Cunservatória do Registo Predial, duas salas do primeiro andar do edificio do mesmo paço episcopal, precisamente por cima da-. quelas que são cedidas à Caixa Geral de Depósitos e em substituição destas ; .
+
+3.º Que seja mantido o decreto de 25 de Agosto de 1915, continuando a Câmara Municipal de Bragança a pagar a renda anual de 1208;
+
+4.º Que as rendas anuais indicadas serão pagas à Comissão Central da Execução da Lei da Separação. por intêrmédio da comissão sua delegada no concelho de Bragança.
+
+Paços do Govêrno da República, 9 de Julho de 1923. — António José DE ALMEIDA— António Abranches Ferrão. E: ,

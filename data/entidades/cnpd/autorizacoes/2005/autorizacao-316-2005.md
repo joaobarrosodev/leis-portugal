@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7384
 title: Autorização da CNPD n.º 316/2005
 short_title: null
-summary: BRUNO JOEL DA SILVA NETO — Tese de mestrado, listas de espera cirúrgicas
+summary: '[nome] — Tese de mestrado, listas de espera cirúrgicas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: BRUNO JOEL DA SILVA NETO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 1056/05
 AUTORIZAÇÃO N.° 316 /2005
-Bruno Joel da Silva Neto, aluno do 2° ano do curso de Mestrado em gestão e
+[nome], aluno do 2° ano do curso de Mestrado em gestão e
 Administração dos Serviços de Saúde da Universidade Católica Portuguesa no Centro
 Regional das Beiras em Viseu, vem notificar um tratamento de dados pessoais respeitante à tese de mestrado que está a preparar subordinada ao tema" Listas de espera cirúrgicas para a colocação da prótese total da anca".
 Pretende comprovar que o tempo de espera é superior ao estipulado por medidas governamentais, encontrando-se esta incluída no mais recente programa de combate às listas de espera cirúrgicas".
@@ -126,7 +126,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Bruno Joel da Silva.
+1. Responsável pelo tratamento: [nome].
 2. Finalidade do tratamento: tese de mestrado subordinado ao tema "Listas de espera cirúrgicas para a colocação da prótese total da anca".
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.

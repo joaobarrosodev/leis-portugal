@@ -23,9 +23,21 @@ publication:
   pages: 988 - 988
   pdf_url: https://files.diariodarepublica.pt/1s/1949/12/27800/09880988.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia
+  method: clausula
+  article: art-6
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +56,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37712-1949-268389
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37712-1949-268389
+  content_url: https://files.diariodarepublica.pt/1s/1949/12/27800/09880988.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d18aa5cc9191b18b49abbb8161d84bef0a4d7da8df7af11d9c19f563d1a68437
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +92,82 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:41Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27800/09880988.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27800/09880988.pdf)
+
+Pela Portaria n.º 13:016, de 21 de Dezembro de 1949, foi o Aeroporto de Santana integrado na rede interna dos aeroportos metropolitanos, desde quando passou a constituir um serviço externo da Direcção-Geral da Aeronáutica Civil.
+
+Para que aquele Aeroporto possa executar os serviços que lhe competem, nos termos da alínea a) do artigo 2.º do Decreto-Lei n.º 36:619, de 24 de Novembro de 1947, torna-se indispensável dotá-lo com os meios necessários e estabelecer as regras administrativas a que se deve subordinar.
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O Aeroporto de Santana fica dependente, técnica e administrativamente, do Aeroporto de Santa Maria..
+
+Art. 2.º O quadro do pessoal do Aeroporto de Santana é o que consta do mapa anexo a este diploma, assinado pelo Ministro das Comunicações.
+
+Art. 3.º São aplicáveis ao pessoal em serviço no Aeroporto de Santana as disposições dos artigos 9.º e 25.º do Decreto-Lei n.º 36:619, de 24 de Novembro de 1947, na parte respeitante ao Aeroporto de Santa Maria.
+
+Art. 4.º À chefia do Aeroporto, directamente subordinada à direcção do Aeroporto de Santa Maria, será desempenhada pelo oficial de circulação aérea mais categorizado, que cumulativamente chefiará os serviços de contrôle.
+
+§ único. Pelo desempenho das funções da chefia do Aeroporto será atribuída a gratificação mensal de 1508, acumulável com a de chefia do serviço de contrôle.
+
+Art. 5.º Ao chefe do Aeroporto serão concedidas as prerrogativas constantes do artigo 32.º do Decreto-Lei. n.º 36:619, de 24 de Novembro de 1947. "
+
+Art. 6.º O presente decreto-lei entra em vigor no dia. ' 1 de Janeiro de 1950. . '
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Dezembro de 1949. — AnTÓNIO ÓSCAR DE FraGOSO CARMONA — Ántónio de Oliveira Salazar — Augusto Cancella de 4 breu — Manuebt Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte.— Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.
+
+Mapa a que se refere o artigo 2.º do presente diploma
+
+Categorias Vencimento Pessoal auxiliar
+
+1 oficial de circulação aérea de 1.º classe. . . ...
+
+2 oficiais de circulação aérea de 3.º classe
+
+2 despachantes de mensagens de 3.º classe
+
+2 oficiais de movimento de 3.º classe
+
+1 radiotelegrafista de 2.º classe à... 12.20.2000. VOZOENOZ«
+
+2 radiotelegrafistas de 3.º classe. à... 0.0...
+
+1 radiomontador de 3.º classe À... 1.010.010. 0.
+
+1 radiomecânico de 3.º classe à... 0. 0120.20.00.
+
+Pessoal administrativo
+
+1 terceiro-ofielal. à. 12 112120000.
+
+1 dactilógrafo. à... 11000
+
+Pessoal menor
+
+1 condutor de automóveis Neto e
+
+2 guardas Lc. mix
+
+6 serventes à...
+
+Ministério das Comunicações, 30 de Dezembro de 1949.— O Ministro das Comunicações, Manuel Gomes de Áraújo.

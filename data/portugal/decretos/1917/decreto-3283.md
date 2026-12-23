@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3283-1917-496910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3283-1917-496910
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/13100/06110611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a29184869ee10c2dcc9354f3b6622be0b5b639c49500aadd95069ea9406b6e69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:18Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3283
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13100/06110611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13100/06110611.pdf)
+
+Atendendo ao que representou o Ministro do Interior, e usando da autorização concedida pela lei n.º 491, de 12 de Março de 1916: hei por bem, com voto do Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º À censura preventiva, criada por lei n.º 495, de 28 de Março de 1916, será exercida em Lisboa c Pôrto por comissões, respectivamente, de dez e seis membros, em Braga e Evora por comissões de três membros, nas restantes capitais do distrito o concelhos do país por pessoa para êsse fim nomeada, como os membros das comissões, por portaria do Ministério do Interior.
+
+Art. 2.º As comissões de Lisboa e Pôrto funcionam em dois turnos de cinco e três censores, cada um, respectivamente, sorteados no princípio de cada mês, e que prestarão serviço em períodos alternados de vinte e quatro horas. As comissões de Braga e Evora distribuirão o serviço entre os seus membros como julgarem mais conveniente.
+
+Art. 3.º Nos casos de falta ou impedimento, os membros de cada comissão substituem-se entre si, e fora de Lisboa, Porto, Braga e Évora os encarregados do serviço da censura são substituídos por pessoa idónea, nomenda, para cada caso, pelo governador civil do respeetivo distrito, sendo a nomeação comunicada desde logo ao Ministério do Interior.
+
+Art. 4.º O desempenho dos serviços da censura preventiva poderá ser cometido a militares ou civis, indisções de idoneidade, e é compatível com o do qualquer outro emprêgo ou função pública.
+
+Art. 5.º Os censores, embora agrupados em comissões ou turnos, respondem individualmente pelo desempenho da sua função, devendo cada um rubricar sempre, de maneira inteligível, ou marcar com a aposição dum carimbo próprio, as provas subnrctidas ao seu exame.
+
+Art. 6.º Continuam em vigor, na parte não alterada * pelos precedentes artigos, as disposições regulamentares do decreto n.º 2:308, de 31 de Março de 1916, aplicando-se, quanto possível, às pessoas encarregadas da censura as normas estabelecidas para as comissões, o fcando revogadas todas as determinações em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 8 de Agosto de 1917. — BeRNARDINO MACHADO — Ártur R. de Almeida Ribeiro.

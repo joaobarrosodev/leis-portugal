@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4662-1926-154198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4662-1926-154198
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14700/07360737.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a1283e21d7f438d0cf851f101e441b53ebe29fa59c0012a0260fcf69dcd2d559
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:04Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14700/07360737.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14700/07360737.pdf)
+
+Considerando que o serviço que está afecto aos inspec-“tores escolares, presentemente aumentado com o que lhes foi cometido por circular de 23 do corrente pela extinção das escolàs primárias superiores, é de molde a não. poder ser executado por uma só pessoa;
+
+Considerando que, assim, urgente se torna habilitar os referidos inspectores à pronta execução dos mesmos serviços:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública:
+
+1.º Que os amanuenses das extintas escolas primárias superiores auxiliom og inspectores escolares que tenham as suas funções na sede do concelho a que pertenceu a escola ou ainda naquelas inspecções mais próximas das mesmas escolas;
+
+2.º Que no caso de não haver funcionários dessa categoria poderão os inspectores chamar qualquer professor efectivo do ensino primário geral do círculo para q mesmo efeito, desde que esteja sem exercício mas não afastado por motivo de doença ou por motivo disciplinar ou cujo afastamento da escola não implique prejuízo para o ensino.
+
+Paços do Govêrno da República, 30 de Junho de 1926. —' O Ministro da Instrução Pública, Artur Ricardo Jorge.

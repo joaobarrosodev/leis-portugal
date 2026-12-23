@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91671
 title: Autorização da CNPD n.º 5412/2016
 short_title: null
-summary: João Manuel da Fonseca Gomes de Lemos — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Manuel da Fonseca Gomes de Lemos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 5412 12016
 I. Pedido
-João Manuel da Fonseca Gomes de Lemos notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Tremor Oculopalatino: Correlação anatomo-clínica e avaliação do efeito da Memantina".
 Os participantes no estudo são pessoas, com idade superior a 18 anos, com diagnóstico de tremor oculopalatino.
 O presente estudo tem como objetivo avaliar o efeito da memantina oral em doentes diagnosticados com tremor oculopalantino, relativamente à intensidade do nistagmo, oscilópsia, acuidade visual corrigida, verticalidade visual subjetiva, função visual funcional e tremor do palato e/ou segmentos fasciobraquais.
@@ -108,7 +108,7 @@ artigo 7.°, n.º 2, da LPDP).
 Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.º da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: João Manuel da Fonseca Gomes de Lemos;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado Tremor Oculopalatino: Correlação anatomo-clínica e avaliação do efeito da Memantina";
 Categoria de Dados pessoais tratados: n.º do participante no estudo, idade, sexo, informações da vídeo-oculografia, teste-vídeo do impulso cefálico, avaliação da acuidade visual corrigida ao perto, aplicação do questionário de função visual 25, electromiografia dos músculos orbicular oris e frontalis, avaliação da verticalidade visual subjetiva e dados de ressonância crânio-encefálica;
 Entidades a quem podem ser comunicados: Não há;

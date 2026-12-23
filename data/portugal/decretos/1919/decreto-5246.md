@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5246-1919-205423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5246-1919-205423
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05200/04120412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a442dd1d2d2d93013e1e33d123624d9fab2b5e3b19c4824abd27a5630d2a3547
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:04Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04120412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04120412.pdf)
+
+Dispondo a alínea 9) do artigo 2.º do decreto n.º 5:030, de 1 de Dezembro último, que a Ordem da Toôrre e Espada poderá ser concedida ás entidades e nos termos prescritos no § único do artigo 2.º e no artigo 3.º do decreto n.º 3:386, de 26 de Setembro de 1917;
+
+Sendo, porêm, de justiça que a faculdade do galardoar as praças de guerra que, por altos feitos, se tenham notávelmento distinguido em qualquer campanha. se torne extensiva às cidades e vilas que de igual forma se te-nham distinguido: ,
+
+Hei por bem decretar, sob proposta dos Ministros do todas as Repartições, o soguinto:
+
+Artigo 1.º A alínea 9) do artigo 2.º do decreto n.º 5:030, de 1 de Dezembro de 1918, passa a ter a seguinte redacção:
+
+9) Esta Ordem poderá ser conferida a unidades militares, praças de guerra, cidades o vilas que, por altos feitos, se tenham notávelmento distinguido em qualquer campanha, combate ou acção.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento o a execução do presente decreto com fórça de lei pertencer, o eumpram co façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 8 de Março de 1919. — João po Canto E CastTRO SILVA ANTUNES — José Relvas— Francisco Manuel Couceiro da Costa— António de Paiva Gomes — Antônio Maria de Freitas Soares— Tito Augusto de Morais — Júlio do Patrocênia Martins — José Carlos da Maiu — Domingos Leite Pereira— Augusto Dias da Silva — Jorge de Vasconcelos Nu-

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6896-1920-346329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6896-1920-346329
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/17400/10931093.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:51:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f458b3f8b75f023dcd060874e421291822e8918567a03e09bb3b9b70378ade0c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:51:44Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17400/10931093.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17400/10931093.pdf)
+
+Vando da autorização concedida ao Covêrno pela lei n.º 1:000, do 7 dy Agosto do corrente ano: hoi por bem, sob proposta do Presidente do Ministério o Ministro da . Agricultura, decrotar o seguinte:
+
+. Artigo 1.º A partir da vigência desto diploma fica prolbida a venda ao público, às quartas o quintas-fuiras, de pastéis doces, pudins, bolos ou quáisquer outros produtos do pastelaria, em que entrem como vlementos de fabrico o açúcar, os ovos, a farinha, a manteiga e 0 loite.
+
+Árt. 2.º Os donos dos estabolecimentos do venda dos produtos do que trata o artigo anterior não poderão, nox dins roforidos, vendê-los ou oxpô-los à vonda em local fora do estabelecimento ou por ioio «do vendedores ambulantes.
+
+Art. 3.º Aos transgressoros do disposto nos artisços antecedentos são aplicadas as seguintos penalidades :
+
+Ao vendedor estabelecido :
+
+«) Pola primoira vez a multa de 508;
+
+b) Pela segunda vez a multa do 1008;
+
+c) Pela terceira vez a multa de 2005 e o encerramento do estabelecimento por quinzo dius;
+
+d) Pela quartu vez a multa do 5008 o o cucerramento definitivo do estabelecimento.
+
+Ao comprador ou consumidor, no ostabelocimento: «) Pela primeira vez a multa de 208;
+
+b) Por cada reincidência a multa de 504.
+
+Art. 4.º Ao dono do estabelecimento mandado oncorrar definitivamente, nos termos desto docroto, não será permitido ostabolecor-se na mesma localidade, com o mesmo género Je negócio, durante um ano.
+
+Art. 5.º A todas as autoridades o agentes administrativos, fiscais e policiais compete, dentro das áreas das suas jurisdições, a fiscalização do exacto cumprimento do disposto no presonte diploma, bem como a aplicação das multas e penalidades a que se refero o artigo 3.º dasto decreto.
+
+Art. 6.º Do produto das multas, 50 por conto portencorá à entidado que tornar efectiva a penalidade e os restantes 50 por cento, ou o total da multa, caso aquela entidade renuncie ao sei diroito, reverterá a favor da Assistência Pública.
+
+Art. 7.º Fica revogada a legislição em contrário.
+
+O Presidente do Ministério o Ministro da Agricultura eo os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 6 de Setembro. de 1920. — AxTÓNIO José DE AL-MEIDA — António Joaquim Granjo — Felisberto, Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro— Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira via Rocha — Artur Octávio do Rego Chagas—.Súlio lrnesto de Lima Duque.

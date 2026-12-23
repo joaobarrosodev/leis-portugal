@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:104116
 title: Autorização da CNPD n.º 4241/2017
 short_title: null
-summary: Susana Patrícia dos Santos Diniz da Silva Costa — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Patrícia dos Santos Diniz da Silva Costa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 6244/ 2017
 AUTORIZAÇÃO N.º 4241/ 2017
-Susana Patrícia dos Santos Diniz da Silva Costa, proprietária de estabelecimento de ensino ou similar, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar nas instalações com a designação CEV - Centro de
-Estudos da Vila e endereço Rua 25 de Abril, 40 2955-123 Pinhal Novo
+[nome], proprietária de estabelecimento de ensino ou similar, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar nas instalações com a designação CEV - Centro de
+Estudos da Vila e endereço [morada]
 O sistema é composto por 5 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -93,11 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Susana Patrícia dos Santos Diniz da Silva Costa
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua 25 de Abril, 40 2955-123 Pinhal Novo
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

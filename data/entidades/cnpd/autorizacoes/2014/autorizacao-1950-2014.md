@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62197
 title: Autorização da CNPD n.º 1950/2014
 short_title: null
-summary: Ana Paula Santos Lobo César de Avillez — gestão de um sítio na internet de informação médica (www.anapaulaavillez.com)
+summary: '[nome] — gestão de um sítio na internet de informação médica (www.anapaulaavillez.com)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula Santos Lobo César de Avillez'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Proc. n.º 9227/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° / 950 12014
-Ana Paula Santos Lobo César de Avillez notificou um tratamento de dados pessoais com a finalidade de gestão de um sítio na Internet de informação médica (www.anapaulaavillez.com).
+[nome] notificou um tratamento de dados pessoais com a finalidade de gestão de um sítio na Internet de informação médica (www.anapaulaavillez.com).
 Pretende a responsável a divulgação de informações sobre a prevenção e tratamento do cancro da mama, no referido sítio, sendo possível aos utilizadores deixarem os seus testemunhos e colocarem questões.
 Foi elaborado o Projeto de Autorização n.º 548/2013, no qual se comunicou que se pretende autorizar o tratamento, com o limite do tratamento dos dados de origem racial, por se entender que a recolha destes dados é excessiva e extravasa a finalidade do tratamento notificado.
 Notificada do teor do referido projeto, nos termos do artigo 100° do CPA, a responsável nada disse.
 Assim, delibera-se converter em autorização o projeto de autorização, nos seguintes termos:
 I.
 Do Pedido
-Ana Paula Santos Lobo César de Avillez, médica, notificou um tratamento de dados pessoais com a finalidade de gestão de um sítio na Internet de informação médica (www.anapaulaavillez.com).
+[nome], médica, notificou um tratamento de dados pessoais com a finalidade de gestão de um sítio na Internet de informação médica (www.anapaulaavillez.com).
 No referido sítio, serão divulgadas informações sobre a prevenção e tratamento do cancro da mama, sendo possível aos utilizadores deixarem os seus testemunhos e colocarem questões. Para a colocação de dúvidas e para o envio de testemunhos é solicitado o nome, endereço de correio eletrónico para envio de resposta. As questões pertinentes serão publicadas no sítio na Internet sem elementos identificativos dos titulares dos dados.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -137,7 +137,7 @@ Ademais, a recolha de dados de natureza sensível, nomeadamente dados de saúde,
 A recolha de dados sensíveis exige a adoção de medidas de segurança específicas, que garantam a efetiva proteção dos dados pessoais em causa.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Proteção de Dados (CNPD) pretende autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7°, da alínea a) do n.º 1 do artigo 28° e do n.º 1 do artigo 30° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Paula Santos Lobo César Avillez.
+Responsável pelo tratamento: [nome].
 Finalidade: Gestão de um sítio na Internet de informação médica (www.anapaulaavillez.com).
 Categoria de dados pessoais tratados: navegador, sistema operacional, região geográfica, data de acesso e IP obtidos dos relatórios padrão de acesso (http logs), nome, endereço de correio eletrónico e testemunho/pergunta.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:58542
 title: Autorização da CNPD n.º 7995/2013
 short_title: null
-summary: Ana Isabel Martins Barros — Estudo Observacional sobre a associação entre o estado nutricional e a saúde oral em
-  crianças/adolescentes dos seis aos doze anos numa comunidade escolar…
+summary: '[nome] — Estudo Observacional sobre a associação entre o estado nutricional e a saúde oral em crianças/adolescentes
+  dos seis aos doze anos numa comunidade escolar…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Isabel Martins Barros'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 9997/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 7995 12013 1. Do Pedido
-Ana Isabel Martins Barros, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a associação entre o estado nutricional e a saúde oral em crianças/adolescentes dos seis aos doze anos numa comunidade escolar.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a associação entre o estado nutricional e a saúde oral em crianças/adolescentes dos seis aos doze anos numa comunidade escolar.
 O estudo pretende incluir aproximadamente duzentos alunos a frequentar o
 Agrupamento de Escolas de Montelongo.
 A participação no estudo consistirá na aplicação de um questionário aos pais ou representantes legais dos menores sobre identificação demográfica e caraterização alimentar, na realização de medições antropométricas aos menores pela investigadora e na avaliação odontopediátrica por médica dentária, na sala de aula das escolas colaborantes.
@@ -119,7 +119,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Atendendo à sensibilidade da informação, devem os dados ser recolhidos em local que garanta a devida privacidade dos menores. Os cadernos de recolha de dados não deverão ser conservados na escola, mas unicamente os consentimentos informados, já que a conservação pelas escolas destes dados sobre os alunos é excessiva e extravasa a finalidade e missão dos estabelecimentos de ensino. Deste modo, os consentimentos informados e a chave da codificação serão conservados pela escola e os cadernos de recolha de dados codificados pela investigadora.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Isabel Martins Barros
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a associação entre o estado nutricional e a saúde oral em crianças/adolescentes dos seis aos doze anos numa comunidade escolar.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género e idade), idade e escolaridade dos pais, medições antropométricas dos menores (peso, altura, IMC e percentagem de massa gorda), hábitos alimentares desde a infância, frequência e momento de ingestão alimentar e avaliação odontopediátrica.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52287
 title: Registo da CNPD n.º 15/2013
 short_title: null
-summary: Joana Isabel Ramos Vieira — Registo de um estudo observacional.
+summary: '[nome] — Registo de um estudo observacional.'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Isabel Ramos Vieira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 REGISTO N.° 45
 /2013
-Joana Isabel Ramos Vieira, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a identificação de indicadores de qualidade do exercício profissional com vista à construção de um programa de supervisão clínica em enfermagem.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a identificação de indicadores de qualidade do exercício profissional com vista à construção de um programa de supervisão clínica em enfermagem.
 O estudo pretende recolher dados através de dois métodos. Numa primeira fase, será realizado um estudo extensivo, no qual será aplicado um inquérito aos enfermeiros dos centros de saúde de Ribeira de Pena, Vila Pouca de Aguiar e Chaves 2.
 Na segunda fase, a investigadora entrevistará os inquiridos na primeira fase do estudo.
 Os dados identificativos dos participantes serão apenas conhecidos da investigadora.
@@ -98,7 +98,7 @@ Proc. N.°: 906/2013 | 2
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, de acordo com as disposições conjugadas do n.º 1 do artigo 27.° e do n.º 1 do artigo 30.° da Lei n.° 67/98, de 26 de outubro, regista-se o tratamento nos seguintes termos:
-Responsável pelo tratamento: Joana Isabel Ramos Vieira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a identificação de indicadores de qualidade do exercício profissional com vista à construção de um programa de supervisão clínica em enfermagem.
 Categoria de Dados pessoais tratados: género, idade, tempo de exercício profissional, categoria profissional, instituição onde exerce funções, habilitações académicas e profissionais, experiência como supervisionado e como supervisor, preparação dos prestadores de cuidados, caracterização da população-alvo dos cuidados de enfermagem, identificação do processo de documentação dos cuidados de enfermagem, indicadores de qualidade que contribuam para a melhoria da preparação do prestador de cuidados e opinião sobre supervisão do trabalho.
 Entidades a quem podem ser comunicados: Não há.
@@ -108,7 +108,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação: Os dados pessoais devem ser destruídos um mês após a defesa da Tese.
 Dos termos e condições fixados no presente Registo decorrem obrigações que o responsável deve cumprir.
 Lisboa, 14 de março de 2013
-A Secretária da CNPD aler (Isabel Cristina Cruz)
+A Secretária da CNPD aler ([nome] Cristina Cruz)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11043
 title: Autorização da CNPD n.º 35/1997
 short_title: null
-summary: ANTÓNIO AUGUSTO LOURENÇO - COMPª JORGE SILVA — Consultório médico, gestão de doentes
+summary: '[nome] — Consultório médico, gestão de doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO AUGUSTO LOURENÇO - COMPª JORGE SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO
 DE DADOS
 PESSOAIS
 INFORMATIZADOS
-AUTORIZAÇÃO N° 35/97 1. O Dr. António Augusto Lourenço C. Jorge Silva, médico de clínica geral, veio requerer Autorização para funcionamento do ficheiro de gestão de doentes.
+AUTORIZAÇÃO N° 35/97 1. O Dr. [nome], médico de clínica geral, veio requerer Autorização para funcionamento do ficheiro de gestão de doentes.
 A informação é recolhida junto do doente e de meios auxiliares de diagnóstico, é registada e tratada automaticamente pelo médico - que é o responsável do ficheiro.
 A informação é utilizada no âmbito da actividade médica de clínica geral e de "investigação clínica".
 São tratados automaticamente, além dos elementos de identificação do doente, algumas informações relativas à composição do agregado familiar, tipo de habitação e dados de saúde, bem como os resultados do "rastreio do cancro da mama e colo do útero".
@@ -89,7 +89,7 @@ Os dados recolhidos são pertinentes, necessários e não excessivos em relaçã
 Porém, porque se trata de dados sensíveis (dados de saúde), enquadráveis na previsão do art° 11° n° 1 al. b) da Lei 10/91 de 29 de Abril, na redacção da Lei 28/94 de 29 de
 Agosto, o tratamento automatizado só pode ser efectuado se o médico responsável obtiver - dos titulares dos dados (os doentes) - autorização para o tratamento daquela informação (cf. art° 11° n° 3 e 17° n° 2 dos referidos diplomas).
 2. A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar, nos termos do art° 8° nº1 al. b), 17° n° 2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto, a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável: Dr. António Augusto Lourenço C. Jorge Silva, médico de clínica geral, com domicílio profissional na Praceta de S. João, lote 103, 2° Esq. 2000
+1. Responsável: Dr. [nome] C. [nome], médico de clínica geral, com domicílio profissional na [morada]
 SANTAREM.
 Rua de São Bento. n." 148. 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32
 
@@ -121,7 +121,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 EM CONCLUSÃO:
-1. Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91), pelo que se autoriza a manutenção do ficheiro do Dr. António Augusto Silva, nos termos especificados.
+1. Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91), pelo que se autoriza a manutenção do ficheiro do Dr. [nome], nos termos especificados.
 2. Porque se trata de dados sensíveis (dados de saúde), enquadráveis na previsão do art° 11° n° 1 al. b) da Lei 10/91 de 29 de Abril, na redacção da Lei 28/94 de 29 de Agosto, o tratamento automatizado só pode ser efectuado se o médico responsável obtiver - dos titulares dos dados (os doentes) - autorização para o tratamento daquela informação (cf.
 art° 11° n° 3 e 17° n° 2 dos referidos diplomas).
 Lisboa, 5 de Junho de 1997 widen
@@ -131,5 +131,5 @@ Nuno Albuquerque Morais Sarmento
 Luís José Durão Barroso
 João Alfredo M. Labescat da Silva
 Mário Manuel Varges Gomes
-Augusto Victor Coelho (Presidente)
+[nome] Victor Coelho (Presidente)
 Rua de São Bento, n." 148. 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32

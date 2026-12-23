@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13682-1951-583848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13682-1951-583848
+  content_url: https://files.diariodarepublica.pt/1s/1951/09/19200/08190820.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8270adc2609e54d9dd549cd3eb5f4dff19d152234ec8b7db2a643c5d675587c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,110 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:47Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/19200/08190820.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/19200/08190820.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos dos artigos 3.º é 5.º do Decreto-Lei n.º 38:292, de 8 de Junho de 1951, fixar as taxas, é o prazo do seu pagamento, pela ocupacão dos terrenos e instalações no Aeroporto de Lisboa:
+
+Tabela
+
+- A) Ocupação de terrenos
+
+(Taxa mensal)
+
+- 1) Por depósitos de combustiveis ou lubrificantes:
+
+Por metro quadrado:
+
+Superfície ocupada pela sua projecção horizontal 1525
+
+Por metro cúbico :
+
+Capacidade de armazenagem +... cc... 1500
+
+I1) Por aparelhagem de enchimento ou de trasfega de produtos combustiveis ou lubrificantes:
+
+Por metro quadrado :
+
+Superfície ocupada pela sua projecção horizontal 1825 III) Por tubagem de produtos combustíveis ou lubrificantes:
+
+Por metro linear:
+
+Cada conduta:
+
+a) Em túnel. . cc cccscc cce . 1800 b) Fora de túnel. +... cc cc. 25 IV) Por armazenagem ao ar livre:
+
+Por metro quadrado .....ccc cc... 850 V) Por reclamos:
+
+Por metro quadrado:
+
+Superfície do reclamo ......c cc. 100500
+
+Por metro cúbico:
+
+Volume ocupado. . ...ccrlcccr o. 50800" Nota. — Para avaliação do volume considera-se área a do menor rectângulo circunscrito à projecção horizontal do reclamo, seu suporte e acessórios e altura a do ponto mais alto do reclamo, suporte ou acessórios.
+
+B) Ocupação de instalações
+
+(Taxa mensal)
+
+VI) Na aerogare:
+
+a) Por gabinetes ou escritórios para serviços públicos e para companhias de navegação aérea e abastecedoras de combustíveis ou kubrificantes para aeronaves:
+
+Por metro quadrado:
+
+De 1a 10........0..0 00. 0% 50300 Della 20... ..ccclcclcccas. 40300 Della 80....... 0002 cascos 30300 DeBla 60........ 00000000. 20800 De61a100.........4 cc... 10800 Além de 100 ....ccccllcccc cs. 5800 b) Por estabelecimentos comerciais ou industriais e de outras actividades:
+
+Por metro quadrado:
+
+De la 10... 0 clcccc cc. 100300 Della 20... .....ccclcccc 80800 De2la 830... 2. .cclcclccc lc. 50800 Desla 60...... 2.000. cc... 25800 De6lal0D......ccccc rc. 15400 Além de 100 .cccccccll ca 5800 e) Por montras de exposição de produtos e de publicidade :
+
+Por metro cúbico . ...c.ccccc ce. 300800 VII) Nos hangares:
+
+Por compartimento :
+
+No rés-do-chão .....cccccccccc. 600800 Nos restantes pisos
+
+VII) Em outros edificios:
+
+a) Por gabinetes ou escritórios para serviços públicos e para companhias de navegação aérea e abastecedoras de combustiveis ou lubrificantes para aeronaves:
+
+Por metro quadrado:
+
+No rés-do-chão .....ccccc cera.
+
+Nos restantes pisos b) Por estabelecimentos comerciais ou industriais e de outras actividades:
+
+Por metro quadrado:
+
+De 1a 10.........0 0000.0004 100500 Delta 20....,.. 0.0 ccccccc. 80800 Dela 30.......cccccrrc. 50300 Dela 60...........0000..... 25800 De61a100.......ccccccc 15300 Além de 100 ..cccccccc cc. 5800 e). Por armazéns, garagens e oficinas:
+
+Por metro quadrado:
+
+" Norés-do-chão ......cclcccc.
+
+Nos restantes pisos d) Por montras de exposição de produtos e de publicidade:
+
+Por metro cúbico ....c..c.cclcccc. 300300
+
+Prazos
+
+As taxas serão pagas dentro do prazo de dez dias, a contar da data da entrega da respectiva guia de pagamento.
+
+Ministério das Comunicações, 18 de Setembro de 1951.— O Ministro das Comunicações, Manuel Gomes de Araújo.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13046-1927-461208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13046-1927-461208
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/01600/00900090.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a0de5b9b2dadff8503c51b9a96ae37d8e4d6c85f36ff5de9b0972895a402f9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:51Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13046
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01600/00900090.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01600/00900090.pdf)
+
+Considerando que o movimento judicial na comarca de Póvoa de Varzim não justifica a existência de quatro oficios de escrivães de direito ;
+
+Considerando que se acha vago o lugar de escrivão substituto do primeiro ofício, oxistindo porém o oficial substituído o achando-se provido o respectivo lagar de oficial de diligências;
+
+Considerando que cumpre providenciar de forma a harmonizar a situação económica dos funcionários com as necessidades e regularidade do serviço; o
+
+Atendendo ao parecor do Conselho Superior Judiciário, favorável à extinção do um dos ofícios:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, e fundado no artigo 1.º da lei n.º 1:344, de 26 de Agosto de 1922, sob proposta do Ministro da Justiça e dos Cultos, hei por bem decretar o seguinte:
+
+Artigo 1.º É extinto o primeiro ofício de escrivão do juízo do direito da comarea de Póvoa de Varzim, devendo o arquivo do respectivo cartório ser distribuído pelos três ofícios restantos, passando o actual quarto oficio a denominar-se primeiro e conservando os outros as mesmas denominações.
+
+Art. 2.º O actual escrivão substituído do ofício extinto ficará percebendo, emquanto não aposentado, um oitavo dos emolumentos que forem contados aos três escrivães dos ofícios que ficam subsistindo, devendo fazer-so a respeetiva discriminação em todas as contas dos processos e papéis avulsos.
+
+Art. 3.º Emguanto existirem providos os quatro lugares de oficiais de diligências do juízo de direito da comarea de Póvoa de Varzim será o serviço dos três cartórios pertencente aos oficiais de diligências distribuído igualmente pelos quatro, conforme determinação do juiz de direito da mesma comarca.
+
+Art. 4.º Será provido na primeira vaga de oficial de diligências que se der om qualquer dos dois ofícios que ficam existindo o actual oficial do ofício extinto se ainda então estiver ao serviço.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de Janeiro de 1927. — ANTÓNIO ÓSCAR DE FRA-Boso Carmona — Manúel Rodrigues Júnior.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4287-1918-167638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4287-1918-167638
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/11100/07950795.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8f8d00b20f0edbf7076e4ec5a1f07c7194a4085ceed2ec69f4481a91f9003be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:18Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4287
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11100/07950795.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11100/07950795.pdf)
+
+Sob proposta do Ministro da Marinha, com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908, tendo ouvido o Conselho de Ministros: hei por bem decretar que do capítulo 4.º, artigo 16.º: «Vencimentos do pessoal dos departamentos marítimos» seja, transferida para o artigo 18.º do mesmo capítulo: «Vencimentos do pessoal de faróis» a quantia de 2.000$, para ocorrer à liquidação dos vencimentos de faroleiros' supranumerários chamados ao serviço para substituírem os faroleiros do quadro que aguardam aposentação por terem sido julgados incapazes de continuarem exercendo funções de actividade.
+
+O presente decreto será publicado no Diário do Govêrno, depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições o façam publiar. Paços do Govêrno da República, 13 de Maio de 1918. Sipósio Pars— Henrique Forbes de Bessa —. Murtinho Nobre de Melo — Fruncisceo Navier Esteves — José Curlos da Maiu-— João Tamagnini de Sousa Bar, bosu— José Alfredo Mendes de Magalhães — José Feliciano du Costa Júnior — Eduardo Fernandes de Oliveira -— «Íntônio Maria de Azevedo Muchudo Suntos.

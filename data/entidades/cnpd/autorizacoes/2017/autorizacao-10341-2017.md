@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:110119
 title: Autorização da CNPD n.º 10341/2017
 short_title: null
-summary: 'Alexandre da Silva Ferry — Finalidade Investigação em Ciências da Educação: Análise de episódios de ensino mediados
-  por professores de Ciências.'
+summary: '[nome] — Finalidade Investigação em Ciências da Educação: Análise de episódios de ensino mediados por professores
+  de Ciências.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alexandre da Silva Ferry'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 1034| 12017
 I. Pedido
-Alexandre da Silva Ferry, no âmbito de Pós-Doutoramento na especialidade de Educação em
+[nome], no âmbito de Pós-Doutoramento na especialidade de Educação em
 Ciências, no Instituto de Educação da Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Análise Estrutural e Multimodal de Analogias construídas em Sala de Aula por Professores de Ciências".
 Trata-se de investigação cujo objetivo consiste em compreender de que modo professores experientes constroem analogias por meio do uso coordenado de diferentes modos de comunicação. O investigador pretende através deste trabalho contribuir para a melhoria do ensino das Ciências.
 A realização do estudo implica a observação de duas salas de aula, com dois professores distintos de escolas do Ensino Básico de Braga, durante o tempo em que o tema "Estrutura dos Átomos" esteja a ser abordado. As aulas serão objeto de gravação em formato áudio e vídeo.
@@ -113,7 +113,7 @@ DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Alexandre da Silva Ferry;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Análise Estrutural e Multimodal de Analogias construídas em
 Sala de Aula por Professores de Ciências";
 Categoria de Dados pessoais tratados: voz; imagem; tempo de experiência docente; formação académica; experiência profissional;

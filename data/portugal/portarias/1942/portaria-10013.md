@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10013-1942-168844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10013-1942-168844
+  content_url: https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cd9f6ca662401d7d4ab1a935e383007a7be08627f843747ad894b138f1c7dae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:41Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10013
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf)
+
+Manda o Govôrno da República Portuguesa, pelo Mimistro da Economia, com fundamento no disposto no & único do artigo 5.º do decreto-lei n.º 31:649, de 18 de Novembro de 1941, que seja cobrada, nos termos da mesma disposição legal, a taxa de 380 por cada quilograma a exportar das seguintes mercadorias :
+
+a) Estanho metal;
+
+b) Minério de volfrâmio ;
+
+c) Minério de estanho;
+
+d) Escórias de fundição.
+
+A cobrança da taxa será efectuada pela estação aduaneira no acto do despacho e o seu valor entregue na Caixa Geral de Depósitos, Crédito e Previdência, para crédito da conta da Comissão Reguladora do Comércio de Metais, revertendo 25 por cento a favor de um fando especial de compensação a criar naquela Comissão Reguladora.
+
+Ministério da Economia, 3 de Fevereiro de 1942. — Pelo Ministro da Economia, José Nascimento Ferreira Dias Júnior, Sub-Secretário de Estado do Comércio e Indústria.

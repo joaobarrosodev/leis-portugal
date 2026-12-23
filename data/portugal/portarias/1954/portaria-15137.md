@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15137-1954-680850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15137-1954-680850
+  content_url: https://files.diariodarepublica.pt/1s/1954/11/26700/14241424.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 74ae59cd001f9d9f34975cf2e540f79b4a5cdbdb9a07df425da348f46951da75
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:04Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15137
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26700/14241424.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26700/14241424.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar à Embaixada de Portugal em Pretória, com efeitos a partir de 1 de Outubro de 1954, pela verba da alinea a) do n.º 4) do artigo 22.º, capítulo 3.º, do orçamento em vigor, as importâncias mensais que a seguir se indicam para ocorrer ao pagamento de salários ao pessoal assalariado em serviço naquela missão diplomática, ficando assim, a partir daquela data, alterada a Portaria n.º 14 882, de 13 de Maio de 1954, na parte respeitante àquela Embaixada :
+
+Seis meses em serviço no Cabo da Boa Esperança:
+
+Libras
+
+Escriturário. 70-00-00
+
+Dactilógrafo + 60-00-00
+
+Tradutor (Afrikaans). . 6-00-00
+
+Continuo . .. 9-00-00 1 45-00-00 Seis meses em serviço em Pretória:
+
+Escriturário. +... 55-00-00
+
+Dactilógrafo . ..... 45-00-00
+
+Tradutor (Afrikaans). . . 6-00-00
+
+Continuo . RA - 90000 145 00-00 Ministério dos Negócios Estrangeiros, 29 de Novembro de 1954. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Virissimo Cunha.
+
+(Não carece de visto ou anotação do Tribunal de Contas).
+
+—— soc»
+
+Direcção-Geral dos Negócios Económicos e Consulares
+
+Despacho ministerial
+
+Nos termos do artigo 1.º do Decreto-Lei n.º 35 985, de 23 de Novembro de 1946, é criada uma secção consular na Legação de Portugal em Djakarta e extinto o Consulado existente naquela capital.
+
+A jurisdição desta secção consular estende-se a todos os postos consulares na Indonésia.
+
+Ministério dos Negócius Estrangeiros, 27 de Novembro de 1954. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Virissimo Cunha.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13670-1927-687185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13670-1927-687185
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/10800/08500850.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:30:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3ac824b33e95a64e492450d17dc23281bfa3fb71df166d80fec5c6ee6d6beca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -93,18 +96,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:30:20Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13670
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10800/08500850.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10800/08500850.pdf)
+
+Considerando que a Liga dos Combatentes da Grande Guerra é uma entidade oficialmente reconhecida pelo Estado;
+
+Considorando que o seu fim é subsidiar a todos aqueles que, tendo-se batido e sacrificado pela Pátria, se encontram em precárias condições físicas, materiais ou morais, foreando se assim a arrastar nma vida do misérias e sofrimentos sem que o Estado lhes possa minorar a situação;
+
+Considerando que a mesma Liga dos Combatentes da Grande Guerra tem no seu estatuto disposições não só atinentes à finalidade anterior, mas ainda a ocorrer humanitáriamente às mais urgentes necessidades de vida que possam afluir às viúvas, órfãos e pais velhos ou impossibilitados dos combatentes da Grande Guerra e que, por fôrça dela ou consequências resultantes, morreram deixando-os na miséria;
+
+Atendendo a que tais finalidades representam já hoje para aquela entidado um tal e tam pesado encargo de pensões e subsídios que, vindo em auxílio da acção do Estado, êste lhe deve facilitar alguns meios económicos para a sua realização;
+
+Considerando que todo o cidadão português que ao exército do País não dê a sua cota parte de sacrifício deverá, pelo menos, auxiliar pecuniáriamente aqueles ue toda a vida ofereceram em holocausto a.êsse sacri-Ício;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as. Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Em todas as «ressalvas definitivas» será aposta pelos mancebos isentados do serviço militar, e no momento da isenção, uma estampilha no valor de 10%.
+
+Art. 2.º Esta estampilha será mandada imprimir por conta da mesma Liga dos Combatentes da Grande Guerra, sem encargos para o Estado,
+
+Art. 3.º A própria Liga dos Combatentes da Grande Guerra fica autorizada a fazer a distribuição dessas estampilhas por todas as repartições de finanças do Estado, mantendo com os respectivos secretários à sua contabilidade privativa.
+
+Art. 4.º Às importâncias resultantes da venda destas estampilhas constará em conta separada nas mesmas repartições de finanças do Estado, sendo arrecadadas pela Direcção Central da Liga dos Combatentes da Grande Guerra, para o seu cofre de pensões e subsídios, duas vezes por ano, e um mês depois de terminada cada uma das duas revistas do inspecção militar do exército português. .
+
+Art. 5.º Fica revogada a legislação em contrário. Determina-se portanto a todas as antoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contêm.
+
+“Os Ministros de todas as Repartições o façam impri- ' mir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Maio de 192T7.— AxtÓNIO Ós-CAR DE FRAGOSO CARMONA -— Adriano da Costa Macedo — Manuel Rodrigues Júnior— João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa— Jaime Afreixo— António Maria de Bettencourt Rodrtiques — Júlio César de Carvalho Tetxeira -— João Belo — De Alfredo Mendes de Magalhães — Felisberto Alves rosa.

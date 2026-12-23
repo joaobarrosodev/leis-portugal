@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9070-1923-318365
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9070-1923-318365
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bc6c82e978057cb93532b522a8bdbd02961099a87f0de6db9d2392cb8722b42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:23Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf)
+
+Considerando que fora das sedes das Alfândegas de - Lisboa e Pôrto muitas vezes se não encontram individnos com as habilitações actualmente exigidas por lei para exercerem os lugares de ajudantes de despachantes oficiais, o que é prejudicial à boa regularidade do serviço aduaneiro, e sendo certo que para 0 exercício de tais cargos nas indicadas casas de despacho não se tornam indispensáveis todas as habilitações literárias até agora exigidas: hei por bem decretar, nos termos do § único do “art artigo 2.º do decreto. n.º 4:560, e sob proposta do Ministro das Finanças, 0 seguinte:
+
+Artigo 1.º Nas delegações e demais estâncias fiscais fora das sedes das alfândegas, exceptuando a delegação da Alfândega do Pôrto em Leixões, quando não haja indivíiduos que reúnam as habilitações exigidas pelo n.º 2.º do artigo 463.º do decreto n.º 4:560, podem as nomeações de ajudantes de despachante recair em ontros que, satisfazendo às demais condições exigidas por lei, tenham, pelo menos, exame de instrução primária.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 12 de Agosto de 1923. — AntóxiO José DE ALMEIDA — Vitorino Máximo de Carvalho Guimarães.

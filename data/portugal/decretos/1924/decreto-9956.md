@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9956-1924-547249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9956-1924-547249
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/17200/10381039.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:38:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 800bb7ea401775b2883add4e565f37b40182a8cc076da5009957b1d90304a8c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:38:14Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17200/10381039.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17200/10381039.pdf)
+
+Tornando-se necessário resolver, presentemente, algumas dificuldades que se tem suscitado à polícia e fiscalização da pesca, emquanto não fôr redigido um novo regulamento geral dos serviços aqúicolas nas águas interiores do país; . .
+
+Sendo urgente que desde já sejam adoptadas disposições para a fixação de sanções, cuja falta prejudica a acção dêstos serviços, restringe as receitas do Estado e estabelece injustas desigualdades: .
+
+Hei por bom, sob proposta do Ministro do Comércio e Comunicações, concordando com as informações e considerandos que as precedem, apresentadas pela Administração Geral dos Serviços Hidráulicos, relativas às disposições a adoptar na polícia e fiscalização da pesca nos diversos cursos de água interiores do país, decretar o seguinte: "
+
+1.º À ninguém será permitido pescar os diversos cursos de água interiores do país. sem a competente licença, passada pelos engenheiros chefes das secções das divisões hidráulicas.
+
+2.º Todo aquele que fôr encontrado a pescar sem Iicença fica sujeito ao pagamento da multa de 408, sendo de dia, desde o nascer até o pôr do sol, e de 805 sendo de noite. As reincidências serão contadas pelo dôbro destas multas.
+
+3.º Todas as rêdes, aparelhos e barcos pertencentes aos pescadores poderão ser apreendidos pela polícia da pesca, ou ainda pelos agentes das divisões hidráulicas, quando se reconheça que por parte do pescador ou pescadores, seus amos ou arrendatários, se recusou 0 pagamento da licença.
+
+4.º As apreeensões de que trata o número anterior deixarão de ter efeito logo que o transgressor apresente documento comprovativo de ter pago a licença e a rés-1 DB AGOSTO DE 1924
+
+2 [|] DDD0——— NM pectiva multa, sendo-lhe neste caso entregue todo o material apreendido, mas sem direito a quaisquer indemnizações por prejuízos sofridos no mesmo, derivados da apreensão e retenção.
+
+5.º Quando o transgressor se recusar a pagar a kcença, bem como a multa respectiva, lavrar-se há o competente auto, o qual será enviado ao delegado do Procurador da República, pelo engenheiro chefe de secção, a fim de ser promovido o respectivo processo contra 0 delinquente. .
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças, Marinha, Comércio e Comunicações e da Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 1 de Agosto de 1924. — ManueL TEIXEIRA Gomes — Daniel José Rodrigues — Fernando Augusto Pereira da Silta— Henrique Sátiro Lopes Pires Monteiro — António Alberto Torres Garcia.

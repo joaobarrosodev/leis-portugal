@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7720
 title: Autorização da CNPD n.º 92/2005
 short_title: null
-summary: CARLOS MANUEL ESTIMA DE OLIVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MANUEL ESTIMA DE OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 51/05
 AUTORIZAÇÃO N.°92/2005
-I.1. Carlos Manuel Estima de Oliveira veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações, em locais de laboração, recepção e no exterior, nos locais de carga e descarga, nos termos que identifica nos autos, esclarecendo que inexiste comissão de trabalhadores.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações, em locais de laboração, recepção e no exterior, nos locais de carga e descarga, nos termos que identifica nos autos, esclarecendo que inexiste comissão de trabalhadores.
 2. Explicitou que a empresa se dedica à actividade de comercialização, instalação e manutenção de sistemas de controlo de trânsito, estacionamento, telecomunicações e instalações de redes e electricidade. E que a finalidade de instalação do sistema é a de visualizar possíveis situações de furtos nas instalações da empresa, nomeadamente em períodos não laborais.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.

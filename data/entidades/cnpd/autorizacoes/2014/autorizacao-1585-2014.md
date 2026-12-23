@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:61830
 title: Autorização da CNPD n.º 1585/2014
 short_title: null
-summary: Carmen Pereira da Silva Monteiro — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carmen Pereira da Silva Monteiro'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 2117/ 2014
 AUTORIZAÇÃO N.º 1585/ 2014
-Carmen Pereira da Silva Monteiro, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Cigavapor e endereço
-Avenida D. Manuel II Nº1132 R/C 4470-335 Maia
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Cigavapor e endereço
+[morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Área de venda/ Zonas das caixas registadoras/ Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -94,13 +94,13 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Carmen Pereira da Silva Monteiro
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
 Por solicitação Presencial/ escrita/ SÓ O LEGITIMO
 PROPRIETÁRIO , ATRAVÉS DE PALAVRA-PASSE, NUM
-LOCAL DE ACESSO CONDICIONADO ao responsável no seguinte endereço/contacto:Avenida D. Manuel II Nº1132 R/C 4470-335 Maia
+LOCAL DE ACESSO CONDICIONADO ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

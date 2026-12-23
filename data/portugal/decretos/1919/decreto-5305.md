@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5305-1919-205007
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5305-1919-205007
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06200/04630464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99504fd6c323226a5a7972b8d201c988746fea187671ee1ba1327c3f60e2e37b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:18Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04630464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04630464.pdf)
+
+Considerando que os serviços públicos necessitam de funcionários na plenitude das suas faculdades ;
+
+Considerando que há funcionários com largos anos de serviço que pela sua idade não podem corresponder às actuais exigências de trabalho indispensável para o bom funcionamento das repartições;
+
+Considerando por outro lado que é injusto que funcionários com uma larga folha de serviços e que em ocasiio normal satisfaziam perfeitamente aos deveres dos sous cargos sejam reformados na classe inferior à sua categoria; . . .
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, O seguinte:
+
+Artigo 1.º O Govêrno poderá conceder excepcionalmente a aposentação ordinária aos funcionários civis com mais de 60 anos de idade e 35 de bom e efectivo serviço e sem o tempo de classe consignado no artigo 7.º do deereto n.º 1 de 17 de Julho de 1886.
+
+Art. 2.º Aos funcionários nas condições do disposto no artigo 1.º, ser-lhes há concedida a aposentação em conformidade com os preceitos legais como se tivessem completado o tempo de serviço na classe da sua categoria, desde que a requeiram no prazo de trinta dias a contar da data do presente decreto, ou quando o Govêrno entenda que a conveniêntia do serviço público assim o exige. |
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades, a quem o conhecimento de execução presente decreto com fôrça dé lei pertencer, -o cumpra e façam cumprir e guardar tam inteiramente como néle se contêm.
+
+- Os Ministros de todas as repartições o façam publicar. . Paços do Govêrno da Repúbliea, 22 de Março de 1919. JoÃo DO Canto E CAsrrRO SILVA ANTUNES —. José Relvas — Francisco Manuel Couceiro da Costa -— António de Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocínio Martins —Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

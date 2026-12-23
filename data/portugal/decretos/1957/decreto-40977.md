@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40977-1957-654880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40977-1957-654880
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/01000/00280028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:56:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f7988d9fb47437e273e1014f59887002d9d7b4730b1ed1451c5870b46728554
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:56:11Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40977
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01000/00280028.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01000/00280028.pdf)
+
+Considerando que o plano de”ordenamento da Mata Nacional das Dunas da Leirosa mereceu parecer favorável do Conselho Técnico Florestal e Aquicola;
+
+Considerando que convém adoptar para aquela Mata a «explorabilidader que mais se coadune com os interesses nacionais e regionais;
+
+Considerando que em virtude do estado de vegetação e idade duma parte dos povoamentos se torna desde já necessário promover a sua regeneração e regularizar a exploração ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aprovado e posto em execução o plano de ordenamento da Mata Nacional das Dunas da Leirosa.
+
+Art. 2.º Nesta Mata são consideradas duas secções: uma, a entrar imediatamente em exploração, constituída por uma única série; outra, constituída por duas séries, onde a exploração dos cortes finais só será regulamentada numa futura revisão do ordenamento, quando for oportuno.
+
+Art. 3.º Na 1.º secção será adoptado o regime e tratamento de alto-fuste regular com sementeira artificial e será aplicado o método da «consignação única móvel», tendo em vista a completa regeneração dos povoamentos velhos e decrépitos, com uma área de 128,20 ha, a realizar num período de trinta anos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Janeiro de 1957.— Francisco Hrgixo CRAVEIRO LOPES — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.

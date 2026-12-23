@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17917-1930-532068
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17917-1930-532068
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/02900/02410242.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:21:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0507bc1207cdfac275d7405d0eb732cb1010a48810bb4347bd2829cf4a70f3af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:21:20Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17917
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02900/02410242.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02900/02410242.pdf)
+
+Tendo em consideração o quo representou a comissão administrativa da Câmara, Municipal de Abrantes, distrito de Santarém, no sentido do ser autorizada a vender, indopondentomento do que preceitua o artigo 193.º da lei n.º 88, de 7 de Agosto de 1913, os tubos da antiga rêde de canalização das águas daquela cidade ;
+
+Considerando que seria grandemente prejudicado aquele corpo administrativo se se efectnasse à venda em hasta pública, pela dificuldade que teria de alienar todo o material pelo seu valor real;
+
+Atendendo às informações favoráveis prestadas polo respectivo governador civil;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1026, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 19028, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para vale? como lei, o se-Etinto! .
+
+Artigo 1.º É antorizada a Câmara Municipal de Abrantos, distrito do Santarém, a vender com dispensa do que está expresso no artigo 193.º da lei n.º 88, de 7 de Agosto de 1913, os tubos da antiga rêde de canalização daquela cidade. ” .
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-so portanto e todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôls se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar o correr, Dado nos Paços do Govêrpo da República, om 30 de Janeiro de 1980. — Antônio Oscar pe Fragoso CarMoNa — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonstca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco -— Jodo Antunes Guimardes — Gustavo Cordeiro Ramos — Henrique Linhares de Limas
+
+Por ter saído cor instactidies nó Didrio de Govérho n.º 96, 14 série, de 1 do torrente, sovamente se publica o seguinte : |

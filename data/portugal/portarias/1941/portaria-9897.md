@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9897-1941-371049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9897-1941-371049
+  content_url: https://files.diariodarepublica.pt/1s/1941/09/21900/08390839.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ada702bacbc4f87938565b801045a02a660126af6bb20faebb7bc5674f6ef09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:10Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9897
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/21900/08390839.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/21900/08390839.pdf)
+
+Tendo a Sociedade Nacional dos Armadores de Bacalhau, sociedade anônima de responsabilidado limitada, com sede om Lisboa o domicílio na Praça Duque da Terceira, 24, 1.º, da mesma cidade, requerido autorização para emitir 3:750 obrigações do valor nominal de 1.000$ cada uma, em títulos de uma obrigação, à taxa anual de 5 por cento, cativa do impostos para os obrigacionistas e amortizávois ao par, por sorteio, no prazo máximo de cinco anos, sendo sorteadas em cada um dos primeiros . quatro anos 10 por cento da emissão roquerida e os restantes 60 por cento no quinto o último ano, devendo o pagamento de juros e dmortizações ser feito em 30 de Junho o 31 de Dezembro de cada ano, com início em30 de Junho de 1942;
+
+Cumpridos os preceitos legais exigidos pelo artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mosmo ano;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril de 1924: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que a Sociedade Nacional dos Armadores de Bacalhau, sociedade anónima de responsabilidade limitada, com sede om Lisboa e domicílio na Praça Duque da Terceira, 24, 1.º, da mesma cidade, seja autorizada a emitir 3:750 obrigações do valor nominal de 1.000$ cada uma, à taxa do 5 por cento ao los de uma obrigação, amortizáveis no prazo máximo de cinco anos pelo seu valor nominal e por sorteio, sendo a amortização nos primeiros quatro anos de 10 por cento em cada ano e no quinto e último ano dos restantes 60 por cento e o pagamento de juros e amortizações roalizado nos dias 30 de Junho e 31 de Dezembro de cada ano, com início em 30 de Junho de 1949.
+
+Esta autorização é concedida nas seguintes condições: 1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º Que a emissão só poderá realizar-se depois de da. rem entrada na Inspecção do Comércio Bancário o documento comprovativo de ter sido efectuado o competente registo na Conservatória Comercial, como determina o artigo 49.º do Código Comercial Português, e um exemplar do Diário do Govêrno no qual a Sociedade tenha feito publicar o respectivo plano de amortização;
+
+3.º Fica à responsabilidade dos obrigacionistas o pagamento dos impostos devidos, que serão sempre calculados em relação à importância do juro ilíquido e deduzidos no respectivo recibo de pagamento do mesmo juro;
+
+4.º À autorização concedida é válida por noventa dias, contados da publicação desta portaria no Diário do Govêrno.
+
+Ministério das Finanças, 19 de Setembro de 1941. — Pelo Ministro das Finanças, Clotário Luiz Supico Ribeiro Pinto, Sub-Secretário de Estado das Finanças. PDD OD OO GOGH

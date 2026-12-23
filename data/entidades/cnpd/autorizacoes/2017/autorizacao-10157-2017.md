@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:109919
 title: Autorização da CNPD n.º 10157/2017
 short_title: null
-summary: Cláudia Margarida Brito Freire — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cláudia Margarida Brito Freire'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 10157
 /2017
 I. Pedido
-Cláudia Margarida Brito Freire, no âmbito de Doutoramento em Ciências da Educação com especialidade em Formação de Professores pela Universidade de Coimbra, notificou à
+[nome], no âmbito de Doutoramento em Ciências da Educação com especialidade em Formação de Professores pela Universidade de Coimbra, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Estudo da Eficácia de um Programa de
 Treino de Leitura para Alunos com e sem Dificuldades de Leitura".
 Os objetivos principais desta investigação consistem em testar a eficácia do programa de treino de leitura AEA - Ainda estou a Aprender, no âmbito da fluência leitora, e, desse modo, contribuir para a melhoria das competências leitoras do aluno com e sem dificuldades na leitura.
@@ -132,7 +132,7 @@ Processo n.º 12236/2017 | 2v.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Cláudia Margarida Brito Freire;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Estudo da Eficácia de um Programa de Treino de Leitura para
 Alunos com e sem Dificuldades de Leitura";
 Categoria de Dados pessoais tratados: código de participação; endereço de email criado especificamente para registo na plataforma; idade; ano escolar; género; escolaridade do pai e da mãe; turma; escola; agrupamento.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:81148
 title: Autorização da CNPD n.º 8201/2015
 short_title: null
-summary: Sílvia Raquel Soares Ouakinin — Estudo Nacional de Prevalência de Demência associada ao VIH na população Portuguesa
-  com VIH/SIDA - Estudo observacional.
+summary: '[nome] — Estudo Nacional de Prevalência de Demência associada ao VIH na população Portuguesa com VIH/SIDA - Estudo
+  observacional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sílvia Raquel Soares Ouakinin'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 820/ 12015
 I. Pedido
-Sílvia Raquel Soares Ouakinin notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo
 Nacional de Prevalência de Demência associada ao VIH na população Portuguesa com VIH/SIDA - estudo Observacional".
 A população em estudo será composta de aproximadamente 800 doentes, seropositivos para o VIH, com idade compreendida entre os 18 e os 60 anos, a receber tratamento com terapêutica antirretroviral combinada que se dirijam à consulta externa dos Serviços de Infecciologia de um dos seguintes centros: Hospital de Santa
 Maria, CHLN; Centro Hospitalar de São João, EPE; Centro Hospitalar do Porto;
@@ -136,7 +136,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.º 6174/2015 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Sílvia Raquel Soares Ouakinin;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo Nacional de Prevalência de Demência associada ao VIH na população Portuguesa com VIH/SIDA - estudo Observacional";
 Categoria de Dados pessoais tratados: código do doente, Idade; Sexo; Estado Civil;
 Escolaridade; Profissão Coabitação; História Médica: Data Diagnóstico; Doenças

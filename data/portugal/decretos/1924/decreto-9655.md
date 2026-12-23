@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9655-1924-545412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9655-1924-545412
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9306402e3aab795a5b8fc514bad3f76d9be6dc46f7fb9a2b25337e14b8a8ca1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:24Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9655
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 5.º do artigo 25.º da terveira das cartas de lei da 9 de Setembro de 1908:
+
+Hei por bem, tendo oavido o Conselho de Ministros, decretar o seguinte:
+
+transferida du verba de 15.000$, inscrita no capítulo 11.º, artigo 50.º, do orçamento do Ministério das Y'inanças aprovado para o corrente ano económico para «despesas com a contribuição predial, rectificação, renovação e encadernação de matrizes» a quantia de 1.120 para refôrço da de 1.010%8, inscrita no artigo 48.º do citado capítulo 11.º do aludido orçamento sob a rubrica ematerial e diversas despesas, para aquecimento durante os meses de inverno das Direcções de Finanças dos distritos de Bragança, Castelo Branco, Évora, Portalegre, Vila Real e Visen, a 1303, e Guarda a 2308», a fim de ocorrer ató final do ano económico a despesas daquela natureza da Direcção de Finanças da Guarda.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Maio de 1924. MANUEL TEIXEIRA GtoMES — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso— José Domingues dos Santos — Américo Olavo Correia de Agevedo — Fernando Auguato Pereira da Silva — Domingos Leite Pereira—-Nuno Simões — Mariano Martins — Helder Armando dos Santos Ribeiro— Júlio Ernesto de Lima Duque — Joaquim Antórmio de Melo e Castro Ribeiro.

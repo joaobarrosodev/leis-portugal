@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15642
 title: Autorização da CNPD n.º 1717/2009
 short_title: null
-summary: 'MARIA EULÁLIA LEITE DA MOTA NOVAIS — estudo designado " O quotidiano da pessoa com doença crónica: Um compromisso
-  com a doença"'
+summary: '[nome] — estudo designado " O quotidiano da pessoa com doença crónica: Um compromisso com a doença"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA EULÁLIA LEITE DA MOTA NOVAIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 10749/08
 AUTORIZAÇÃO N.9/7/712009
-Maria Eulália Leite da Mota Novais, no âmbito do seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "O quotidiano da pessoa com doença crónica: Um compromisso com a doença".
+[nome], no âmbito do seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "O quotidiano da pessoa com doença crónica: Um compromisso com a doença".
 A concretização do programa implica a aplicação de um questionário para a caracterização dos doentes com doença crónica (diabetes, hipertensão arterial ou insuficiência renal crónica).
 Serão escolhidas instituições de saúde para a aplicação do questionário. O primeiro contacto com os doentes será efectuado pelo médico assistente ou pelo enfermeiro para averiguar da disponibilidade de participação.
 Será solicitado o consentimento para a participação no estudo e a resposta a um questionário, gravado em registo áudio.
@@ -101,7 +100,7 @@ Dias úteis das 10 às 13 h 1 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Maria Eulália Leite da Mota Novais
+Responsável pelo tratamento: [nome]
 Finalidade: estudo designado "O quotidiano da pessoa com doença crónica: Um compromisso com a doença".
 Categoria de Dados pessoais tratados: idade, causa da doença, dados relativos à qualidade de vida, auto-estima, relacionamento familiar e expectativa. A entrevista é registada em suporte audio, que será destruído após transcrição.
 Entidades a quem podem ser comunicados: Não há.

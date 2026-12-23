@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4606-1918-171304
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4606-1918-171304
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b3882bcc6ce78ba145aed8d325941f54d8609605d8723a311e0d352c6f5fdd9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:56Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4606
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf)
+
+Reconhecendo-se que o fundo para fardamento das praças da guarda nacional republicana, constituído pelo artigo 95.º do regulamento para a execução dos serviços administrativos da mesma guarda, tem diminuído, por efeito da guerra actual. ,
+
+Verificando-se que a existência no Depósito de Fardamentos da mcsma guarda, em matérias primas e arttos manufacturados, atinge, presentemente, o valor de 193.948$32, o qual, certamente, estaria acrescido em mais 100.000$, e, pelo menos, se o Conselho Administrativo, na previsão da alta e mesmo da carência de lanificios e outros tecidos, não houvesse feito, em ocasião oportuna, os convenientes fornecimentos.
+
+- Considerando a quási impossibilidade de se continuar a adquirir o material e matérias primas para a laboração das oficinas da dita guarda e de se fazer o conveniente fornecimento dos respoctivos depósitos. .
+
+Reconhecendo-se a urgente necessidade de dotar a mesma guarda com oficinas para consêrto de calçado, não só para que êles resultem mais baratos às praças, mas tambêm e principalmente para que sejam executados em melhores condições de qualidade e prontidão.
+
+O Govérno da República Portuguesa decreta, e cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida à guarda nacional republicana pela verba para «Despesas excepcionais resultantes da guerra», a quantia de 150.000$ para reforçar o fundo de fardamentos, a que se refere o artigo 95.º do regulamento para a execução dos serviços administrativos da mesma guarda.
+
+Art. 2.º Esta quantia fica à responsabilidade da «4.º Repartição do comando geral da guarda nacional republicana- e é concedida pelo tempo que durar a guerra € ainda por mais seis meses depois dela finalizar.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e à execução do presente decreto com fórça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 29 de Julho de 1918. —Smmónro Pars— João Tamagnini de Sousa Barbosa -— Alberto Osório de Castro — Amilcar de Castro Abreu.e Mota — Joaquim do Espirito Santo Lima—Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá-— Henrique Forbes de Bessa Eduardo Fernandes de Oliveira.

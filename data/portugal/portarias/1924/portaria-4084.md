@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4084-1924-544167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4084-1924-544167
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ece9f38a24d47b4bc61e90ad73df88d52f69540a426a09d6d986ad4a33ee0bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:03Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4084
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12800/08160816.pdf)
+
+Em comprimento do determinado no artigo 5.º do deereto n.º 9:604, de 9 de Maio de 1924: manda o Govêrno da República Portuguesa, pelo Ministro da Agricultara, sob proposta da Manutenção Militar, que Os tipos de farinha para panificação que as fábricas do moagem de Lisboa e Pôrto e concelhos limítrofes ficam obrigadas a produzir e fornecer às fábricas de pão, bem como os respectivos preços, nO corrente mês, sejam 08 seguintes :
+
+Farinha de 1.º a 38.
+
+Farinha de 2.º a 2808.
+
+Pão de 1.º a 2880.
+
+Pão de 2.º a 1880.
+
+A extracção de farinha deve ser feita nas percentagens de 26 de 1.º e 52 de 2.º
+
+O pão de 1.º, que será pesado nas condições actualmente exigidas para o de 2.º, é feito exclusivamente do farinha de 1.º e o pão de 2.º de farinha de 2.º
+
+Paços do Govêrno da República, 9 de Junho de 1924. — O Ministro da Agricultura, Joaquim António de Melo e Castro Ribeiro.

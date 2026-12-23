@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5528-1928-588604
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5528-1928-588604
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/18000/16591659.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23ad04b5466688736d684c5671088eadeccd9f8c23e55c859e8b510a38f437d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:06Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5528
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18000/16591659.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18000/16591659.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Minisiro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º de decreto n.º 11:887, do G do Julho do 1926, que à corporação encarregada do culto na froguesia de Nine, concelho de Vila Nova de Famalicão, distrito de Braga, sejam entregues, em uso e adminis. tração, o odifício da igreja paroquial e das capelas desta dependentes, com seus anexos, adros, móveis, paramentos, alfaias, vasos sagrados e imagens e a residência paroquial com o passal contiguo, bens estes oportanamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita pelas entidados a quem está actualmente confiada a sua guarda ou administração, com intervenção do administrador do concelho, observando-se o disposto na portaria n.º 1:244, de 4 de Março de 1918.
+
+A corporação cultual declarará, no compotento auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a aprosentar no Ministério da Justiça e dos Cultos um duplicado do referido auto de entrega, no prazo de três meses. o
+
+Esta entrega caducará caso se dê alguma das hipóteses previstas no § 2.º do artigo 11.º é no artigo 13.º do decreto n.º 11:887, ou se deixarem do ser cumpridas as obrigações agai consignadas, nos prazos marcados, que comegam a decorrer desde a publicação deste diploma.
+
+Paços do Govêrno da República, 18 de Julho de 1928. — O Ministro da Justiça o dos Cultos, José da Silva Monteiro.

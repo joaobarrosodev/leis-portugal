@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6754-1920-190801
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6754-1920-190801
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/146e200/09190920.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:37:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ad3e3aa647b6ecd94497b6876451bc4fc65fab31891813973bbbb9cf5be84b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:37:28Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6754
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/146e200/09190920.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/146e200/09190920.pdf)
+
+Considerando quo o § 1.º do artigo 40.º do decreto com fórça de lei n.º 5:187-A, atribuindo aos Municípios de Lisboa ec Pôórto a administração das escolas de ensino primário e a assistência dos respectivos alunos, não lhes impõo qualquer restrição ;
+
+Considerando que, entre outras funções da competência das juntas escolares, portanto das Câmaras Municipais de Lisboa e Pôrto, e ainda daquelas a que fôr concedida a autonomia nos precisos termos do § 2.º do citado artigo 40.º, existo a de promover a construção de edifícios escolares, segundo um programa préviamente organizado, e do assistência escolar, artigos 43.º o d4.º da lei;
+
+Considerando que às câmaras municipais que não carecçrem do subsídio do Estado fixado no artigo 47.º do já citadô diploma se deve conceder o direito de aplicarum directamente o produto da perccitagem que julguem necessária dentro dos limites consignados na lei, isto é, de 26 a 32 por cento;
+
+Considerando que as disposições do capitulo 12.º, «Da administração do ensino», do regulamento de 29 de Setembro de 1919, não podem ser aplicadas às câmaras municipais na sua parte restritiva, porque seria admitir que o regulamento possa exceder a lei ou restringi-la, o que é contra direito ;
+
+Usando da faculdado que me conferc o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou à Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar ;
+
+Artigo 1.º Aos Municípios de Lisboa e Pórto, e bem assim aos que forem abrangidos pelo § 2.º do artigo 40.º do decreto com fôrça de lei n.º D:T87-A,| de 10 de Maio do 1919, e que não recebam subsídio do Estado nos termos do seu artigo 47.º, será concedido o direito de arrecadarem todas as receitas provenientes da aplicação da percentagem de 26 a 32 por cento e destinadas à instrução primária, em harmonia com o disposto no n.º 1.º do artigo 46.º da mesma lei, e efectivarão directamento pelas suas tesourarias o pagamento de todas as despesas com o respectivo ensino primário infantil, geral e superior, a que se destina a percentagem referida.
+
+§ único. As câmaras municipais de que trata Este artigo enviarão todos os anos ao Ministério da Instrução Pública, dentro do prazo de trinta dias, a contar da data da aprovação do seu orçamento municipal, a parte que se referir à receita o despesa com instrução primária, acompanhado do competente relatório e de dados estatísticos.
+
+Art. 2.º Os saldos orçamentais disponíveis da instrução primária poderão ser aplicados na construção do edificios escolares e ainda em obras do assistôncia escolar.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e o Ministro da Instrução Pública assim o tenham entendido e façam executar; Paços do Govêrno da República, 15 de Julho de 1920. — AntTóNIO JOSÉ DE ALMEIDA — António Maria da Silva — Augusto Pereira Nobre.
+
+sro nprearensapraero Direcção Geral do Ensino Primário e Normal

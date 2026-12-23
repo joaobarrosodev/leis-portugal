@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2697-1916-259453
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2697-1916-259453
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21600/09660967.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c0aa25d22e874f7bb908f274dd96fdfdd79c76ddca5092e4edd8015c650ce12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:45Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2697
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09660967.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09660967.pdf)
+
+Atendendo à necessidade de velar pela regular assiatênoia médica dos povos sempre que, por motivo: de mobilização, tenham de ser deslocados os médicos municipais dos concelhos onde prestem os seus serviços clinicos, usando das autorizações concedidas peias leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916, hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º Quando a Direcção Geral de Saúde do Ministério do Interior informe ser indispensável suprir a falta do médico mobilizado por não haver na localidade quem o possa substituir na assistência médica aos povos do concelho, será nomeado pela Secretaria da Guerra, ds entre os médicos milicianos que não estejam mobilizados, um para prestar os serviços de assistência médica aos povos dêsse concelho.
+
+§ 1.º À nomeação será feita de preferência entre os médicos milicianos que se ofereçam para fazer aquelas substituições. -
+
+8 2.º Quando não haja médicos milicianos oferecidos, a nomeação far-se há por escála de idades, não só dos médicos milicianos pertencentes às tropas aetivas, mas tambêm da reserva ou territoriais.
+
+§ 3.º O servigo clínico desempenhado pelo médico nomeado não se considera, para nenhum efeito, como serviço de mobilização.
+
+Art. 2.º Aos médicos milicianos nomeados para êste serviço serão abonados todos os vencimentos como se fôssem nomeados para serviço própriamente militar na localidade da sua residência ou fora dessa localidade.
+
+Art. 3.º Este decreto entra imediatamente em vigor. Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, em 26 de Outubro de 1916. — BeunanDINO MAcHADO — José Mendes Ribeiro Norton de Matos.

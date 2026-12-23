@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96543
 title: Autorização da CNPD n.º 10467/2016
 short_title: null
-summary: Fernando Jorge Gomes da Silva — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando Jorge Gomes da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 10467| 2016
 I - O Pedido
-Fernando Jorge Gomes da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados objeto de registo são os seguintes: Nome, contactos, morada, n.º de utente, NIF, patologias, medicação.
 Os dados são recolhidos de forma direta e presencial.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -107,7 +107,7 @@ c) Devem ser adotadas medidas de segurança que impeçam o acesso à informaçã
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado da efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Fernando Jorge Gomes da Silva
+Responsável: [nome]
 Finalidade: gestão de processos clínicos
 Categorias de dados pessoais tratados: nome, contactos, morada, n.º de utente, NIF, patologias, medicação
 Rua de São Bento, 148-3° • 1200-821 LISBOA

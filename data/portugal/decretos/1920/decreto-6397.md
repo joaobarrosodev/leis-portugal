@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6397-1920-633881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6397-1920-633881
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/03500/02820282.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:30:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d35142db058c00481ee4f9275bf39d09638c05e620b9b8216214c2c02450a730
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:30:09Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6397
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03500/02820282.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03500/02820282.pdf)
+
+Atendendo a que os artigos 11.º e 12.º da organização dos serviços aduaneiros de Angola-.e S. Tomé e Príncipe, de 25 do Outubro de 1899, estabelecendo as bases para os concursos de chefos de serviço, e primeiros, segundos e terceiros oficiais do referido. quadro, não designam o prazo de validade das elassificaçõos ; oo
+
+Considerando que tem sido seguida a norma de, para cada vaga, se realizar um concurso, resultando daí morosidade no provimento dos lugares, eom prejuízo do serviço e do pessoal: : o . * Hei por bom, no uso da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa, sob proposta do Ministro das Colónias, determinar que o prazo de validade das classificnções dos concursos para provimento dos lugares de chefes de serviço, primeiros, segundos e terceiros oficiais do quadro aduaneiro de Angola e S. Tomé seja de um ano, contado da data da publicação das mesmas classificações no Diário do Govêrno. NS
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 18 de Fevereiro de 1920.— ANTÔNIO JosÉ DE ALMEIDA — José Bar bosa.

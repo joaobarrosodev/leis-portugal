@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10011-1942-168846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10011-1942-168846
+  content_url: https://files.diariodarepublica.pt/1s/1942/02/02600/01290129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4118da25fb3223e99f298bf5b2dbd669c3c2d1741f5c8ae9ed23e0fd4854518a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:41Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10011
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02600/01290129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02600/01290129.pdf)
+
+Atendendo ao que foi exposto pelo govêrno geral de Moçambique: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 18.º do decreto de 20 de Setembro de 1906 e em harmonia com o disposto no n.º 22.º do § 1.º do artigo 11.º da Carta Orgânica do Império, que seja vedada a pesquisas de minérios de ferro a porção do território da colónia de Moçambique limitada a sul pelo paralelo 17º S., a leste pelo meridiano 36º O. G. e a oeste e norte pela fronteira com a Niassalândia e pelo paralelo 16º S.
+
+Para ser publicada no «Boletim Oficial» da colónia de Moçambique.
+
+Ministério das Colônias, 2 de Fevereiro de 1942.— Pelo Ministro das Colónias, Francisco José Caeiro, Sub-Secretário de Estado das: Colónias.

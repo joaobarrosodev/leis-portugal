@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13595-1951-583020
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13595-1951-583020
+  content_url: https://files.diariodarepublica.pt/1s/1951/07/14000/05790579.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 135356d439d3be00f3bc3808d7e245637417d8c5f12544defb0f430e44ea3805
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:52Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13595
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14000/05790579.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/14000/05790579.pdf)
+
+Tendo surgido casos em que se constatou ser manifestamente razvável, e até de conveniência para o serviço, a admissão aos concursos e a promoção , aos postos inferioves do Exército dos militares que, tendo determinados castigos averbados na sua folha de matrícula, não voltaram a ser punidos durante um largo periodo de tempo, e além disso hajam demonstrado boa aptidão profissional, bastante zelo pelo serviço e boas qualidades como cidadãos e chefes de família, e convindo regular o assunto, por uma forma geral, alterando a doutrina de algumas das disposições do Regulamento para a Promoção aos Postos Inferiores do Exército, aprovado pela Portaria n.º 6:972, de 26 de Novembro de 1930: manda o Governo da República Portuguesa, pelo Ministro do Exéreito :
+
+1.º Nos postos inferiores do Exército, os militares não, abrangidos pelo artigo 58.º do Regulamento de Disciplina Militar, mas que tenham averbadas no registo disciplinar da sua folha de matricula penas perfazendo, por si ou suas equivalências, mais de dezanove dias de detenção, ou que, tendo várias punições, unia ou mais sejam de prisão disciplinar ou prisão disciplinar agravada, podem ser promovidos ou admitidos aos concursos e cursos quando, durante o periodo de três anos, contados a partir da data do último castigo, não tenham sofrido qualquer outra punição e pelo Ministro do Exército, ouvidos os respectivos chefes, sejam considerados merecedores de tal concessão.
+
+2.º Quando se verifique estar algum militar em condições de poder beneficiar do disposto no número anterior, deverá a 1.º Direcção-Geral do Ministério do Exército promover a elaboração de um processo de promoção ou de admissão a concurso ou a curso, com as informacões julgadas indispensáveis para uma justa resolução, as quais deverão referir-se, principalmente, à aptidão profissional, zelo pelo serviço e qualidades reveladas como cidadão e chefe de família, e indicar ainda se o militar é merecedor de tal concessão.
+
+Às informações serão de natureza confidencial e prestadas pelos chefes ou comandantes sob cujas ordens os ' referidos militares estejam servindo.
+
+3.º Fica por esta forma alterado, na parte respectiva, o Regulamento para a Promoção aos Postos Inferiores do Exército, aprovado pela Portaria n.º 6:972, de 26 de Novembro de 1930, e alterações subsequentes.
+
+Ministério do Exército, 7 de Julho de 1951, — O Ministro do Exército, Adolfo do Amaral Abranches Pinto.

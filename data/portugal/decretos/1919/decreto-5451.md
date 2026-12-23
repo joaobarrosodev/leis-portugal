@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5451-1919-204428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5451-1919-204428
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08800/06980698.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58058151eacbe036e2e629d34a2f42a94332248e734d82d947e563565b88207f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:47Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08800/06980698.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08800/06980698.pdf)
+
+“Atendendo ao que expõe a Companhia dos Caminhos de Ferro Portugueses, que, devido aos encargos extraordinários provenientes do estado de guerra, agravados considerávelmente pelas concessões feitas ao seu pessoal, se vô impossibilitada de satisfazer os compromissos com os seus credores;
+
+" Atendendo a que seria de perniciosas consequências para o próprio Estado o deixar a Companhia de pagar neste momento o juro das obrigações do 1.º grau;
+
+Competindo ao Grovêrno auxiliar as emprêsas concessionárias de caminhos de ferro, naturais associadas do Estado na obra de desenvolvimento da viação acelerada ;
+
+Atendendo a que ao Estado incumbe a responsabilidade pelas concessões feitas ao pessoal por determinação . do Govêrno e pela demora na resolução dum pedido que vem sendo feito há mais de seis meses;
+
+Considerando que o Estado, tendo em atenção o'que lhe expuseram outras companhias, concorreu para atenuar as suas dificuldades com várias medidas, como foram a lei n.º 707, de 20 de Junho de 1917, o subsídio de 15.000$ pelo decreto n.º 4:148, de 12 de Abril de 1918, à Companhia dos Caminhos de Ferro do Vale do Vouga, e a permissão do aumento da sobretaxa. pela portaria n.º 1:558, de 12 de Outubro do mesmo ano;
+
+Considerando que as sobretaxas que os Governos da República autorizaram as companhias ferro-viárias a cobrar se destinaram a fazer face aos encargos resultantes da anormalidade das suas explorações ; N
+
+Considerando que, por virtude da forma adoptada para a liquidação das garantias de juro, uma parte do produto | dessas sobretaxas reverte 'e está revertendo a favor do Estado;
+
+Considerando que é justo atender à situação da Companhia Portuguesa dos Caminhos de Ferro;
+
+Considerando que, com a aplicação das disposições da citada lei n.º 707, sensivelmente se diminnem neste momento as dificuldades com que luta à mesma Companhia:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, 0 seguinte:
+
+Artigo 1.º É o Govêrno autorizado a ceder à Companhia dos Caminhos de Ferro Portugueses, dos 75 por cento de aumento proveniente da aplicação das sobreta-xas autorizadas pelo Govêrno nas tarifas desta Companhia, que tenham revertido ou venham a Teverter para O Estado, a parte que fôr necessária para completar a quantia destinada ao camprimento do disposto na alinea a) do & 1.º do artigo 61.º dos estatutos da mesma Companhia, aprovados por alvará de 30 de Novembro de 1894.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento é a execução: do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 15 de Abril de -1919. — João - vo: Canto E CASTRO SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior—Júlio do Patrocínio Martins—João Lopes -Soares — Leonardo José Coimbra -— Augusto Dias da Silva—Jorge de Vasconcelos Nunes —Luts de Brito Quimurdes.

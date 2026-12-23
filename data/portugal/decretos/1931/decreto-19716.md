@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19716-1931-526272
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19716-1931-526272
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/10700/08300831.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:08:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69ab5475bbea843644730e460361d854d03f7ecd369d67916e02726d04b8dbeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:08:53Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19716
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10700/08300831.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10700/08300831.pdf)
+
+Para execução do disposto no artigo 41.º do decreto com fórça de lei n.º 16:718, de 12 de Abril de 1929, e para permitir, pela criação da Inspecção do Serviço das Obras o Propriedades Militares, uma mais perfeita e eficiente distribuição de alguns serviços entre êste organismo, a 2.º Repartição da 2.º Direcção Geral do Ministério da Guerra e a 3.º Repartição da Direcção da Arma “de Engenharia;
+
+Usando da faculdade que me confere o n.º 2.º. do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob próposta do Ministro da Guerra; .
+
+Hei por bem decretar a seguinte organização da Inspecção do Serviço das Obras e Propriedades Militares :
+
+Artigo 1.º As atribuições do inspector do serviço das obras e propriedades militares são as seguintes:
+
+a) Inspeccionar por iniciativa própria as propriedades militares e as obras que nelas se estejam executando, os monumentos militares e as servidões militares; ?
+
+b) Efectuar as mesmas inspecções quando lhe sejam determinadas pelo director da arma de engenharia ou - pelo Ministério da Guerra; .
+
+c) Superintender na direcção e administração das obras em execução nas propriedades militares, recebendo para ôsse fim da 8.º Repartição da Direcção da. Arma de Engenharia os processos respectivos logo .que “essas obras sejam autorizadas. As direcções do serviço das obras e propriedades militares passarão a corresponder-se com 6 referido inspector -sôbre todos-os-assuntos respeitantes às obras militares, desde que.elas:sé-
+
+8 DE MAIO DÊ 1931 »
+
+' a j A jam autorizadas até a remessa da respectivã conta corrento. Os autos de arrematação e respectivos contratos passarão a ser remetidos ao inspector. do serviço das obras e propriedades militares, que, depois de os apreciar, os remeterá à 2.º Repartição da 2.º Direcção Geral do Ministério da Guerra;
+
+d) Verificar.as contas correntes das obras, que lhe serão enviadas pelas direcções do serviço das obras e propriedades militares, dando-lhes seguidamente o destino que fôr determinado pelo administrador geral do exército;
+
+e) Verificar as contas correntos dos fandos de expediente e administração das obras, que lhe serão enviadas pelos respectivos conselhos administrativos gerentes, remetendo-as seguidamente à 3.º Repartição da 2.º Direccão Geral do Ministério da Guerra; .
+
+?) Solicitar dos comandantes das unidade, directores dos estabelecimentos militares e do serviço das obras e propriedades militares e dos conselhos administrativos os esclarecimentos que julgar necessários para o desempenho da sua missão e relativos às propriedades militares que ocuparem, administrarem ou fiscalizarem e às obras em execução nas mesmas propriedades;
+
+9) Solicitar a. comparência dos directores do serviço das obras e propriedades militares ou dos seus delegados nas inspecções que tenha de efectuar;
+
+h) Apresentar ao director da arma de engenharia re-. latórios técnicos das inspeeções que efectuar;
+
+t) Relatar ao administrador geral do exército, por intermédio da Direcção da Arma de Engenharia, os factos de natureza administrativa de que tiver conhecimento -nas suas inspecções às obras e propriedades militares.
+
+Art. 2.º As deslocações efectuadas “pelo inspector do serviço das obras e propriedades militares o as dos sous adjuntos, dos directores do serviço das obras e propriedades militares ou dos seus delegados são consideradas urgentes, devendo o mesmo inspector comunicar essas deslocações à Repartição do Gabineto, a fim de por esta serem ordenados os abonos devidos.
+
+Art. 3.º À Inspecção do Serviço das Obras e Proprio- dades Militares é constituída pelo seguinte pessoal:
+
+* Inspector, coronel de engenharia.
+
+"Adjunto, capitão de engenharia. -Adjunto, oficial do -quadro auxiliar de engenharia. Dois amanuenses, segundos sargentos de engenharia. :
+
+Duas ordenanças.
+
+Art. 4.º Fica revogada a legislação ém contrário.
+
+O Ministro da Guerra assim o tenha entendido é taça oxecutar. Paços do Govêrno da República, 8 de Maio de 1931, —Anróxio Óscar DE Fragoso CARMO-NA — Júlio Alberto de Sousa Schiappa de Azevedo.
+
+PERSA TRES ET CR TOAO CS SITH CTN o MINISTÉRIO DA MARINHA

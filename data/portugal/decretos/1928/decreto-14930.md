@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14930-1928-652491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14930-1928-652491
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01700/01760176.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:53:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cdf724eb7aeb8bb4eaf630de71bd80ff5c5a9f3e2c6e11f52b1a8251e247078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:53:05Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01700/01760176.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01700/01760176.pdf)
+
+Atendendo a que o concelho de Espinho foi elevado à 2.º classe, para os efeitos fiscais, pelo decreto n.º 14:929, da presente data, em consequência do acréscimo de serviço resultante de lhe terem sido anexadas sete freguesias pelo decreto n.º 12:457, de 11 de Outubro de 1926; e -. 1" = e - e a rm mm mts
+
+- Atendendo a que foram considerâvelmente reduzidos es -serviços.do concelho de Estarreja por lhe terom sido desanexadas três freguesias pelo referido decreto n.º 12:457.;
+
+Usando. da faculdade que me confere o n.º 2.º do ar-.tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro das Finanças:
+
+Hei por bein decretar :
+
+Artigo 1.º O quadro do pessoal da Direcção Geral das Contribuições e Impostos, fixado pelo . decreto n.º 5:524, do 8 do Maio de 1919, é deduzido de um secretário de finanças de 3.º classe e aumentado de um se-. cretário de finanças de 2.º classe, que fica competindo à Repartição de Finanças do concelho de Espinho. '
+
+Art. 2.º O quadro dos aspirantes da Repartição de Finanças do concelho de Estarreja, fixado pelo decreto rêgulamentar n.º 5:859, de 6-de Junho de 1919, é deduzido -de dois aspirantes, que são aumentados ao quadro da Repartição do Finanças do concelho de Espinho.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das. Finanças assim o tenha entendido je faça executar. Paços do Govêrno da República, 7 de Janeiro de 1928. — António Oscar DE FRAGosO (CAR-MoNA — João José Sinel de Cordes. . ,
+
+SECOSDSESESDSSSILO SS SDL DDS OI

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10806-1944-568904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10806-1944-568904
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28300/13021302.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7daaeb5af66a6b7ba2892adea598a679eb25bfa6b6a56df178802e3c1a83542
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:01Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10806
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28300/13021302.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28300/13021302.pdf)
+
+Os Grémios dos Importadores, Agentes e Vendedores de Automóveis e Acessórios do Norte e do Sul vieram expor a êste Ministério a conveniência de regular a im-* portação de automóveis e acessórios em termos de acautelar os seus legítimos interêsses e evitar a desorganimação dêste ramo de comércio pela intromissão de actividades até agora estranhas ao seu exercício.
+
+"“Neéstas condições:
+
+Ao abrigo do disposto no decreto-lei n.º 29:904, de 7 de Setembro de 1939:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Fica dependente de prévia licença, passada pelo Conselho Técnico Corporativo do Comércio e da Indústria, a importação de automóveis de carga, para transporte de pessoas ou outros, carroçados ou não, peças searadas (acessórios) para veículos automóveis, câmaras de ar e protectores de borracha para rodas de veículos (pneumáticos).
+
+“2.º As licenças só serão concedidas, ouvido o competente Grémio dos Importadores de Automóveis e Acessórios, às entidades inscritas nos respectivos grémios.
+
+3.º Do disposto no número anterior poderão exceptuar-se os automóveis, acessórios, câmaras de ar e protectores de borracha que não se destinem a fins comerciais ou os adquiridos pelos serviços públicos.
+
+4.º A inscrição de novos importadores de automóveis, acessórios, câmaras de àr e protectores de borracha nos respectivos grémios fica dependente de prévia aprovação do Conselho Técnico. Corporativo do Comércio e da In-.dústria, ouvido o grémio.
+
+5.º Só poderão ser inscritos como novos importadores as pessoas singulares ou colectivas que provem possuir a representação ou agência de um ou mais fabricantes ou exportadores de automóveis, acessórios, câmaras de ar e protectores de borracha. o
+
+6.º Q presente diploma vigorará pelo período de um ano, a partir da data da sua publicação.
+
+Ministério da Economia, 22 de Dezembro de 1944. -— O Ministro da Economia, Clotário Luiz Supico Ribeiro

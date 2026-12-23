@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4033-1918-403921
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4033-1918-403921
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06700/03360336.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 74227873e18f068dad970f9cdbc7d125111e494a543820c3569e86c3a4c0721d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:22Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06700/03360336.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06700/03360336.pdf)
+
+Considerando que, perante o agravamento das condicões de vida nas cireustâncias actuais, o aumento de 50 por cento sôbre as taxas de pilotagem das barras e portos concedido pelo decreto n.º 3:490, de 25 de Outubro de 1917, se reconheceu ser insuficiente, por se ter acentuado ainda mais o decréscimo na navegação, e portanto no rendimento que auferem as diversas corporações de pilotos ;
+
+Considerando que a elevação das taxas de pilotagem do respectivo regulamento a 75 por cento é ainda inferior às estabelecidas presentemente om portus estrangeiros;
+
+Considerando que as tarifas da Exploração do Pôrto de Lisboa, cujos serviços se conjugam com as de pilotagem, tendo já sido aumentadas de 50 por cento, o foram ainda em mais 25 por cento pelo decreto n.º 3:860, de 22 de Fevereiro último, com o fim de beneficiar o pessoal respectivo: ,
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Durante o estado de guerra, e até sois meses depois de assinada a paz, são aumentadas de 75 por cento as taxas de todos os serviços de pilotagem a que se refere o regulamento respectivo, aprovado pelo decreto n.º 775, de 20 de Agosto de 1914. .
+
+" Art. 2.º O aumento a que so refere o artigo anterior entra imediatamente em vigor.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto, com força de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente cómo nele se contêm.
+
+O Ministro da Marinha o faça publicar. Paços do Govêrno da República, 22 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira— António Muria de Azevedo Machado Santos.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5332-1919-204835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5332-1919-204835
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06400/05270527.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92b73c528e1bb4f8e51595d6a4242489d9236b6eb2ec479f76c054ba6028e961
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:28Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5332
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06400/05270527.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06400/05270527.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setembro de 1908, a 4.º Direcção Geral da Marinha, pelos Depósitos de Marinha, entregou no Banco de Portugal a quantia de 8.112$97, proveniente de artigos de material cedidos a diversas estações oficiais.
+
+Sendo esta importância indispensável para aquisição de material que snbstitna o que foi cedido, em confor-» midade com a alínea 9) do n.º 10.º do artigo 34.º da citada carta de lei, cumpridas as formalidades da alínea q) do n.º 2.º do artigo 6.º do décreto com fôrça de lei de 11 de Abril de 1911: hei por bem, tendo ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, devidamente registado na Direcção Geral da Contabilidado Pública, a favor do Ministério da Marinha, um crédito especial de 8.112$97, a fim de reforçar o capítulo 2.º, artigo 9.º, da tabela da despesa ordinária de Marinha no actual ano econômico.
+
+O Conselho Superior da Administração Financeira do Estado julgou este crédito nos termos de ser decretado.
+
+Os Ministros de todas as Repartições o façam executar. Paços do Govêrno da República, 20 de Março dê 1919, --João no Caxto E CAstRO SiLVA ANTUNES — José Relvas— Francisco Manuel Couceiro da Costa — Am tónio de Paiva Gomes — António Maria de Freitas Soares—Tito Augusto de Morais — Júlio do Patrocínio Mastins— Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

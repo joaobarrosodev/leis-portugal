@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9747-1924-544654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9747-1924-544654
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/12000/07730774.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6e6a502914a01d40eb528f08d96f5b9fb5107b74b4ee22cbbd66af0e306c45e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:45Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9747
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/12000/07730774.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/12000/07730774.pdf)
+
+Atendendo à representação dos escrivães de direito da comarca de Castelo Branco e ao seu movimento judicial;
+
+Atendendo às informações prestadas pelo respectivo juiz de direito ; ,
+
+Atendendo ao parecer do Conselho Superior Judiciário, favorável à extinção de um dos ofícios:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 1.º da lei n.º 1:344, de 26 de Agosto de 1922, decretar o seguinte:
+
+Artigo 1.º Fica extinto o cartório do quarto oficio da comarca de Castelo Branco, passando o respectivo escrivão para o terceiro ofício, que so acha vago.
+
+Art. 2.º O arquivo do cartório extinto será distribuído pelos três ofícios restantes. .
+
+Art. 3.º O actual oficial de diligências do ofício agora extinto ficará percebendo uma quarta parte dos emolu-TIA mentos que deverem ser contados e pagos aos três oficiais dos ofícios que ficam subsistindo, devendo fazer-se a respectiva discriminação em todas as contas feitas.
+
+Art. 4.º Emquanto existirem providos os quatro lugares de oficiais de diligências do juízo de direito da comarca de Castelo Branco será o serviço dos três cartórios pertencente aos oficiais de diligências distribuído igualmente pelos quatro, entendendo-se por um s6 o subs-“tituto e respectivo substituído, conforme determinação do juiz de direito da mesma comarca.
+
+Art. 5.º Será provido na primeira vaga de oficial de | diligências efectivo que se der em qualquer dos três oficios que ficam existindo o actual oficial do ofício extinto, se ainda então estiver ao serviço, sem prejuízo dos direitos adqairidos pelos oficiais de diligências substitutos.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Maio de 1924.— MANUEL TEIXEIRA Gomes — José Domingues dos Santos.

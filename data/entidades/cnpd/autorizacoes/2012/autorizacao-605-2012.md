@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40796
 title: Autorização da CNPD n.º 605/2012
 short_title: null
-summary: MARGARIDA MARIA PASSOS MOREIRA AMORIM BRUNO — gestão de processo clínicos e prescrição medicamentosa electrónica
+summary: '[nome] — gestão de processo clínicos e prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARGARIDA MARIA PASSOS MOREIRA AMORIM BRUNO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original

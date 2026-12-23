@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29829-1939-200576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29829-1939-200576
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/19100/08860886.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8232d3d3db8582b7ec4bca5298fa2550a83a530510225d4f6142e53f384c446a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:54Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29829
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19100/08860886.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19100/08860886.pdf)
+
+O Instituto Nacional de Estatística, com os maquinismos que tem em laboração, manejados por pessoal devidamente habilitado, está em condições de prestar a outros organismos auxílio valioso, executando mecânicamente, e sem prejuízo dos serviços próprios, trabalhos estatísticos especiais que aos mesmos digam respeito.
+
+Visa o presente decreto ao estabelecimento das condições em que os serviços ou organismos estranhos ao Instituto Nacional de Estatística podem utilizar as vantagens do emprêgo das máquinas para a aceleração de trabalhos estatísticos de vulto, como sejam inquéritos ou investigações excepcionais, de interêsse próprio, e excluídos, por sua natureza, do programa normal do Instituto. Nesse caso natural é que Gsses trabalhos tenham de fazer-se fora das horas regulamentares de serviço, a fim de não prejudicar a realização do referido programa, e também que os funcionários chamados a efectuá-los nessas condições sejam remunerados sem prejuízo dos princípios estabelecidos no & único do artigo 42.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935.
+
+Assim: |
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituíção, o Govêrno decreta e eu promulgo, nos termos do $& 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º Pode o Ministro das Finanças autorizar a execução no Instituto Nacional de Estatística de trabalhos especiais de estatística respeitantes a outros organismos. ;
+
+Art. 2.º O horário de trabalho, os funcionários a utilizar e as respectivas remunerações serão fixados por despacho ministerial, sob proposta do director do Instituto para cada caso.
+
+8 1.º O horário para a realização dos trabalhos deve ser estabelecido fora das horas regulamentares do serviço.
+
+—8 2.º O Instituto poderá contratar pessoal adventício, quando necessário ' para a execução dos trabalhos previstos no artigo 1.º '
+
+§ 3.º Quando haja necessidade de admitir pessoal adventício, êste poderá ser escolhido de entre os indivíduos classificados no concurso para admissão de aspirantes e segundo a respectiva classificação.
+
+Art. 3.º Às despesas com o pessoal, e bem assim as despesas provenientes da utilização das máquinas e restante material próprio do Instituto, são pagas pelos organismos interessados.
+
+Art. 4.º As verbas a pagar pelos referidos organismos, nos termos das disposições anteriores e fixadas de acôrdo com o determinado nos artigos 2.º e 3.º, darão entrada nos cofres do Estado sob a designação de «Rendimento dos serviços de estatística».
+
+Art. 5.º No Orçamento Geral do Estado, no capítulo relativo a despesas do Instituto Nacional de Estatística, serão inscritas as verbas necessárias para OCorrer aos pagamentos a pessoal e aquisição de material necessário nos termos das disposições dêste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Agosto de 1939.— AxTÓNIO DE OLIVEIRA SALAZAR — Mário Pas de Sousa — Manuel Rodrigues Júnior — Manuel Ovrtins de Bettencourt — Duarte Pacheco -— António Farta Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque. .

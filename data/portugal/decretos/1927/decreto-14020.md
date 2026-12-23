@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14020-1927-691210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14020-1927-691210
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16300/15221522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:40:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3aaa352e3ca69e3a2ea9793daf1885a0939d32b2c0c3546bb5aa33a8d628adb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:40:33Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15221522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15221522.pdf)
+
+Sendo muito frequente nalgumas colónias os interessados de tempos a tempos renovarem as suas pretensões, perante os respectivos governos, sôbre assuntos já definitivamente resolvidos, quando lhes cumpria em devido tempo recorrer das decisões havidas para as instâncias competentes, caso com elas se não conformassem ;
+
+- Convindo cessar tam condenável prática, o que facil. mente se obterá aplicando às colónias a salutar doutrina do decreto n.º 13:458, de 12 de Abril último;
+
+Atendendo ao que neste sentido foi ponderado .por vários governos coloniais;
+
+- Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926. sob proposta dos Ministros de todas as Repartições: . - .
+
+Hei por bem decretar, para valer como lei, o seguinte: o
+
+Artigo 1.º É extensiva às colónias a doutrina do decreto n.º 13:458, de 12 de Abril de 1927.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Detormina-se portanto a todas as autoridades a queni o conhecimento e execução do presente decroto com. tórca de lei pertencer o cumpram e façam cumprir e guardar tam inteiramento como nêle se contéra. a
+
+Os Ministros do todas as Repartições o façam impri-. mir, publicar e correr. Vo
+
+Para ser publicado nos «Boletins Oficiais» de to-das as colónias. o
+
+“Paços do Govêrno da República, 1 de Agosto de 1927.-— AxTÓXxIO (Oscar DE FrAGoso CARMONA — Adriano da Costa Mucedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Jiodrigues — Júlio César de Carvalho Teixeira João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,

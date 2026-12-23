@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1199-1914-507200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1199-1914-507200
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24000/14491450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa9a776fcaf9f32ddf1990fb04dfad0d16b5d3ee88fc96c5ea7b646e4c5e31b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:28Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1199
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14491450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14491450.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, é nos termos do artigo 104.º do decreto com fórga do oi de 20 de Abril de 1911: hei por bem decretar quo à Ca mara Municipal do concelho de Ovar, distrito do Aveiro, 1450 , seja codida, a título de venda, a capela do Mártir S. Sobastião, sita no Largo do Almoida Garrett, daquola vila, para ser demolida e se aproveitar o respectivo chão para alargamento da árva onde se vai construir um jardim-oscola do método João de Deus, visto ser a mesma desnecessária ao culto, .o se achar cm adiantado estado de ruina, mediante a quantia de' 455, que serão cntregues pela dita Câmara Municipal, antes do comêço da demolição, o da ontroga da respectiva chave, à Comissão Contral de Execução da citada lei, por intermédio da sua delegada no concelho dé Ovar, na certeza de que ficam excluídos desta cedência os móveis, altar, imagens c à sincta, o que tudo será arrecadado na igreja matriz da froguesia até que sc lhe dê o conveniente destino.
+
+Dado nos Pagos do Govêrno da República, e publicado em 22 do Dezembro de 1914. = Mumuel de Arriaga == Augusto Soares. sor

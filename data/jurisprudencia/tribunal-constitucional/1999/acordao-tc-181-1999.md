@@ -123,7 +123,7 @@ De resto, e quanto à elaboração dos quesitos e suas respostas (onde fica vaza
 
 Do exposto se pode concluir que, substituído o regime do artº 665º CPP/29, julgado inconstitucional, pelas normas acima apontadas, tributárias do CPP/87, não se encontra motivo para alterar a decisão proferida no acordão de fls. 4968, acima transcrito, tanto mais que neste se decidiu que «in casu, a Relação de Lisboa conheceu da matéria de facto sem qualquer limite – os vícios que os recorrentes apontavam ao acordão de facto, e que agora reeditaram, foram apreciados de modo claro, exaustivo e pormenorizado» e que foi respeitado o duplo grau de jurisdição «no efectivo e concreto exercício da administração da justiça».
 
-Não se vê, pois, que o acordão em discussão tenha infringido o artº 32º, nº 1 da Constituição e, designadamente, as garantias de defesa do arguido Gonçalves Grou.
+Não se vê, pois, que o acordão em discussão tenha infringido o artº 32º, nº 1 da Constituição e, designadamente, as garantias de defesa do arguido [nome].
 
 ............................................................................................................................................................................................... "
 
@@ -155,7 +155,7 @@ Ainda foi arguida a nulidade do acórdão em apreço, o que foi indeferido por a
 
 2. Determinada a feitura de alegações, conclui o recorrente a por si produzida do seguinte modo:-
 
-"1ª - O acórdão recorrido foi proferido para dar cumprimento ao acórdão do Tribunal Constitucional de fls. 5479 a 5504 que decidiu «...em aplicação do julgamento de inconstitucionalidade proferido no acórdão nº 430/94, conceder provimento ao recurso interposto por Gonçalves Grou, tendo por objecto a norma daquele art. 665º sem a sobreposição do assento do Supremo Tribunal de Justiça, de 29 de Junho de 1934...»;
+"1ª - O acórdão recorrido foi proferido para dar cumprimento ao acórdão do Tribunal Constitucional de fls. 5479 a 5504 que decidiu «...em aplicação do julgamento de inconstitucionalidade proferido no acórdão nº 430/94, conceder provimento ao recurso interposto por [nome], tendo por objecto a norma daquele art. 665º sem a sobreposição do assento do Supremo Tribunal de Justiça, de 29 de Junho de 1934...»;
 
 2ª - Julgou o acórdão recorrido que, face ao decidido pelo Tribunal Constitucional, nada mais lhe restava senão socorrer-se do disposto no nº 3 do art. 10º do Código Civil;
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4760-1926-160725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4760-1926-160725
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25800/19161916.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:51:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 186cfe412ed6bcf4ed6f4cfad9b6eb772e4c5f6bdf3d861774bc4f63782078db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:51:52Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4760
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25800/19161916.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25800/19161916.pdf)
+
+- Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a lotação do transporte Gil Eanes, aprovada por portaria n.º 4:755, de 5 do corrente mês, seja alterada da seguinte forma:
+
+. Oficiais
+
+Aumento:
+
+Primeiro ou segundo tenente. . ........ 1 Segundo tenente. . .....cccccc. 1
+
+Praças
+
+. Brigada de marinheiros
+
+-Substituído o primeiro sargento de manobra por um sargento ajudante de manobra.
+
+Aumento:
+
+Grumete do manobra. . . ......ccc... 1
+
+Brigada de mecânicos
+
+Aumento:
+
+Grumete fogueiro . .ccccccciccce T Substituído o marinheiro telegrafista por um sargento telegrafista. '
+
+Total «cc cc... 4 Paços do Govêrno da República, 13 de Novembro de 1926.-- O Ministro da Marinha, Jaime Afreixo.
+
+CDE DDD:
+
+MINISTÉRIO DO COMÉRCIO E CORUMCAÇÕES

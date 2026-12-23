@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41804-1958-351951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41804-1958-351951
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/17300/08090809.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:04:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84c12358a9afb9d8a425624655d6f29993c56281e427715fd1fe49613d7755f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:04:20Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41804
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/08090809.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17300/08090809.pdf)
+
+Tendo a 'Trans-Zambezia Railway Company, Ltd., sociedade anónima de responsabilidade limitada, com sede em Londres, concessionária do caminho de ferro da Beira ao Zambeze, na província de Moçambique, requerido ao (Governo autorização para fazer uma emissão de obrigações do juro anual de 8 !/, por cento, no montante total de £ 87 400, nas mesmas condições em que, pelo. Decreto n.º 36 859, de 6 de Maio de 1948, lhe foi autorizada a emissão de £ 2 550 000;
+
+Considerando que essa emissão se destina a liquidar um empréstimo anteriormente contraído e que da ope: ração resulta manifesto benefício pela redução dos juros de 5 por cento, que actualmente paga, para 3,5 por cento, que é o juro atribuído às obrigações a emitir;
+
+Considerando que da operação não resultam responsabilidades ou encargos de qualquer natureza para o Estado Português, nem alterações nos seus direitos no | caso de resgate ou no termo da concessão;
+
+Ouvido o conselho ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Trans-Zambezia Railway Company, Ltd., sociedade anónima de responsabilidade limitada, com sede em Londres, a fazer uma emissão de obrigações no montante de £ 87 400, ao juro de 8 1/, por cento ao ano, para liquidação de débitos contraídos anteriormente.
+
+§ único. A amortização destas obrigações será incluída no plano de amortização das obrigações de igual tipo a que se refere a alínea a) do artigo 1.º do Decreto n.º 36 859, de 6 de Maio de 1948.
+
+Art. 2.º Da emissão autorizada pelo artigo anterior nenhuma responsabilidade ou encargo de qualquer natureza poderá resultar para o Estado Português, nem poderá advir qualquer alteração nos direitos deste no caso de resgate ou no da entrega da linha quando finda a toncessão; à mesma emissão são aplicáveis as disposições legais em vigor, com excepção do § único do artigo 1.º da Lei n.º 1011, de 18 de Julho de 1920.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Agosto de 1958. — Francisco Higino (CraveIRO Lopes — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Moçambique. — R. Ventura.

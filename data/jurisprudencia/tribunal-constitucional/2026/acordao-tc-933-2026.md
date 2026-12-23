@@ -161,7 +161,7 @@ Prova que impe decisão diversa é a falta de prova
 
 - A mesma estava divorciada desde 2016.
 
-- Em 2012, já tinha tido episódios de eventual depressão associada a factos em nada relacionados nem com o divorcio nem com o ex marido., na data em que apresenta a queixa praticava aulas de dança o que permite concluir que tinha uma vida normal, neste sentido remete para o declarado pela testemunha Isabel Vale
+- Em 2012, já tinha tido episódios de eventual depressão associada a factos em nada relacionados nem com o divorcio nem com o ex marido., na data em que apresenta a queixa praticava aulas de dança o que permite concluir que tinha uma vida normal, neste sentido remete para o declarado pela testemunha [nome]
 
 - O divorcio ocorre me 2016, período de tempo considerável mais de 4 anos, data da pratica dos factos - A ofendida nas declarações prestadas admite as suas crenças no sobrenatural, alias revela profundo conhecimento associando à ex sogra a culpa por bruxarias, fator que até justifica prática de igual natureza, pois está subjacente que se a sogra fez bruxaria para acabar com o casamento, o que se impunha desfazer!, pese se faca referência aos suportes e declarações da própria em cima, reitera se que o por esta declarado nos três momentos em que o fez , respeitam-----------------------
 
@@ -173,7 +173,7 @@ Prova que impe decisão diversa é a falta de prova
 
 - Impõe-se , assim a renovação da prova , no que tange as declarações da ofendida melhor ids, na ata do dias, 22.09.2025 entre asv 10.59ev as 12.33 07.10.2025 entre as 14.46 e as 15.38, 3.12.2025 cujo depoimento foi prestado entre as 15.00 e as 16.15 .
 
-Impõe-se igualmente valorar o depoimento de Isabel Vale depoimento prestado em 07 de julho entre as 15:12 e as 15:38, para se dar como assente o estado anímico da ofendida , uma vez que era colega das aulas de dança que esta frequentava e falou com mela na data
+Impõe-se igualmente valorar o depoimento de [nome] depoimento prestado em 07 de julho entre as 15:12 e as 15:38, para se dar como assente o estado anímico da ofendida , uma vez que era colega das aulas de dança que esta frequentava e falou com mela na data
 
 S. Não estando preenchidos os elementos objetivos nem o elemento subjetivo do ilícito, impõe-se concluir pela não verificação do crime de burla.
 

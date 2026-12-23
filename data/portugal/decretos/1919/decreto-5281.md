@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5281-1919-205052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5281-1919-205052
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05900/04510451.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 704a1f8eaffb050f4b0b4f1267723f800833e58bb857b49a6389fae9d4ebc5cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:38Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05900/04510451.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05900/04510451.pdf)
+
+Atendendo a que na comarca de Aveiro há dois es-crivães que, por efeito de disposições transitórias da lei; coutinuam a desempenhar funções notariais ;
+
+- Atendendo a que, alêm dêstes, havia apenas autes de 1913 na sede dessa comarca dois notários privativos, número julgado suficiente pela reforma em vigor, ainda mesmo para a hipótese de não se dar aquele facto;
+
+Considerando que das reclamações documentadas que vieram a êste Ministério, quando se tratou de criar. ali um terceiro lugar de notário privativo, resulta de ma-.neira indubitável que nenhuma razão de conveniência pú-blica justificava essa criação;
+
+Considerando, finalmente, . que a exiguidade das lota-, ções atribuídas aos lugares existentes na referida sede seria só de por si bastante para levar à necessidade de dnulor tal medida, porquanto nenhuma delas excede a 6008 : . o
+
+Hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos, que seja extinto o lugar de notário criado pelo decreto n.º 4:262, de 8 de Maio de 1918, na, comarea de Aveiro. .
+
+. Paços do Governo da República, 19 de Março de 1919. — João po Canto E CASTRO SILVA ÂNFUNES — Francisco Manuel Couceiro da Costa.

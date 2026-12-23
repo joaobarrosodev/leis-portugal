@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19139-1930-657196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19139-1930-657196
+  content_url: https://files.diariodarepublica.pt/1s/1930/12/29400/24852485.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:00:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 322d8223f9941af04bc327914de751392519bcac09b6b255f5bb6d500332f368
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:00:03Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19139
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/12/29400/24852485.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/12/29400/24852485.pdf)
+
+Usando da faculdade que me confe re o n.º 2.º do artigo 2.º do decreto n.º 12:740, “de 26 de Novembro de - 1926, por fórça do disposto no artigo 1.º do decroto n.º 15:331, de 9 de Abril de 1928, sob. proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º São extensivas às colónias as disposições do decreto n.º 17:681, de 29 de Novembro de 1929.
+
+Art. 2.º Fica rovoguda a logislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado nos «Boletins Oficiais» de todus as colónias.
+
+Paços do Govêrno da República, 16 de Dozembro de 1930. — AntTÓNIO Oscar DE FRAGOsO CARMONA — Domingos Augusto Alves da Costa Uliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — João Antunes Uumardes — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Ilenrique Linhares de Lima,

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3093-1922-569744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3093-1922-569744
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/03600/01590159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f19f8e43cdb087ff2f1e4abd970c69d9d3ff4230c849248c354355070033226e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:09Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3093
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03600/01590159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03600/01590159.pdf)
+
+Considerando que as circunstâncias da vida actual não permitem à grande maioria dos oficiais da armada realizar despesas de carácter extraordinário sem que a sua situação económica se agrave profundamente;
+
+Considerando que, se as dificuldades que resultam da enorme carestia de quanto se torna indispensável à existência assoberbam mesmo os indivíduos da referida classe que conseguem estabilizar-se nas localidades em que fixaram as suas residências, se tornam imensamente mais sensíveis para aqueles que, pelas imperiosas razões de conveniência de serviço, têm de arrostar com as enormíssimas despesas que inevitâvelmente resultam de uma deslocação ;
+
+Considerando ainda que a classe dos oficiais da armada, compreendida naturalmente na classe média social, é das que mais amargamente sente o agravamento da situação económica, por serem evidentes as exigências a que, pela sua situação de destaque, têm de satisfazer impreterivelmente ;
+
+Considerando finalmente que já foram atendidos os oficiais do exército pela circular n.º 5, de 21 de Março de 1921, publicada na Ordem do Exército n.º 5, 1.º sério, dêsse ano; os oficiais em serviço na guarda nacional republicana pela portaria n.º 2:938 do Ministério do Interior, datada de 28 de Outubro do mesmo ano; e os oficiais servindo na guarda fiscal pela portaria n.º 2:972 do Ministério das Fiuanças, de 28 de Novembro do ano findo:
+
+Manda o Govêrno: da- República Portuguesa, pelo Ministro da Marinha, que se observe o seguinte:
+
+1.º Que aos' oficiais da armada com família legalmente “constituída, que de ora avante forem transferidos por conveniência de serviço, é permitido requererem ao Ministro da Marinha, por intermédio da Intendência de Marinha, a concessão de um vagão para o transporte das suas mobílias, sempre que a sua nova situação obrigue a mudança de residência com carácter definitivo.
+
+a a) A despesa a fazer com os referidos transportes será custeada por conta da verba de «Passagens terrestres e marítimas». .
+
+2.º Que os comandantes ou chefes, sob cujas ordens os oficiais servirem, sômente mandem ao seu destino os requerimentos referidos quando conscientemente possam informar :
+
+a) Que o requerente vive normalmente com sua família ;
+
+b) Que tem casa e mobílias próprias;
+
+c) Que não tem outros rendimentos que não provenham dos seus vencimentos de categoria.
+
+3.º Esta regalia cessará tam depressa se normalize a situação económica do pais.
+
+Paços do Govêruo da República, 18 de Fevereiro de 1922. — O Ministro da Marinha, Vitor Hugo de Azevedo Coutinho. -

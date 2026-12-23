@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:25811
 title: Autorização da CNPD n.º 4639/2010
 short_title: null
-summary: MIGUEL LARANJEIRA RODRIGUES DE AREIA — estudo observacional para caracterização da actividade nacional em termos
-  de endoscopia digestiva alta convencional.
+summary: '[nome] — estudo observacional para caracterização da actividade nacional em termos de endoscopia digestiva alta
+  convencional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MIGUEL LARANJEIRA RODRIGUES DE AREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 8139/2010
 AUTORIZAÇÃO N.° 4639 12010
-Miguel Laranjeira Rodrigues de Areia notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização da actividade nacional em termos de endocospia digestiva alta convencional.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterização da actividade nacional em termos de endocospia digestiva alta convencional.
 Serão incluídos no estudo os indivíduos que realizem o exame em qualquer um dos Serviços de Gastrenterologia do Serviço Nacional de Saúde apurados pela Sociedade Portuguesa de
 Endoscopia Digestiva, que desempenha um papel de mediação entre o responsável pelo tratamento e os Hospitais. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel, assim como é recolhido o relatório endoscópico e relatórios histológicos.
@@ -100,7 +100,7 @@ Dias úteis das 10 às 13 h 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, nos termos do nº2 do artigo 7° e da alínea a) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais para a elaboração do presente estudo.
-Responsável pelo tratamento: Miguel Laranjeira Rodrigues de Areia
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para caracterização da actividade nacional em termos de endocospia digestiva alta convencional.
 Categoria de Dados pessoais tratados: dados demográficos (sexo e idade), dados do exame endoscópico efectuado (tipo de endoscopia, indicações para a sua realização, diagnósticos endoscópicos, técnicas diagnósticas e terapêuticas efectuadas, eventuais complicações ocorridas, dados histológicos quanto à alteração da mucosa gástrica e dados de infecção pelo
 Helicobacter pylori).

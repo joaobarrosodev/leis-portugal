@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22422
 title: Autorização da CNPD n.º 1427/2010
 short_title: null
-summary: MARIA MATILDE LUÍS INÁCIO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MATILDE LUÍS INÁCIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2234/08
-AUTORIZAÇÃO N° 1427 /2010 1. Maria Matilde Luís Inácio veio notificar o tratamento de videovigilância a realizar nas instalações da Papelaria sita na Rua José Afonso n°63 - Loulé.
+AUTORIZAÇÃO N° 1427 /2010 1. [nome] veio notificar o tratamento de videovigilância a realizar nas instalações da Papelaria sita na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de atendimento ao público, balcões e zona de entrada.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Matilde Luís Inácio.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
@@ -122,8 +122,8 @@ Decreto-Lei n.°35/2004, de 21 de Fevereiro).
 10. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 12 Abril 2010
 Ana Roque, Carlos Lobo, Helena Delgado António (Relatora), Vasco Almeida,
-Luís Barroso, Luís Paiva de Andrade
-Luís Lingnau da Silveira (Presidente).
+[nome] Barroso, [nome] Paiva de Andrade
+[nome] Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

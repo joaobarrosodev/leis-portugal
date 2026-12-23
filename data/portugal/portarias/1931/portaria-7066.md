@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7066-1931-212625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7066-1931-212625
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/08000/05800580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68ba747990b427718b0670878d2683a893d229afe0f43e8af8cd17f22528462f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:46Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/08000/05800580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/08000/05800580.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da: Marinha, que as lotações dos torpedeiros Ave, Lis, Mondego e Sado, em completo estado de arma. mento, sejam constituídos pelo pessoal seguinte:
+
+Oficiais
+
+Primeiro tenente, comandante. . ...... 1 Primeiro ou segundo tenente . ....... 1 Segundo tenente engenheiro maquinista ... 1 3
+
+Brigada de marinheiros
+
+Primeiro ou segundo sargento de manobra .. 1 Marinheiro do manobra . . ........ 1 Marinheiro sinaleiro, . ecc c cc cce. 1 Grumetos de manobra. . ......... 5 Despenseiro de 1.º ou 2.º classe ......-1 Primeiro cozinheiro . ........... 1 10
+
+Brigada de artilheiros
+
+Sargento artilheiro . cc cc ccccccs 1 Cabo artilheiro. . ..ccccrccesvve 1 Marinheiros artilheiros. . cc... ... 4 6
+
+Brigada de mecânicos
+
+Primeiros ou segundos sargentos condutores de máquinas ..ccccccrcccare 2 Segundos sargentos condutores de máquinas. . 2 . Sargento artífice torpedeiro electricista ou sargento torpedeiro electricista . ...... 1 Cabos torpedeiros. . ....c.cccve. 2 Cabos fogueiros . ...cclccvccseio 4 Marinheiros torpedeiros . . sw cc cccs 4 Marinheiros fogueiros . . .. cc... 8 Cabo ou marinheiro telegrafista. . ..... 1 Grumetos fogueiros. . cc. cccc... 8
+
+27 Total... cc... 48 Nota. — Quando estes navios constituam um agrupamento, terá um dêles como comandante um capitão-tefônte, que será também o comandante do agrupamento, e um oficial subalterno da administração naval para serviço de todo o agrupamento.
+
+Paços do Gevêrno da República, 7 de Abril de 1931. — O Ministro da Marinha, Luis António de Magalhães Cor

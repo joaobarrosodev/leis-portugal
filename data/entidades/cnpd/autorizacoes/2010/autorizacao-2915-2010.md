@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23749
 title: Autorização da CNPD n.º 2915/2010
 short_title: null
-summary: JAMES PATRICK COBB — Videovigilância - Instalações - Herdade da Aroeira - Charneca da Caparica
+summary: '[nome] — Videovigilância - Instalações - Herdade da Aroeira - Charneca da Caparica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JAMES PATRICK COBB'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 8085/09
-AUTORIZAÇÃO N° 29 15/2010 1. James Patrick Cobb veio notificar o tratamento de videovigilância na sua propriedade. (Rua dos Lírios, 50, Herdade da Aroeira - Charneca da Caparica)
+AUTORIZAÇÃO N° 29 15/2010 1. [nome] veio notificar o tratamento de videovigilância na sua propriedade. (Rua dos Lírios, 50, Herdade da Aroeira - Charneca da Caparica)
 Pretende-se a colocação de 8 câmaras na periferia e acessos da propriedade (focando via pública e trabalhadores).
 Através da deliberação n° 61/2004, de 19 de Abril ('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -104,7 +104,7 @@ Trabalho, pelo que não se pode autorizar a recolha de imagens nestas circunstâ
 Não se autoriza a recolha de imagens na via pública, já que tal permite aos responsáveis uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de transeuntes e terceiros.
 Contudo a CNPD admite a recolocação das câmaras desde que não se capte a via pública ou propriedade de terceiros.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - James Patrick Cobb.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

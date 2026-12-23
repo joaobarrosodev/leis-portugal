@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38960
 title: Autorização da CNPD n.º 12173/2011
 short_title: null
-summary: ANA TERESA NUNES SEGALÁS — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA TERESA NUNES SEGALÁS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 9838/2011
 Deliberação n.° 12|73 / 2011
-Ana Teresa Nunes Segalás, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a prevalência da Retinopatia Diabética em doentes diabéticos Tipo 2.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a prevalência da Retinopatia Diabética em doentes diabéticos Tipo 2.
 Serão incluídos no estudo os casos de doentes com a patologia, seguidos no Centro de Saúde de Vila Franca de Xira.
 Os dados serão recolhidos dos processos clínicos por um informático do centro de saúde, ficando a investigadora na posse de uma lista de dados anonimizados.
 Os dados tratados são: idade, sexo, peso, altura, presença de Retinopatia Diabética, hábitos tabágicos, pressão arterial sistólica e diastólica e parâmetros bioquímicos (glicemia, perfil lipidico, creatinina e HbA1C).

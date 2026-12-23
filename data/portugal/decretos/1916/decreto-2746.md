@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2746-1916-257800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2746-1916-257800
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10111011.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 47360e20871bb07451756076a747c9f245e14936b70c9ec5c5dfe5a5b366dcf4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:00Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2746
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10111011.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10111011.pdf)
+
+Atendendo 20 que representou o governador da colónia da Guiné, mostrando a vantagem de fizar o pessoal da guarnição militar da mesma colónia ;
+
+Usando da faculdade concedida ao Govêrno pelo artigo 102,º do decreto com fórça de lei, de 14 de Novembro de 1901:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º À guarnição militar da colónia da Guiné é a que consta do quadro que faz parte integrante dêste decreto 6 baixa assinado pelo Ministro das Colónias.
+
+Art. 2.º Os vencimentos a que tem direito os oficiais e praças graduadas e não graduadas, são os actualmente estabelecidos.
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Novembro de 1916. -— BernARDINO MACHADO — António José de Almeida.
+
+Onadro a que se refere 0 decreto desta data dE lat gisalsE) a
+
+Graduações E g Ê Êo Êo E
+
+EjÉjanigilé b| S| sisglsel s
+
+ARE IE
+
+Alglilsalsal É]: Sj8|Sin is já] é Tenente-coronel médico . .... | HM -|- 1 Capitães :
+
+Exército dametrópole . . ..) d)-|-|-| 1] -| 2 Quadro das colónias . . ... -|-|-| dj-|-11 Médicos. . .. cc. cc. -1 3 -|-|-|-| 8 Farmacêuticos. . 1... -taiál-|-|-|-) 41 Subalternos :
+
+Exército da metrópole . . ..| 8/-|-| 1) 2 -| 5 Quadro das calónias . , . . | 1)-| 3-|-|-| & Médicos. . . ... cc... -| gh-|-|-|-| 8 Farmacêuticos. +... 0. -4UYU-|-|-|-| 1 Administração de saúde . . .| - 1l-|-|-|- i Sargento ajudante. . .. .... -[)d-|-|-|-41 Primeiros sargentos:
+
+Artilharia. . «cce. -|-) 1] 1) 1) 1] 4 Infantaria ..ccc cc... 2 3) 2) 1) 1] 8 Saúde. ...... ecccd-| 28]=|-|-]-Segundos sargentos:
+
+Artilharia. «2... -|-|-| 2] 2] 1) 5 - Infantaria +... | 2]-|18] 1] 1) 1128 Saúde. . cc cccllc cs. -) 94] -|-|-|-1 24 Primeiros cabos: é
+
+Artilharia. .. «cc .. edel-|-| 2) 2] 2) 6 Infantaria . cc cce. 1) -| 16] 2) 2] 8| 2 Saúdo. . cc cc. -| 28 -|-|-|-| 2 Soldados :
+
+Artilharia. . +... e... - | 20, 10] 10) —- | 40 Infantaria ........ | -|— 810] 45] 45] 40/440 Saúdo +... ... E -|[-|-|-[|[ 7 Artiífices +... cc cc cas. -«|-|-|-|-| 38] 3 Contramestres de corneteiros, eu»
+
+TOP6US + rc cc rca -[|-|-[ 1 1)-|] 2 Corneteiros indígenas . . ...J-|-|-| 2) 2/1] 5 Aprendizes de corneteiro, indígenas| - | - | - | 1) 1] - 2
+
+Soma. ... 10] 45/371|] 70] 70] 53/619 Paços do (Govêrno da República, 7 de Novembro de 1916..0 Ministro das Colônias, António José de Almeida.

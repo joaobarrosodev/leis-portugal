@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10070-1942-166266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10070-1942-166266
+  content_url: https://files.diariodarepublica.pt/1s/1942/04/08800/03330333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1971ca5002aef972088f75371cd6ee04cf9100b46c081140b6c8976be59d3f42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:35Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/04/08800/03330333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/04/08800/03330333.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministério das Obras Públicas e Comunicações, nos termos do artigo 4.º do decreto-lei n.º 23:440, de 4 de Janeiro de 1934, da alínea a) da portaria n.º 9:863, de 19 de Agosto do ano findo, e do artigo 1.º do decreto n.º 31:472, de 21 do mesmo mês e ano, que sejam criados e postos em circulação bilhetes postais simples, denominados «Bilhetes postais S. P. P.», da taxa de 530, para as comunicações com o Império Português, com um espaço destinado à publicidade dos serviços da Administração Geral dos CTT e com as seguintes características:
+
+a) As dimensões serão de 15 centímetros por 10,5; ' b) O rosto será dividido, por dois traços verticais, em duas zonas iguais, contendo:
+
+A da direita, as palavras «Correio-Portugal-Bilhete postal», o sêlo de franquia e cinco linhas para o enderêço;
+
+A da esquerda, um rectângulo destinado à propaganda dos serviços dos CTT e a palavra «Remetente», com três linhas para as indicações respectivas.
+
+c) O rosto será impresso na côr do respectivo sêlo de franquia;
+
+d) O verso do bilhete postal destinar-se-á inteiramente à correspondência.
+
+Paços do Govêrno da República, 17 de Abril de 1942.— Roberto de Espregueira Mendes, Sub-Secretário de Estado das Obras Públicas e Comunicações.

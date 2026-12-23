@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8268-1935-537219
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8268-1935-537219
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/25900/16381638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81ca3453357a1dafbd8ace85442d303df16cb62f076688c1a25ca12055b05d71
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:27Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8268
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25900/16381638.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25900/16381638.pdf)
+
+Tornando-se necessário esclarecer algumas dúvidas contidas no decreto n.º 24:162, de 10 de Julho de 1934, que truta de uniformes das tropas coloniais, nos termos do artigo 91.º da Carta Orgínica do Império Colonial Português: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, o seguinte:
+
+As golas dos dólmanes de caqui dos uniformes das praças europeias são reversíveis e celas serão apensas carcelas, em conformidade com o que está determinado.
+
+As algibeiras dos dólmanes de caqui dos cabos e soldados terão o feitio e dimensões dos prescritos para os dólmanes das praças indígenas.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Ministério das Colónias, 8 de Novembro de 1985. — O Ministro das Colónias, José Silvestre Ferreira Bossa. [e SÃO a0O SE OS SS

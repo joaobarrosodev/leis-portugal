@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1197-1914-507197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1197-1914-507197
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24000/14491449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3bc3990b2801e02b2d2e776cfea52fbbbc8ec5b425057316c2f94bf0edcf94a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:26Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1197
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14491449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14491449.pdf)
+
+Couvindo classificar como novos estabelecimentos industriais as serralharias mecânicas e as fábricas de pregaria, incluindo-os nas, tabelas “anexas ao decreto de 21 de Outubro de 1863, c bem assim alterar a classificação das fábricas de carda raiada;
+
+Visto o respectivo parecer unânime do Conselho Superior de Higiene; e
+
+Usando da faculdade conferida ao Govêrno pelo artigo 3.º, n.º 1.º, e parte final do n.º 2.º do regulamento citado:
+
+Hei por bem, sob proposta do Presidente do Ministério e Ministro do Interior, determinar que as serralharias mecânicas c fábricas de pregarias, que venham a fundar-se, sejam consideradas como estabelecimentos in- | cómiúdos e perigosos de 2.º classe, devendo inscrever-se. na respectiva tabela do regulamento de 21 de Outubro de 1863, nos seguintes termos: serralharias mecânicas e fábricas de pregos — bulha, trepidação e risco de incêndio; e que as fábricas de carda raiada, classificadas estabolecimentos de 3.º classe, por decreto de 13 de Novembro de 1908, passem a ser inscritas tambêm na 2.º classe, como estabelecimentos incômodos c perigosos.
+
+Dado nos Paços do Cfovêrno da República, c publicado em 22 de Dezembro de 1914. = Hanuel de ilrriaga == Alexandre Braga. a .

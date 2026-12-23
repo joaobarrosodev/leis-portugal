@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53527
 title: Autorização da CNPD n.º 3185/2013
 short_title: null
-summary: Maria João de Freitas Correia dos Reis - Farmácia Lordelo — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] - Farmácia Lordelo — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria João de Freitas Correia dos Reis - Farmácia Lordelo'
+- 'Entidade: [nome] - Farmácia Lordelo'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 4305/ 2013
 AUTORIZAÇÃO N.º 3185/ 2013
-Maria João de Freitas Correia dos Reis - Farmácia Lordelo, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia Lordelo e endereço Urbanização de São Lourenço, Lote 16 5000-179 Vila Real
+[nome] - Farmácia Lordelo, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Farmácia Lordelo e endereço [morada]
 O sistema é composto por 22 câmaras, colocadas nos seguintes locais:
 Balcão/ Área pagamento/ Área de venda/ Zona de exposição de produtos/ Pontos de acesso a partir do exterior/ Atendimento ao público nocturno/ Armazém/ Área de conferência/
 Há visualização das imagens em tempo real.
@@ -94,7 +94,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Maria João de Freitas Correia dos Reis - Farmácia Lordelo
+Responsável [nome] - Farmácia Lordelo
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

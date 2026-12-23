@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1615-1918-183786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1615-1918-183786
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/27400/21832184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f1957e377520680a9e78dffe6bf555316120e1d0a67f59ba0256aca687b3593
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:43Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1615
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/27400/21832184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/27400/21832184.pdf)
+
+Atendendo ao pedido da Companhia dos Caminhos de Forro Portugueses em quo solicita a prorrogação do prazo para a cobrança da sobrotaxa de 57 por cento anteriormonte concedida e cuja validade termina em 31 de Dozombro corrente;
+
+Considerando que continuam subsistindo os motivos que levaram o govêrno a conceder àquela Companhia a referida sobretaxa:
+
+Manda o Govêrno da República Portuguosa, polo Secretário de Estado dos Abastecimontos, tondo ouvido n Junta Consultiva de Caminhos do Ferro, quo a roferida Companhia dos Caminhos do Ferro Portugueses seja autorizada & cóntinuar a cobrar em toda a sua rêde ferro: viária, e até 30 de Abril de 1919, a sobretaxa de 57 por cento, anteriormente concedida.
+
+Paços do Govêrno da República, 13 de Dezembro de 1918. — O Secretário de Estado dos Abastecimentos, José «Jodo Pinto da Cruz Azevedo.
+
+Para o Director Fiscal de Exploração dos Caminhos de Ferro. —

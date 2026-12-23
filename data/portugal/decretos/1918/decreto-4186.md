@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4186-1918-403086
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4186-1918-403086
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09300/05670569.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c924f8c4d220a92c256b782fd28015af37fb334168148b367d7317dc6af64d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:37Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4186
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09300/05670569.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09300/05670569.pdf)
+
+- Têm as nações em guerra adoptado providências tendentes a evitar o uso de artigos que, com mais ou me-"nos propriedade, se consideram de luxo, procurando restringir as suas importações Aqueles que são estritamente indispensáveis a uma vida sóbria das suas populações e à laboração das indústrias que com ela se relacionam qu que são atinentes ao estado de guerra em que essa vida vai decorrendo:
+
+As facilidades que se têm consentido entre nós, a despeito da carência de meios de transporte, tem contribuído para o agravamento cambial, que muito influi no custo dás subsistências o outras mercadorias.
+
+É tempo, porêm, de acudir a tam desastrosa tolerância, regulando por meio de sobretaxa sôbre os direitos pautais a entrada de artigos estrangeiros de forma a não impedir a dos que forem realmente necessários sem manter iguais condições aos que não são imprescindíveis.
+
+Pratica-so há muito a revisão dos valores dos artigos de exportação sôbre que incidem as correspondentes taxas, que podem variar segundo as circunstâncias do consumo interno. À importação não foram elas até agora aplicadas; o presente decreto vem satisfazer a esta lacuna. ;
+
+Todo considerado, e ouvido o Conselho de Ministros, em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, que a partir de 16 de Maio próximo futuro, sôbre os direitos de importação das mercadorias compreendidas nos artigos pautais constantes do mapa anexo ao presente decreto, e que baixa assinado pelo Ministro das Finanças, sejam cobradas pelas alfândegas, em moeda corrente, as. sobretaxas no mesmo mapa indicadas. . -
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução deste decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro das Finanças e os das demais Repartições o façam publicar. Paços do Govêrno da República, 27 de Abril de 1918. — Sidónio Pais — Elenvique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves—José Carlos da Maia— Manuel José Pinto Osório—Jodo Tamaguini de Sousa Barbosa— José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira— António Maria de Azevedo Machado Santos.
+
+| Unidades | Sobretaxa o o. a. Ouilocrama + ZEN ecc rcsa cares loop g10 crer. 0] Ad valorem 29 ocre +. | Quilograma 01 lc, s s01 eenrrararaa » 1520 ....... o... s60 sus g30 Eai 1...
+
+gramas. .
+
+drrcr cce racer. 1550 clrcctectrtete] » | 820
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

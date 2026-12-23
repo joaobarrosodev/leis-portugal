@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:59466
 title: Autorização da CNPD n.º 8909/2013
 short_title: null
-summary: 'INGRID VERONICA FAGUNDES — Finalidade Protecção de Pessoas e Bens Instalado em: Moreira da Maia - MAiA Formulário
-  de Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: Moreira da Maia - MAiA Formulário de Video Genérica
+  Processo VideoVigilância - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: INGRID VERONICA FAGUNDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo n° 8140/13 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 8909 12013
-Ingrid Verónica Fagundes veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Alameda Gonçalo Mendes da maia, 52, 4470-607 Moreira da Maia - Maia).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada] - Maia).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no na receção, área de entrada e zona de manicure.
 Não há visualização de imagens em tempo real.
@@ -90,7 +90,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente
 °, n.º 1, alínea. c) da Lei n.º67/98 de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens na zona de manicure, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede àqueles locais, envolvendo uma restrição do direito à reserva da intimidade da vida privada nos termos do artigo 26.° da LPD.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Ingrid Verónica Fagundes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -101,7 +101,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n° 8140/13 2
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação presencial e ao responsável no seguinte endereço: Alameda Gonçalo Mendes da Maia, 52, 4470-607 Moreira da Maia, Maia.
+DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação presencial e ao responsável no seguinte endereço: [morada], Maia.
 5. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do despacho fundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.
 6. Interconexões - Não há 7. Fluxo transfronteiriço para países terceiros - Não há.
 8. Conservação de dados - 30 dias.

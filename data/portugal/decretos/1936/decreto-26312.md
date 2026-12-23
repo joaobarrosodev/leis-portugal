@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26312-1936-685986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26312-1936-685986
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02500/01360136.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:28:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 856d2fd8eb2efae221e1649dc34659bce1638938318f15ffbfd92a056eef7c5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:28:45Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26312
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02500/01360136.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02500/01360136.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea c) do decreto n.º 18:381, de 24 de Meio de 1930, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando 'da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decrata e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 2.450$, destinado ao pagamento de portes de correio e telégrafo e telefones das direcções de finanças distritais o repartições concelhias, devendo a referida quantia ser adicionada: 1.450$ aos 50 por cento, a que se refere o decreto n.º 25:299, da verba de 5.000$ inscrita no p.º 1) do artigo 220.º, capítulo 13.º, do orçamento do Ministério das Finanças decretado para o ano económico de 1934-1935, e 1.000$ aos 50 por cento, a que se refere o citado decreto n.º 25:299, da verba de 6.000$ inscrita no n.º 2) dos mesmos artigo, capítulo e orçamento,
+
+Art. 2.º É anulada igual quantia de 2.450$ nos 50 por cento, a que se refere o aludido decreto n.º 25:299, da verba de 250.000$ inscrita no n.º 2) do artigo 223.º dos mesmos capítulo e orçamento.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública o a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 2t de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do CGovêrno da República, 30 de Janeiro de 1936. — AnTÓNIO Oscar DE FRAGosO CARMONA — António de Oliveira Salazar.

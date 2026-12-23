@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4867-1927-467634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4867-1927-467634
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09100/06850685.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71a77bb885448dec2d7339a8502968cb31c054b5774cf3845a8e4542a93ee167
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:54Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4867
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09100/06850685.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09100/06850685.pdf)
+
+Constando oficialmente que alguns pagadoros do Estado tem exigido reconhecimento de notário público a portadores do bilhete do identidade e da cédula pessoal para efectuarem pagamentos ;
+
+Tornando-se necessário indicar os funcionários e autoridades competentes para abonar as assinaturas dos indivíduos que têm necessidade de provar a sua identidade ou a sua existência perante os pagadores do Estado e mais serviços públicos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, suscitar a observância das disposições legais respeitantes às regalias concedidas aos portadores da cédula pessoal e bilhete de identidade, cuja apresentação, pelos próprios, é prova suficiente da sua identidade, dispensando reconhecimento de notário público ou outra qualquer forma de abono, devendo porém meúcionar-se nos documentos pagos, nos cofres públicos, o número da cédula pessoal ou o do bilhete, indicando o arquivo de identificação por onde tiver sido passado, quer dos interessados, quer das testemunhas abonatórias dos que não sabem oú se encontrarem impossibilitados de assinar os recibos.
+
+de identificação podem ser substituídos por abono nos seguintes termos: -
+
+O das assinaturas do funcionários na cfoctividade do serviço só pode ser feito pelos. respectivos chefes de repartição on equiparados du de quem legalmente os esteja substituindo.
+
+O dos aposentados, reformados, na situação de inactividado ou disponibilidade e o dos credores do Estado, além do que está estabelecido em regulamentos e instruções especiais, para pagamentos a realizar na sede do Banco de Portugal, como caixa geral do Tesouro, pelos directores gerais, chefes de repartição e de secção ou equiparados das Direeções Gerais do Ministério das Finanças, conhecidos dos visadores ou pagadores ou cujo fuc-simile da assinatura esteja arquivado na secção competente. | ,
+
+Para pagamentos a realizar na Caixa Filiale agências do Banco de Portugal e tesourarias da Fazenda Pública, pelos directores e chefes das repartições do finanças distritais e concelhias e autoridades administrativas.
+
+O abono representará, 'para efeito dos pagamentos, um certificado de vida dos abonados e será autonticado com o sôlo em branco das repartições onde os abonadoros sirvam, e no caso de as regedorias o não possuírem declarar-se há isso mesmo no documento abonado.
+
+Outras quaisquer formas de abono admitidas pelos pagadores são da exclusiva responsabilidade dêstes.
+
+Paços do Govêrno da República, 5 de Maio de 1927. — O Ministro das Finanças, João José Sinel de Cordes.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35211-1945-464840
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35211-1945-464840
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26600/10021002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2938eda9083ffc4d03e0a3d7b4a2e26a035863a29c78f5319e5432a19b7a0068
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:12:00Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26600/10021002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26600/10021002.pdf)
+
+Considerando que foram adjudicadas à firma Eugêne Labat, Limitada, as obras de assentamento das louças sanitárias do Sanatório D, Manuel II, em Vila Nova de Caia ; .
+
+Considerando que para a execução de tais obras, como so verifica do respectivo caderno de encargos, está fixado o prazo de trezentos e sessenta e cinco dias, que abrange parte do ano económico de 1945 e do de 1946;
+
+Tendo em vista o disposto no & único do artigo 4.º do decreto n.º 27:583, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: o
+
+Artigo 1.º À autorizada a Direcção Cteral dos Edificios e Monumentos Nacionais a celebrar contrato com a firma Eugêne Labat, Limitada, para a execução das obras de assentamento das louças sanitárias do Sanatório D. Manuel II, em Vila Nova de Gaia, pela quantia de d23.488$.
+
+Art. 2.º Seja qual fôr o valor das obras a realizar, não poderá a Direcção (Geral dos Edifícios e Monumentos Nacionais despender- com pagamentos relativos às obras excentadas, por virtude do contrato, mais de 219.895$20 no corrente ano o 204,092880, ou o que se apurar como “saldo, no ano de 1946.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Novembro de 1945. — António Oscar DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cancela de Abreu.

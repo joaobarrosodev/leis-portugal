@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3882-1918-405171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3882-1918-405171
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04200/01530153.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1e099936c0694fc06076a65888a307baabfc84d34700fffbf83117b9cb426c76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:47Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3882
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04200/01530153.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04200/01530153.pdf)
+
+Convindo inscrever nas tabelas anexas ao decreto de 21 de Outubro de 1863 os estabelecimentos industriais denominados cordoarias mecânicas; vistas as informações oficiais e o parecer unânime do Conselho Superior de Higiene, e usando da faculdade concedida ao Govêrno pelo n.º 1.º do artigo 3.º do citado decreto:
+
+Hei por bem, sob proposta do Ministro do Interior, determinar:
+
+1.º Que as cordoarias mecânicas sejam inseritas na 2.º classe da tabela anexa ao regulamento de 21 de Outubro de 1863, com os inconvenientes. de risco -de incêndio e incómodo de trepidação e ruído, devendo as que venham a-fundar-se ou que, tendo sido destruídas, pretendam reconstruir-se ficar sujeitas a licença, de harmonia com o que o referido regulamento estabelece para aquela classe.
+
+2.º Que à fábrica da Avenida da Boavista, 201, Porto, ou a outras já fundadas, sôbre as quais não tenham até agora incidido reclamações ou que, por motivo destas, tenham cxecutado medidas atinentes a obviar aos seus inconvenientes, seja concedido, sem mais formalidades, o continuar na sua laboração, ficando contudo sujeitas a todas as disposições que o mesmo regulamento estabelece para os estabelecimentos industriais licenciados.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Fevereiro de 1918. -—- Sidónio Pais --- António Maria de Agevedo Machado Santos.
+
+ESTES TOTO DDT

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35100-1945-465662
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35100-1945-465662
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/24400/08910891.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:13:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d6f6d4b9e3a85ee3b5a7cd0eaafca1a35180e6af6c0bcdb522877a931d37b53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:13:39Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35100
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24400/08910891.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24400/08910891.pdf)
+
+Em virtude de a casa onde actualmente so encontra instalada a 2.º Repartição da Direcção dos Serviços de Finanças da Administração Geral dos Correios, Telégrafos e Telefones não poder satisfazer as crescentes necessidades dôsse serviço, nem comportar sequer o desenvolvimento que já se tem verificado, torna-se indispensável dar à referida Ropartição instalações que lhe permitam desempenhar convenientemente êsses serviços.
+
+Por isso, tendo em vista o disposto no artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Covêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a Administração Geral dos Correios, Telégrafos o Telefones a tomar de arrendamento, por tempo indeterminado, o primeiro andar do prédio situado na Avenida Fontes Pereira de Melo, 26, em Lisboa, pertencente à Companhia de Seguros Comércio e Indústria.
+
+A importância da renda, que é de 4 5008 mensais, será paga no corrente ano por conta da verba inscrita no orçamento da referida Administração Geral sob o capítulo 1.º, 1.º divisão, artigo 9.º, n.º 1), e nos. anos seguintes pela verba que nos respectivos orçamentos corresponder àquela.
+
+Publique-se e cumpra-se como nele so contém.
+
+Paços do Govêrno da República, 3 de Novembro de 1945, — AnxtóxiO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite -— Augusto Cancela de Abreu.
+
+aa 2 <> sem RR

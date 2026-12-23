@@ -183,7 +183,7 @@ I. Relatório
 
 «A primeira questão que cumpre apreciar é a de saber se se encontra corretamente julgado o segmento final dos factos - psicológicos e do foro interior do arguido recorrente vertidos no ponto 41 da factualidade provada, na parte onde se lê: "... bem sabendo que as suas condutas eram proibidas e punidas pela lei penal".
 
-Relembra-se que o referido facto provado tem a seguinte redação: "os arguidos A. e Luzia de Oliveira Lima atuaram sempre de forma livre, voluntária e consciente, em conjugação de esforços e de vontades, na execução de plano previamente acordado e em proveito próprio, bem sabendo que as suas condutas eram proibidas punidas por lei penal".
+Relembra-se que o referido facto provado tem a seguinte redação: "os arguidos A. e [nome] atuaram sempre de forma livre, voluntária e consciente, em conjugação de esforços e de vontades, na execução de plano previamente acordado e em proveito próprio, bem sabendo que as suas condutas eram proibidas punidas por lei penal".
 
 É, pois, a consciência da ilicitude dos factos por parte do arguido que está em causa. São elementos subjetivos, factos interiores do agente do crime, que não ressaltam, a maioria das vezes, de prova direta mas se inferem de outros factos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57258
 title: Autorização da CNPD n.º 6441/2013
 short_title: null
-summary: Vera Lúcia Encarnado Lazana — Investigação
+summary: '[nome] — Investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vera Lúcia Encarnado Lazana'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 6491 12013
 I. Do Pedido
-Vera Lúcia Encarnado Lanzana, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as perceções e práticas de articulação curricular horizontal dos professores da atividade de enriquecimento curricular de Inglês, no concelho de Évora.
 O estudo pretende incluir aproximadamente dezasseis professores da atividade de enriquecimento curricular de Inglês. Neste estudo será ainda solicitado o preenchimento de um questionário a noventa e cinco professores titulares de turma.
 A participação no estudo consistirá na aplicação de questionários, entrevistas, análise dos seus planos, documentação e observação das aulas, sendo os dados recolhidos de forma direta, junto dos titulares dos dados. A entrevista aos participantes será gravada em formato áudio e, posteriormente, transcrita.
@@ -106,7 +106,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Vera Lúcia Encarnado Lanzana
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

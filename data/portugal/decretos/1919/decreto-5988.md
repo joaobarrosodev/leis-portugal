@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5988-1919-366232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5988-1919-366232
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/15200/18501850.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a669a748cb964cf22c105b2df9e9b9ac57551da5313687e012c89d24204d5078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:59Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5988
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15200/18501850.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15200/18501850.pdf)
+
+Verificando-se a insufiviência da verba corsignada no capítulo 4.º, artigo 26.º, do orçamento da despesa do Ministério da Instrução Pública, aprovado para o ano económico de 1918-1919, destinada ao pagamento das despesas com o serviço extraordinário da regência de turmas em que se dividem as classes liceais, e reconhecendo-se a existência de sobras no artigo 23.º do mesmo capitulo: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro da Instrução Pública, e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que do mencionado artigo 23.º seja transferida para o artigo 26.º do referido orçamento a quantia de 40.000$.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente, depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 10 de Julho de 1919. — João Do Canto E Cas-TRO SILVA ANTUNES — Alfredo Ernesto de Sá Curdoso — Artur Alberto Cumacho Lopes Cardoso — Francisro da Cunha Rêgo Chaves — Ilelder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — Ernesto Júlio Navarro — Alfredo Rodrignes Guspar — Joaquim Joxé de Ol'veira — José Domingues dos Santos — César Justino de Lima Alves. .

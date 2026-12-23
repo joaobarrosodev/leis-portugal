@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107128
 title: Autorização da CNPD n.º 7225/2017
 short_title: null
-summary: Catarina Sofia Moreira e Menezes Ferraz de Liz — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Sofia Moreira e Menezes Ferraz de Liz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 1225 12017
 I. Pedido
-Catarina Sofia Moreira e Menezes Ferraz de Liz notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico intitulado "Rastreio de Perturbações do Espectro do Autismo em Idade Precoce no
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico intitulado "Rastreio de Perturbações do Espectro do Autismo em Idade Precoce no
 Âmbito dos Cuidados de Saúde Primários".
 A responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo número do processo clínico.
 As categorias de dados que a responsável pretende recolher são as seguintes: idade/data de nascimento; género; composição do agregado familiar; dados da história clínica; dados relativos a cuidadores/acompanhantes; dados comportamentais, psicológicos ou volitivos com conexão com a investigação.
@@ -127,7 +127,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.° 9270/2017 2v.
 condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Catarina Sofia Moreira e Menezes Ferraz de Liz;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico intitulado "Rastreio de Perturbações do Espectro do Autismo em
 Idade Precoce no Ambito dos Cuidados de Saúde Primários";
 Categoria de Dados pessoais tratados: código de participante; idade/data de nascimento;

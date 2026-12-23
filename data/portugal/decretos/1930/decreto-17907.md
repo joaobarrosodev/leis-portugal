@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17907-1930-531980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17907-1930-531980
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:21:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e1f7bb439357b4cb7cc25f35406514ed824e31385f498e5710631ba36739221
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:21:03Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17907
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf)
+
+Considerando que não foi oportunamente inscrita po orçamento do Ministério das Finanças decretado. para o ano económico corrente a verba determinada pelo artigo 11.º do decreto n.º 16:943, de 7 de Junho de 1929, para pagamento da percentagem de 25 por cento das .multas por transgressões estatísticas. .que pertença aos funcionários que participam on descobrom essas transgressões, e que se torna necessário proceder à inscricão dessa verba, que se calcula em 40.000$ e tem a competente compensação em receita; o o
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todás as Repartições: -
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É inscrita no orçamento das despesas do Ministério dás Finanças para O ano econômico corrente, no capítulo 14.º, Direcção Geral da Estatística, artigo 223.º «Despesas de fiscalização», n.º 2.º, sob a rabrica «Percentagens de 25 por cento de multas a pagar, nos termos do artigo 1.º do decreto n.º 12:101, de 12 de Agosto de 1926, aos funcionários que participem ou descubram transgressões estatísticas», a importância de 40.000$, descrevendo-se simnltâneamente a mesma quantia no orçamento das receitas do mesmo Ministério, de conformidade com o disposto no artigo 12.º do decreto n.º 16:948, de 7 de Julho de 1929, no capítulo 4.º «Taxas e rendimentos de diversos serviços» — «serviços administrativos», artigo 51.º «Rendimentos diversos da Direcção Geral da Estatística». .
+
+Art. 2.º Fica revogada a legislação em contrário. " Determina-se portanto a todas as autoridades a quera o conhecimento e execução do:presente decreto com. fôrça de lei pertencer o cumpram é façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 1 de Fevereiro de 1930. — AnTónIO Óscar DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia— Fernando Augusto Branco Jodo: Antunes Guimarãos — Gustavo Cordeiro. Ramos — Henrique Linhares e Lima.

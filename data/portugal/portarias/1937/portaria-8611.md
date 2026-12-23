@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8611-1937-422847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8611-1937-422847
+  content_url: https://files.diariodarepublica.pt/1s/1937/02/02800/00960096.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 03c311951db0ea13bc6024b2364c51ea05d37f0f0eab5e6d54b5399ad6578b93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:17Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8611
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/02/02800/00960096.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/02/02800/00960096.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, que as despesas a realizar no corrente ano econômico de 1937 com a missão botânica à Angola, em execução do disposto no decreto-lei n.º 27:494, de 26 de Janeiro de 1937, sejam fixadas nas importãncias e pela forma seguintes:
+
+Despesas com o pessoas:
+
+Ajudas de custo e subsídios de trabalho . . . o. 100.000$00
+
+Despesas como material :
+
+Aquisição de material cientifico e de acampamento 40.000$00
+
+Pagamento de serviços:
+
+Retribuição eventual de pessoal europeu e indigena a utilizar pela missão . . . 0.00... - 20.000$00 Transportes: passagens, fretes e transportes na colóniaeforadela. . .....ccll.... 80.000$00
+
+Diversos encargos:
+
+Despesas diversas imprevistas . . . ......- 20.000$00
+
+260.000$00 As transferências de verbas entre as diferentes rubricas dêste orçamento poderão ser autorizadas por despacho ministerial, sob proposta do presidente da Junta das Missões Geográficas e de Investigações Coloniais.
+
+Para ser publicada nos «Boletins Oficiais» das colónias de Angola e Moçambique.
+
+Ministério das Colóniás, 3 de Fevereiro de 1937. — O Ministro das Colónias, Francisco José Vieira Machado.

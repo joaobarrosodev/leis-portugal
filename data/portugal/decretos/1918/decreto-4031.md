@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4031-1918-403925
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4031-1918-403925
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06700/03350335.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37ec0fe976b32f5b1bc757810ae6704528ff66217794a2e729acfe5072c278f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:25Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06700/03350335.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06700/03350335.pdf)
+
+Considerando que a uma grande parte da população de Lisboa se torna difícil a aquisição de géneros alimentícios para acudir à sua subsistência :
+
+Em nome da Nação, o Govêrno da República Portumembros, encarregada do estabelecimento e administração de sopas oconómicas dentro da cidade de Lisboa. Essa comissão central poderá agregar quantos membros julgue necessários para constituição de comissões locais e desdobramento das suas funções.
+
+Art. 2.º Será posta à disposição da comissão central pelo Ministério das Finanças a quantia de 100.000$ em prestações não superiores a 15.000$ por mês, e segundo as necessidades verificadas pela comissão. Aquela importância constituirá o início da subserição que a dita comissão poderá abrir a partir de Abril de 1918.
+
+Art. 3.º O ano económico da administração dos fundos recolhidos pela comissão decorrerá de 1 de Julho a 30 de Junho. De cada anv ou fracção a comissão enviará as respectivas contas ao governador civil de Lisboa dentro de noventa dias depois da terminação do prazo a que se referirem.
+
+Art. 4º Em diploma especial serão indicados os nomes das pessoas que compõem a comissão central e sucessivamente serão designados os locais onde se fará a distribuição da sopa económica.
+
+Art. 5.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente deereto. com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm..
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 30 de Março de 1918. — Sidónio Pais — Eenrigue Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves-— José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — Antônio Maria de Azevedo Machado Santos.
+
+man Eanes COD» CX XD

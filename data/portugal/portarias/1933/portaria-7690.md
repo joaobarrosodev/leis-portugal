@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7690-1933-327578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7690-1933-327578
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/22500/17021703.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 245c38b913ab75f37a35a0a1fef7234dc9c8dd5c6a5fd19e440933a8ee1d0f82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:38Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7690
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/22500/17021703.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/22500/17021703.pdf)
+
+Tendo em Angola surgido dificuldades na aplicação de alguns dos preceitos do decreto n.º 22:793, e sendo conveniente esclarecer a sua doutrina para que os fins jam atingidos: manda o Govêrno da República Portaguesa, pelo Ministro das Colônias, o seguinte:
+
+1.º No cumprimento do artigo 75.º do decreto n.º 22:793 deve observar-se :
+
+a) Que a sua doutrina só se aplica às mercadorias que paguem direitos ad valorem;
+
+b) Que não se aplica às mercadorias a que a estatisde ordem económica que o legislador teve em vista se- tica do 1930 não permita estabelecer um valor rigorosamente individualizado e preciso (não tem aplicação, por exemplo, aos medicamentos, porque não pode ser calculado o valor de cada um isolada e precisamente);
+
+c) Que não se aplica às mercadorias de produção na-. cional que, por sua natureza, apresentem grandes diferenças de qualidade ou tipo não previstas na pauta (como papel de impressão, tecidos de algodão ou estampado, etc.). .
+
+2.º As receitas cobradas em virtude da aplicação do artigo 74.º do decreto n.º 22:793 constituirão fundo especial, que ficará à ordem do govêrno da colónia no Banco de Angola, não entrando no fundo comum das receitas . gerais do Estado. Serão escrituradas em conta especial e entregues pelas estações aduaneiras com guia própria, de modo que se saiba sempre com rigor qual a importância cobrada em cada alfândega, para os fins consignados no § único do artigo 74.º referido. As quantias cobradas em Loanda será dada a aplicação mencionada no artigo 73.º do decreto n.º 22:793, dando entrada no fundo com a aplicação especial indicada no seu $& 1.º
+
+3.º O sêlo que em Angola tem de ser aplicado nos requerimentos deminuirá na quantia em que fôr aumentado o preço do papel selado pela aplicação do princípio do artigo 1.º do decreto n.º 22:793.
+
+4.º O governador geral de Angola nomeará desde já uma comissão, presidida pelo director dos serviços aduaneiros, que proceda ao estado das modificações necessárias na pauta da colónia para a transformação, tam extensa quanto possível, das suas taxas em, específicas, tendo em atenção a necessária defesa das receitas do Estado e a necessidade de nacionalização da sua economia.
+
+Ministério das Colônias, 3 de Outubro de 1933. O Ministro das Colónias, Armindo Rodrigues Monteiro.

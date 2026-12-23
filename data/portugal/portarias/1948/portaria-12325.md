@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12325-1948-151695
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12325-1948-151695
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/06600/01990200.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7ac8ef0400aaf976438282f5965c6935d22138bb7a862373d014d3e72e119ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,82 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:43Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12325
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06600/01990200.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06600/01990200.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, em harmonia com o disposto no ' artigo 32.º do decreto-lei n.º 35:395, de 26 de Dezembro de 1945:
+
+1.º A missão hidrográfica de Angola, criada pelo decreto-lei n.º 26:888, de 14 de Agosto de 1936, passa a reger-se, na parte aplicável, pelas disposições do decretolei n.º 35:395, de 26 de Dezembro de 1945, tendo em vista o que se dispõe na presente portaria.
+
+2.º A missão subsistirá até que superiormente se dêem por findos os seus trabalhos, entendendo-se que o primeiro período de actividade se estenderá pelos anos de 1948 a 1950, a que poderio suceder-se outros períodos de igual ou menor duração.
+
+3.º As épocas das campanhas a empreender serão estabelecidas em despacho ministerial, publicado no Diário do Governo, em harmonia com o plano de trabalhos que for prêviamente apresentado pelo chefe da missão para cada ano e aprovado pela Junta das Missões Greográficas e de Investigações Coloniais.
+
+8 1.º O tempo de ausência da metrópole em cada campanha não deverá exceder duzentos e quarenta dias, dos quais cento e oitenta, no máximo, serão passados nos locais de trabalho. O tempo de permanência na metrópole será utilizado na realização dos serviços e estudos complementares de cada campanha, na elaboração do respectivo relatório e na organização das peças escritas e desenhadas que traduzam os resultados da actividade da missão.
+
+8 2.º Poderá ficar na colónia todo o ano on parte dele, como for julgado mais conveniente, o pessoal necessário à conservação e manutenção do navio e de outro material atribuído à missão.
+
+4.º A missão será dividida em quatro brigadas: de mar, de terra, de portos e de fotogrametria aérea, a) À brigada de mar competirá o levantamento hidrográfico da costa e braços de mar e a recolha dos elementos para confecção do roteiro e das cartas de pesca;
+
+b) À brigada de terra competirá o levantamento geográfico e topográfico e a sinalização para os trabalhos da brigada de mar ;
+
+c) À brigada de portos competirá o levantamento hidrográfico dos portos, rios e canais ;
+
+d) À brigada de fotogrametria aérea competirá o levantamento aéreo de toda a costa da colónia e das vias fluviais mais importantes.
+
+5.º A distribuição do pessoal pelas diversas brigadas será feita pelo chefe da missão, de acordo com as necessidades do serviço.
+
+6.º A cada campanha deverá seguir-se um período de trabalhos de gabinete, durante o qual se coligirão os elementos obtidos e se organizará o relatório da campanha. De tudo se dará conta à Junta das Missões Geográficas e de Investigações Coloniais, devendo o relatório ser entregue com uma antecedência não inferior a trinta dias sobre a data fixada para a partida para nova campanha.
+
+§ único. Um exemplar do relatório deverá ser enviado ao governo geral da colónia de Angola, com as observações que a Junta considerar necessário formular.
+
+7.º Os quadros do pessoal da missão serão constitaídos em harmonia com o decreto-lei n.º 26:888, de 14 de Agosto de 1936, e decreto-lei n.º 31:924, de 17 de Março de 1942.
+
+8 único. O pessoal que actualmente faz parte da missão continuará nos seus cargos em harmonia com as. equiparações adiante estabelecidas e sem necessidade de quaisquer formalidades.
+
+8.º No caso de falta ou impedimento do chefe da missão assumirá as suas funções o adjunto mais antigo ou de maior. patente.
+
+§ único. Se o comandante do navio hidrográfico for também chefe da missão, no caso de ausência ou impedimento deste serão atendidas as normas da Ordenança do Serviço Naval no que respeita à substituição do comandante do navio e será o comandante interino o chefe da missão.
+
+9,º No ano de 1948 o pessoal da missão será abonado, em harmonia com o regulamento aprovado pela portaria n.º 12:215, de 26 de Dezembro de 1947, completado pelas disposições da portaria n.º 12:276, de 5 de Fevereiro de 1948:
+
+a) De vencimento, ultramarino, conforme se estatui no quadro 11x do mesmo regulamento, equiparando os primeiros e segundos-tenentes de marinha que não exerçam funções de chefia a primeiros-assistentes, 08 primeiros e segundos-tenentes de outras classes a segundos-assistentes, os primeiros e segundos-sargentos a pessoal graduado não diplomado de 1.º e 2.º classe e os cabos e marinheiros a pessoal subalterno ;
+
+b) De subsídio diário dos seguintes quantitativos :
+
+T) Oficiais :
+
+Capitão de fragata. + 150800 Capitão-tenente . . .....< 125800 Primeiro-tenente. . +... ... 100800 Segundo-tenente. . +... ... 75800 II) Sargentos :
+
+Primeiro-sargento rea 50800 Segundo-sargento . ...... 40800 III) Praças:
+
+Cabos +. ...scccc. ss. 255800 Marinheiros. +... ...... 12850 c) De subsídio de campo nos seguintes quantitativos diários :
+
+T) Pessoal superior :
+
+Chefe de missão ou de brigada 130800 Primeiro-assistente. . +... 90800 Segundo-assistente. . ..... 70800 II) Pessoal graduado . ...... 50800 II) Pessoal subalterno. . ...... 25500 8 1.º Na metrópole e em viagem o pessoal da missão será abonado dos vencimentos militares que lhe competirem nessas situações.
+
+§ 2.º A percepção na metrópole de subsídio de trabalhos de gabinete terá lugar nas condições estabelecidas no § 3.º do artigo 4.º do regulamento.
+
+& 3.º Em relação ao pessoal do navio hidrográfico, o encargo do Ministério das Colónias quanto ao abono de vencimento ultramarino será apenas o respeitante ao subsídio complementar a que se refere o artigo 7.º da portaria n.º 12:215.
+
+8 4.º Os trabalhos de mar, de portos e de fotogrametria são considerados como trabalhos de campo para efeitos de abono do respectivo subsídio.
+
+8 5.º O pessoal militar perceberá as gratificações de voo previstas na sua legislação especial, sempre que a elas tiver direito e não for abonado de subsídio de campo.
+
+Ministério das Colónias, 20 de Março de 1948. — O Ministro das Colónias, Teófilo Duarte.

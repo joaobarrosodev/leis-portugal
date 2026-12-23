@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3888-1918-405278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3888-1918-405278
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04300/01580158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: abe6387b4ff4334175e25542b77da8f9d9c7e933b5cf20b196fbbacceb2513be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:52Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3888
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04300/01580158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04300/01580158.pdf)
+
+- Considerando que a lei n.º 825, de 8 de Setembro de 1917, que organizou o ensino do Instituto Superior de Agronomia, não estabelece o período transitório, postergando, assim, os direitos adquiridos pelos alunos que à data da promulgação desta lei frequentavam o Instituto; .
+
+Considerando que a portaria de 13 do corrente visa remediar os prejuízos referidos, reconhecendo justiça na reclamação apresentada ao Govêrno pelos interessados;
+
+Considerando que a referida lei divide o ano lectivo em dois períodos, estando quási a terminar a época do primeiro dêstes;
+
+Considerando que é materialmente impossível à comissão nomeada por aquela portaria apresentar até o fim do corrente mês o resultado dos seus trabalhos ;
+
+Considerando. ainda que, a não se tomarem medidas imediatas, mais difícil será atender aos direitos adquiridos, pelos alunos matriculados, sob a vigência das disposições anteriores, porquânto, a partir de 1.de Março próximo,muitos deles terão de passar a frequentar cadeiras do segundo período da organização actual; e
+
+Considerando, finalmente, que o mais simples será suspender, desde já, quanto a êsses alunos a execução da aludida lei, permitindo-se-lhes prosseguirem nos seus estudos' segundo a anterior organização, o que aliás é de inteira justiça;
+
+- Mas, atendendo a que os referidos alunos não frequentaram ainda algumas cadeiras cuja frequência, pela anterior organização, deveriam ter já iniciado, quer por que tenham mudado de ano, quer por que hajam sidó suprimidas : o
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte : .
+
+Artigo 1.º Os alunos, do Instituto Superior de Agronomia que à data da promulgação da lei n.º 825, de 8 de Setembro de 1917, estavam já frequentando a mencionada escola regem-se pelos decretos de 12 de Abril e 19 de Agosto de 1911, c bem assim pelo respectivo regulamento de 16 de Setembro de 1914.
+
+Art. 2.º O director providenciará de modo a dar oxecução imediata a êste decreto, ficando com a faculdade de, ouvidos os respectivos professores, elevar até seis o número de lições semanais, nas cadeiras cuja regência haja de iniciar-se agora, por virtude dêste decreto.
+
+Art. 3.º Os professores das cadeiras a que se refere o artigo anterior regularão a matéria das disciplinas a professar, por maneira a dar até 30 de Junho as doutrinas essenciais dos respectivos programas.
+
+Art. 4.º isto decreto entra em vigor imediatamente à sua publicação no Diário do Govêrno.
+
+“ Art. 5.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades, a quem o conhecimento e a execução do presente decreto som fórça de lei pertencer, o cumpram e façam cumprir e-guardar tam inteiramente como nele se contêm.
+
+O Ministro de Instrução Pública o faça publicar. Paços do Govêrmo da República, 27 de Fevereiro de 1918. — Sidónio Pais — Antómio Maria de Azevedo Machado Santos — Alberto de Moura Pinto — António dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo. Mendes de Magalhães — José Feliciano da Costa Júnior.

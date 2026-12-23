@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35336-1945-463391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35336-1945-463391
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28200/11551156.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca55f489be03cb4efc5b200c95b1fec3345528e9b145485a09ba79d5d2174071
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:37Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35336
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11551156.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11551156.pdf)
+
+Atondendo ao que foi proposto pelo governador da colónia de Cabo Verde e pelo governador geral da colónia de Angola;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência; .
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colônias decreta e eu promalgo o seguinte :
+
+Artigo 1.º É autorizado o governador da colónia de Cabo Verde a abrir, observadas as formalidades legais aplicáveis e com contrapartida nos saldos positivos das contas de exercício anteriores, um cródito especial de 30.000$, destinado ao pagamento das diferenças de vencimentos às fôrças expedicionárias.
+
+Art. 2.º 15 autorizado o governador geral da colónia de Angola a abrir, observadas as formalidades legais aplicáveis e com contrapartida nos saldos positivos das contas de exercício anteriores, um crédito especial de 18:000.000,00, destinado a aquisição de aviões.
+
+Art. 3.º 15 autorizado o governador geral da colónia de Angola a abrir, observadas as formalidades legais ' aplicáveis e com contrapartida no excesso da cobrança sôbre a previsão até 30 de Setembro do corrente ano, um crédito especial de 250.000,00, destinado a reforçar a verba do capítulo 8.º, artigo 1045.º, n.º 3), alínea c), e te et e a pagar na metrópole, da tabela de despesa do orçamento geral da colónia em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» das coló;
+
+nias de Cabo Verde e Angola.
+
+Paços do Govêrno da República, 19 de Dezembro de 1945. — Axróxio Oscar DE FRAGosO CARMONA — Antómio de Oliveira Salazar — Marcelo José das Neves Alves Caetano.

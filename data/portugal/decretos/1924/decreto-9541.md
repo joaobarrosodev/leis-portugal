@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9541-1924-651943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9541-1924-651943
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/06700/04370437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26809f51a634d7ec80e6633560f1c8da0f254e8689ff83d82796ff2c76baa59b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:35Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9541
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06700/04370437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06700/04370437.pdf)
+
+Tendo em vista o artigo 162.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918,.e o disposto no artigo 2.º do decreto n.º 7:868, de 5 de Dezembro de 1921;
+
+Usando da faculdade que me confere o artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte: |
+
+Artigo 1.º E acrescentada à Escola Industrial de Júlio Martins, de Chaves, uma oficina de cerâmica, devendo ser as despesas do seu custeio e o salário do respectivo mestre abonados pelo fundo para melhoramentos do ensino industrial e comercial.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+Os Ministros das Finanças e do Comércio e Gomunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 26 de Março de 1924.— MANUEL TEIXEIRA GómES — Álvaro Xavier de Castro — Nuno Simões.
+
+a DOSCLCOLCTOOOICOLSOLOLISIAOLOLCOOLAÇDIOOAX7

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2910-1916-261915
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2910-1916-261915
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/25600/11911192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 468e0c699f313818682589f6e33d0a9f0de2de4283636f095000cb0438da8d24
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:33Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2910
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25600/11911192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25600/11911192.pdf)
+
+Atendendo ao agravamento das circunstâncias resultantes do estado de guerra e à necessidade de habilitar o Govêrno e o mercado com os meios de circulação indispensáveis às operações financeiras e comerciais;
+
+Ponderando a conveniência de assegurar internamente ao Tesouro disponibilidades que, paralelamente com as que no estrangeiro lhe estão garantidas pelos acordos celebrados e pelas inedidas tomadas, lho facultem a execução da lei n.º 561, de O de Junho de 1916, am que pelo Congresso da República foi autorizado a realizar várias operações de crédito;
+
+Usando das antorizações concedidas-nas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916; tendo consultado o Conselho Geral do Banco de - Pormgal:
+
+Hei por bem decretar: . Re
+
+Artigo 1.º O limite da circulação fiduciária em notas de ouro é fixado, provisóriamente, em 200:000.000$.
+
+Art. 2.º Aplicar-se hão à cirenlação fiduciária clevada, nos termos do presente decreto, as disposições do decreto n.º 2:437, de 9 de Junho de 1916.
+
+Art. 8.º Êste decreto entra imediatamente em execução e revoga as disposições em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Dezembro de 1916... BerxaRDINO MACHADO — Alfonso Costa. — sete

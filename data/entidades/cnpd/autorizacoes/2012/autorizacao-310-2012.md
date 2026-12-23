@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40449
 title: Autorização da CNPD n.º 310/2012
 short_title: null
-summary: RUI MIGUEL GOMES ANDRÉ — Videovigilância - Marinha Grande
+summary: '[nome] — Videovigilância - Marinha Grande'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUI MIGUEL GOMES ANDRÉ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 9322/10
 AUTORIZAÇÃO N.º 310 /2012 1.
 1 - Pedido
-Rui Miguel Gomes André veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na Rua 10 de Junho 84 A Picassinos, 2430-418 Marinha Grande.
+[nome] veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 2. Pretende-se a colocação de 1 câmara no interior da loja.
 3. A entidade declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (*), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -112,7 +112,7 @@ DE PROTECÇÃO DE DADOS
 Assim, forçoso será de concluir que a videovigilância é condição para o funcionamento de instalações destinadas ao exercício de actividade de armeiro, como é o presente caso.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.9, n.º 6 e 117.9, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.9, n.º 8, da Portaria n.9 933/2006, de 8 de Setembro e, ainda, artigos 7.9, n.9 2, e 28.9, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Rui Miguel Gomes André.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

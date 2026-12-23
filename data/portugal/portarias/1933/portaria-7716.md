@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7716-1933-325373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7716-1933-325373
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/26200/19971997.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b880ce02217f0ecdb2c4ac7945053cb0c2a4b43219b104a64ebd2ce470544676
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:43Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7716
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26200/19971997.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26200/19971997.pdf)
+
+Tendo-se suscitado dúvidas acêrca da execução das disposições legais contidas no artigo 71.º do decreto n.º 19:952, de 27 de Junho de 1932, e no artigo 6.º do decreto n.º 22:014, de 21 de Dezembro de 1932: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que o contrato e o assalariamento do pessoal nas bibliotecas e arquivos do Estado sejam da competência dos directores, que proporão à aprovação do Ministro da Instrução Pública o emprêgo da respectiva verba orçamental como entenderem mais conveniente ao bom funcionamento dos serviços 0 respeitando as normas seguintes:
+
+1) Para o contrato e assalariamento do pessoal téenico serão sempre convidados os diplomados ou, quando os não haja, os alunos do curso superior de bibliotecário-arquivista, mediante aviso do inspector geral das bibliotecas e arquivos, mandado afixar na sede da Inspecção e na respectiva biblioteca ou arquivo, sendo dada preferência ao mais classificado daqueles que se declararem aptos a aceitar 8sse contrato ou assalariamento ; -2) Para o contrato ou assalariamento de auxiliares de escritório e contabilidade, de pessoal menor e de pessoal da oficina de encadernação, O director proporá individuos idóneos, cumprindo, como no número antorior, as formalidades preceituadas no § único do artigo 71.º do decreto n.º 19:952, de 27 de Junho de 1932.
+
+Ministério da Instração Pública, 16 de Novembro de 1933. O Ministro da Instrução Pública, Alexandre Al-:berto de Sousa Pinto.

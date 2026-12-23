@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8126-1935-576082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8126-1935-576082
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/12700/08180819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0dfd719410d92d323a19b4259ee5fed821c703619e717ca4a8284d2231fc0dcc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:49Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8126
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12700/08180819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12700/08180819.pdf)
+
+Em cumprimento do que dispõe o artigo 5.º da lei n.º 1:901, de 21 de Maio corrente, e nos termos do artigo 91.º da Carta Orgânica do Império Colonial Português, promulgada pelo decreto-lei n.º 23:228, de 15 de - Novembro de 1933:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das: Colônias, o seguinte:
+
+1.º São extensivas a todo o território do Império Colonial Português as disposições da lei n.º 1:901, de 21 de Maio de 1935, a qual deve ser publicada nos Boletins Oficiais de todas as colónias.
+
+2.º As associações e institutos abrangidos pelas disposições da referida lei, que tiverem sede, secções ou delegações em qualquer das colónias portuguesas, são obrigados a fornecer ao governador da colónia ou, nas colônias de govêrno geral, ao governador da província, e no território administrado pela Companhia de Moçambique ao respectivo governador à cópia dos estatutos e regulamentos, a rolação dos sócios é outras quaisquer informações complementares, nos termos da mesma lei.
+
+3.º A competência que o artigo 2.º da citada lei n.º 1:901 confere ao Ministro do Interior será exercida pelo Ministro das Colónias, em relação aos territórios do Império. a
+
+4.º O prazo de trinta dias para a declaração dos funcionários, fixado no § 1.º do artigo 3.º da lei n.º 1:901, contar-se-á, em cada colónia, a partir da data da sua publicação no respectivo Boletim Oficicl. A falta da declaração, que o § 2.º do mesmo artigo manda considerar como abandono de lugar, será punida nos termos do artigo 258.º da Reforma Administrativa Ultramarina ou de outra legislação disciplinar que fór'aplicável.
+
+5.º De harmonia com o artigo 23.º da Constituição Política da República, as disposições da lei n.º 1:901 são aplicáveis aos empregados das emprêsas concessionárias ou subconcessionárias do Estado, nas colónias, que exercerem fanções públicas.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias. É
+
+Ministério das Colónias, 4 de Junho de 1935.— O Ministro das Colónias, José Silvestre Ferreira Bossa.
+
+EESC SEEC DOSODDDDTSOO SA

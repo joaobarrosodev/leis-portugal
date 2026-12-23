@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10908-1925-213995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10908-1925-213995
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/14600/07440744.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69e19b44579343e249ff5b1fd8fdf54e970a7ab19ede73e328b57a226b0aa8cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:54Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10908
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/14600/07440744.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/14600/07440744.pdf)
+
+Sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de. Ministros, e com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908: hei por bem decretar que no capítulo 9.º do orçamento do Ministério do Comércio e Comunicações em vigor para o actual ano económico seja transferida a quantia de 8.000$ da dotação do artigo 126.º «Pessoal do quadro das escolas industriaisfe comerciais», onde existem suficientes disponibilidades, para a do artigo 133.º «Ajudas de custo e despesas de transportes», a fim de poderem ser pagas diversas des» pesas de deslocação de pessoal em serviço. à 28
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1925. — MANUEL TEIXEIRA Go-MES — Vitorino Máximo de Carvalho Quimardes — Vitorino Henriques Godinho — Adolfo Augusto de Oliveira Coutinho — Fernando Augusto Pereira da Silva— Joaquim Pedro Martins — Frederico Antônio Ferreira de Simas — Henrique Monteiro Correia da Silva — Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Reis.
+
+amem RD rrenan

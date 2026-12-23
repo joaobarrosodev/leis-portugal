@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:70293
 title: Autorização da CNPD n.º 9940/2014
 short_title: null
-summary: 'Paula Helena Loução Paulo Sarreira Nunes de Oliveira — Estudo intitulado "Maternidade na adolescência: Cuidados
-  de enfermagem promotores de uma transição positiva.'
+summary: '[nome] — Estudo intitulado "Maternidade na adolescência: Cuidados de enfermagem promotores de uma transição positiva.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Helena Loução Paulo Sarreira Nunes de Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.: 9169/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 9940 12014 1. Pedido
-Paula Helena Nunes de Oliveira notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais, no âmbito de Tese de
 Doutoramento em Enfermagem, com a finalidade de realização de um estudo intitulado iMaternidade na Adolescência: Cuidados de Enfermagem Promotores de uma Transição Positiva."
 O objetivo principal do estudo consiste em identificar quais as necessidades de aprendizagem prioritárias no pós-parto a partir da perspetiva de mães adolescentes.
@@ -118,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Paula Helena Nunes de Oliveira;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado "Maternidade na Adolescência: Cuidados de Enfermagem
 Promotores de uma Transição Positiva";
 Categoria de Dados pessoais tratados: idade; escolaridade; estado civil; rendimento mensal; satisfação relacionada com o acompanhamento da gravidez; coabitação familiar; grau de importância atribuída aos conhecimentos relacionados com as necessidades do filho recém-nascido.

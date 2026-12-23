@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33387-1943-254595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33387-1943-254595
+  content_url: https://files.diariodarepublica.pt/1s/1943/12/27900/09880988.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:05:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76457572ddcc1eac3af19ea3cf0afe74d0cc5252e1bb2cefe25ab8df4022479d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:05:36Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33387
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09880988.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09880988.pdf)
+
+Com fundamento nas disposições do artigo 3.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Miuistro das Winanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Coustituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a 3.º Repartição da Direcção (teral da Contabilidade Pública a mandar satisfazer, em conta da verba para despesas de anos económicos findos inscrita no artigo 187.º, capítulo 7.º, do orçamento do Ministério do Interior para o corrente ano económico, mediante fôlha a processar pela Secretaria Geral do mesmo Ministério, as seguintes importâncias, referentes a transportes em dívida às companhias e emprêsas adiante mencionadas, em relação uos anos de 1925 a 1987:
+
+Companhia dos Caminhos de Ferro Portugueses 20.429$92 . Companhia Nacional de Caminhos de Ferro ... 1.349$90 Companhia dos Caminhos de Ferro do Vale do
+
+Vouga. cc. lc e 242835 Enprêsa Insulana de Navegação . . cs 4.619$50
+
+35.041$67 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro de 1943. — Anróxio Óscar DE Fuagoso CARMONA António de Oliveira Salazar — Múrio Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite— Manuel Ortins de Bettencourt— Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

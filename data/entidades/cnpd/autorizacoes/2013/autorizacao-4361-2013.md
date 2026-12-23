@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54716
 title: Autorização da CNPD n.º 4361/2013
 short_title: null
-summary: Pedro Simão Barreto Borges Vaz — Estudo obsrvacional sobre a influência da música em crianças com necessidades educativas
-  especiais
+summary: '[nome] — Estudo obsrvacional sobre a influência da música em crianças com necessidades educativas especiais'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Simão Barreto Borges Vaz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° Q361 12013
 I. Do Pedido
-Pedro Simão Barreto Borges Vaz, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a influência da música em crianças com necessidades educativas especiais.
 O estudo pretende avaliar o impacto de sessões de musicoterapia em cinco alunos com autismo, que frequentem o Jardim-de-Infância da Conquinha 1 - Agrupamento
 Madeira Torres.
@@ -121,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) pretende autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Pedro Simão Barreto Borges Vaz
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a influência da música em crianças com necessidades educativas especiais.
 Categoria de Dados pessoais tratados:
 - dos menores: nome, sexo, idade, ano de escolaridade e imagens em formato áudio e video das intervenções de musicoterapia;

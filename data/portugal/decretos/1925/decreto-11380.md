@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (4 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11380-1925-204591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11380-1925-204591
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/27700/18711874.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90a6b009cca78e3a56d1a030ce709b5c5f8d28a6d47df9592196c3ddcd0bec08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:22Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11380
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/27700/18711874.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/27700/18711874.pdf)
+
+Tendo alguns proprietários e gerentes de hotéis reelamado contra a importância da taxa anual hoteleira que lhes foi aplicada pelo decreto n.º 10:698, de 15 de Abril de 1925;
+
+Tendo-se reconhecido que as reclamações feitas por aqueles proprietários e gerentes merecem ser atendidas;
+
+Tendo-se reconhecido ainda que no decreto referido foram classificados como hotéis estabelecimentos que pela .sua modéstia têm de ser considerados como casas de hóspedes, isentos, por isso, do pagamento da taxa anual hoteleira :
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, e tendo onvido o administrador geral das Estradas e Turismo, decretar o seguinte:
+
+Artigo 1.º À taxa anual hoteleira a que se refere o n.º 5.º do artigo 2.º da lei de 28 de Novembro de 1921 será para cada hotel do país a fixada no mapa anexo a êste decreto. . ,
+
+Art. 2.º Todos os proprietários ou gerentes de hotéis sujeitos ao pagamento da taxa-hoteleira fixada no mapa anexo deverão até o dia 31 de Dezembro de cada ano depositar a importância da respectiva taxa pela forma indicada na portaria n.º. 4:469, de 20 de Julho de 1925.
+
+Art. 8.º O proprietário ou gerente do hotel que não cumpra o disposto neste decreto incorrerá na multa correspondente ao dôbro da importância da taxa aplicada no respectivo hotel. - o
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunicações assim O tenha entendido e façã executar. Paços do Govêrno da República, 30 de Novembro de 1925. — ManuEL TEIxEIRA Gomes — Nuno Simões.
+
+Mapa a que sê refere o artigo 1.º

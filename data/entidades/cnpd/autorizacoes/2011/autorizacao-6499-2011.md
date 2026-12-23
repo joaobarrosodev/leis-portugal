@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33151
 title: Autorização da CNPD n.º 6499/2011
 short_title: null
-summary: Elizabeth Benito Garcia — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elizabeth Benito Garcia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,9 +80,9 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 7001/2011
 AUTORIZAÇÃO N.° 649S 12011
 Do Pedido
-Elisabeth Benito Garcia notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar e detectar a incidência de crises agudas experienciadas por doentes com Angioedema Hereditário e identificar os procedimentos mais usuais e benéficos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar e detectar a incidência de crises agudas experienciadas por doentes com Angioedema Hereditário e identificar os procedimentos mais usuais e benéficos.
 Os médicos assistentes dos doentes, na generalidade especialistas de imunoalergia, convidam os doentes com diagnóstico de Angioedema Hereditário a participar no estudo. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada em local específico, de exclusivo acesso aos investigadores no estudo.
-Os médicos assistentes comunicarão à investigadora, Dra. Elisabeth Benito Garcia, o primeiro nome e o contacto telefónico de cada doente para a aplicação dos questionários.
+Os médicos assistentes comunicarão à investigadora, Dra. Elisabeth [nome], o primeiro nome e o contacto telefónico de cada doente para a aplicação dos questionários.
 As entrevistas telefónicas serão realizadas mensalmente, durante seis meses, por médicos e psicólogos, investigadores no estudo, sob a supervisão da investigadora principal.
 A partir desse momento é atribuído um código identificador ao doente que passará a ser aposto nos questionários. A chave da codificação fica na posse dos investigadores no estudo, incluindo o médico assistente, para que este último colabore na recolha de informação.
 Serão recolhidos os seguintes dados: Código de identificação do doente, dados sócio demográficos (data de nascimento, sexo, nível educacional e profissão), dados clínicos, caracterização das crises agudas, qualidade de vida e incapacidade para o trabalho.
@@ -102,7 +102,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, nos termos do artigo 28°, n.º1, alínea a), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Elisabeth Benito Garcia
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar e detectar a incidência de crises agudas experienciadas por doentes com Angioedema Hereditário e identificar os procedimentos mais usuais e benéficos.
 Categoria de Dados pessoais tratados: Código de identificação do doente, dados sócio-demográficos (data de nascimento, sexo, nível educacional e profissão), dados clínicos, caracterização das crises agudas, qualidade de vida e incapacidade para o trabalho.
 Entidades a quem podem ser comunicados: Não há.

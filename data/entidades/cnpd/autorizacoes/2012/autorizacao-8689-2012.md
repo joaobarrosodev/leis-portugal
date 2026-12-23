@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:48851
 title: Autorização da CNPD n.º 8689/2012
 short_title: null
-summary: Vítor Pedro Tedim Ramos Cruz — estudo observacuional para desenvolvimento e validação de plataforma de treino cognitivo
-  à distância - COGWEB…
+summary: '[nome] — estudo observacuional para desenvolvimento e validação de plataforma de treino cognitivo à distância -
+  COGWEB…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vítor Pedro Tedim Ramos Cruz'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 868/2012
 I. Do Pedido
-Vítor Pedro Tendim Ramos Cruz notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para desenvolvimento e validação de plataforma de treino cognitivo à distância - COGWEB.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para desenvolvimento e validação de plataforma de treino cognitivo à distância - COGWEB.
 Este estudo pretende validar clinicamente uma ferramenta capaz de proporcionar programas de treino cognitivo intensivo e supervisionado à distância, através de um sítio na Internet.
 Serão incluídos no estudo indivíduos adultos com indicação para treino cognitivo devido a doenças neurológicas ou psiquiátricas, acompanhados em consultas do
 Serviço de Neurologia do Hospital São Sebastião/Centro Hospitalar de Entre o Douro e Vouga, EPE.
@@ -119,7 +119,7 @@ Proc. N.º: 9485/2012 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Vitor Pedro Tendim Ramos Cruz
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para desenvolvimento e validação de plataforma de treino cognitivo à distância - COGWEB.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, género, profissão e escolaridade), diagnóstico clínico, tempo de evolução, gravidade do quadro, comorbilidades, antecedentes, medicação, tratamentos de reabilitação em curso, exame físico geral, exame neurológico inicial, resultados da avaliação neuropsicológica inicial, resultados de imagiologia cerebral, resultados do estudo analítico e resultados de biomarcadores, plano de intervenção cognitiva, intensidade do plano implementado, resultados de desempenho ao longo da intervenção, interações com o profissional que orienta o tratamento e dados da reavaliação clínica no final do periodo de treino cognitivo.
 Entidades a quem podem ser comunicados: Não há.

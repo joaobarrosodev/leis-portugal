@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29858-1939-187099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29858-1939-187099
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/20300/09310931.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:31:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb7f44f118f9a391ad73c471dec174b64b597f5286fa0bc8519df24cc0ead911
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:31:49Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29858
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/20300/09310931.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/20300/09310931.pdf)
+
+Considerando os compromissos que a Câmara Municipal de Lisboa tomou para com as Companhias Reiinidas
+
+Gás e Electricidade, nos termos do protocolo adicional ao contrato de 23 de Agosto de 1935, aprovado pelo decreto-lei n.º 29:421, de 2 de Fevereiro do corrente ano;
+
+Desejando o Estado aligeirar as responsabilidades tomadas pela Câmara com a isenção de direitos dos mate-
+
+Impransa NACIONAL DE LISBOA riais que a-mesma assumiu o encargo de adquirir e fornecer para a execução das respectivas obras; '
+
+Considerando o disposto no artigo 2.º do decreto-lei n.º 24:920, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º São isentos de direitos de importação os tubos de aço e ferro fundido, e seus acessórios, desti-" nados à ligação dos gasómetros da Quinta da Matinha à rêde de distribuição de Lisboa, bem como os maquinismos constitutivos de nm pôsto compressor e de três postos redutores de gás que foram importados pela Câmara, Municipal de Lisboa.
+
+Art. 2.º À Câmara Municipal de Lisboa enviará à Direeção Geral das Alfândegas listas descritivas, em duplicado, relativas a cada remessa do material aludido no artigo 1.º, com indicação da sua origem e do meio de transporte. . :
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Agosto de 1939. — Axtóxio DE ÓLIVEIRA SALAZAR.
+
+KEEL CT
+
+NUNISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

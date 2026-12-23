@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17771
 title: Autorização da CNPD n.º 3003/2009
 short_title: null
-summary: MANUELA ALEXANDRA FERNANDES ROCHA MOREIRA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUELA ALEXANDRA FERNANDES ROCHA MOREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1197/08
 AUTORIZAÇÃO N.º 3003 12009
-Manuela Alexandra Fernandes Rocha Moreira, que se dedica ao comércio a retalho de artigos de ourivesaria, veio notificar o tratamento de videovigilância a realizar nas suas instalações no Centro Comercial Ferrara Plazza, R. S. Domingos, em Paços de
+[nome], que se dedica ao comércio a retalho de artigos de ourivesaria, veio notificar o tratamento de videovigilância a realizar nas suas instalações no Centro Comercial Ferrara Plazza, R. S. Domingos, em Paços de
 Ferreira.
 A entidade declara que não existe comissão de trabalhadores, no entanto, os funcionários tomaram conhecimento da instalação do sistema.
 Pretende-se colocar 2 câmaras que abrangem o interior do estabelecimento, zona de atendimento ao público.
@@ -111,7 +111,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8." n." 2 e 28." n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo Tratamento - Manuela Alexandra Fernandes Rocha Moreira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo Tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: ạPara sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem» (Art.º13.° n.º3 do Decreto-Lei n.º35/2004, de 21 de Fevereiro).

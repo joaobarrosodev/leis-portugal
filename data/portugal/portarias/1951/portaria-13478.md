@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13478-1951-330817
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13478-1951-330817
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/05600/02130213.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9364dd58476048a3fa9517e799895ac46ad49b954d9f0a6fa9faf9141ee58e1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:49Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05600/02130213.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05600/02130213.pdf)
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional, das Finânças, do Exército e da Marinha, aprovar e pôr em execução a tabela geral de ajudas de custo a abonar a militares em missões não diplomáticas no estrangeiro :
+
+o
+
+Outros Europa Colónias| países Designação América | (excepto | Espanha por- fora
+
+. Espanha) “ugiasas da
+
+Europa Chefe do Estado-Maior
+
+General das Forças
+
+Armadas . « . . « «| 2900800| 800800] 700800] 600800] 800800 Oficiais generais. . . -| B00800| 700800] 600800| 500500] 700800 Oficiais superiores . . .| 700500, 600800] 450800] 4003800] 500800 Ajudantes de campo . .| 600800] 500500] 400800] 300300] 450800 Capitães, tenentes e sub- |, tenentes da Armada e subalternos do Exército «cc cc... 500800; 450300 | 300800 | 250800] 400800 Sargentos-ajudantes . .| 400800| 350800] 200800] 150800] 300800 Outros sargentos e furriéis +... 300800| 250800] 150800 | 100800) 200800 Cabos, marinheiros e sol-
+
+“dados. +. .... « | 2008001 150500] 80500] 60800/ 1590800
+
+Notas
+
+1) Nos casos em que a permanência do militar em missão numa mesma localidade ultrapasse vinte dias, a importância da ajuda de custo fixada na tabela sofre uma dedução de 25 por cento.
+
+2) Os militares destacados para o estrangeiro a fim de frequentarem cursos ou estágios em escolas ou estabelecimentos militares de qualquer natureza que forneçam alojamentos e tenham messes constituídas sofrerão uma dedução diária de 50 por cento sobre a importância da ajuda de custo da tabela. Igual procedimento será havido em relação aos oficiais nomeados para representarem o seu Ministério ou agremiações nacionais em competições desportivas internacionais. y
+
+3) A presente tabela deve ser observada nos Ministérios do Exército e da Marinha e no Secretariado-Geral da Defêsa Nacional; no Ministério do Exército substitui, a partir de 1 de Abril do corrente ano, a circular n.º 5, proc. n.º 1/949, da 3.º Repartição da 2.º Direcção-Geral, de 14 de Abril de 1949.
+
+Presidência do Conselho, 20 de Março de 1951. — O Ministro da Defesa Nacional, Fernando dos Santos Costa.— O Ministro das Finanças, Artur Águedo de Oliveira. — O Ministro do Exército, Adolfo do Amaral Abranches Pinto. — O Ministro da Marinha, Américo

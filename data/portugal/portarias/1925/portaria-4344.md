@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4344-1925-436831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4344-1925-436831
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03300/01610161.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0e2ae42aa5753d67f70b404f6fd4ecd5d468581b2a08387284772d7d4c6cef21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:30Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4344
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03300/01610161.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03300/01610161.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, que na lotação para a Escola Naval, aprovada por portaria n.º 4:288, de 25 de Novembro do ano findo, sejam substituídos os 12 marinheiros de manobra e os 3 marinheiros artilheiros da seguinte forma:
+
+Marinheiros de manobra. +... ....0 4 Marinheiro artilheiro
+
+“Praças: de qualquer brigada:
+
+Sargento ou cabo instrutor geral . ..... 1 Escreventes . ........... rr... & Litógrafo .....cccicccc.. “dl Encarregados de aulas . .,....... 2 Servente da Escola Náutica . . ..... . 1 'Barboiro .....c.cccccccc.cece a
+
+“Total ......... 15 Paços do Govérno da República, 12 de Fevereiro de 1925. — O Ministro da Marinha, interino, José Domingues dos Santos.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:114409
 title: Autorização da CNPD n.º 151/2018
 short_title: null
-summary: Maria Madalena de Jesus e Cunha Nunes — Satisfação dos utilizadores de uma Unidade de Saúde Familiar em relação aos
-  cuidados de saúde receb…
+summary: '[nome] — Satisfação dos utilizadores de uma Unidade de Saúde Familiar em relação aos cuidados de saúde receb…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Madalena de Jesus e Cunha Nunes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 154 12018
 I. Do Pedido
-Maria Madalena de Jesus e Cunha Nunes notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com a finalidade de aferir o "nível de satisfação dos utilizadores de uma
 Unidade de Saúde Familiar em relação aos cuidados de saúde".
 O estudo pretende incluir os utentes que no período do estudo se desloquem à Unidade de
@@ -104,7 +103,7 @@ Estando em causa o tratamento de dados pessoais sensíveis, como é o caso, o re
 Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Madalena de Jesus e Cunha Nunes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional com a finalidade de aferir o "nível de satisfação dos utilizadores de uma Unidade de Saúde Familiar em relação aos cuidados de saúde"
 Categoria de dados pessoais tratados: Código do participante, dados sociodemográficos (género e idade, zona de residência, estado civil e habilitações literárias), dados socioecónomicos (rendimento familiar, profissão/ocupação, tipo e características da família), etapa do ciclo de vida, dados relativos à satisfação dos utentes (interesse mostrado pela situação pessoal, ajuda que recebeu, exame clínico, explicação dos objetivos dos exames e tratamentos, tempo de espera, tempo dedicado, pontualidade dos profissionais, competência, cortesia e carinho dos profissionais, respeito com que foi tratado, conforto geral da USF, limpeza das instalações, organização geral dos serviços e esclarecimentos prestados)
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35215-1945-464786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35215-1945-464786
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 155000b0edefc95c49e600b94381d646d240e1618ad57eb0bb91672fa06c5f07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:42Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35215
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf)
+
+Considerando que foram adjudicadas à firma Emprêsa de. Reparações Mecânicas, Limitada, as obras de cons. trução de um pôsto hospitalar na Escola de Mecânicos, em Vila Franca de Xira;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos e sessenta e cinco dias, que abrange parte do ano económico de 1945 e do de 1946;
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:568, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Edifícios e Monumentos Nacionais a celebrar contrato com a firma Emprêsa de Reparações Mecânicas, Limitada, para execução das obras de construção de um-pôsto hospitalar na Escola de Mecânicos, em Vila Franca de Xira, pela quantia de 1:430.000$.
+
+Art. 2.º Seja qual fôr o valor das obras a realizar, não poderá a Direcção Cteral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de - 500.000$ no corrente ano e 930.000$, ou o que se apurar como saldo, no ano de 1946.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+“Paços do Govêrno da República, 80 de Novembro de 1945. — AxtôxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cancela de Abreu.

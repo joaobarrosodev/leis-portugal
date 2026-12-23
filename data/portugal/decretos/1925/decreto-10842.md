@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10842-1925-213607
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10842-1925-213607
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12800/06670668.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3830cea9e5a68614fff50655bb488adf622e4ef61179b943b1486cd624da8826
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:43Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10842
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12800/06670668.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12800/06670668.pdf)
+
+Atendendo à que as atribuições conferidas pela legislação vigente ao inspector geral do serviço de saúde, quer no desempenho do seu cargo dependente do estado maior do exército, quer como presidente da coriissão técnica, quer ainda na fiscalização da instrução das tropas de saúde:e do serviço nos hospitais militares, são do molde a justificar que não deve à sua actividade ser desviada para ontras funções, especialmente as exigidas au chefe da Repartição de Saúde do Ministério da Guerra, pela complexidade dos serviços que ali são tratados: hei por bem, sob proposta do Ministro da Guerra e nos termos do artigo 230.º do .decreto com fôrça de lei d 25 de Maio de 1911, decretar o seguinte:
+
+Artigo 1.º E substituído o artigo 135.0 c seus parágratos do decreto com forca de lei de 25 de Maio de 1911 pela forma seguinte:
+
+Artigo 135.º À Inspecção Geral do Serviço do Saúde compete a direcção técnica dos assuntos relativos à instrução e preparação para a guerra do pessoal do mesmo serviço.
+
+A Inspecção Geral do Serviço de Saúde é incependente da correspondente Repartição de Saúde do Ministério da Guerra, ficando assim completamente separadas as funções de inspector geral das de chefe da referida Repartição.
+
+8 1.º O inspector geral é directamente subordinado ao quartel-mestre general em tudo que diga respeito ou se relacione com a preparação da guerra e instrução das tropas do serviço de saúde o directamento ao Ministro da Guerra em todos os outros assuntos, competindo-lhe, em harmonia com o determinado neste artigo :
+
+a) Dirigir os trabalhos da comissão técnica do serviço de saúde militar ;
+
+b) Superintender na disciplina do pessoal do serviço de saúde que não faça parte das tropas e do que não esteja subordinado aos comandos das divisões; .
+
+c) Superintender na Escola Preparatória de Oficiais Médicos e nos cursos técnicos do serviço de saúde militar e, tocnicamente, no serviço médico das unidades, hospitais e outros estabelecimentos militares;
+
+d) Inspeecionar as tropas e os estabelecimentos especiais do serviço de saúde militar, sob o ponto de vista da sua instração e preparação técnica e o modo de funcionamento dos vários serviços;
+
+e) Fazer cumprir as disposições de mobilização relativas ao serviço de saúde militar.
+
+§ 2.º A Inspecção Geral do Serviço de Saúde corresponde-se directamente com o estado maior do exército e com as tropas e estabelecimentos de saúde militar em todos os assuntos exclusivamente de instrução e de preparação para a guerra.
+
+8 3.º O pessoal da Inspecção Geral compreende: a) Inspector geral, o coronel médico mais antigo; .b) Adjunto, um oficial superior ou capitão mée) Um oficial subalterno on capitão do quadro auxiliar do serviço de saúde;
+
+d) Amanuense, um sargento das tropas de saúde. Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 11 de Junho de 1925. MANUEL Trrxeira Gomes — António Nogueira Mimoso Guerra. . meneame .

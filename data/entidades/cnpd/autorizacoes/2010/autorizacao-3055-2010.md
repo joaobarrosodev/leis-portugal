@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23998
 title: Autorização da CNPD n.º 3055/2010
 short_title: null
-summary: DUARTE MARTINS CABRITA — Videovigilância - Instalações - Café Duarte
+summary: '[nome] — Videovigilância - Instalações - Café [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DUARTE MARTINS CABRITA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 9198/09
 AUTORIZAÇÃO N.° 3055 12010
-I - O Pedido 1. Duarte Martins Cabrita veio notificar os tratamentos de videovigilância no estabelecimento de restauração «Café Duarte».
+[nome] veio notificar os tratamentos de videovigilância no estabelecimento de restauração «Café [nome]».
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras nas entradas do estabelecimento.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD) elaborou o projecto de autorização de 07 de Junho de 2010, no sentido de não autorizar a recolha de imagem na via pública, tendo sido a entidade requerente notificada do referido projecto, através do ofício n.º 6706, de 08 de
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS
 Face ao exposto, a CNPD entendeu, no projecto de autorização que foi remetido à entidade requerente, que não se devia autorizar a recolha de imagens nas zonas supra referidas, pois essa captação de imagens mostrava-se desnecessária e excessiva para os direitos dos titulares, face à finalidade prosseguida pelo presente tratamento.
 No entanto, a entidade requerente veio aos autos alegar que não existe captação de imagens na via pública, pelo que a CNPD autoriza a recolha de imagens nos termos requeridos pela entidade requerente.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Duarte Martins Cabrita.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

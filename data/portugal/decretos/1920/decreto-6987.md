@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6987-1920-345340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6987-1920-345340
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/19400/12461246.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:48:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 453edc1f6590a4ed17a10fec550999e5f11220cce48a2ab09943ebf94295416a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:48:32Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6987
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/19400/12461246.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/19400/12461246.pdf)
+
+Sendo insuficiente a verba de 3.000$, inscrita na proposta orçamental do Ministério da Agricultura para o ano económico de 1920-1921, no capítulo 4.º, artigo 12.º,
+
+.. ... asso.
+
+«Missões de estados no país 6 no estrangeiro», na sub-rubrica «Scrviços diversos», e Gxistindo disponibilidades na verba de 50.000$ inscrita no citado capítulo 4.º, artigo 13.º, «Brigadas de estudo para pesquisas e captagem de águas subterrâneas e seu aproveitamonto agrícola» :
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Presidente do Ministério, Ministro da Agricultura e interino das Finanças, decretar que, nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, seja transferida do artigo 13.º para o artigo 12.º da referida proposta orçamental a quantia do 10.000$.
+
+O presente decreto será imediatamente publicado no” Diário do Govêrno, depois de registado na Direcção Geral da Contabilidade Pública.
+
+O Presidente do Ministério, Ministro da Agricúltara e interino das Finanças e os Ministros das demais Repartições assim o tenham entendido o façam executar. Paços do Govêrno da República, 29 de Setembro de 1920. — AXTÓNIO JOSÉ DE ALMEIDA — António Joaquim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Ernesto de Lima Duque.
+
+o aca.
+
+ISFAENSA NACIONAL Dt LETRA

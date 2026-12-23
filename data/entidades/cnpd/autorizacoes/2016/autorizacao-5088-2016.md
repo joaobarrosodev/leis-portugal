@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91220
 title: Autorização da CNPD n.º 5088/2016
 short_title: null
-summary: Emília de Carvalho Coutinho — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Emília de Carvalho Coutinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 5088 12016
 I. Pedido
-Emília de Carvalho Coutinho notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Prevalência da Amamentação, motivações, dificuldades e a ajuda dos enfermeiros".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Prevalência da Amamentação, motivações, dificuldades e a ajuda dos enfermeiros".
 As participantes no estudo serão mulheres em idade reprodutiva com crianças até aos dois anos de idade.
 O presente estudo tem como objetivo determinar a prevalência da amamentação;
 identificar as dificuldades manifestadas pelas mulheres durante o período de amamentação; determinar a motivação para a amamentação e determinar a ajuda dois enfermeiros na tomada de decisão em amamentar e na manutenção da amamentação.
@@ -125,7 +125,7 @@ Tendo em conta o teor da justificação, entende a CNPD que é legítima a recol
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Emília de Carvalho Coutinho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Prevalência da Amamentação, motivações, dificuldades e a ajuda dos enfermeiros";
 Categoria de Dados pessoais tratados: n.º do participante no estudo, idade materna, situação civil, nacionalidade, escolaridade, profissão, remuneração, n.° de pessoas de agregado familiar, n.° de assoalhadas de habitação,
 Entidades a quem podem ser comunicados: Não há;

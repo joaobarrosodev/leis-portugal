@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2813-1916-258320
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2813-1916-258320
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23800/10631063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4680dda60db872ed039aa84dc642fb6b95419aef5c251a61be0fd10f1380e61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:56Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10631063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10631063.pdf)
+
+Sob proposta do Ministro das Colônias, ouvido o Con-"selho de Ministros, e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa: hei por bem decretar o seguinte :
+
+Artigo 1.º Às contribuições, impostos directos e indirectos, e os demais rendimentos e recursos da colónia de Angola, constantes do resumo que faz parte integrante do presente decreto, avaliados na quantia de 6:835.288$51, continuarão a ser cobrados na gerência de 1916-1917, de conformidade com as disposições que regulam au vierem a regular a respectiva arrecadação, aplicando-se o seu produto a despesas legalmente autorizadas.
+
+Art. 2.º São fixadas as despesas ordinárias e extraordinárias da colónia de Angola para o ano económico de 1916-1917, na quantia de 6:835.288$51, sendo a ordinária de 5:276.213$60 e a estraordinária de 1:559.074$91, conforme o resumo que faz parte dêste decreto.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Gevêrno da República, 24 de Novembro de 1916.-— BegxAaRDINO MACHADO — António José de Almeida. , .
+
+Resumo da receita o despesa da colónia de Angola para 0 ano económico de 1916-1947
+
+Receita
+
+Contribuições e impostos directos. . . ...... 674950800 Impostos indirectos ....cccrcrceo. - 888.700$00 Próprios nacionais e diversos rendimentos . . . . . 176.105$50 Rendimentos com aplicação especial. +... .... 1:913.975$31 Receita extraordinária (Subvenção da metrópole ao
+
+* orçamento da colônia) . +... cr B:68TISTETO
+
+Total. . cc... 0... 6:835 238351
+
+Despesa
+
+Administração geral. ....cccccccr. 1:886.044$30 Administração da Fazenda. . +... cc. css. 249.244$35 Administração da Justiça. . . «cc cc cc. 83.560$00 Encargos especiais. . . «cc ccrccrcvoe 79.063$14 Administração militar .ccrclcclc. os. 2:058.164$73 Administração de Marinha +... ......... 210.255$90 Encargos gerais... .clccccclsccs 322.098$34 Diversas despesas. ... circo Lecce. 379.282$84 Exercicios findos. . . . .... .. os. 8.500$00
+
+Total. ..... Vo. 276.213$60 Despesa extraordinária. . . .... Corra. 1:559.074$91
+
+Total geral. .. . -6:885.288$51 Ministério das Colônias, 24 de Novembro de 1916. — O Ministro das Colónias, António José de Almeida. VA E pera e SPO SSIS ISS SPD DES DD PDD ro

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:69688
 title: Autorização da CNPD n.º 9346/2014
 short_title: null
-summary: 'Ana Catarina Batista Dos Santos — Estudo sobreb "Atitudes e Comportamentos Sexuais dos Adolescentes que frequentam
-  o 12º Ano de escolaridade. Instalado em: Formulário de Notificação Geral: Notificação Geral…'
+summary: '[nome] — Estudo sobreb "Atitudes e Comportamentos Sexuais dos Adolescentes que frequentam o 12º Ano de escolaridade.
+  Instalado em: Formulário de Notificação Geral: Notificação Geral…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Catarina Batista Dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. ° n.° 13006/2014 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 DELIBERAÇÃO N° 93Y6 / 2014
-Ana Catarina Batista dos Santos, no âmbito da sua Tese de Mestrado em
+[nome], no âmbito da sua Tese de Mestrado em
 Enfermagem de Saúde Infantil e Pediatria, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre "Atitudes e Comportamentos Sexuais dos Adolescentes que Frequentam o 12.° Ano de Escolaridade".
 Serão incluídos no estudo todos os alunos inscritos no 12.º ano de escolaridade no ano letivo 2014/2015, nas escolas secundárias de ensino público da Covilhã, Fundão e
 Belmonte.

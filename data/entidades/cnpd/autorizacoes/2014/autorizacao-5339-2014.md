@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65627
 title: Autorização da CNPD n.º 5339/2014
 short_title: null
-summary: Carla Alexandra de Matos Torre — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Alexandra de Matos Torre'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 5339 12014
 Pedido
-Carla Alexandra de Matos Torre notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional, transversal e prospetivo, destinado a conhecer os riscos e os benefícios dos novos antidiabéticos orais em contexto real na população, isto é, fora do ambiente experimental dos ensaios clínicos.
 O estudo contempla duas componentes: uma componente transversal e outra prospetiva de seguimento (coorte de tratamento), com a duração máxima de seis meses.
 Os farmacêuticos das farmácias que aceitaram participar, convidarão os utentes que adquiram para uso próprio e pela primeira vez (ou que não tenham adquirido nos últimos seis meses), uma ou mais embalagens de gliptina ou liraglutido, momento em que serão informados pelo farmacêutico dos objetivos do estudo e da tramitação a seguir, sendo-lhes solicitado o consentimento (livre, específico, informado, expresso e por escrito) para o tratamento dos seus dados pessoais. Os utentes serão ainda informados sobre a natureza facultativa da sua participação e garantida confidencialidade no tratamento.
@@ -116,7 +116,7 @@ A informação tratada é recolhida de forma lícita [cf. alínea a) do n.º 1 d
 LPD], para finalidades determinadas, explícitas e legítimas [cf. alínea b) do mesmo artigo] e não é excessiva.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, e da Lei n.º 12/2005, de 26 de janeiro, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Carla Alexandra de Matos Torre.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional, transversal e prospetivo, destinado a conhecer os riscos e os benefícios dos novos antidiabéticos orais em contexto real na população.
 Categoria de dados pessoais tratados: nome do titular, contacto telefónico, hora a que prefere ser contactado, data de nascimento, sexo, nível de escolaridade, situação laboral, diagnóstico auto-reportado da diabetes, local onde é seguido para o controlo da diabetes, comorbilidades, doenças relacionadas/complicações da diabetes, aquisição e caracterização da terapêutica para a diabetes (atual e experiência prévia), co-medicação, motivos conducentes ao abandono da terapêutica com o antidiabético oral e reações adversas decorrentes da utilização do antidiabético oral, caracterização das hipoglicémias e qualidade de vida.
 Entidades a quem podem ser comunicados: Não há.

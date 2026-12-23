@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11963-1926-163250
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11963-1926-163250
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/16200/08650865.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:04:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 56a9c5c71aa2fc24624edffb730a788b22c3b0bad8dbcb621973659de3b3a9fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:04:06Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11963
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16200/08650865.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16200/08650865.pdf)
+
+Considerando que alguns serviços com autonomia administrativa gozam da faculdade de receber em duodécimos as dotações inscritas nos orçamentos dos Ministérios para as suas despesas, o que não se harnioniza com as boas normas de tesouraria:
+
+O Govgrno da República Portuguesa decreta, para valer como lei, 0 seguinte:
+
+Artigo 1.º A partir do corrente mês de Julho os serviços que, pela legislação em vigor, têm autonomia administrativa, e estão autorizados a receber em duodécimos as verbas que lhes estão consignadas nos orçamentos dos respectivos Ministérios, só poderão enviar à competente Repartição da Direcção Geral da Contabilidade Pública requisições de fundos de importâncias correspondentes às dos encargos contraídos, tanto de pessoal como de material, tendo em atenção que em qualquer mês a “soma das quantias requisitadas, durante êle e nos anteriores, não será superior à dos daodécimos vencidos.
+
+8 único. Nas requisições será sempre indicado qual o fim a que se destinam as importâncias requisitadas e a data em que a despesa tem de ser satisfeita.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços da República, em 27 de Julho de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Munuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdes de Passos e Sousa—João Belo — Artur Ricardo Jorge— Felisberto Augusto Pedrosa.

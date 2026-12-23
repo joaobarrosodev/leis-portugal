@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7954-1921-580171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7954-1921-580171
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/26600/16131614.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:19:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b0a2129747096da2cf5bad47fad3cc5565cbf5fa549b20b3574a029c1721fce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:19:02Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7954
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/26600/16131614.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/26600/16131614.pdf)
+
+Tendo o decreto n.º 4:115, de 20 de Abril de 1918, alterado o capítulo 4.º da tabela do 23 de Agosto de 1887, e reconhecendo-se que as actuais circunstâncias aconselham a que os restantes capítulos da mesma tabela sejam modificados para que o Estado actualize as suas receitas, relacionando assim o rendimento dos seus impostos com o actual valor da nossa moeda;
+
+« Considerando que a mesma tabela é uma das mais antigas, não tendo sofrido nenhuma das alterações impostas pelas referidas circunstâncias e que levaram à modificação doutras tabelas, entre elas as dos emolumentos judiciais, do registo civil, do registo predial, do Arquivo da Tórre do Tombo e dos consulados, etc.;
+
+Considerando que a actualização desta tabela se impõe pelo que de exíguo, em relação aos actuais preços das cousas, têm as verbas nela indicadas, e ainda porque daí resulta uma apreciável receita para o Estado;
+
+Considerando que pela aludida tabela se cobram og emolumentos de várias repartições, entre elas os das cãmaras municipais, governos civis, administrações dos concelhos, bairros e regedorias, o que plenamente justífica a previsão que antecede;
+
+Considerando que dêstes emolumentos saem as verbas para pagamento das despesas com artigos de expediente, limpoza e iluminação, etc., daquelas repartições ;
+
+Considerando que muitas vezes a receita dos emolumentos é de tal forma deficitária que não cobre, sequer, as despesas acima referidas;
+
+Considerando ainda que o Estado cerceou em muito aquela receita pelo agravamento da contribuição industrial, que de 5 por cento foi elevada a 21 -+-6 por cento; 1614.
+
+—1111111111][1]11W]WN]10ND[D2[ "+ me
+
+Tendo em consideração o determinado no n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que substitui os artigos 47.º e 48.º da Constituição Po. Mtica da República Portuguesa, e a atribuição conferida ao Govêrno no artigo 356.º:do Código Administrativo em vigor, aprovado por carta de lei de 6 de Maio de
+
+18:
+
+Hei por bem, sob proposta do Ministro do Interior, decretar o seguinte:
+
+Artigo 1.º São elevados ao gaádruplo os emolumentos constantes dos capítulos 2.º, 4.º, 5.º e 6.º da tabela de 23 dé Agosto de 1887, aprovada por lei da mesma data. , .
+
+Art. 2.º Constitui receita do Estado metade dêstes emolumentos.
+
+8 único. O pagamento ao Estado da metade a que se. refere êste artigo será feito por meio de estampilha administrativa, afixada no documento a que o emolumento diz respeito.
+
+Art. 3.º O emolumento a cobrar pela vorba n.º 33 do capítulo 5.º da tabela de 23 de Agosto de 1887, «Lieenças policiais que não pertença a outra autoridade», é fixado em 54.
+
+§ único. Constitui igualmente receita para o Estado metade do emolumento fixado neste artigo, efectuando-se o pagamento pela forma determinada no & único do artigo 2.º :
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e o "das Financas assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Dezembro de 1921. — AxTÓNIO JOSÉ DE ALMEIDA — Francisco Pinto da Cunha Leal — Vitorino Máximo de Carvalho Guimarães.

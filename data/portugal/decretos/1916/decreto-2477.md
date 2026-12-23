@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2477-1916-269848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2477-1916-269848
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/12900/06380638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:30:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3d5f6398e81b5ad6dcaf837622d00859f261323c4b5a1468d7060330ae0ca5d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:48Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2477
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12900/06380638.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12900/06380638.pdf)
+
+Tendo-se reconhecido a impossibilidade de em dois anos se poderem cumprir os programas da 1.º secção do curso geral dos licens, a que deve ser equivalente o «Curso preparatório» professado no Instituto Feminino de Educação e Trabalho e de que trata o artigo 124.º do regulamento do citado Instituto, aprovado por decreto de 12 de Junho do ano findo; considerando ainda a conveniência de que ao ensino profissional só sejam admitidas as alunas com um minimo de 13 anos; e em harmonia com o determinado no artigo 11.º da lei orgânica de 19 de Agosto de 1911: hei por bem, sob proposta do Mimistro da Guerra, decretar:
+
+Artigo 1.º Que o «Curso preparatório» professado no Instituto Feminino de Educação e Trabalho seja elevado a três anos.
+
+Art. 2.º Que as actuais alunas do 2.º ano, que não possam ser submetidas a exame ou fiquem reprovadas, fre: quentem no próximo ano lectivo o terceiro do referido curso, e que às do primeiro ano do mesmo curso seja aplicada a doutrina dêste decreto.
+
+Art. 3.º Que, em harmonia com a doutrina dos artigos 11.º e 13.º da citada lei orgânica, o curso do comércio professado neste Instituto constará de três anos, ficando equivalente ao curso das escolas elementares de comércio.
+
+Os Ministros da Guerra e da Instrução Pública assim o tenham entendido e façam executar. Paços do Govêrmno da República, 28 de Junho de 1916. — Bernardino Machado — José Mendes Ribeiro Norton de Matos— Joaquim Pedro Martins.

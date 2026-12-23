@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21052-1932-524624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21052-1932-524624
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/07900/05640564.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:05:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cbffee1919f731784d877e2fdf58b7874d63a7bcf35418cb71e08779296a403c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:05:07Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21052
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/07900/05640564.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/07900/05640564.pdf)
+
+Considerando que se torna necessário reforçar com a quantia de 18.300$ a verba de 48.000$ inscrita no capítulo 11.º, artigo 137.º, n.º 2), do orçamento do Ministério das Finanças em vigor no ano económico de 1931-1932, sob a rubrica «Gratificações a funcionários que prestam serviço de fiscalização junto das fábricas de cerveja que presentemente estão sob o regime de fiscalização» ;
+
+Considerando que igual quantia pode ser anulada: na verba de 617.872$80 inscrita no capítulo 11.º, artigo 135.º, n.º 1), do aludido orçamento, sob a rubriea «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei» ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Bei por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º E reforçada com a quantia de 18.300$ a verba de 48.000$ inscrita no capítulo 11.º «Serviço de contribuições», artigo 137.º, n.º 2), do orçamento do Ministério das Finanças decretado para o ano econômico de 1931-1932, sob a rubrica «Remunerações acidentais — Gratificações a funcionários que prestam serviço de fiscalização junto das fábricas de cerveja que presentomente estão sob o regime de fiscalização».
+
+Art. 2.º anulada igual quantia na verba de 617.872$80 inscrita no mesmo capítulo, artigo 135.º, n.º 1), do aludido orçamento, sob a rubrica «Despesas com o pessoal — Remunerações cortas ao pessoal em exercício — Pessoal dos quadros aprovados por lei».
+
+Art. 3.º Fica autorizada a 2.º Repartição da Direcção Geral da Contabilidade Pública a pagar as importâncias despendidas e a despender com os encargos a que o presente decreto diz respeito, até o fim do corrente ano econômico, pela verba a que se refere o artigo 1.º
+
+Art. 4.º Íisto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 4 de Abril de 1982. — António Ós-CAR DE FRAGoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — Antônio de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correia — Fernando Augusto Branco — Jodo Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

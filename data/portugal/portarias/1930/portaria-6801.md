@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6801-1930-533242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6801-1930-533242
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/07600/05920592.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:19:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d6b6ee4b1a76f8c7da2fff593dd2a816334f4b31822c649bb3e66bdf98032ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:19:59Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6801
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/07600/05920592.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/07600/05920592.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-' nistro da Justiça e dos Cultos, nos termos.dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho do 1926, que à corporação Cabido da Sé Catedral de Lamego, encarregada de promover e sustentar o culto católico na freguesia da Sé, concelho de Lamego, distrito de Viseu, sejam entregues, em uso'e administração, a igreja da Só Catedral, com seus quadros, pratas, paraméntos, imagens e demaias álfais, ressalvando contudo os quadros e objectos artísticos já encorporados no Museu de Lamego, e bem assim todas as -dependências do edifício da referida Sé Catedral, incluindo o claustro .e os adros, bens estes oportunamente arroladôs por efeito da lei de 20 de Abril de 1911, cuja entrega será feita, mediante inventário, pelo administrador do concelho e com intervenção das entidades a quem a sua guarda ou administração está actualmente confiada.
+
+A corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério dh Justiça e dos Cultos um duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê a hipótese do artigo 13.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação deste diploma. .
+
+Paços do Govêrno da República, 22 de Março de 1930. — O Ministro da Justiça o dos Cultos, Luis Maria Lopes do Fonseca.

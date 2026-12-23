@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7238-1921-362505
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7238-1921-362505
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01200/00320032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ff3e51db1a2be6939bdc0c0c3cbeb3fd94ee52adf54fa44b80021a03384ca3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:26Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7238
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01200/00320032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01200/00320032.pdf)
+
+Atendendo & que os conselhos eseolares das três Escolas Superiores do Farmácia das Universidades do
+
+BARRAR A ARARAIDIDA DINDA LINDAS 2 1 DD 0 Coimbra, Lisboa e Pôrto pediram unânimemente quo a êsses estabelecimentos de ensino fôsse dado o nome de Faculdade de Farmácia;
+
+Considerando que os fins dessas Escolas são exactamente idênticos aos das Faculdades, preparando 'os seus alunos para os respectivos diplomas de Estado e promovendo investigações scientíficas em todos os ramos da farmácia ; .
+
+Considerando que aos seus alunos são exigidas as mesmas habilitações, e que os seus professores têm regalias'e vencimentos iguais aos dos profussores das Faculdades ;
+
+Considerando que as referidas Escolas conferem também aos seus alunos o grau do licenciado, o até poderiam, sem mudar de denominação, conferir o grau de doutor, como sucedia, até"há pouco, com as Escolas Superiores de Farmácia da França, que conforiam êste grau aos seus alunos; ,
+
+Considerando que em Espanha hã muito foram as Escolas Superiores de Farmácia consideradas Faculdades; e que o mesmo sucedeu ultimamente para as Esco-" las Superiores de Farmácia francesas, que, por decreto de 14 de Maio do 1920, também foram denominadas Faculdades;
+
+Considerando que se não trata de criar estabelêeimentos novos, mas sómente do modificar a denominação duma categoria de estabelecimentos semelhantes às Faculdades das três Universidades, a que as mesmas Escolas pertencem ;
+
+Considorando que, sem o mínimo aumento do despesa, se poderá dar a legítima satisfação aos desiderata do pessoal docente das Escolas Superiores de Farmácia;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º As líscolas' Superiores do Farmácia das Universidades de Coimbra, Lisboa e Porto passam a donominar-se Faculdades de Farmácia.
+
+“Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entondido e faça executar. Paços do Govêrno da República, 18 de Janeiro de 1921. — AnTÓNIO JOSE DE ALMEIDA — Aut gusto Pereira Nobre.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25110-1935-380169
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25110-1935-380169
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05400/03510352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 01a1f777adc1f834d518b35b068480db3c7bc0398eaf1702ca50404db18ac662
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:57Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25110
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05400/03510352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05400/03510352.pdf)
+
+Sendo necessário intensificar a prática oficinal dos alunos nos cursos industriais da Casa Pia de Lisboa, de forma a preparar oporários competentes e aptos a exercer confiadamente o respectivo ofício;
+
+Considerando que para tal se efectivar é preciso introduzir alterações na distribuição de algumas disciplinas dêsses cursos, sem que estes, contudo, percam as suás características técnicas e pedagógicas;
+
+Considerando que uma das razões que influem na tradicional boa colocação dos alunos da Casa Pia de Lisboa com o curso industrial é a preparação oficinal com que têm saído deste estabelecimento ;
+
+Considerando que só um ou ontro aluno, de faculdades excepcionais, é que poderá seguir, após o curso industrial da Casa Pia de Lisboa, para o Instituto Industrial e dêste para o Instituto Superior Técnico, não sendo razoável sobrecarregar todos os alunos com aulas teóricas, para êles sem finalidade, porquanto os excepcionais "cursarão a parte complementar nos institutos próprios, por conta da Casa Pia, como até aqui; nestes termos, não deve ministrar-se no curso industrial dêste estabelecimento as habilitações complementares referidas no deereto n.º 23:078, de 6 de Outubro de 1983, para a matrícula nos institutos industriais ;
+
+Tendo em vista o disposto no artigo 10.º do decreto n.º 19:410, de & de Março de 1931;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º A partir do ano lectivo de 1934-1985 a "organização dos cursos industriais do ensino técnico da Casa Pia de Lisboa continua a ser a estabelecida no artigo 1.º do decreto n.º 23:078, de 6 de Outubro de 1933, com as alterações necessárias na distribuição das disci-Plinas para qno os alunos do último ano possam ter por semana vinte é oito horas de prática oficinal.
+
+85º
+
+Art. 2.º A partir do próximo ano lectivo deixam de ser ministradas na Casa Pia de Lisboa as habilitações complementares para a matrícula nos institutos industriais.
+
+' § único. No presente ano lectivo poderão, em regime transitório, concluir a parte complementar dêste curso todos os alunos .que já haviam sido destinados a frequentá-las.
+
+Publique-se e campra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Março de . 1935. — Antóxio Óscar DE FRAGosO CARMONA —— Henrique Linhares de Lima.

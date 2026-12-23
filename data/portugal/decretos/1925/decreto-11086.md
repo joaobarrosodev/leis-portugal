@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11086-1925-210253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11086-1925-210253
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/19900/11751175.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da31f83df86d1cfec6d09389533ae725449056dfc03d1f5d95d4e7304d76e9ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:34Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11086
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19900/11751175.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19900/11751175.pdf)
+
+Tendo-se modificado, devido a melhoria cambial as condições que levaram o Grovêrno a decretar medidas especiais tendentes a reprimir a exportação clandestina de gado das espécies comestíveis pela fronteira terrestre do continente da República: hei por bem, sob proposta dos Ministros do Interior, Finanças e Agricultura, nos termos do § único do artigo 2.º do decreto n.º 4:560, de 8 de Julho de 1918, decretar o seguinte:
+
+Artigo 1.º Ficam suspensas as disposições dos decretos n.º 8:535, 8:733 e 8:784, respectivamento de 14 de Dezembro de 1922, de 23 de Março e 28 de Abril de 1923, que estabeleceram um regime especial para gados na zona fiscal da fronteira.
+
+Art. 2.º Continua proibida, nos termos da legislação em vigor, a exportação para o estrangeiro de gados das espécies comestíveis.
+
+Art. 3.º Continua proibida a concessão de guias de pastagem aos indivíduos que pretendam mandar reses para fora do país e é mantida a proibição de importar temporâriamente gado estrangeiro para pastar em território nacional.
+
+§ único. O Ministro das Finanças poderá permitir a saída de gado para pastar em território espanhol aos individuos possuidores de propriedades raianas que pelo tratado de limites de 1864 vieram a ficar no referido território, observando-se as devidas prescrições fiscais.
+
+Art. 4.º Continua permitida a saída pela raia ao gado que os agricultores raianos, que possuírem propriedades em território espanhol, necessitem para o grangeio das suas propriedades, mediante a apresentação do respectivo passe fornecido pelas estações fiscais, nas condições regulamentares.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior, o Ministro das Finanças e o Ministro da Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Setembro de 1925. — Ma-NUEL TEIXEIRA Gomes — Domingos Leite Pereira — António Alberto Tórres Garcia — Manvel Gaspar de Lemos.

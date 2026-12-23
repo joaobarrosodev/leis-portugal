@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18347-1930-225033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18347-1930-225033
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/11300/08960896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:37:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 08b7e2bed558f5b7c96cef1e01ec9e9f4420eab2294249ac8ae8ccfd17f18cde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:38Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18347
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11300/08960896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11300/08960896.pdf)
+
+Convindo dosde já harmonizar a direcção superior dos serviços de orientação pedagógica, e a execução dos disciplinares, do ensino primário e normal com a reforma do Consclho Superior da Instrução Pública, recentemente promulgada, e emquanto pelo Govêrno não são adoptadas providências de natureza mais complexa sôbre a administração superior dos mesmos ensinos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º ]2:740, de 20 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições;
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º E extinto o Conselho Central de Inspecção, a que se refero o artigo 10.º do decreto n.º 16:024, de 23 de Outubro de 1928.
+
+Art. 2.º As atribuições do organismo extinto pelo disposto no artigo antecedente ficam pertencendo:
+
+a) Às referentes a reclamações dos professores e inspectores, respeitantes à qualificação do sou serviço, à Secção do Ensino Primário e Normal do Conselho Superior da Instrução Pública;
+
+0) As referentes a infracções atribuídas aos inspectores pelos inspectores chefes, e não compreendidas na competência disciplinar dêstes, ao Conselho Disciplinar do Ministério da Instrução Pública;
+
+c) Às referidas nas alíneas c) é d) do artigo 18.º do decreto n.º 16:024, de 23 do Outubro de 1928, ao Conselho de Disciplina do Magistério Primário, constituído Nos termos dêste decreto.
+
+Art. 3.º O Conselho do Disciplina do Magistério Primário é constituído:
+
+«) Pelo director geral do ensino primário e normal, que será o presidente;
+
+b) Pelo representanto do ensino primário no Conselho Superior da Instrução Pública;
+
+c) Por um prolessor do ensino secundário, nomeado pelo Ministro da Instrução Pública, de entre os respectivos representantes no Conselho Superior da Instrução Pública.
+
+Art. 4.º 1 aplicável aos vogais do Conselho de Disciplina do Magistério Primário o disposto no artigo 55.º do decreto n.º 18:104, do 19 do Março de 1930, por cada sossão do referido Conselho até ao limite máximo do sessenta em cada ano oconómico e sem prejuizo dos abonos a que tenham direito por outros serviços dependentes do Conselho Superior da Instrução Pública.
+
+Art. 5.º Os encargos provenientes do funcionamento do Conselho de Disciplina do Magistério Primário no ano econômico corrente serão subsidiados: pela disponibilidade da dotação orçamental concernente à inspecção geral e inspecções das regiões escolares.
+
+Art. 6.º Os processos pendentes no Conselho Central do Inspecção transitam para o Conselho do Disciplina do Magistério Primário, logo que Esto se constitua.
+
+Art. 7.º O presente decreto entra imediatamente em vigor € revoga à legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fórea de lei pertencer o cumpram c façam cumprir e guardar tum inteiramente como nela se contóm.
+
+Os Ministros de todas as Repartições 0 facam immuprimir, publicar e correr. Dado nos Paços do Govêrno da República. 17 de Maio de 1930. — ANTONIO ÓSCAR DE Fra. Goso CarMoNA — Domingos Augusto Alves da Costa Oli. veira — António Lopes Mateus — Luts Maria Lopes da Fonseca — Amtónio de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fer. nando Augusto Branco —Jodo Antunes Guimardes — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

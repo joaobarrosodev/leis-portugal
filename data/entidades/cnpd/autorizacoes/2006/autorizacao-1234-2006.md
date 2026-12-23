@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5000
 title: Autorização da CNPD n.º 1234/2006
 short_title: null
-summary: MARIA ADELAIDE TAVARES DA SILVA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ADELAIDE TAVARES DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1240/06
-AUTORIZAÇÃO N.° 1234 /2006 1. Maria Adelaide Tavares da Silva (Farmácia Santa Isabel) veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do
+AUTORIZAÇÃO N.° 1234 /2006 1. [nome] (Farmácia Santa Isabel) veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do
 Codessal, 109 - D Sandim - Vila Nova de Gaia.
 A entidade declara que não existe Comissão de Trabalhadores.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -97,7 +97,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do
 Código do Trabalho(?). Por conseguinte, apenas se admite a colocação de câmaras nas zonas de atendimento ao público (caixa registadora e balcão) e despensa, uma vez que o responsável pelo tratamento refere querer registar ocorrências nas instalações para efeitos de prova junto das autoridades competentes.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Adelaide Tavares da Silva (Farmácia Santa
+1. Responsável pelo tratamento - [nome] (Farmácia Santa
 Isabel)
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19429-1931-211436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19429-1931-211436
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/05500/04180419.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc5c8174b120120955f66f5d8c9021243f8881f91f15f93898e0b3697c04abd3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:40Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19429
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05500/04180419.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05500/04180419.pdf)
+
+Tendo sido publicado com algumas inexactidões e deficiências o decreto n.º 19:175, de 27 de Dezembro de 1930, que alterou alguns artigos do decreto n.º 17:378, de 27 de Setembro de 1929, e tornando-se necessário corrigir essas deficiências ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, do 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São feitas as seguintes alterações ao decreto n.º 17:378, de 27 de Setembro de 1929, modif- . cado pelo decreto n.º 19:175, de 27 de Dezembro de 1980:
+
+Artigo 31.º; o
+
+08 3.º deste artigo passa a ter a seguinte redacção : ,
+
+§ 3.º O tempo de serviço efectivo prestado nas unidades da guarda nacional republicana ou guarda fiscal ou das colónius, formações dos quartéis generais das regiões e governos militares e nas brigadas de cavalaria, corpo de alunos e secções da Escola Militar, destacamento do Colégio Militar e na Carreira de Tiro
+
+“ Vergueiro-Ducla Soares é contado para efeito do parágrafo antecedente como prestado nas unidades do exército metropolitano.
+
+Artigo 83.º:
+
+O § único deste artigo passa a ter à seguinte redacção :
+
+§ único. Quando as decisdes dêstes Conselhos sôbre os assuntos mencionados neste ar- ' tigo sejam desfavoráveis aos recorrentes ou lhes sejam favoráveis mas não tenham a homologação do Ministro da: Guerra poderão os mesmos recorrentes apelar, em última instância, para o Conselho de Ministros.
+
+Artigo 120.º: o
+
+O § 2.º deste artigo passa a ter a seguinte redacção: :
+
+§ 2.º Do disposto neste artigo exceptuam-se os cursos cujo bom aproveitamento fôr condição essencial de promoção e o tempo de permanência no oficialato a partir do pôsto de tenente exigido para a promoção a cada pôsto no artigo 29.º desta lei, sem os quais não poderão ser promovidos. Quando o oficial concluir êsses cursos com informação favorável ou tenha completado o tempo de permanência exigido irá ocupar o seu lugar na respectiva escala se não fôr responsável pela falta destas condições de promoção, ou o lugar que, nos termos desta : lei, o Conselho Superior de Promoções for de parecer, no caso contrário.
+
+Não são porém exigidos os referidos cursos aos oficiais que à data desta lei já tenham te a ra ee eee o re e e er me ema trt e ee er me mg prestado as provas especiais de aptidão para - os postos de major, brigadeiro ou general. Art. 2.º Estas alterações terão execução desde 1 de Dezembro de 1930, inclusive, e a doutrina do § único do artigo 83.º, modificada por êste decreto, aplicar-se há a todós os recursos já julgados pelo Supremo Tribunal Militar que ainda não tenham tido execução.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Março de 1951. — AnxTÓNIO ÓsCaR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luis António de Magalhães Correia— Fernando Augusto Branco — João Antunes Quimarães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+HOT LDL CDA

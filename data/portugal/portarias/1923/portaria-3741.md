@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3741-1923-320712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3741-1923-320712
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:54:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5dbeec05a22792f71b8b0a6a63ba7b706bd2ab40cafa0289ac75d680b036b0d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:54:41Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, tornar extensivas as disposições da lei n.º 1:454, de 27 de Julho de 1923, relativas a pensões variáveis do reforma do pessoal fabril dos Arsenais de Marinha e do Exército e da Fábrica Nacional de Cordoaria, ao pessoal fabril da Escola Naval, eqniparado, por portaria n.º 1:826, de 5 de Junho de 1919, ao pessoal fabril do Arsenal de Marinha,
+
+Paços do Governo da República, 4 de Setembro de 1923. — O Ministro da Marinha, Adel Fontoura da Costa. DOCS CSCICOSDSGPTA DECO SESAASDOSaciça

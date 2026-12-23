@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22202-1933-267013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22202-1933-267013
+  content_url: https://files.diariodarepublica.pt/1s/1933/02/03700/01900190.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e53f1d442a151e1b6af251a97654b3adb53bc587bec9694ea21ec920074f75f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:26Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22202
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/02/03700/01900190.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/02/03700/01900190.pdf)
+
+Considerando que, nos termos das disposições legais em vigor, é devido pelas anexações ou alterações feitas em estabelecimentos já licenciados nos termos do regulamento das indústrias insalúbres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, e autorizadas ao abrigo do disposto na portaria n.º 3:657, de 6 de Julho de 1923, e decreto n.º 10:598, de 5 de Março de 1925, um emolamento, pago em estampilhas fiscais, igual à diferença entre 0 emolumento que corresponde actualmente a toda a instalação, tal como fica depois de sofrer a alteração ou . anexação requerida, e o que foi satisfeito por ocasião do licenciamento;
+
+Considerando que tal doutrina conduz, em alguns casos, ao pagamento de avultadas quantias provocado por alterações de pequena importância industrial e económica, visto que o simples facto de se retomar um processo arquivado para a regularização da situação de um estabelecimento em que se deram tais modificações obriga à actualização do emolumento do respectivo alvará, relativo a toda a instalação, nos termos da tabela aprovada pelo decreto n.º 9:659, de 8 de Maio de 1924; .
+
+Considerando que convém, por consequência, modificar a doutrina estabelecida pelas citadas disposições legais;
+
+Usando da faculdade que me confere o n.º 2.º do artigo- 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por força do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros das Finanças e do Comércio, Indústria e Agricultura :
+
+Hei por bem decretar:
+
+Artigo 1.º Pelas alterações ou anexações de novas indústrias, requeridas a partir da data da publicação dêste docreto, em estabelecimentos que já possuam alvará de licença, nos termos do regulamento aprovado pelo decreto n.º 8:364, autorizadas ao abrigo do disposto na portaria n.º 3:657, do 6 de Julho de 1923, ou decreto n.º 10:598, de 5 de Março de 1925, apenas serão devidos os emolumentos que corresponderem às alterações ou anexações requeridas, como se o processo para a concessão daquele alvará já tivesse sido liquidado pela tabela em vigor.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e do Comércio, Indústria e Agricultura assim o tenham entendido e façam executar. Paços do Govôrno da República, 15 de Fevereiro de 1933. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Sebastião Garcia Ramires.

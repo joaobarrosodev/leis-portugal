@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:114108
 title: Autorização da CNPD n.º 14138/2017
 short_title: null
-summary: Carmen Elsa dos Santos Pacheco — Gestão de proc clínicos e PEM
+summary: '[nome] — Gestão de proc clínicos e PEM'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carmen Elsa dos Santos Pacheco'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,13 +79,13 @@ Processo n.° 5310/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 14138/2017 1 - Pedido
-Carmen Elsa dos Santos Pacheco, titular do NIF [número], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com as finalidades de gestão de processos clínicos e prescrição medicamentosa eletrónica.
+[nome], titular do NIF [número], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com as finalidades de gestão de processos clínicos e prescrição medicamentosa eletrónica.
 Os dados pessoais objeto de registo são os seguintes: n.º de processo, nome, sexo, data de nascimento, morada, contactos, estado civil, profissão, n.º de filhos, filiação, habilitações literárias, n.° de Bl/passaporte/carta de condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local da prescrição e dados da receita - número da receita, data da prescrição, tipo de receita renovável/não renovável, notas e avaliação de enfermagem, alta, pareceres médicos, processo clínico) e imagem (fotografia). São ainda registados os dados de marcação de atos clínicos e de faturação.
 Há entidade subcontratante: MediceOne, com sede na Rua Pedro Nunes, Quinta da Nora, 3030 - 199 Coimbra.
 Os dados são recolhidos de forma direta, presencialmente e por impresso.
 Não há comunicação de dados a terceiros.
 Não existem interconexões de tratamentos nem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada Rua Alexandre Herculano, n.° 22, 5 Dto., 2805 - 067 Cova da Piedade.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada [morada].
 Pretende-se a conservação dos dados nos termos fixados na Lei.
 São indicadas medidas de segurança físicas e lógicas.
 II - Apreciação
@@ -160,7 +160,7 @@ Quanto à conservação dos dados deve a Requerente respeitar o prazo máximo de
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto no n.º 4 do artigo 7.° e do artigo 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Carmen Elsa dos Santos Pacheco;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos e prescrição medicamentosa eletrónica;
 Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, contactos, estado civil (facultativo), profissão (facultativo), n.° de filhos (facultativo), filiação (facultativo), habilitações literárias (facultativo), n.° de Bl/passaporte/carta de condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local da prescrição e dados da receita
 - número da receita, data da prescrição, tipo de receita renovável/não renovável, notas e avaliação de enfermagem, alta, pareceres médicos, processo clínico) e imagem (fotografia).
@@ -173,8 +173,7 @@ DE PROTECÇÃO DE DADOS substância ativa, dosagem, forma farmacêutica, dimens�
 Entidade subcontratante: MediceOne, com sede na Rua Pedro Nunes, Quinta da Nora, 3030
 - 199 Coimbra,
 Comunicação de dados: Administração Central do Sistema de Saúde, I.P.;
-Forma de exercício do direito de acesso e retificação: por escrito, na morada Rua Alexandre
-Herculano, n.º 22, 5 Dto., 2805 - 067 Cova da Piedade;
+Forma de exercício do direito de acesso e retificação: por escrito, na morada [morada];
 Interconexão de dados: Registo Nacional de Utentes e com a Base de Dados Nacional de
 Prescrições;
 Transferência de dados para países terceiros: não há;

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17291-1959-432257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17291-1959-432257
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/18200/09450945.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:24:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75e8601777878f0a2c95e40171dbc1956e9a75b05b6a012d64ea7cda8f404798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:24:37Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17291
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18200/09450945.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18200/09450945.pdf)
+
+Reconhecida a vantagem de alterar a norma 4.º da Portaria n.º 14 601, de 9 de Novembro de 1953, que estabeleceu as normas para o funcionamento das messes da Armada:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, que a redacção da referida norma passe a ser a seguinte:
+
+4." Cada messe será dirigida por um oficial de administração naval, do activo ou da reserva, simultâneamente encarregado de toda a administração e responsável pelos serviços a seu cargo, nos termos do Regulamento de Administração da Fazenda Naval. O oficial director terá direito a alimentação fornecida por conta da messe quando não acumule com outras funções que, só por si, lhe assegurem o direito ao abono de subsídio para alimentação. Em caso de acumulação perceberá uma gratificação fixada por despacho ministerial, a sair dos fundos privativos das messes.
+
+Ministério da Marinha, 10 de Agosto de 1959. — O Ministro da Marinha, Fernando Quintanilha Mendonça Dias.

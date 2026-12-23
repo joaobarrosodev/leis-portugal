@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1166-1914-485187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1166-1914-485187
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/22700/13891390.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b089c8a36d9d8894a6b1d8fb77d2f871f676c94413d2da4e79a181f365e6275
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:06Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22700/13891390.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22700/13891390.pdf)
+
+Com fundamento no artigo 4.º da lei n.º 220, de 30 de Junho do 1914, e no decreto n.º 1:114 de 21 do mês corrente, publicado no Diário do Govêrno n.º 23 da 1.º série, de 27: hei por bem decretar que as verbas de 2.652$ e 1.240$, distribuídas ao Ministério dos Negócios Estrangeiros, segundo o mapa n.º 1, anexo ao referido decreto, adicionada esta última verba da quantia de 545, que será diminuída ao artigo 21.º do capítulo 3.º do respectivo orçamento de 1914-1915, sejam aplicadas para melhoria, respectivamente, dos vencimentos do pesso “superior e do pessoal menor da secretaria do dito Ministério, pela forma descrita no mapa junto ao presente de-
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

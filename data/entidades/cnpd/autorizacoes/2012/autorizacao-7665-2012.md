@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:47684
 title: Autorização da CNPD n.º 7665/2012
 short_title: null
-summary: Vanessa Mourão Ferreira Sampaio Azevedo — estudo observacional sobre "Experiências de vida, sintomatologia psicopatológica
-  e qualidade de vida (re)contados na vida adulta".
+summary: '[nome] — estudo observacional sobre "Experiências de vida, sintomatologia psicopatológica e qualidade de vida (re)contados
+  na vida adulta".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vanessa Mourão Ferreira Sampaio Azevedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7665 12012
 I. Do Pedido
-Vanessa Mourão Ferreira Sampaio Azevedo, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "Experiências de vida, sintomatologia psicopatológica e qualidade de vida (re) contados na vida adulta".
 O estudo será constituído por duas fases, sendo a primeira composta por um questionário anónimo e a segunda por uma entrevista com a investigadora.
 Na primeira fase do estudo, serão incluídos no estudo aproximadamente trezentos trabalhadores de empresas da zona norte do país, com mais de vinte anos de idade.
@@ -118,7 +118,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. Nº: 3525/2012 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Vanessa Mourão Ferreira Sampaio Azevedo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Experiências de vida, sintomatologia psicopatológica e qualidade de vida (re) contados na vida adultai
 Categorias de dados tratados: código de participante, dados demográficos (sexo, mês e ano de nascimento, estado civil, nacionalidade, habilitações escolares, estatuto ocupacional, profissão, freguesia, concelho e distrito de residência), doenças de que padece, há quanto tempo, regime de tratamento, sintomatologia, questionário de qualidade de vida, inventário de sintomas psicopatológicos e voz.
 Entidades a quem podem ser comunicados: Não há.

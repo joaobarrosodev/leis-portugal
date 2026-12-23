@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:55470
 title: Autorização da CNPD n.º 5021/2013
 short_title: null
-summary: 'Paulo Miguel Areal de Sousa — Formulário de Edificios/Condomínios Processo VideoVigilância - criado electrónicamente
-  pelos formulários Finalidade Protecção de Pessoas e Bens Instalado em: Trofa…'
+summary: '[nome] — Formulário de Edificios/Condomínios Processo VideoVigilância - criado electrónicamente pelos formulários
+  Finalidade Protecção de Pessoas e Bens Instalado em: Trofa…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Miguel Areal de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 1805/13
 AUTORIZAÇÃO N° SO21/2013
 O Pedido
-Paulo Miguel Areal de Sousa veio notificar o tratamento de videovigilância a realizar no edifício de que é proprietário sito na Rua Ramalho Ortigão, 261, Trofa.
+[nome] veio notificar o tratamento de videovigilância a realizar no edifício de que é proprietário sito na [morada].
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: hall de entrada do edifício e garagem (entrada e acesso às escadas).
 Há visualização de imagens em tempo real.
 Não há transmissão de imagens para o exterior do local de instalação do sistema.
@@ -109,7 +109,7 @@ A instalação de sistemas de videovigilância só poderá ocorrer se for consen
 III.
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2, e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Paulo Miguel Areal de Sousa
+1. Responsável pelo tratamento - [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11834-1947-185555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11834-1947-185555
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/10800/04150415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:08:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2d079b452b47dec233dde768974a6db23ba5bdd569f8b9a3e7b725653924f07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:08:56Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11834
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/10800/04150415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/10800/04150415.pdf)
+
+Sendo de atender o proposto pela Inspecção de Saúde Naval: manda o Governo da República Portuguesa, pelo Ministro da Marinha, ao abrigo do disposto no artigo 247.º do regulamento de saúde naval, aprovado e mandado pôr em execução pelo decreto n.º 29:809, de 7 de Agosto de 1939, o seguinte:
+
+1.º Aditar ao artigo 113.º do regulamento de saúde naval ama nova alínea, a 5), com à seguinte redacção:
+
+5) Reinspeccionar o pessoal, militar e civil, especializado na condução de automóveis, camiões e motociclos anualmente, em caso de doença, em seguida a qualquer acidente e sempre que for necessário, solicitando exames especiais no Hospital da Marinha e no Gabinete de Estudos Psicotécnicos da Armada quando o julgarem conveniente.
+
+2.º Dar à alínea 2) do artigo 115.º do mesmo regula-“mento a seguinte redacção :
+
+2) Reinspeccionar o pessoal especializado e dos quadros privativos da aviação semestralmente, em caso de doença, em seguida a qualquer acidente e sempre que for necessário, solicitando a repetição de exames especiais no Hospital da Marinha e no Gabinete de Estados Psicotécnicos da Armada quando o julgarem conveniente.
+
+Ministério da Marinha, 13 de Maio de 1947. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

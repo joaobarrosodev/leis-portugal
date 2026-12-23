@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14247-1953-526186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14247-1953-526186
+  content_url: https://files.diariodarepublica.pt/1s/1953/01/02000/03850385.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81a904ea2fb6e62f2dc18ddf1653ae1139b4a679fc3a9b75ae3982acbd8097bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:38Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14247
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/02000/03850385.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/02000/03850385.pdf)
+
+Nos termos do § 2.º do artigo 1.º do Decreto-Lei n.º 31 918, de 12 de Março de 1942, 8 1.º do artigo 29.º do Decreto n.º 34502; de: 18 de Abril do 1945, e artigo 170.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945: manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, quo seja incluído no quadro do pessoal de direeção e chefia do Hospital Miguel Bombarda, constante do mapa 1 anexo ao Decreto n.º 34 534, de 26 de Abril de 1945, um lugar do cheto de contabilidade, com o vencimento correspondento ao da letra J do artigo 12.º do Deereto-Lei n.º 26 115, de 23 de Novenibro de 1935.
+
+Ministério do Interior, 29 de Janeiro de 1953. — O Ministro do Interior, Joaquim Trigo de Negreiros. — O Ministro das Finanças, .lrtur .Iguedo de Oliveira.

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:26064
 title: Autorização da CNPD n.º 4895/2010
 short_title: null
-summary: ANTÓNIO JOAQUIM DOS SANTOS PEREIRA SÀ MARINHO — Tese de Doutoramento - estudo observacional sobre o estado de deficiência
-  e resistência à vitamida D e associação à desregulação clinica e imunológica em doentes com lupus eritematoso sistémico
-  ( LES)…
+summary: '[nome] — Tese de Doutoramento - estudo observacional sobre o estado de deficiência e resistência à vitamida D e
+  associação à desregulação clinica e imunológica em doentes com lupus eritematoso sistémico ( LES)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOAQUIM DOS SANTOS PEREIRA SÀ MARINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 8099/2010
 AUTORIZAÇÃO N.° 0895 12010
-António Joaquim dos Santos Pereira Sá Martinho, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o estado de deficiência e resistência à vitamina D e associação à desregulação clínica e imunológica em doentes com Lupus Eritematoso Sistémico (LES).
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o estado de deficiência e resistência à vitamina D e associação à desregulação clínica e imunológica em doentes com Lupus Eritematoso Sistémico (LES).
 Serão incluídos no estudo doentes diagnosticados com Lupus Eritematoso Sistémico do
 Hospital de Santo António - CHP e um grupo de controlo composto por indivíduos saudáveis.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -104,7 +103,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Salienta-se, que havendo absoluta necessidade de se usarem amostras identificadas ou identificáveis, estas devem ser codificadas, ficando os códigos armazenados separadamente, mas sempre em instituições públicas (Cfr. 19.°, n.º11 da Lei 12/2005, de 26 de Janeiro).
 Assim, nos termos do nº2 do artigo 7° e da alínea a) e d) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: António Joaquim dos Santos Pereira Sá Martinho
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional sobre o estado de deficiência e resistência à vitamina D e associação à desregulação clínica e imunológica em doentes com Lupus Eritematoso
 Sistémico (LES).
 Categoria de Dados pessoais tratados: Código do doente, dados demográficos (idade, sexo, escolaridade, rendimentos familiares (por escalões), estado civil, duração da doença e situação profissional), avaliação basal do índice de actividade do LES, avaliação basal do índice do dano do LES do ACR, n.º cumulativo de critérios de classificação de LES do ACR, índices de qualidade de vida, dados cumulativos de danos de órgão e falência crónica de ógãos utilizando escalas validadas de estadiamento, história prévia de infecções graves ou indolentes, história prévia de tumor maligno, história de outras doenças auto-imunes concomitantes, imunossupressão prévia, medicação concomitante, caracterização imunológica, caracterização genética e resultados de análises laboratoriais.
