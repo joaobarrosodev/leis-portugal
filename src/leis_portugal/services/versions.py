@@ -40,9 +40,10 @@ from leis_portugal.domain.record import (
     utc_now,
 )
 from leis_portugal.domain.relations import eu_relationships
-from leis_portugal.errors import LeisPortugalError, NoSourceText
+from leis_portugal.errors import LeisPortugalError, NoSourceText, PrivateDataLeft
 from leis_portugal.infrastructure.repository import HISTORY_SUFFIX, Acervo
 from leis_portugal.services.common import Progress, failure, note_source_gap, run_parallel, silent
+from leis_portugal.services.limpeza_serie2 import clean_history, clean_record, is_series2
 from leis_portugal.sources.dre.client import DreClient
 from leis_portugal.sources.dre.consolidated import (
     ARTICLE_TYPES,
@@ -222,6 +223,9 @@ def apply_history(result: HistoryResult, *, acervo: Acervo, dre_source: DreSourc
         path = acervo.resolve_target(record)
     else:
         record, _ = acervo.read(path)
+    private = is_series2(record)
+    if private:
+        clean_history(acervo.root, history)
 
     history_file = acervo.history_path(path)
     previous = None if created else acervo.read_history(path)
@@ -279,6 +283,10 @@ def apply_history(result: HistoryResult, *, acervo: Acervo, dre_source: DreSourc
         notes="Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões."
     )
     record.validation = Validation(checked_at=now)
+    if private:
+        body, _, left = clean_record(record, body)
+        if left:
+            raise PrivateDataLeft(f"{record.id}: por limpar: {', '.join(left)}")
     acervo.validate(record)
     acervo.write_history(path, history)
     acervo.write(record, body, path)
@@ -318,6 +326,9 @@ def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: 
             if version.get("future") and version["date"] <= today:
                 version["future"] = False
         record, old_body = acervo.read(path)
+        private = is_series2(record)
+        if private:
+            clean_history(acervo.root, history)
         current = version_at(history, today) or history["versions"][0]
         body, number_notes = fix_article_numbers(render_version(history, current, title=record.title))
         if record.version and record.version.consolidation_date == current["date"] and old_body.strip() == body.strip():
@@ -338,6 +349,8 @@ def advance_due_versions(acervo: Acervo, *, today: str | None = None, progress: 
         )
         record.notes.extend(note for note in number_notes if note not in record.notes)
         record.validation = Validation(checked_at=now)
+        if private:
+            body, _, _ = clean_record(record, body)
         acervo.validate(record)
         acervo.write_history(path, history)
         acervo.write(record, body, path)

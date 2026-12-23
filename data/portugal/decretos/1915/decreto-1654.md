@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:16Z'
+  checked_at: '2026-12-23T16:49:57Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,7 +90,7 @@ validation:
 
 # Decreto n.º 1654
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05420542.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05420542.pdf)
 
 Atendendo ao que requereu a The Malatane Coconut Plantations Syndicate, Limited, sociedade anónima por acções com o capital de 26:000 libras esterlinas, legalmente constituida em Londres, para exploração industrial e comercial nas colónias portuguesas : hei por bem, sob proposta dó Ministro das Colónias, e nos termos do artigo 2.º do decreto de 23 de Dezembro de 1899, decretar 0 seguinte:
 
@@ -103,7 +104,7 @@ O Ministro dos Colónias assim o tenha entendido e faça executar. Dado nos Paç
 
 Estatutos da The Malatane Coconut Plantation Syndicate, Limited 1 Sujeito ao quantum que adiante vai estatuído, as: disposições contidas na Tábua A da Lei Consolidada das Sociedades Anônimas de 1908, terá aplicação a esta Companhia, com a só exclusão das cláusulas 35 a 40 da mesma Tábua,
 
-2 Os directores celebrarão e adoptarão em nome- da Companhia, com qualquer modificação ou sem ela, 0 acôrdo entre a Companhia de uma parte, e W. Burns Charlesworth da outra parte, a minuta do qual foi rubri- cada pelo solicitador da Companhia, acôrdo a que se refere a cláusula 3, sub-cláusula (A) do Memorandum de Associação.
+2 Os directores celebrarão e adoptarão em nome- da Companhia, com qualquer modificação ou sem ela, 0 acôrdo entre a Companhia de uma parte, e W... B... C... da outra parte, a minuta do qual foi rubri- cada pelo solicitador da Companhia, acôrdo a que se refere a cláusula 3, sub-cláusula (A) do Memorandum de Associação.
 
 3 O número dos membros da Companhia, (exelusivo das pessoas no emprêgo dela e das que tendo sido anteriormente empregadas por ela, eram emquanto assim empregadas, e continuaram a ser ainda depois de terminado êsse emprêgo, membros da Companhia), não excederá a cinquenta: sendo que para os fins dêste artigo, sempre que duas ou mais pessoas possuírem, colectiva ou conjuntamente uma ou mais acções da Companhia, serão tratados como se fôssem um só membro.
 

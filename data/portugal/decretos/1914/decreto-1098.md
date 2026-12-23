@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:15Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,9 +90,9 @@ validation:
 
 # Decreto n.º 1098
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22100/12911291.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22100/12911291.pdf)
 
-Encontrando-so, há tempo, reclusos nos territórios da Companhia do Niassa os indígenas Rachide e Machipa, . ex-soldados do corpo de polícia militar da referida Companhia, os quais aguardam o seu julgamento;
+Encontrando-so, há tempo, reclusos nos territórios da Companhia do Niassa os indígenas R... e M..., . ex-soldados do corpo de polícia militar da referida Companhia, os quais aguardam o seu julgamento;
 
 Não tendo sido possívcl submeter os mencionados presos a julgamento, por dificuldades da constituição do respectivo tribunal, por falta de oficiais;
 
@@ -101,7 +102,7 @@ Tendo em atenção a consulta emitida sôbre o assunto pelo Supremo Tribunal Mil
 
 Usando da faculdade que me conferc o artigo 87.º da Constituição Política da República Portuguesa c ouvido o Conselho de Ministros: hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
 
-Artigo 1.º Os presos indígenas, Rachide e Machipa, ex-soldados do corpo de policia da Companhia do Niassa, que se encontram ali reclusos, serão submetidos imediatamente a julgamento, perante o tribunal militar de Lourenço Marques, ao qual é conferida, para tal fim, à devida competência pelo presente decreto.
+Artigo 1.º Os presos indígenas, R... e M..., ex-soldados do corpo de policia da Companhia do Niassa, que se encontram ali reclusos, serão submetidos imediatamente a julgamento, perante o tribunal militar de Lourenço Marques, ao qual é conferida, para tal fim, à devida competência pelo presente decreto.
 
 Art. 2.º Ao governador geral da província de Moçambique serão enviados os respectivos processos, devendo aquela autoridade tomar as necessárias providências para os fins indicados no artigo anterior.
 

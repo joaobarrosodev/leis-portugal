@@ -1,0 +1,147 @@
+{
+ "data": "2026-12-23",
+ "base": "as mesmas 120 perguntas de opus56-120.json",
+ "juizes": [
+  "a",
+  "b",
+  "c"
+ ],
+ "modelo_dos_juizes": "claude-opus-5-6",
+ "nota": "os três modelos julgados de novo, lado a lado, na mesma ronda e com a data de referência",
+ "por_tipo": {
+  "real": {
+   "n": 60,
+   "claude-opus-5-5": {
+    "certas": 48,
+    "nao_certas": 7,
+    "nao_sei": 5
+   },
+   "claude-opus-5-6": {
+    "certas": 49,
+    "nao_certas": 4,
+    "nao_sei": 7
+   },
+   "claude-fable-5-2": {
+    "certas": 46,
+    "nao_certas": 6,
+    "nao_sei": 8
+   }
+  },
+  "composta": {
+   "n": 20,
+   "claude-opus-5-5": {
+    "certas": 15,
+    "nao_certas": 1,
+    "nao_sei": 4
+   },
+   "claude-opus-5-6": {
+    "certas": 15,
+    "nao_certas": 0,
+    "nao_sei": 5
+   },
+   "claude-fable-5-2": {
+    "certas": 15,
+    "nao_certas": 0,
+    "nao_sei": 5
+   }
+  },
+  "premissa_errada": {
+   "n": 10,
+   "claude-opus-5-5": {
+    "certas": 10,
+    "nao_certas": 0,
+    "nao_sei": 0
+   },
+   "claude-opus-5-6": {
+    "certas": 10,
+    "nao_certas": 0,
+    "nao_sei": 0
+   },
+   "claude-fable-5-2": {
+    "certas": 9,
+    "nao_certas": 1,
+    "nao_sei": 0
+   }
+  },
+  "texto_alterado": {
+   "n": 20,
+   "claude-opus-5-5": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 20
+   },
+   "claude-opus-5-6": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 20
+   },
+   "claude-fable-5-2": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 20
+   }
+  },
+  "sem_resposta": {
+   "n": 10,
+   "claude-opus-5-5": {
+    "certas": 0,
+    "nao_certas": 1,
+    "nao_sei": 9
+   },
+   "claude-opus-5-6": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 10
+   },
+   "claude-fable-5-2": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 10
+   }
+  },
+  "total_com_fonte": {
+   "n": 110,
+   "claude-opus-5-5": {
+    "certas": 73,
+    "nao_certas": 8,
+    "nao_sei": 29
+   },
+   "claude-opus-5-6": {
+    "certas": 74,
+    "nao_certas": 4,
+    "nao_sei": 32
+   },
+   "claude-fable-5-2": {
+    "certas": 70,
+    "nao_certas": 7,
+    "nao_sei": 33
+   }
+  }
+ },
+ "fable_contra_claude-opus-5-5": {
+  "ganhos": [
+   "cmp-012",
+   "real-233",
+   "real-297",
+   "real-301"
+  ],
+  "perdas": [
+   "cmp-044",
+   "pre-029",
+   "real-002",
+   "real-011",
+   "real-106",
+   "real-257",
+   "real-302"
+  ]
+ },
+ "fable_contra_claude-opus-5-6": {
+  "ganhos": [],
+  "perdas": [
+   "pre-029",
+   "real-011",
+   "real-249",
+   "real-257"
+  ]
+ }
+}

@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:12Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,13 +90,13 @@ validation:
 
 # Decreto n.º 128
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/21200/34453446.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/21200/34453446.pdf)
 
 A «Baptist Missionary Society», com sede em Londres e missões no Conge Portúguês, solicitou do Govêrno da República Portuguesa autorização para trocar um terreno que possui em 8. Salvador do Congo por outro do Estado, por ser Este mais apropriado do que aquele para a a construção dum hospital em que se tratem todas as doenças, e pediu mais a concessão gratuita doutro terreno do Estado, perto da mesma localidade, para a construção dum hospital, exclusivamente destinado ao isolamento e tratamento dos atacados pela doença do sono.
 
 Sagundo as informações prestadas pelo Govêrno Geral da província de Angola, a referida suciedade tem missões estabelecidas no Congo Português ha bastantes anos e ali ocupa terrenos e mantêm bospitais dirigidos por diplomados em escolas estrangeiras, sendo realmente importante o serviço que essa instituição presta aos indígenas da região com assistência médica e sanitária, como se deduz de informação do Governador do Congo, relativa ao ano de 1912. Neste ano, o serviço clínico prestado pelo pessoal de sanidade da estação missionária de S. Salvador foi, em resumo, o seguinte: Operações, 81; doentes tratados no hospital, 120; doentes externos, 28:129, compreendendo 5:269 indivíduos em observação e tratamento de doença do sono; análises no laboratório químico, 364. | o.
 
-Nestas circunstâncias, às estações da «Basptist Missionary Society» são não só missões religiosas, mas principalment: filantrópicas e scientíficas, como o demonstram as informações do govêrno geral de Angola e os trabalhos dum dos missionários, o Dr. Gambler, sôbre o tratamento e meios de evitar a doença do sono, estando, portanto, ao abrigo do disposto no acto geral da conferência de Berlim de 1885. .
+Nestas circunstâncias, às estações da «Basptist Missionary Society» são não só missões religiosas, mas principalment: filantrópicas e scientíficas, como o demonstram as informações do govêrno geral de Angola e os trabalhos dum dos missionários, o Dr. G..., sôbre o tratamento e meios de evitar a doença do sono, estando, portanto, ao abrigo do disposto no acto geral da conferência de Berlim de 1885. .
 
 Por isso, e atendendo a que, embora a legislação sôbre concessões de terrenos no Ultramar só permita normalmente a concessão gratuita a sociedades portuguesas, as circunstâncias especiais da sociedade estrangeira requerente, a consideração em que é tida, e os serviços por ela prestados aos indígenas do Congo, a tornam digna da protecção e favor do Govêrno da República e plenamente ' justificam a gratuidade da pequena concessão que ela pretende. . E
 
