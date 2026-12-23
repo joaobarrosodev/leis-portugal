@@ -1,0 +1,124 @@
+---
+schema_version: '1.0'
+id: pt:dre:107002748:por
+title: Portaria n.º 109/2017
+short_title: null
+summary: Autoriza o Centro Hospitalar de Lisboa Central, E. P. E., a assumir um encargo, em 2017, até ao montante de 121.522,58
+  EUR, a que acresce IVA à taxa legal em vigor, referente à aquisição de material de osteossíntese pediátrico
+jurisdiction: portugal
+territory: null
+document_type: portaria
+document_type_label: Portaria
+issuing_authority:
+- Finanças e Saúde - Gabinetes dos Secretários de Estado do Orçamento e da Saúde
+proposing_entity: null
+official_number: 109/2017
+official_date: null
+publication_date: '2017-05-15'
+publication:
+  gazette: Diário da República
+  reference: Diário da República n.º 93/2017, Série II de 2017-05-15
+  number: '93'
+  series: II
+  supplement: null
+  pages: 9224 - 9224
+  pdf_url: https://files.diariodarepublica.pt/2s/2017/05/093000000/0922409224.pdf
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto publicado no Diário da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: '107002748'
+  dre_path: /dr/detalhe/portaria/109-2017-107002748
+  internal: pt:dre:107002748:por
+source:
+  id: dre
+  name: Diário da República Eletrónico
+  official_url: https://diariodarepublica.pt/dr/detalhe/portaria/109-2017-107002748
+  metadata_url: null
+  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/109-2017-107002748
+  consolidated_url: null
+  retrieved_at: '2026-12-23T06:45:16Z'
+  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
+  source_modified_at: null
+integrity:
+  source_sha256: d4b5cd35914c97a1b07b0221a5cff24c56b1587046d74bd129637d110473b640
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal DRE
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect dre
+  generated_at: '2026-12-23T06:45:16Z'
+  notes: null
+reuse:
+  status: permitted
+  attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
+  reference: http://data.dre.pt/eli/dec-lei/83/2016/p/dr/pt/html
+  notes: Acesso universal e gratuito ao Diário da República (artigo 3.º do Decreto-Lei n.º 83/2016) e regime de dados abertos
+    (Lei n.º 68/2021). A edição eletrónica do DR é a que faz fé.
+subjects: []
+relationships:
+- type: cites
+  target: pt:dre:178845:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:311259:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:516051:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:542996:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:66773610:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:67356343:por
+  label: null
+  source: null
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+derived_material:
+  machine_generated: true
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T06:45:16Z'
+  warnings: []
+  errors: []
+---
+
+# Portaria n.º 109/2017
+
+O Centro Hospitalar de Lisboa Central, E. P. E. pretende proceder à aquisição de material de osteossíntese pediátrico, celebrando o correspondente contrato para o ano de 2017.
+
+Considerando que o referido contrato gera encargos orçamentais em ano diferente do da sua realização, é necessária autorização para a assunção de compromissos plurianuais.
+
+Assim:
+
+Manda o Governo, pelos Secretários de Estado do Orçamento e da Saúde, ao abrigo do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação, no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
+
+1 - Fica o Centro Hospitalar de Lisboa Central, E. P. E. autorizado a assumir um encargo, em 2017, até ao montante de 121.522,58 EUR (cento e vinte e um mil, quinhentos e vinte dois euros, cinquenta e oito cêntimos), a que acresce IVA à taxa legal em vigor, referente à aquisição de material de osteossíntese pediátrico.
+
+2 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Centro Hospitalar de Lisboa Central, E. P. E..
+
+4 de maio de 2017. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 17 de março de 2017. - O Secretário de Estado da Saúde, Manuel Martins dos Santos Delgado.
+
+310478788

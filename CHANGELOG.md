@@ -6,6 +6,9 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Portarias da 2.ª Série de 2015 a 2021
+- 3.882 portarias que faltavam, porque os sitemaps do DRE não as listam. Em 7, os nomes de particulares passaram a iniciais e o registo di-lo em `notes`. Ficam de fora 1.546 (`reports/serie-ii-por-recolher.md`).
+
 ### 2.ª Série do DR: índice por número do Diário
 - `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
 - O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
