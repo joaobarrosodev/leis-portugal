@@ -111,7 +111,6 @@ dias, sendo, cento e oitenta (180) para o estudo prévio, cento e oitenta (180) 
 e sessenta (60) para o projeto de execução. Mais foi deliberado que o período para formulação de
 sugestões e outras informações, conforme define o artigo 76.° do Decreto -Lei n.º 18/2015 de 14
 de maio, seja de quinze (15) dias.
-17 de outubro de 2019. — A Coordenadora Técnica, Maria da Conceição Cordeiro Andrade
-Teixeira.
+17 de outubro de 2019. — A Coordenadora Técnica, [nome].
 612679599
 2019,UOOTU,I,GE,5652
