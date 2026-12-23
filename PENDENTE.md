@@ -210,6 +210,7 @@ Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em por
 - **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Estão retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
 - **Decisão do João (23/12):** publicar os 64.926. Sabe que podem ter escapado alguns nomes, até cerca de 0,6 % dos atos, e que ficam no histórico.
 - **Falta:** tratar os retidos e acabar a tradução, que corre à parte.
+- **Imagem de partilha:** o `.github/social-preview.py` já tem os números novos (530 mil e 120 mil), mas o PNG só se gera no Mac, por causa das fontes. Falta correr o script lá.
 
 ## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
 
