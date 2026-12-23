@@ -6,6 +6,11 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Atualização diária: mais quatro tipos da 2.ª Série
+- `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série em que um filtro não encontra nomes, moradas ou contactos de particulares. Lê o sumário de cada número do Diário, e não os sitemaps.
+- Os atos retidos ficam em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` deixam de os trazer. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
+- O filtro retém cerca de metade destes atos (medição e ressalvas em `reports/filtro-serie-ii-diaria.md`): a ausência de um ato da 2.ª Série no acervo não quer dizer que não exista.
+
 ### 2.ª Série do DR: índice por número do Diário
 - `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
 - O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
