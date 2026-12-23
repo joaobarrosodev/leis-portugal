@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24321-1934-458583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24321-1934-458583
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/18500/14971497.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f0f246956ea8415f35a016b5814d7306995a6bc04fc481edfd9e8369c249b3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:51Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24321
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18500/14971497.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18500/14971497.pdf)
+
+Sendo insuficiente o número de professores metodólogos dos liceus normais, têm sido colocados nesses liceus, em todos os anos, alguns professores agregados e até provisórios.
+
+Mas os agregados, embora colocados sem limitação de prazo, nos termos de artigo 226.º, 8 1.º, do Estatuto do Ensino Secundário, são deslocados logo que sejam nomeados professores efectivos e dêste facto resultam alterações, por vezes inconvenientes, na constituição do corpo docente dos liceus normais, saindo professores que estão prestando bons serviços para serem substituídos por outros cujas qualidades não são ainda conhecidas.
+
+É de manifesta vantagem que os antigos professores agregados possam permanecer nos mesmos liceus ou a eles regressar, em comissão, desde que a sua aptidão tenha sido reconhecida e visto que para os liceus normais devem ser escolhidos os professores que demonstrem melhores predicados.
+
+Não acarreta esta innovação qualquer aumento de despesa por se tratar apenas de uma deslocação de professores, ocupando os efectivos, nos liceus normais, os lugares que seriam ocupados por agregados, e sendo ocupados por agregados os lugares que deveriam ocupar os efectivos.
+
+Nestes termos, e tendo em vista 0 parecer favorável da secção do ensino secundário do Conselho Superior de Instrução Pública e o disposto no artigo 245.º do Estatuto do Ensino Secundário, aprovado pelo decreto com fórça de lei n.º 20:741, de 18 de Dezembro de 1931, e no artigo 4.º do decreto n.º 22:146, de 16 de Novembro de 1932;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo 1.º Os professores efectivos dos liceus, que na qualidade de efectivos ou agregados tenham prestado serviço nos liceus normais, podem, mediante proposta fundamentada dos reitores, ser colocados em comissão nesses liceus.
+
+Art. 2.º As comissões a que o precedente artigo se refore serão por um ano, podendo ser renovadas mediante proposta dos reitores.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Agosto de 1934. — Axróxio Óscar DE Fragoso CarMoNA — Manuel Rodrigues Júnior.

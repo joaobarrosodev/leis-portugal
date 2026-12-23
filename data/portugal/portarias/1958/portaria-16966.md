@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16966-1958-340384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16966-1958-340384
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27600/14361436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61bd42657632a5d4404903c59e514bce8bdd431a0435b17488eebb28a070d485
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:37Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16966
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27600/14361436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27600/14361436.pdf)
+
+Tendo sido criadas no Ministério da Marinha, em Lisboa, três messes destinadas a oficiais, sargentos e marinhagem, conforme o estabelecido na Portaria n.º 12 804, de 5 de Maio de 1949, estando ainda por fixar as suas lotações, o que convém solucionar;
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para as messes abaixo designadas as lotações que a seguir vão indicadas:
+
+a) Messe dos oficiais:
+
+Primeiro-despenseiro
+
+Primeiros-cozinheiros
+
+Criados
+
+Grumetes b) Messe dos sargentos:
+
+Primeiro ou segundo-despenseiro .
+
+Segundo-cozinheiro
+
+Criados npHp Grumetes c) Messe da marinhagem:
+
+Sargento da caldeira (primeiro ou segundo) Cabo do refeitório (cabo) ..
+
+Ajudante do refeitório (marinheiro) . . as ta TOO Segundos-cozinheiros
+
+Grumetes (faxinas) . .
+
+O serviço das três messes acima referidas ficará dependente de uma direcção constituída pela forma que vai méncionada:
+
+Director — Primeiro-tenente ou capitão-tenente de administração naval, do activo ou da reserva ....ccccccccccc. Fiel — Primeiro ou segundo-sargento (escriturário ou artilheiro) . ......c.cc. 1 Moço do paiol — Cabo ou marinheiro escriturário . .cccccccccc rr. Ajudante do paiol — Grumete ..... 1 Ministério da Marinha, 20 de Dezembro de 1958. — O Ministro da Marinha, Fernando Quintanilha Mendonça Dias.

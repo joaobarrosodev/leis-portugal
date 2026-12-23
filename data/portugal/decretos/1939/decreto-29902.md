@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29902-1939-187166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29902-1939-187166
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:32:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4373145df2a931088f6535677fe933765e56b92d3a9bd5ab8a79cb9ebcbf6816
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:32:01Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/20900/09620962.pdf)
+
+Com fundamento nas disposições do 8 3.º do artigo 6.º do decreto n.º 29:320, de 30 de Dezembro de 1938, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Grovêrno decreta e eu promulgo, nos termos do & 2.º do seu artigo 80.º, o seguinte:
+
+Artigo único. Não é aplicada a redução de 10 por cento estabelecida no artigo 6.º do decreto n.º 29:320, de 30 de Dezembro de 1938, às dotações do n.º 2), alínea bb), do artigo 72.º, e do n.º 2) do artigo 75.º, do capítulo 4.º, do actual orçamento do Ministério das Obras Públicas e Comunicações. |
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Glovêrno da República, 6 de Setembro de 1939. — AnTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa— Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

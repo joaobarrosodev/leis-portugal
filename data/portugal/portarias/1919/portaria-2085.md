@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2085-1919-350523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2085-1919-350523
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24400/24492449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4042e011ed46e437f518d871ac787d920bda8800e919d4a4ff6aca48adfa67b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:47Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2085
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24400/24492449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24400/24492449.pdf)
+
+Tornando-se necessário esclarecer a aparente divergência quo existe entro o disposto no artigo 37.º do decreto com fórça de loi n.º 5:640, do 10 de Maio de 1919, e a alínca c) do artigo 34.º do mesmo decreto, e convindo evitar possíveis conflitos futuros: manda o Govêrno da República: Portuguesa, pelo Ministro do Trabalho, que os chefes de circunscrição da Previdência Social só prosidam aos Tribunais de Desastres no I'rabalho da sna circunscrição quando para qualquer dêsses tribunais o Govêrno não os haja nomeado ou quando os nomeados estejam, por qualquer motivo, impedidos de funcionar como juizes presidentes.
+
+Paços do Govêrno da República, 29 de Novembro de Novembro de 1919. — Axróxio Josb DE-ALMEIDA — Ál .. 1919. — O. Ministro do Trabalho, José Domingues dos fredo Rodrigues Gaspar. . PRE

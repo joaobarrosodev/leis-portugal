@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29732-1939-201873
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29732-1939-201873
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/15500/06860687.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba2582fd5d0fb890072aa6fd5afdc49df70b8183f4dcb8390b6e960011094060
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:38Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29732
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/15500/06860687.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/15500/06860687.pdf)
+
+Sendo necessário e urgente promover a instalação e O funcionamento da Comissão Reguladora da Importação da colónia de Moçambique, da Junta de Exportação da colónia de Moçambique, da Junta de Exportação da colónia de Angola e da Comissão Reguladora da colónia de Angola, constituídas e criadas as duas primeiras pelos decretos n.ºº 29:714 e 29:715, de 24 de Junho de 1939, e as duas últimas pelo decreto n.º 29:716, da mesma data, emquanto não puderem ser organizados os respectivos orçamentos privativos determinados nos mesmos diplomas;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência,
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português é de harmonia com o § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo, nos termos do § 2.º do artigo 80.º da Constituição, q seguinte:
+
+Artigo 1.º E autorizado o adiantamento à Comissão Reguladora da Importação da colónia de Moçambique, à Junta de Exportação da colónia de Moçambique, à Junta de Exportação da colónia de Angola e à Comissão Reguladora da colónia de Angola, constituídas e criadas pelos decretos n.º 29:714, 29:115 e 29:716, do 24 de Junho de 1939, das importâncias necessárias para a sua instalação e funcionamento.
+
+Art. 2.º O adiantamento a que se refere o artigo antecedento compreenderá as despesas com passagens dos funcionários e das pessoas de sua família, subordinadas à legislação colonial em vigor sôbre esta espécie de abonos, vencimentos e outras necessárias à instalação e funcionamento inicial daqueles organismos, calculadas em estimativa prévia em relação ao período de tempo julgado indispensável, e será autorizado, por operações de tesouraria das respectivas colónias, por despacho:
+
+a) Do Ministro das Colónias, em relação às des-| pesas que tiverem de ser pagas na metrópole;
+
+b) Dos respectivos governadores gerais, em relação àquelas que tiverem de realizar-se em Angola e Moçambique.
+
+Art. 3.º Na 2.º Repartição da Direcção Geral de Fazenda das Colónias será montada uma conta especial dos adiantamentos feitos a cada organismo, documentada com as autorizações a que se referem as alíneas a) e ) do artigo 2.º Para êste efeito os governadores gerais de Angola e Moçambique enviarão ao Ministério das Colónias cópias autênticas das respectivas estimativas e autorizações, logo que estas sejam dadas, e comunicarão as restituições que forem sendo efectuadas.
+
+Art. 4.º Os adiantamentos autorizados pelo presente decreto serão inscritos, pelas suas importâncias devidamente discriminadas, nos orçamentos privativos a que se referem os diplomas citados no artigo 1.º, e pelas verbas dessas inscrições se efectuará a sua restituição, que será escriturada por operações de tesouraria para anulação das autorizadas pelo artigo 2.º
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» das colónias de Angola e de Moçambique.
+
+Paços do Govêrno da República, 5 de Julho de 1939. — ANTÓNIO DE OLIVEIRA SALAZAR — Manuel Rodrigues Júmior.

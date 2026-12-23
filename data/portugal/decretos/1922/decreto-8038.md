@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8038-1922-569751
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8038-1922-569751
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/03600/01590160.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 20613eca7b09aee80834b04ad742ce4fd9f1b17a6f5eb66e50193bc3428087b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:15Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8038
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03600/01590160.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03600/01590160.pdf)
+
+Considerando que, no usoYla autorização concedida pela lei n.º 273, de 2 de Setembro de 1915, foi determinado pelo decreto n.º 8:446, de 11 de Outubro de 1917, o adiantamento de sessenta minutos da hora legal de 1 de Março a 14 de Outubro, ficando assim revogado o disposto no artigo 7.º do decreto n.º 2:922, de 30 de Dezembro de 1916;
+
+Considerando que às circnnstâncias que originaram essas providências extraordinárias derivadas do estado 22 D—————————— mam AT T—— de guerra já cessaram, tendo sido pôsto de parte o artitício do avanço da hora legal em quási todos os países que o tinham adoptado: = .
+
+Considerando que as ligações dos serviços ferroviários internacionais são sobremodo dificultadas e complicadas pela diferença da hora legal; | =
+
+Considerando que urge providenciar para as facilitar, antes da data fixada para a mudança da hora:
+
+Hei por bem, sob proposta do Ministro do Trabalho,
+
+Coreana nr Da e nos termos do artigo 47.º, n.º 3.º, da Constituição Política da República Portnguesa, decretar o seguinte:
+
+Artigo único. Fica revogado o artigo 7.º do decreto. n.º 2:922, de 30 de Dezembro de 1916, e o decreto n.º 3:446, de 11 de Outubro de 1917.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços da CGovêrno da República, 18 de Fevereiro de 1922. — ANTÓNIO JOSÉ DE ÁLMEIDA — Vasco Borges.
+
+marnanaana.

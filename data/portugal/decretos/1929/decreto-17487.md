@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17487-1929-289625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17487-1929-289625
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/24000/22192220.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9ec5bb7587807bb7ed6df9d3dc813e088f5277cdbb02414dd2d108d8414220c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:59Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17487
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24000/22192220.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24000/22192220.pdf)
+
+- Considerando que pelo artigo 11.º do decreto n.º 16:530, de 25 de Fevereiro do 1929, foram fixadas as gratifica- . “ções aos funcionários do quadro interno das alfândegas, aos que prestam serviço próprio do mesmo quadro'e aos do quadro do tráfego que desempenharem durante 0 pe-“ríodo da Exposição de Sevilha serviço de noite ou em dias feriados nas estações ou carruagens do caminho de ferro e nas delegações ou postos de despachos fronteiriços ; “
+
+Considerando que não foi possível abrir, até 30 de Julho de 1929, os créditos necessários para ocorrer ao pagamento das referidas gratificações, de harmonia com as disposições do artigo 12.º do referido decreto n.º 16:530;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórga do disposto no artigo 1.º -do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro das Finanças: o :
+
+Hei por bem decretar, para valer como lei, o seguinte: No .
+
+Artigo 1.º É inscrita no capitulo 17.º, artigo 87.º, do orçamento do Ministério das Finanças decretado para 1928-1929, na rubrica «Abonos variáveis» (Direcção Geral das Alfândegas), sob uma nova sub-rubrica assim ' redigida: «Gratificações nos termos do artigo 11.º do decreto nº 16:530, de 25 de Fevereiro de 1929», a quantia de 20.000$, anulando-se igual soma na verba de 150.000$ descrita no mesmo capítulo e artigo, sob a rubrica «Abonos variáveis» (Quadro interno), «Emolumentos do Contencioso: Fiscal e Técnico, nos termos da tabela anexa ao decreto n.º 2 de 27 de Setembro de 1894 e portaria de 30 de Setembro de 1911».
+
+§ único. À verba de 20.000$ inscrita por êste decreto considera-se devidamente liquidada, em tempo oportuno, e na totalidade, podendo a 2.º Repartição da Direcção Geral da Contabilidade Pública proceder à autorização de pagamento das respectivas despesas, .
+
+Art. 2.º Este decreto entra imediatamente om vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramenté como nêle se contém.
+
+“Os Ministros de todas as Repartições o façam imprimir; publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Ontubro de 1929. — AxTÓxIO ÓsCAR DE FRAGoso CARMONA — Artur Ivens Ferraz — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — Haimilcar Barcinio Pinto — Luis António de Magalhães Correia -— Jaime da Fonseca Monteiro— João Antunes Guimarães — Eduardo Augusto Marques — Eduardo da Costa Ferreira — Henrique Linhares de Lima.

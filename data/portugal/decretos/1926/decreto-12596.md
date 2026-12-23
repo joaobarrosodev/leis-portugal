@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12596-1926-161973
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12596-1926-161973
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/24600/17891790.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86445a7133457155f532ce0b0b134ce58e5ad60c5a8f8bac8dfa8e9750b807f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:20Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24600/17891790.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24600/17891790.pdf)
+
+Tendo-se suseitado dúvidas na execução dalein.º 1:670, de 15 de Setembro de 1924, e havendo uma certa divergência entre a redacção do n.º 9.º do artigo 42.º do decreto com fórça de lei n.º 8:435, de 21 de Outubro de 1922, e a do n.º 22.º do artigo 21.º do decreto n.º 9:116, de 8 de Setembro de 1923: o Govgrno da República Portuguesa, sob proposta dos Ministros do Interior e da Justiça, há por bem decretar o seguinte:
+
+Artigo 1.º Compete à polícia administrativa efectuar os despejos sumários dos ocupantes dos prédios que ameacem Truina, tanto nos casos em que os mesmos hajam de ser demolidos totalmente, como naqueles em que, apenas por virtude de reparações nos ditos prédios, se tenha de fazer a sua demolição parcial.
+
+Art. 2.º Esse despejo será sempre. ordenado desde que se verifique, pelo auto de vistoria a que se refere 0 artigo 2.º da lei n.º 1:670, que há risco iminente e irre-1790.
+
+MOU mediável de desmoronamento ou que as obras se não podem fealizar sem gravo prejuízo para os ocupantes dos prédios.
+
+Art. 3.º Quando tenha sido interposto recarso, nos termos do 8 8.º do artigo 2.º da lei n.º 1:670, se êle tivor efeito suspensivo, o despejo sumário sômente se efectnará depois de proferida a respectiva sentença.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+Os Ministros do Interior e da Justiça e dos Cultos assim o tenham entendido e façam executar. Paços do Governo da República, 30 de Outubro de 1926, — António Óscar de Fragoso Carmona — Jaime Afreixo — Manuel Rodrigues Júnior. -

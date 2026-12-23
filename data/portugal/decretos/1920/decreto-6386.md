@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6386-1920-633676
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6386-1920-633676
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/03200/02720272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6dace900d3b86c30b7becbe437af9e4d1842c98b2e04abc22e764757fc74cec5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:54Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6386
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03200/02720272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03200/02720272.pdf)
+
+Atendendo a que a experiência tem demonstrado a conveniência absoluta de que todos os trabalhos dos Bairros Sociais não sejam executados por administração, mas sim por comanditas, por ser êste último sistema o que representa melhor aproveitamento de trabalho; * Considerando que para maior economia há toda a conveniência em reduzir, em determinados casos, .ao estritamente necessário, o número de operários comanditários que, nos termos do artigo 22.º do regulamento do 17 de Setembro de 1919, devem compor a direcção das comissões comanditárias; e
+
+Considerando que, para efectivar sem perda de tempo a elevada iniciativa exposta nos considerandos antecedentes, se torna indispensável modificar algumas disposições do regulamento aprovado pelo decreto n.º 6:112, de 17 de Setembro de 1919:
+
+' Hei por bem, usando da faculdade que me confere o D.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, e o disposto no artigo 47.º do regulamento que faz parte integrante do decreto n.º 6:112, de 17 de Setembro de 1919, adicionar mais um parágrafo ao artigo 20.º e modificar o artigo 22.º do já citado regulamento, de forma a ficarem o parágraio e artigo citados com a redacção seguinte:
+
+8 5.º Em caso de reconhecida vantagem para a cunstrução dos Bairros Sociais, poderá a exploração de materiais ser feita por comanditas, às quais serão fixados, por portaria, os lucros e respectivas retribuições e mais concessões e deveres que forem julgados necessários para o seu desenvolvimento, sem prejuizo dos interêsses do Estado.
+
+Artigo 22.º As comanditas são confiadas à direcção de comissões comanditárias, compostas cada uma delas por três operários e um apcn ador, podendo, em determinados casos, o número daqueles operários ser reduzido ao estritamente indispensável.
+
+Este decreto entra imediatamente em vigor.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Governo da República, 12 de Fevereiro de 1920. — AntTÓNIO JOSÉ DE ÁLMEIDA — Amilcar da Silva Ramada Curto...

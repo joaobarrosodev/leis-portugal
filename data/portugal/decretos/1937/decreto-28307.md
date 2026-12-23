@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28307-1937-435993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28307-1937-435993
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/29700/14941495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:36:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 144d654a9b38c993cfba2936a08f9301d8629996acb7a0a02458f198888dfbd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:36:10Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28307
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29700/14941495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29700/14941495.pdf)
+
+Sendo indispensável proceder a diversos trabalhos complementares de reconhecida necessidade na doca n.º 1 do pôrto de Leixões, cuja construção é objecto da empreitada n.º.2 das obras em curso naquele pôrto, adjudicada à firma Sociedade Construtora da Doca do Pôrto de Leixões;
+
+Convindo que uma parte dos encargos dêsses trabalhos complementares seja suportada pela Administração dos Portos do Douro e Leixões;
+
+Sendo necessário autorizar a celebração do contrato respectivo;
+
+Tendo em vista o disposto no artigo 4.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º A dotação fixada na alínea b) do artigo 2.º do decreto n.º 17:421, de 30 de Setembro de 1929, para “as obras a realizar nos portos do Douro e Leixões, é reforçada da quantia de 1:200.000$.
+
+Art. 2.º A quantia fixada no artigo 1.º dêste decreto é satisfeita pela verba da alinea e) do n.º 2) do artigo 5.º do orçamento privativo da Administração dos Portos do Douro.e Leixões para o corrente ano económico.
+
+§ único. O saldo que no fim do corrente ano existir, no orçamento da referida Administração, da quantia fixada no artigo 1.º transitará para o próximo ano.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro de 1937. — António Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Joaquim José de Andrade e Silva Abranches.

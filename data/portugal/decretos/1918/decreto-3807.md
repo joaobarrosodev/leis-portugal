@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3807-1918-404910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3807-1918-404910
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02400/00740074.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e8b5248b414f92ab2aa114b8464643072795f7fbf93401c1665c21c6264d949
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:43Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02400/00740074.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02400/00740074.pdf)
+
+Atendendo ao que requereu a Companhia do Boror, ' solicitando autorização para, em conformidade com o disposto nos artigos 7.º e 25.º dos seus estatutos, reunir em assemblea geral extraordinária, para deliberar sôbre a elevação do seu capital actual de 720 contos a 1:440 contos ouro, ou 8 milhões de francos ;
+
+Tendo em atenção o que a mesma Companhia expôs no seu requerimento acêrea do desenvolvimento das suas culturas nos prazos da Zambézia de que é arrendatária, consistindo em sizal, borracha, cana sacarina e sobretudo coqueiros, e que para a exploração dessas culturas são indispensáveis fábricas Decauville e estufas em melhores condições do que aquelas que actualmente possui:
+
+Tendo em vista a impossibilidade em que se encontra a mesma Companhia de efectuar essa asserabloa apenas com accionistas residentes no continente da República, porque, seguido o artigo 31.º dos referidos estatutos, é necessário reúnir pelo menos a quarta parte do capital social, que se não completa só com êsses accionistas ;
+
+Considerando que o principal facto que determinou a promulgação do decreto n.º 910, de 30 de Setembro de 1914, que adiou até ulterior resolução do Govêrno a convocação e reúnião das assembleas gerais das companhias coloniais, foi a impossibilidade de facultar aos accionistas estrangeiros us meios de depositarem as acções ao portador para à sua representação em assemblea geral, circunstância que actualmente se não dá com relação a esta Companhia:
+
+Hei por bem decretar, sob proposta do Ministro das Uolónias, que a Companhia do Boror seja autorizada a reúnir em assemblea geral extraordinária, sem exclusão dos accionistas residentes fora do continente da República, para deliberar sôbre a elevação do seu capital actual de 720 contos a 1:440 contos ouro, ou 8 milhões de francos, por meio de uma emissão de 40:000 acções do valor nominal de 18%, 100 francos, ou 4 libras esterlinas, tipo mencionado no artigo 7.º dos seus estatutos | aprovados por decreto de 23 de Dezembro de 1899, sendo a oportunidade e termos da colocação desta emissão regulados pelo seu conselho de administração e guardadas as disposições dos referidos estatutos.
+
+O Ministro das Colónias assim o tenha entendido é faça executar. Paços do Govêrno da República, 2 de Fevereiro de 1918. — Sidónio Pais — João Tamagnini de Sousa Barbosa.

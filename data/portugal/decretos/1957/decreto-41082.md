@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41082-1957-650926
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41082-1957-650926
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/09300/04540454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 046c6011a0d2e06cd9d0f9d122cdc0324881d782bd28bd59dbdce4e9ba8a71d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:49Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41082
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09300/04540454.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09300/04540454.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. São alteradas, nos termos abaixo indicados, as seguintes disposições do Decreto n.º 36 875, de 17 de Maio de 1948 (Regulamento de Admissão e Promoção do Pessoal dos Correios, Telégrafos e Telefones):
+
+Art. 15.º Acrescentando os seguintes grupos:
+
+Gzupo 4 — Engenheiro electrotécnico de
+
+3.º classe,
+
+Grupo 9 — Condutor electrotécnico de
+
+8.º classe.
+
+Grupo 15 — Assistente radioeléctrico de
+
+3.º classe, em relação aos concorrentes que possuam as habilitações referidas na alínea c) do artigo 67.º
+
+Art. 16.º:
+
+a) Eliminando os grupos 4 e 9.
+
+b) Dando ao grupo lô a seguinte redacção:
+
+Grupo 15 — Assistente radioeléctrico de
+
+8.º classe, em relação aos concorrentes que não possuam as habilitações referidas na alínea c) do artigo 67.º
+
+Art. 50.º:
+
+"a) Eliminando as classes seguintes e correspondentes salários:
+
+Engenheiro electrotécnico de 3." classe 100$00 Condutor electrotécnico de 3.º classe 80%00 b) Substituindo a referência ao assistente radioeléctrico de 3.º classe e o correspondente salário pelo seguinte:
+
+Assistente radioeléctrico de 3.º classe que não possua as habilitações referidas na alínea c) do artigo 67.º 80800 Art. 67.º Dando às alíneas a) e c) a seguinte redacção:
+
+a) As dos concursos de admissão para engenheiro e condutor electrotécnico de 3.º classe dos grupos 4 e 9;
+
+c) As do concurso de admissão para assistente radioeléctrico de 3.º classe do grupo ló em relação aos concorrentes habilitados com o curso de Máquinas e Electrotecnia dos institutos industriais e do Instituto Profissional dos Pupilos dos Exércitos de Terra e Mar. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Abril de 1957. — Francisco Higino (CravEIRO LorEs — Anitómio de Oliveira Salazar — Manuel Gomes de Araújo.

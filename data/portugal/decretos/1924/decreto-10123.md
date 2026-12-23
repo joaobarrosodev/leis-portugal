@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10123-1924-556401
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10123-1924-556401
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/21600/13581358.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:47:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a50002b5c37a4de5029aaa454919889a750917e72fc87ce2dbaa95edfdea089
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:47:58Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10123
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21600/13581358.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21600/13581358.pdf)
+
+Tendo em consideração o preceito do artigo 1.º da lei n.º 1:44, de 26 de Agosto de 1922;
+
+Usando da faculdade que me concede o n.º 3.º do artigo 47.º da Constituição Política da República Porta: guesa; no
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º E extinto o lugar de inspector das escolas móveis, o
+
+Art. 2.º O funcionário a que se refere o artigo 1.º dêste decreto ingressa dosde já no quadro dos inspectores escolares de ensino primário geral, continuando, porém, em serviço na Secretaria Geral do Ministério da Instrução Pública, - competindo-lhe a organização dog serviços a que se refere o decreto n.º 9:173, de 16 de Outubro de 1923, .
+
+Art. 3.º A fiscalização do ensino das escolas móveis “será exercida, pelo Ministério da Instrução Pública por intermédio dos respectivos inspectores dos círculos escolares, sous delegados,
+
+Art. 4.º Aos inspectores dos círçulos escolares comete, além das atribuições que lhes estão designadas na legislação em vigor, as enumeradas no artigo 11.º do decreto n.º 5:336, de 24 de Março de 1919.
+
+Art. 5.º. Fica revogada a legislação em contrário. | O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Setembro de 1924. — MANUEL TEIXEIRA Gomes — António de Abranches Ferrão. - : ' Direoção Geral do Enbino- Secundário o

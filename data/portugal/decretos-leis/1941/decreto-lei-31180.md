@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31180-1941-416669
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31180-1941-416669
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/06300/02730274.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:33:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1f9387492f456134872f58b0b777854208cf2922e6918a51381dee0aaea261f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:33:11Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31180
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/06300/02730274.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/06300/02730274.pdf)
+
+Verificando-se que, no longo das estradas nacionais são colocados, com muita freqiência, reclamos, tabuletas e outros objectos de publicidade que não obedecem aos mais elementares princípios de estética e de bom aspecto, com a agravante de, em muitos casos, não se cuidar da sua conveniente conservação; e
+
+Reconhecendo-se que, por tais meios, se prejudica à valorização, sob o ponto de vista turístico, das estradas nacionais; '
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À colocação de reclamos, tabuletas ou outros objectos de publicidade em lugares visíveis das estradas nacionais carece da autorização da Junta Autónoma de Estradas, a qual será concedida por intermédio das direcções de estradas, mediante apresentação dos respectivos projectos e da indicação, em relação às estradas nacionais, dos locais à que aqueles se destinam. :
+
+§ único. À Junta Autónoma de Estradas poderá negar a autorização a que se refere êste artigo nos casos em que não considere de aceitar os projectos apresentados ou julgue inconveniente a colocação dos reclamos, tabuletas ou outros objectos de publicidade no local escolhido pelo requerente.
+
+Art. 2.º A Junta Autónoma de Estradas promoverá que os respectivos proprietários procedam, dentro dos prazos que fixará em harmonia com a natureza dos trabalhos a executar, à substituição ou demolição dos reclamos, tabuletas ou outros objectos de publicidade já existentes que não reúnam as necessárias condições.
+
+§ 1.º Tgualmente se procederá com os proprietários que não executem as obras de beneficiação de que careçam os reclamos, tabuletas ou outros objectos de publicidade.
+
+§ 2.º Na falta de cumprimento das determinações da Junta dentro dos prazos das notificações, aquela procederá à demolição dos reclamos, tabuletas ou outros objectos de publicidade e arrecadará os respectivos materiais, perdendo os proprietários todos e quaisquer direitos que hajam sôbre êles.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Março de 1941. — AnTÓóNIO ÓscCAR DE FrAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

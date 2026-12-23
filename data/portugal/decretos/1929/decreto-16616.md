@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16616-1929-354367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16616-1929-354367
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/06100/06540654.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:08:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e4683f11589bbf03db4ccea3a12fc991ca4b5c384d9c065fdca939d5df23cb90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:08:03Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16616
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06100/06540654.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06100/06540654.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro do Interior: hei por bem aprovar, de harmonia com o disposto no artigo 438.º do Código Administrativo de 1896, o quadro do pessoal da Irmandade da Misericórdia de Amarante, com Os respectivos vencimentos anuais, o qual ficará assim constituído:
+
+Pessoal contratado lecartorário ....cccccccno. 390800 1 ajudante de cartorário. . . . .. 324800 2 médicos, cadauma .... cc. 130800 1 enfermeira chefe +... cc... 0... 3840500 4 enfermeiras, cada uma 8. +... 300500 1 capelão ». cc cs cce. 200800
+
+Pessoal assalariado
+
+3 criados.
+
+5 criadas.
+
+1 sacristão.
+
+As criadas, criados e sacristão perceberão um salário não superior, respectivamente, a 1550, 1860 e 2820.
+
+Os actuais funcionários passarão à situação de contratados, excepto os dois médicos emquanto durar o sea provimento.
+
+O pessoal interno continuará a ter alimentação.
+
+O pessoal constante dêste quadro prestará também serviço no asilo administrado pela Misericórdia, que dele receberá anualmente, visto ter conta própria, a importância de 5.000$ para ajuda da respectiva despesa.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Março de 1929. — AxtÓnIO ÓsCAR DE FRAGOSO CARMONA — José Vicente de Freitas.

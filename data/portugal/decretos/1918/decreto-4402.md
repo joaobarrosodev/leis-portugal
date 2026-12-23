@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4402-1918-172115
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4402-1918-172115
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b483d0af9fdffb6becee7777ce45823e953bfb31dd40cda65afcefc9aa008ebd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:22Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4402
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf)
+
+O artigo 5.º do decreto n.º 3:384, de 25 de Setembro de 1917, estabelece como condição necessária para a concessão da Ordem Militar de Avis as boas informações, alêm de exemplar comportamento e de determinado número de anos de serviço efectivo para cada classe.
+
+Não esclarecendo, porêm, o citado decreto quais os serviços ou acções sôbre que devem recair essas informações, sucede que na maioria das propostas até agora apresentadas para concessão da Ordem Militar de Avis, as boas informações se restringem únicamente às respostas favoráveis aos quesitos fixados para a promoção, boas informações que, sendo indispensáveis para êste efeito, não devem por si só dar direito à concessão de qualquer condecoração.
+
+Para que haja a indispensável uniformidade de critério na prestação dessas informações, e consequentemente a necessária equidade e harmonia nas concessões a fazêr:
+
+Hei por bem, sob proposta dos Secretários de Estado da Guerra, Marinha e Colônias, decretar o seguinte:
+
+Artigo 1.º Ao artigo 5.º do decreto n.º.3:384, de 25 de Setembro de 1917, será aditado o seguinte:
+
+«§ único. As boas informações exigidas para a concessão da Ordem Military de Avis devem recair sôbre algum dos seguintes serviços:
+
+a) Desempenho duma comissão extraordinária de serviço, das enumeradas no artigo 9.º do regulamento para a concessão da medalha militar, aprovado por decreto n.º 8:392, de 28 de Setembro de 1917;
+
+b) Prática dalguma acção notável de que resulte honra e lustre para o exército ou armada;
+
+e) Desempenho de algum serviço distinto, dos enumerados no artigo 11.º do regulamento citado». .
+
+Art. 2.º Fica revogada a legislação em contrário. Os Secretários de Estado da Guerra, Marinha e Colónias o façam publicar. Paços do Governo da República, 29 de Maio de 1918. — Srpónro Pars — Amilcar Castro de Abreu e Mota-—Josi Carlos de Maia —- Alexandre José Botelho de Vasconcelos e Sá.
+
+am reparem remo

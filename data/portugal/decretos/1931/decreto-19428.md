@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (7 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19428-1931-211435
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19428-1931-211435
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/05500/04120418.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90e946aa3ee8c75b9ae409b069760dd3a3353fc78978050135fb97eb77ee67dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -115,18 +118,124 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:35Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19428
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05500/04120418.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05500/04120418.pdf)
+
+Considerando que o decreto com fôrça de lei n.º 16:084, de 29 de Outubro de 1928, mandando aumentar o efectivo. da companhia n.º 1 da guarda fiscal, a fim de ocorrer às necessidades do serviço de fiscalização dos regimes sacarino e vinícola da Madeira, não foi tomado em consideração no decreto n.º 16:398, de 31 de Dezembro do mesmo ano, não satisfazendo o quadro constante da tabela V do mesmo decreto às necessidades do serviço actual;
+
+Considerando que no desenvolvimento da despesa para ó ano económico findo e para o actual, nos seus artigos 212.º e 244.º respectivamente, já foi prevista a verba precisa para aumento do efectivo da companhia n.º 1 das ilhas adjacentes;
+
+Considerando também que o referido decreto n.º 16:398 não previa a constituição e atribuições do conselho administrativo do comando geral;
+
+Considerando que o elevado efectivo da guarda fiscal justifica que o seu comando possa ser atribuído a um general, a exemplo do que se pratica na guarda nacional republicana, e que era essa a sua tradição;
+
+Considerando que é possível, sem prejuízo dos serviços, reduzir as repartições e deminuir o número de oficiais que prestam serviço no comando geral, sendo preferível economizar-se no pessoal de secretaria a sacrificar o pessoal destinado à fiscalização; À
+
+E considerando, finalmente, poderem ser suprimidos alguns cavalos, por desnecessários ao serviço;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrca do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º A guarda fiscal será composta:
+
+1.º Do comando geral;
+
+2.º Das tropas da guarda.
+
+8 único. A sua composição e distribuição constam do quadro I anexo a êste decreto.
+
+Art. 2.º O comandante geral da guarda fiscal despacha directamente com o Ministro das Finanças e tem a seu cargo a superintendência de todos os serviços do pessoal, material, administração e disciplina, bem como a responsabilidade pela execução dos serviços de fiscalização desempenhados pelo pessoal da mesma guarda, sem prejuízo das instruções emanadas das competentes estações aduaneiras.
+
+§ único. O comandante geral da guarda fiscal gozará « dos mesmos direitos e garantias que os directores gerais do Ministério das Finanças, continuando os seus vencimentos a ser regulados pela legislação em vigor.
+
+Art. 3.º Para o desempenho dos serviços do comando geral da guarda fiscal haverá duas repartições e um conselho administrativo.
+
+Art. 4.º À 1.º Repartição tem a seu cargo:
+
+Processos de alistamentos de praças;
+
+Movimento e situação dos oficiais e praças do activo, da reserva e reformados;
+
+Concursos e promoções ; .
+
+Listas de antiguidade dos oficiais do extinto quadro especial, dos sargentos ajudantes e primeiros sargentos;
+
+Redacção do Boletim Oficial e da Ordem de Serviço do comando geral;
+
+Elaboração dos diplomas e outro expediente a publicar respeitante ao comando geral;
+
+Registo de matrícula dos oficiais do comando ge-
+
+Tal;
+
+Informações dos oficiais, aspirantes a oficial, sargentos sjudantes e primeiros sargentos;
+
+Liquidação do tempo de serviço dos oficiais do extinto quadro especial, das praças julgadas incapazes e organização dos respectivos proces- -— Sos;
+
+Expediente. respectivo, arquivo e superintendência no pessoal menor;
+
+Relações de serviço com a Direcção Geral das
+
+Alfândegas;
+
+Disciplina;
+
+Justiça;
+
+Instrnção; |
+
+Uniformes;
+
+Serviço de saúde;
+
+Remonta;
+
+Registo dos cavalos e serviço especial das praças montadas. Expediente e arquivo.
+
+Art. 5.º Os serviços administrativos da guarda fiscal são constituídos pela 2.º Repartição, à qual compete:
+
+Inspecção à gerência, contabilidade e escrita de todas as unidades, do Montepio, do Cofre de Previdência, das cantinas, e a fiscalização de todos os assuntos de carácter administrativo respeitantes aos organismos dependentes do comando geral ; ” Orçamento, sua preparação e rigorosa observância; .
+
+Processo e fiscalização de todas as despesas de administração;
+
+Abono, processo, fiscalização e liquidação dos vencimentos do pessoal do activo e reformado; Classificação dos vencimentos dos oficiais do extinto quadro especial que devem passar à reserva ou ser reformados, e das praças julgadas incapazes com direito a reforma;
+
+Pensões;
+
+Processos de habilitação a vencimentos e a créditos a que se habilitem os herdeiros dos oficiais e praças falecidos;
+
+Tombo dos edifícios do Estado e dos de arrendamento;
+
+Expediente e arquivo.
+
+Art. 6.º Ao conselho administrativo compete :
+
+Aquisição de artigos de material de guerra e de aquartelamento, seus consertos e conservação; Recepção de fundos e abono de todus os veneimentos a que tenha direito o pessoal do comando geral ;
+
+Arrematações e contratos, registo de carga e movimento do material quer em depósito quer distribuido às unidades e serviços:
+
+Autos de incapacidade de artigos inúteis;
+
+Apreciação dos autos de notícia de artigos extraviados ou arruinados pelas praças e execução do.expediente e mais serviços concernentes à administração ;
+
+Embalagem e expedição de todo o material de guerra e de aquartelamonto destinado às unidades.
+
+Art. 7.º O pessoal do comando geral da guarda fiscal será o seguinte:
+
+Comandante geral, coronel ou brigadeiro de infantaria ou general proveniente desta arma.

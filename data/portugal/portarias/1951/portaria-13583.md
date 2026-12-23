@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13583-1951-583230
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13583-1951-583230
+  content_url: https://files.diariodarepublica.pt/1s/1951/06/13100/04720472.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da8fe817078c87b91df80aa9ee8739f3475bb2a66607e47e5696329f56660167
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:18Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13583
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/13100/04720472.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/13100/04720472.pdf)
+
+Atendendo a que o artigo 7.º do Decreto n.º 38:04], de 8 de Novembro de 1950, atribui aos funcionários técnicos dos serviços meteorológicos das províncias ultra” marinas o direito a casa do Estado;
+
+Considerando que na provincia de Moçambique não hã casas suficientes em condições de serem habitadas por aqueles funcionários ; '
+
+Fendo em vista o que propôs o Governo-Geral die “quela provincia;
+
+Manda o Governo da República Portuguesa, pelo Mic nistro do Ultramar. autorizar, nos termos do § 3.º do. artigo 10.º da Carta Orgânica do Ultramar Português, o Goveruo- Geral da província de Moçambique a publicar um diploma legislativo em que se atribua o direito ao - subsídio ile renda de casa aos funcionários técnicos do serviço meteorológico daquela província ultramarina, se fixem os respectivos quantitativos a abonar mensalmente e, se estabeleçam as condições em que deve ser feito,o “abono.
+
+Ministério do Ultramar, 27 de Junho de 1951.- - O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de Mocainhique.— M, M. Sarmento Rodrigues.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17168-1959-423411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17168-1959-423411
+  content_url: https://files.diariodarepublica.pt/1s/1959/05/10900/05010501.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89bf5ec55d1d0f26933dfc27e6064debf516257508ace3d2544477e77b2a044e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:58Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17168
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/10900/05010501.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/10900/05010501.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do § 1.º do artigo 4.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, reforçar com a quantia de 169.000$ a verba do capítulo único, artigo 15.º «Diversos encargos — Despesas com a missão de estudos florestais de Angola», do orçamento privativo do Jardim e Museu Agrícola do Ultramar, tomando como contrapartida as.seguintes disponibilidades existentes no mesmo orçamento:
+
+Diversos encargos
+
+Artigo 12.º «Visitas de estudo ao ultramar e ao es-
+
+BRangeiros . A A 100.000$00 Artigo 16.º «Despesas eventuais e não especificadas» — 69.000$00
+
+169.000$00 Ministério do Ultramar, 13 de Maio de 1959. — Pelo Ministro do Ultramar, Álvaro Rodrigues da Silva Tavares, Subsecretário de Estado da Administração Ultramarina.
+
+Direcção-Geral de Obras Públicas e Comunicações

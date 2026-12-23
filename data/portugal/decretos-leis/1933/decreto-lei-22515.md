@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22515-1933-320882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22515-1933-320882
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/10400/07310731.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:35:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99c23882c68da511cb45b1341c707b937fd1b6768985726174c69c63937bf48a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:35:13Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22515
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10400/07310731.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10400/07310731.pdf)
+
+O artigo 50.º das alterações ao regulamento da administração dos serviços fabris, de 22 de Maio de 1911, estabelece que sejam pagos ao pessoal fabril do Arsenal da Marinha como se fôssem de trabalho efectivo os seguintes dias de feriado nacional: 1 e 31 de Janeiro, 10 de Junho, 5 de Outubro e 1 e 25 de Dezembro, e o artigo 51.º das mesmas alterações estabelecia também que quando qualquer dêstes dias recaísse num domingo seria de descanso o dia seguinte.
+
+Considerando porém a necessidade de se harmonizar o referido artigo 50.º com o espírito da lei n.º 1:845, de 1 de Março de 1926, que, revogando o artigo 51.º, também citado, deixou por isso de considerar de descanso o dia seguinte a um feriado que recaísse num domingo e coerentemente o pagamento respectivo;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São feriados os seguintes dias e pagos como se fôssem de trabalho efectivo: 1 de Janeiro, 31 de Janeiro, 10 de Junho, 5 de Outubro, 1 de Dezembro e 25 de Dezembro.
+
+§ único. Quando porém recair num domingo qualquer dos dias referidos neste artigo não será considerado como se fôsse de trabalho efectivo, não havendo por isso direito a pagamento.
+
+Art. 2.º Fica por éste decreto alterado e revogado o artigo 50.º das alterações ao regulamento da .administração dos serviços fabris, de 22 de Maio de 1911.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Maio de 1933.— AnTÓNIO OscAR DE FraGoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Ánibal de Mesquita Guimarãis —José Caeiro da Mata— Duarte Pocheco— Armindo Rodrigues Monteiro— Gustavo Cordeiro Ramos — Sebastião Garcia Ramires,

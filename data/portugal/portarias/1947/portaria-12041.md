@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12041-1947-637960
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12041-1947-637960
+  content_url: https://files.diariodarepublica.pt/1s/1947/09/22200/09390940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:46:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a05a337f57253bd9b0033db9bd95df4db02aa89630842e00a0d29d3182d7815
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:46:51Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12041
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/22200/09390940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/22200/09390940.pdf)
+
+Ao abrigo do disposto no n.º 3.º e § único do artigo 1.º do decreto--lei n.º 29:904, de 7 de Setembro de 1939: manda o Governo da República Portuguesa, pelo Ministro da Economia, que fique sujeita a licença prévia do Conselho Técnico Corporativo a importação dos seguintes produtos:
+
+a) Cerveja em vasilhas até 2 litros (artigo 568 da pauta de importação).
+
+db) Bolachas e biscoitos (artigo 603 da pauta de importação).
+
+c) Caramelos (artigo 608 da panta de importação). d) Chocolate (artigo 614 da pauta de importação). e) Conservas alimentícias de peixe (artigo 615 da panta de importação).
+
+f) Conservas alimentícias não especificadas (artigo 616 da pauta de importação).
+
+9) Doces não especificados (artigo 617 da pauta d importação).
+
+h) Frutas secas não especificadas (artigo 621 da pauta de importação).
+
+t) Mel (artigo 629 da pauta de importação).
+
+Ministério da Economia, 24 de Setembro de 1947. O Ministro da Economia, Daniel Maria Vieira Barbosa.

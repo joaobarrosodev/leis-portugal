@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10482-1925-436429
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10482-1925-436429
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01500/00790080.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb1b41c0d1b108526964805dd0925af13cd331b9da1cf3745b93fbeadbd03ece
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:36Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10482
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01500/00790080.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01500/00790080.pdf)
+
+Considerando que o movimento judicial da comarea de “Marco de Canaveses não justifica a existância de quatro ofícios de escrivães de direito;
+
+Considerando que não pode extinguir-se desde já o segundo ofício de escrivio por existir ainda o respectivo escrivão substituído, com direito a emolumentos da nota, mas cumprindo providenciar para o futuro de forma a harmonizar a situação económica dos funcionários que ficarem servindo com as necessidades e regularidade do serviço; e
+
+Atendendo ao parecer do Conselho Superior Judiciário, favorável à extinção de um dos ofícios :
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos e fundado no artigo 1.º da lei n.º 1:344, de 26 de Agostó de 1922, decretar o seguinte:
+
+Artigo 1.º Dos actuais quatro ofícios de escrivães do juízo de direito da comarca de Marco de Canaveses ficará extinto aquele que primeiro vagar, sendo então o respectivo cartório distribuído pelos outros três, os quais ficarão a denominar-se, observada a, sua actual ordem, primeiro, segundo e terceiro ofício, mas de forma que o “segundo, não sendo o extinto, conserve a mesma denominação. .
+
+Art. 2.º Não será preenchido o primeiro lugar de oficial de diligências que vagar no juízo de direito da comarca de Marco de Canaveses e ge a vaga se der antes de se ter tornado efectiva a extinção a que se refere o artigo anterior será o serviço dos quatro cartórios distribuído igualmente pelos três oficiais de diligências que ficarem serviado, conforme determinação do juiz de direito da mesma comarca.
+
+Art. 3.º Se a extinção do ofício de escrivão vier a efectivar-so antes de ter vagado qualquer lugar de oficial de diligências da comarca referida, emquanto existirem providos os quatros lugares de oficiais, será O serviço dos três cartórios pertencentes aos oficiais de diligências distribuído igualmente pelos quatro, também conforme determinação do respectivo juiz de direito.
+
+Art. 4.º Fica revogada à legislação em contrário. Paços do Govêrno da República, 20 de Janeiro de 1925. — ManvEL Trixerra Gomes — Pedro Augusto Pereira de Castro.

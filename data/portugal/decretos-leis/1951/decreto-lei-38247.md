@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (8 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38247-1951-331617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38247-1951-331617
+  content_url: https://files.diariodarepublica.pt/1s/1951/05/09000/03260333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ecc726315d81f609ca5f3d79a352a3e5a7c41bc16d00d487a06246a0f36ad1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -182,18 +185,134 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:10Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38247
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/05/09000/03260333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/05/09000/03260333.pdf)
+
+1. A lei de coordenação dos transportes terrestres, de 7 de Setembro de 1945, estabelece os princípios fundamentais que devem reger a exploração dos transportes ferroviários e automóveis e define as regras para a justa e económica repartição do tráfego entre estas duas formas de transporte.
+
+Em obediência ao estatuído naquela lei, foi já promulgado o Regulamento de Transportes em Automóveis (Decreto n.º 37:272, de 31 de Dezembro de 1948), que fixa o regime de exploração deste meio de transporte de acordo com a função que lhe compete desempenhar num sistema coordenado de transportes terrestres e pu-“blicam-se nesta data, pelo Decreto-Lei n.º 38:246, as bases em que deve ser feita a concessão única de todas 'as linhas férreas do continente.
+
+2. À fiscalização dos transportes terrestres tem estado a cargo das Direcções-Gerais dos Serviços de Viação e de Caminhos de Ferro. |
+
+A esta última Direcção-Geral incumbiam, ainda, além da fiscalização da legislação sobre concessão, ex-ploração e polícia dos caminhos de ferro, o estudo de novas linhas e a efectivação das responsabilidades do Fundo Especial de Caminhos de Ferro em relação às linhas do Estado quanto a construções, obras complementares, renovação da via e aquisições de material de qualquer espécie, a que estivesse obrigado por força de lei ou de contrato.
+
+À concessão única extingue, para o futuro, as referidas obrigações do Fundo Especial e obriga a concessionária, nos termos da base 11 anexa ao Decreto-Lei n.º 38:246, ao estudo e construção das novas linhas complementares da rede actual. As atribuições da Direcção-Geral de Caminhos de Ferro ficam desta forma singularmente simplificadas.
+
+Por. outro lado, é forçoso reconhecer que o exercício da fiscalização dos transportes ferroviários “e automóveis por serviços diferentes dificulta a exploração coordenada dos transportes terrestres, uma vez que não permite cometer a uma única entidade o estudo de problemas necessàriamente interdependentes.
+
+Assim, dentro do mesmo espírito que levou à criação do Conselho Superior de Transportes Terrestres, pela fusão dos Conselhos Superiores de Caminhos de Ferro e de Viação, decidiu o Governo extinguir as Direcções-Gerais dos Serviços de Viação e de Caminhos de Ferro e substituí-las por um novo organismo denominado Direcção-Geral de Transportes Terrestres, a que se dá no presente diploma uma organização e competência adequadas ao desempenho da sua função.
+
+3. No prolongamento desta política impunha-se a substituição dos Fundos Especiais de Caminhos de Ferro e de Camionagem, criados, respectivamente, pelo Decreto n.º 13:829, de 17 de Junho de 1927, e pelo Decreto-Lei n.º 37:191, de 24 de Novembro de 1948, por um único fundo, cujas receitas se aplicassem indistintamente em benefício do progresso geral dos transportes colectivos terrestres, conforme as maiores necessidades.
+
+Com este objectivo, o presente diploma extingue aqueles fundos e cria o Fundo Especial de Transportes Terrestres.
+
+O Governo não se limitou, contudo, a transferir para o novo fundo as receitas dos extintos Fundos Especiais de Caminhos de Ferro e de Camionagem. Procurou também aumentar as suas receitas, na medida do possível, a fim de o habilitar a bem cumprir a sua missão.
+
+Para este efeito, além de o Estado ter prescindido em favor do Fundo de receitas próprias, procedeu-se à revisão do regime dos impostos ferroviário, de camionagem e de compensação. Como, porém, as medidas tomadas para tal fim não constam apenas deste diploma e no preâmbulo do decreto-lei que promulga as bases do contrato de concessão única se encara o problema no seu conjunto, não se lhes faz neste relatório mais larga referência.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Direcção-Geral de Transportes Terrestres
+
+CAPÍTULO 1
+
+Da orgânica
+
+Ártigo 1.º É criada e organizada nos termos do presente decreto-lei a Direcção-Geral de Transportes 'Terrestres (D.-G. T. T.), à qual ficam afectos todos os assuntos respeitantes a transportes terrestres.
+
+§ único. São extintas, na data da entrada em vigor deste decreto-lei, as Direcções-Gerais dos Serviços de Viação e de Caminhos de Ferro.
+
+Art. 2.º Os serviços da Direcção-Geral de Transportes Terrestres abrangem:
+
+4) 1.º Repartição (pessoal, expediente e contabilidade), com: |
+
+“Secção de Expediente Geral, Pessoal e
+
+Arquivo;
+
+Secção de Informações, Reclamações e
+
+Serviços Gerais;
+
+Secção de Contabilidade, Património e Expediente do Fundo Especial de Transportes Terrestres;
+
+Tesouraria.
+
+B) 2.º Repartição (transgressões e acidentes), com:
+
+Secção de Transgressões;
+
+Secção de Acidentes;
+
+Secção de Cadastro.
+
+OC) Direcção dos Serviços de Exploração e Material, que compreende: ' a) 3.º Repartição (exploração), com: Secção de Expediente e Estatística;
+
+Secção de Movimento e Tráfego Ferroviário;
+
+Secção de Movimento e Tráfego por Estrada ; |
+
+Secção de Tarifas, Horários e Repartição do Tráfego. :
+
+.b) 4.º Repartição (material), com: Secção de Expediente e Estatística;
+
+Secção de Material Circulante Ferroviá-
+
+T10; : :
+
+Secção de Via e Obras;
+
+Secção de Material Automóvel.
+
+D) Direcções de viação, chefiadas por engenheiros mecânicos de 1.º ou 2.º classe: | a) Direcção de Viação de Lisboa, com:
+
+Secretaria;
+
+Secção de Transportes;
+
+Secção de Exames e Inspecções.
+
+b) Direcção de Viação do Porto, com: Secretaria;
+
+Secção de Transportes;
+
+Secção de Exames e Inspecções.
+
+c) Direcção de Viação de Coimbra, com:
+
+Secretaria;
+
+Secção Técnica.
+
+d) Direcção de Viação de Évora, com:
+
+Secretaria;
+
+Secção Técnica.
+
+e) Direcção de Viação da Horta, anexada a uma Direcção dos Serviços de Engenharia do Minis tério das Obras Públicas.
+
+E) Secções externas do serviço ferroviário mo
+
+Porto, Coimbra, Entroncamento, Lisboa e Barreiro.
+
+F) Polícia de Viação e Trânsito, com:
+
+Comando, com sede em Lisboa; |

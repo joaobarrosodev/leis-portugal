@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24857-1935-467990
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24857-1935-467990
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00500/00230023.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:18:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 49e286fb4173f9c0f1ce1d3aa0607bed9d181205cee2e6e74c2d62dde9e4ddae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:18:50Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24857
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00500/00230023.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00500/00230023.pdf)
+
+Considêrando que o decreto n.º 11:058, de 11 de Setembro de 1925, não estabeleceu a composição do conselho administrativo por êle criado, e que êste, por razões que se desconhecem, tem processado apenas despesas de material, não obstante o disposto no artigo 35.º do regulamento orgânico dos serviços da administração naval, aprovado pelo decreto n.º 3:892, de 2 de Março de 1918;
+
+Considerando que posteriormente os postos semafóricos transitaram da Administração Geral dos Correios e Telégrafos para o Ministério da Marinha, não se tendo estabelecido a quom caberia o processamento das respeetivas despesas;
+
+Convindo regularizar a administração dos estabelecimentos dependentes da Direcção dos Serviços de Electricidade -e Comunicações, alheios à Administração Central da Marinha, dando-lhe a unidade requerida e respeitando-se a doutrina da citada disposição do regulamento orgânico dos serviços da administração naval;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta o seguinte:
+
+Artigo 1.º O conselho administrativo dos postos radiotelegráticos costeiros da marinha tem a seguinte composição: presidente, o director dos serviços de electricidade e comunicações ; vogal, o sub-director dos mesmos serviços ; secretário-tesoureiro, um primeiro ou segundo tenente da administração naval.
+
+Art. 2.º O conselho administrativo de que trata o ar-, tigo anterior liquida e paga as despesas da oficina e depósito do material radiotelegráfico e as dos postos radiotelegráficos, radiogoniométricos e semafóricos.
+
+Art. 3.º Para pagar ao pessoal em serviço em localidades fora de Lisboa, o referido conselho administrativo transferirá os vencimentos por intermédio da 6.º Repartição da Direcção Geral da Contabilidade Pública, mas, não sendo isso possível, dará cumprimento ao disposto nos decretos n.º 14:411, de 11 de Outabro do 1927, e 15:594, de 20 de Junho de 1928.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços de Govêrno da República, 7 de Janeiro de 1935. — Antóxio Oscar DE FRAGoso CARMONA — Anibal de Mesquita Guimardis.

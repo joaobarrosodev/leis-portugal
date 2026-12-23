@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3775-1923-379517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3775-1923-379517
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f298b73bb225e4d10f722ea95eff046314f816d2c56b9f93f247736521a36a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:42Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf)
+
+Tendó a Liga Maritima de Seguros, sociedade mútua de seguros, com sede em Lisboa, requerido autorização para modificar o artigo 3.º dos seus estatutos, aprovados por portaria de 24 de Abril de 1914: manda 0 Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer do Conselho de Seguros, aprovar a modificação pedida, devendo o mencionado artigo 3.º ficar assim redigido:
+
+O objecto exclusivo da sociedade é assegurar a assistência clínica, os medicamentos e as indemnizações e pensões consignadas no decreto com fôrça de lei n.º 5:637, de 10 de Maio de 1919, ou de qualquer lei posterior que o modifique, sempre que seja vítima dum desastre no trabalho produzido durante o exercício profissional e em virtude dêsse serviço, ao pessoal matriculado a bordo dos navios ou de qualquer embarcação e ao empregado no serviço de carga, descarga e estiva a bordo, e a todo O pessoal, qualquer que seja a sua categoria, ao serviço dos sócios.
+
+O processo fica arquivado na Direcção dos Serviços de Desastres o das Sociedades Mútnas, devendo ser-enviado a esta Direcção o traslado da escritura.
+
+Paços do Govêrno da República, 28 de Setembro de aê O Ministro do Trabalho, Alberto da Cunha Rocha araiva.
+
+IONAL DE LISBOA «>!

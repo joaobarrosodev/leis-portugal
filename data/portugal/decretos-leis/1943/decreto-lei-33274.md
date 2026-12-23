@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33274-1943-405970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33274-1943-405970
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/25601/08180819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 00228e6e509a979df624f391063e926c7b432c63ee329e10e54a1c05778ed207
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -97,18 +100,64 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:54Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33274
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25601/08180819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25601/08180819.pdf)
+
+Considerando que é evidente à vantugem do proporcionar aos estabelecimentos e centros de investigação científica à colheita e apuramento de elementos necessárips no estudo da sua especialidade, utilizando para êsse fim, e sempre que seja possível, à organização e ox meios de que dispõe o Instituto Nacional de Estatística;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e ea promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Anexos no Instituto Nucional de Estutística poderão ser erindos centros de estudo especializados,
+
+Art. 2.º Aos centros de estudo compete:
+
+1.º Aproveitar em trabalhos de investigação sistemática os dados recolhidos pelo Instituto;
+
+2.º Assegurar a cooperação entre o Institulo e os centros universitários e estabelecimentos «le investigação científica, nacionais e estrangeiros;
+
+3.º” Propor ao Instituto tudo o que, para a prossecução «los trabalhos mencionados hos números anterio- res, se lhes afigure conveniente em relação aos serviços àquele confiados;
+
+4.º Organizar, com a colaboração do Instituto, inquéritos, pesquisas ou investiguções especiais necessários à realização dos seus fins;
+
+5.º Realizar quaisquer outros estudos ou trabalhos de que sejam incumbidos pelo Govêrno;
+
+6.º Publicar os trabalhos realizados nos termos dos n.º” 1.º e 2.º dêste artigo, bem como outros de reconhecido interêsse.
+
+Árt. 8.º Os centros de estudo serão criados por portaria do Ministro das Finanças, ouvido o da Educação Nacional, nela se definindo a sua constituição e regras especiais de funcionamento.
+
+Art. 4.º Os centros de estudo serão constituídos por individualidades de reconhecido relêvo e competência no campo da investigação que lhes fôr confiado e, de modo especial, por professores do ensino superior das especialidades respectivas, e dêles fará sempre parte o director do Instituto.
+
+§ único. Os centros de estudo poderão ter delegaçõos universitárias, chefiadas pelos professores à que se refere o corpo dêste artigo. “
+
+Art. 5.º O Instituto Nacional de Estatística prestará aos centros de estudo a colaboração que lhes seja necessária, quer pelo fornecimento de dados estatísticos ou bibliográficos, quer por apuramentos ou indagações estatísticas especiais que se mostrem convenientes, quer ainda pela cooperação técnica do serviço de estudos criado por êste decreto-lei.
+
+Art. 6.º É criado no Instituto Nacional de Estatística um serviço de estudos directamente subordinado ao seu director, o qual será constituído por técnicos estutísticos dliplomados com curso superior em -que se professem cudeiras de estatística ou matemática e pelo denis pessoal julgado indispensável.
+
+§ 1.º O recrutamento do pessoal do serviço de estudos será feito por contrato.
+
+§ 2.º O pagamento do mesmo pessoal será feito por fôrça das verbas inscritas no orçamento para tal fim, não podendo o vencimento dos técnicos estatísticos sev superior ao de chefe de secção.
+
+Art. 7.º Para assegurar todo o expediente relativo uos centros de estudo, cuidar da administração las respectivas verbas, exarar as actas e coadjuvar o director do Instituto em tudo o que lhes diga respeito, é criado o lugar de secretário dos centros de estudo.
+
+§ único. O secretário dos centros de estudo terá n categoria e o vencimento de chefe de repartição, sendo o respectivo lugar provido por livre escolha do Ministro das Finanças de entre os diplomados com curso superior.
+
+Art. 8.º São suprimidas as comissões técnicas a que se refere a base vItr da lei n.º 1:911, de 23 de Maio de 1935.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro ue 1943, — AnTÓNIO Óscar DE FraGoso CaraoNA — António de Oliveira Salazar — Mário Pais de Sousa -— Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettenconrt — L'ranciísco José Vicira Machado — Mário de Figueiredo — Rafacl da Silva Neves Duque. ' .

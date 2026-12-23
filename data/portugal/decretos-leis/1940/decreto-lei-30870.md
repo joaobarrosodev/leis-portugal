@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30870-1940-201430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30870-1940-201430
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/26300/12981298.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f435d2b4d1b07caf4bedaff4b44da863343b9aca4e3a9f38152fa45adfff5df2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:36Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30870
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26300/12981298.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26300/12981298.pdf)
+
+O momento anormal que vivemos, resultante do estado de guerra na Europa, aconselha a dispensar certas formalidades e a facilitar outras com vista a permitir, consoante as necessidades da ocasião, o aproveitamento indistinto, no comércio marítimo e na pesca, de alguns navios, desde que reúnam as indispensáveis condições para poderem ser empregados numa ou noutra dessas actividades.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O Ministro da Marinha pode promover que os navios de pesca sejam utilizados no comércio marítimo e os de comércio marítimo na pesca, onvidos o respectivo Grémio de Armadores, a Junta Nacional da Marinha Mercante e a Direcção da Marinha Mercante.
+
+§ único. O despacho ministerial será suficiente, sem necessidade de mais formalidades, para inscrição dos armadores na Direcção da Marinha Mercante e na Junta Nacional da Marinha Mercante, se se tratar de navios de pesca, ou no respectivo Grémio de Armadores, se se tratar de navios de comércio.
+
+Art. 2.º Efectuada à inscrição, nos termos do § único do artigo anterior, poderão as capitanias dos portos fazer apostila no registo de propriedade dos navios de pesca ou dos navios de comércio, da qual resulte a possibilidade da sua exploração no comércio marítimo ou na pesca. ' ' . § único. Igual apostila poderá ser feita na matrícula dos mesmos navios na Conservatória do Registo Comercial.
+
+Art. 3.º Os navios de pesca, antes de empreenderem qualquer viagem de comércio marítimo, deverão ser providos dos meios de salvação regulamentares prescritos para navios de comércio.
+
+Art. 4.º As cotizações legais para a Junta Nacional da Marinha Mercante e para o respectivo Grémio de Armadores dos navios a que se refere êste diploma respeitarão apenas ao tempo em que os mesmos forem utilizados no comércio marítimo ou na pesca.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Novembro de 1940.-— AxTÓNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário País. de Sousa— Ádriano País da. Stlva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt— Dumte Pa checo — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Stlva Neves Duque.

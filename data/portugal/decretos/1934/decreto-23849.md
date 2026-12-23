@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23849-1934-463600
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23849-1934-463600
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11200/06150615.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:09:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1b366c48e1b6f6ed4c02478aa7ee8e9c5747250ac58620ed0d96a5478a30743
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:09:04Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23849
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11200/06150615.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11200/06150615.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896.é aprovado o quadro do pessoal da Misericórdia da vila do Barreiro, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte :
+
+Imédico ............. 600800 l enfermeiro. ......ccc.c.. 300800 1 serviçal de cozinha +. +... .... 600800 lservento. ....cccccce. 600800 1 cobrador: do cotas, percentagem de 15 por cento da receita por êle cobrada. . . 2... 0... 0... 1.200$00 Publique-se e enmpra-se como nêle se -eontém.
+
+Paços do Govêrno da República, 15 de Maio de 1934. — António .Ô SCAR DE FRrAgosO CARMONA — Antonino Raúl da Mata Gomes Pereira.

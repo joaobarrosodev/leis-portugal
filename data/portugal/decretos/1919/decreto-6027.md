@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6027-1919-360886
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6027-1919-360886
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/16200/18851886.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bfe44c1c8816dea92178247250ad3ba38ec53ff95133ec6e66ab4a60cd0907ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:50Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18851886.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18851886.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, é nos termos do artigo 104.º da lei de 20 de Abril de 1911: bei por bem decretar que sejam cedidos, a título definitivo, à Junta de Freguesia de S. Gregório da Fanadia, concelho das Caldas da Rainha, distrito de Leiria, 164 metros quadrados de terreno contíguo ao cemitério paroquial, o onde esteve edificado um templo que ardeu em 1915, a fim de ser ampliado o referido cemitério, mediante a indemnização total, para os cfeitos do citado artigo, de 814 por cada metro quadrado, importância que será paga à comissão delegada da Comissão Central de Execução da Lei da Separação. naquele concelho, no acto da entrega à entidado cessionária do terreno, que será devidamente demarcado sob a fiscalização da comissão concelhia.
+
+Paços do Govêrno da República, 1ô de Agosto de 1919... João po Canto E CasTRO SILVA ANTUNES — Artur Alberto Camacho Lopes Cardoso.

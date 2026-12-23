@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1464-1915-285716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1464-1915-285716
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/06300/02870288.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f57eca5f3177628c238ed348c634798d021041859a8ab19e657667c921f55f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:27Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1464
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02870288.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02870288.pdf)
+
+Tendo o decreto de 13 de Março de 1914 igualado o padrão dos galões distintivos dos postos dos oficiais da armada ao dos oficiais do exéreito, e sendo de toda a conveniência tornar extensivo aos oficiais inferiores do corpo do marinheiros a mesma norma, adoptando o padrão do galão quo é usado pelo dos oficiais inforiores do exército; sendo também vantajoso introduzir pequenas modificações no plano de uniformes aprovado por de: ereto de 9 do Março de 1912, por represcutat manifosta e meme economia para as praças do estado menor do corpo de marinheiros :
+
+Ilei por bem, soh proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º Os galões distintivos dos oficinis inferioros do corpo de marinheiros da armada, tem a mesma dis» posição e padrão dos dos oficiais inferiores do exército, a sabor: largura 09,010, distância centro galões 0m,004.
+
+Art. 2.º | extensivo a todos os oficiais inferiores do corpo de marinheiros, o uso do francaleto de sêda preta no boné, igual ao que foi mindado adoptar para os sargentos ajudantes, por decreto de 6 de Abril de 1914.
+
+Art. 3.º Os botões dos uniformes dos sargentos ajudantes do corpo de marinheiros são do padrão adoptado para os oficiais de marinha.
+
+Art. 4.º (transitório). Os galões e botões do actual padrão continuam a ser permitidos até que pelo seu uso carecam de ser substituídos, não podendo êste prazo exceder cinco anos.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Dado nos Paços. do Govêrno da República, e publicado em 30 de Março de 1915: — Manuel de Arriaga — José. Joaquim Xavier de Brito.

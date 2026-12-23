@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/149-1914-664091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/149-1914-664091
+  content_url: https://files.diariodarepublica.pt/1s/1914/04/06000/02330234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ddd7b194697c6706a3b127e6533c99dc7938e472b4f1357aa1f6c8fb8e44b07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:29Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 149
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06000/02330234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06000/02330234.pdf)
+
+Considerando de necessidade ihadiável a construção dum edifício destinado à instalação duma Escola Central do Ensino Primário, no Bairro de Alcântara, que pela sua grando e sempre crescente população terá de servir para cêrca de quinhontas crianças em idade escolar ;
+
+Considerando que naquele bairro o único local que reúne todas as condições exigidas se encontra na propriedade denominada Tapada da Ajuda;
+
+Considerando que a referida Tapada da Ajuda é, hoje, propriedade do Instituto Superior de Agronomia, nos termos do decreto, com fôrça de lei, do 12 de Dezembro de 1910;
+
+Considerando que o Conselho Escolar dêste estabelecimento de ensino concordou na cedência do terreno necessário para a construção da escola primária por não trazer prejuízo ao ensino, às instalações e às culturas do Instituto e atendendo ao fim a que é destinado e que virá remeter A reta trate a atestar os progressos do ensino primário em Portugal o Manda. o Governo da República Portuguesa que o Con- -* selho Escolar do Instituto Superior de Agronomia seja.
+
+autorizado a ceder da sua propriedade a Tapada da Ajuda uma faixa de terreno de forma rectangular, confinando ao sul com a Rua da Tapada, a partir da horta e casa de habitação do antigo almoxarife, numa extensão de 80 metros de frente, aproximadamente, e com uma superfício
+
+Prá de cêrca de 5:000 a 5:500 metros quadrados, destinada à construção do edifício para a instalação da Escola Central de Ensino Primário, do Bairro de Alcântara, devendo o mesmo Conselho Escolar dar posse do mencionado terreno à Repartição de Instrução Primária e Normal.
+
+Dada nos Paços do Govêrno da República, e publicada em 20 de Abril de 1914.==0 Ministro de Instrução Pública, José de Matos Sobral Cid..
+
+SP PIPA VA PÇ PÃO A A gra

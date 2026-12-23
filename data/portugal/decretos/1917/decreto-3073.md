@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3073-1917-270256
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3073-1917-270256
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05300/02230224.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6ac9f86fdca200ba6bd5cbdf151ef45b24283d2828dc424285ec95682a98b35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:55Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3073
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05300/02230224.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05300/02230224.pdf)
+
+Tornando-se necessário determinar qual a constituição dos conselhos administrativos dos estabelecimentos agrícolas e pecuários com administração autónoma, e usando da autorização concedida no artigo 302.º da lei n.º 26, de 9 de Julho de 1913: hei por bem, sob proposta do Ministro do Fomento, decretar o seguinte:
+
+Artigo único. O artigo 41.º do regulamento administrativo e fiscal das Direcções dos Serviços Agricolas e Pecuários, aprovadu pelo decreto n.º 612, de 13 de Junho de 1914, é substituído pelo seguinte:
+
+Em todos os estabelecimentos agricolas ou pecuários, com administração autónoma, haverá sempre um conselho administrativo, composto de cinco ou três membros, conforme a importância do estabelecimento.
+
+§ 1.º Os conselhos administrativos dos estabelecimentos agricolas serão constituídos, cada um, pelo seu director, que será o presidente, e por dois vogais, que serão o delegado agricola distrital e um representante de sindicato agrícola local, se o houver, ou um lavrador da localidade; por mais o delegado de pecuária do distrito e um lavrador ou proprietário rural da localidade, se o conselho fôr de cinco membros.
+
+Os conselhos administrativos dos estabelecimentos pecuários serão constituídos, eada um, pelo seu director, que será q presidente, e por dois vogais, que serão o delegado de pecuária distrital e um membro do sindicato . agrícola local, se o houver, ou um criador da localidade, e por mais o delegado agrícola distrital e um criador ou. proprietário da localidade, se o conselho fôr de cinco membros.
+
+§ 2.º No estabelecimento em que o seu director efectivo seja o delegado agrícola ou o delegado de pecuária, distritais, e em que o número de vogais do conselho seja apenas de três, será nomeado vogal interino um outro agricultor ou criador.
+
+§ 3.º Se as conveniências de serviço não permitirem quo os delegados agrícolas ou de pecuária distritais facam parte dêstes conselhos, serão substituídos por agricultores ou criadores das proximidades dos estabelecimentos a que respeitam os conselhos administrativos.
+
+O Ministro do Fomento assim o tenha entendido e faça. executar. Paços do Governo da República, 5 de Abril de 1917. — BeRxARDINO MACHADO — Francisco José Fernandes Costa.

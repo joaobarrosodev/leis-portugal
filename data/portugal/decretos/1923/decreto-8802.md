@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8802-1923-341220
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8802-1923-341220
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/09300/04880489.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f1a0e97982f83f1b0cf0a0364de07cccc760dbb4bdc803ca8af4a43bb059072
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:08Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8802
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09300/04880489.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09300/04880489.pdf)
+
+Considerando que, pelo deereto n.º 7:249, publicado no Diário do Govêrno n.º 18, 1.º sórie, de 26 de Janoiro de 1921, foram cedidos à Junta da Freguesia do Vila Cha, concelho de Vila do Condo, distrito do Pórto, a antiga residôncia paroquial e passal da mesma freguesia, para construção das escolas primárias de ambos os se-X05;
+
+Considerondo que a Junta de Freguesia cessionária, tenco paso à indemnização pecuniária arbitrada pelo reforido decreio e construido, dentro do prazo assinado, os saltos escolares onde já funcionam as aulas, resolveu dou: ao listrdo, por intermédio do Ministório da Instracão Pública, não só os prédios que adquiriu por cedência, mas tómbôm as construções escolares que levou a efoiio; e .
+
+4 tendendo a que, tanto o Ministério da Instrução Páblica como q Junta de Freguesia estão de acôrdo nesta doa ão, como se mestra do respeetivo processo ;
+
+Sob proposta do Ministro da Justiça e dos Cultos e oqurida a - Comissão Central de Execução da Lei da Separação:
+
+Eei por bem decretar que seja autorizada a Junta da Freguesia de Vila Chã, concelho de Vila do Conde, distrito do Pôrto, a fazer doação ao Estado, por intermédio do Ministério da Instrução Pública, que ficará com todos os direitos e obrigações pertencentes à Junta da Fregue-“sig doadora, a antiga residência e passal da mesma freguesia, que lhe foram cedidas pelo decreto n.º 7:249, publicado no Diário do Govêrno n.º 18, 1.º série, de 26 do Janeiro de 1921, com todas as construções já feitas no terreno do róferido passal. |
+
+Paços do Govêrno de República, 4 de Maio de 1928.-— ANTÔNIO José DE ALMEIDA — António Abranches Ferrão.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10256-1924-559828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10256-1924-559828
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25000/16311631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:56:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59c37fe27d1778137c24738674f054c77a3556a236e9c2a2b522648e40decf0b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:56:28Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10256
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25000/16311631.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25000/16311631.pdf)
+
+Sob proposta do Ministro das Finanças, com fandamento na alínea d) do artigo 2.º da lei n.º 1:663, de 30 de Agosto de 1924: hei por bem, tendo ouvido o Conselho do Ministros, decretar o seguinte:
+
+E aberto no Ministério das Finanças, c a seu favor, um crédito especial da quantia de 308.000$, devendo esta importância reforçar a verba de 916.085$54 des-* crita no capítulo 18.º, artigo 85.º, do orçamento do mesmo Ministério para o transacto ano económico de 1923-1924, e destinada ao pagamento de pensões a empregados aposentados, reformados e de reserva, a fim de poder ser efectuado o pagamento de melhorias de pensões respeitantos ao aludido ano económico a que, nos termos da lei n.º 1:423, de 24 de Maio de 1923, tâm direito as praças da guarda fiscal reformadas posteriormente a 30 de Junho de 1887.
+
+sto decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior, o Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 6 de Novembro de 1924. — ManveL Terxerra Gomes — Alfredo Rodrigues Gaspar — João Catanho de Meneses — DanielJosé Rodrigues — Ernesto Maria Vieira da Rocha— Fernando Augusto Pereira da Silva-— Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro-—Alvaro António de Bulhão Puto— António de Abranches, Ferrão — Rodolfo Xavier da Silva— António Alberto Tórres Garcia.

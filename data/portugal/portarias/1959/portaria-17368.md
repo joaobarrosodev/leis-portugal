@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17368-1959-429599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17368-1959-429599
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/22000/11691169.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca2da49e1372fbdc787a6228c50390cf9b17aba5fe84775f4d109b0beb58048c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:40Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17368
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/22000/11691169.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/22000/11691169.pdf)
+
+A experiência tem demonstrado que a exigência do 1.º cielo liceal, ou habilitações equivalentes, como condição de ingresso no curso de auxiliares de enfermagem da Cruz Vermelha Portuguesa tem contribuído | - para a falta de pessoal especializado em enfermagem, porque muitas das interessadas em possuir tal curso não têm aquelas habilitações. '
+
+Sem prejuízo de uma adequada preparação técnica, urge, por isso, corrigir esta situação, não só como meio de se atenuar à actual falta de pessoal de enfermagem, “mas também como forma de se poder dispor do pessoal necessário para entrada em funcionamento, num futuro próximo, do hospital da Cruz Vermelha Portuguesa, já em construção.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e da Saúde e Assistência, aditar ao artigo 20.º do regulamento aprovado pela “ Portaria n.º 16232, de 28 de Março de 1957, o se-“guinte:
+
+. 8 único. Não havendo candidatas com as habilitações exigidas na alínea d) em número suficiente para preencher as vagas fixadas para o curso de auxiliares de enfermagem, poderão excepcionalmente ser admitidas, até 1 de Setembro de 1962, as candidatas habilitadas com o exame da 4.º classe, comprovado documentalmente, desde que satisfaçam a um exame de admissão efectuado na Escola da Cruz Vermelha Portuguesa, segundo programa aprovado pela comissão superior da referida Escola.
+
+Presidência do Conselho e Ministério da Saúde e Assistência, 24 de Setembro de 1959. — O Ministro da Defesa Nacional, Júlio Carlos Alves Dias Botelho Moniz. — O Ministro da Saúde e Assistência, Henrique de Miranda Vasconcelos Martins de Carvalho.

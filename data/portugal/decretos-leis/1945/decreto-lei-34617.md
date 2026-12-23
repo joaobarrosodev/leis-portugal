@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34617-1945-527996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34617-1945-527996
+  content_url: https://files.diariodarepublica.pt/1s/1945/05/10800/04190419.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:19:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e75e99491975eb487014ab6e03027719de91f1a27a0ad2df643870536c62968
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:07Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34617
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10800/04190419.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10800/04190419.pdf)
+
+À crescente importância que tem assumido o problema do abastecimento de lenhas, em consequência da escassez de carvões, e designadamente o seu reflexo na economia dos transportes suficientemente justificam a necessidade de reforçar a estrutura dos serviços que têm a seu cargo as requisições e que, até aqui, têm funcionado no quadro do Grémio dos Exportadores de Madeiras.
+
+Considera-se indispensável, no aspecto da eficiência da acção a desenvolver, atribuir o exercício daquelas funções a um serviço autónomo, dotado dos meios de actuar em ordem à realização da sua finalidade.
+
+Nestes termos, e usando da faculdade conferida pela . 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado, na dependência do Ministério da Economia, o Serviço de Requisição de Lenhas, com carácter transitório, funcionamento autónomo e autonomia administrativa e financeira, através do qual se efectuarão as requisições de lenhas e madeiras e para onde transitarão as atribuições conferidas ao Grémio dos Exportadores de Madeiras pelo decreto-lei n.º 32:271, de 19 de Setembro de 1942, e legislação complementar.
+
+§ único. São transferidos para o novo serviço todos os arquivos de requisições existentes no Grémio e relativos a assuntos da sua competência.
+
+Art. 2.º A direcção do Serviço de Requisição de Lenhas será assegurada por um director da livre nomeação do Ministro da Economia.
+
+§ único. O director terá dois adjuntos, nomeados pelo Ministro da Economia, sendo um proposto pela Direcção Geral dos Serviços Florestais e Aqúícolas e o outro indicado pelo Ministro das Obras Públicas e Comunicações, em representação das emprêsas ferroviárias.
+
+Árt. 3.º O pessoal para a execução dos serviços será constituído pelos empregados indispensáveis, cujo número e categorias o Ministro da Economia fixará por despacho.
+
+Art. 4.º Os empregados a que se refere o artigo anterior serão admitidos por contrato pelo director do Serviço, precedendo proposta aprovada pelo Ministro da Economia, podendo nestas condições transitar desde já para o novo organismo o pessoal que no Grémio dos Exportadores de Madeiras esteja executando trabalho que passe a ser da competência do Serviço. |
+
+Art. 5.º Os vencimentos do pessoal do Serviço serão fixados por despacho do Ministro da Economia, em conformidade com as regras estabelecidas no decreto-lei n.º 26:115, de 23 de Novembro de 1935.
+
+§ 1.º O director e os adjuntos terão vencimento ou . gratificação, conforme ocuparem ou não outro lugar nos quadros do Estado, corpos administrativos, pessoas colectivas de utilidade pública administrativa, organismos corporativos ou de coordenação económica.
+
+§ 2.º As gratificações são acumuláveis. com as remunerações que os nomeados percebam pelo exercício de outras funções, mas estão sujeitas aos limites fixado no decreto-lei n.º 26:115. |
+
+Art. 6.º Os diplomas de nomeação do director, dos adjuntos e do mais pessoal do Serviço não estão sujeitos ao visto do Tribunal de Contas. O pessoal contratado, mesmo que transite do Grémio dos Exportadores de Madeiras, terá no Serviço um vínculo precário, podendo, em qualquer data, ser rescindidos os contratos, por simples despacho do director, quando os admitidos não desejem conservar-se ao serviço ou não mostrem possuir os requisitos exigíveis para o bom desempenho das funções que lhes forem cometidas.
+
+Art. 7.º O Serviço não poderá realizar qualquer despesa que não esteja devidamente orçamentada, sendo o orçamento anual aprovado pelo Ministro da Economia e enviado ao Tribunal de Contas dentro dos trinta dias seguintes, o mesmo se observando em relação aos orçamentos suplementares.
+
+§ único. O Serviço prestará anualmente contas ao Tribunal de Contas. *
+
+Art. 8.º Constitue receita do Serviço de Requisição de Lenhas o produto da taxa de 1$ por tonelada sôbre os fornecimentos de lenhas e toros e que estava sendo cobrada pelo Grémio dos Exportadores de Madeiras.
+
+Art. 9.º Os fornecedores a que se refere o § 1.º do artigo 1.º do decreto n.º 32:271 passam a estar inscritos no Serviço de Requisição de Lenhas e sujeitos à sua disciplina.
+
+Art. 10.º O regime de requisição de lenhas e madeiras criado pelo presente diploma entrará em vigor quando fôr determinado por despacho do Ministro da Economia, devendo até lá prosseguir o Grémio dos Exportadores de Madeiras no desempenho dessa missão.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Maio de 1945. — AnTÓNIO ÓscAaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferrewra — João Punto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

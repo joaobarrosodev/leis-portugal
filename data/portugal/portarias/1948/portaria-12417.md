@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12417-1948-389177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12417-1948-389177
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/12600/04810481.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:57:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6507a95238b8a5222f82ae68b42c269bef15962d46a1e26eb4ecea7cf0f05a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:57:35Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12417
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/12600/04810481.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/12600/04810481.pdf)
+
+Tendo em vista o disposto no airtigo 1.º do decreto-
+
+Jei n.º 31:564, de 10 de Outubro de 1941, e no artigo
+
+5.º do decreto-lei n.º 32:086, de 15 de Junho de 1942
+
+ImpRENSA NaoIONAL DE LISBOA (redacção do decreto-lei n.º 36:104, de 18 de Janeiro de 1947):
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Fica livre em todo o País o comércio e trânsito do carvão vegetal, quaisquer que sejam as quantidades e os meios de transportes.
+
+2.º Ficam revogadas as tabelas de preços actualmente em vigor e restabelecida a liberdade de fixação de precos para o carvão vegetal.
+
+3.º O disposto nos números anteriores entender-se-á sem prejuízo do que se contém nas leis que regem para os crimes de açambarcamento e de especulação.
+
+4.º A presente portaria entra em vigor no dia 1 de Junho do ano corrente.
+
+Ministério da Economia, 1 de Junho de 1948. — O Subsecretário de Estado do Comércio e Indústria, José Augusto Correia de Barros.
+
+Despacho
+
+Convindo alargar a todo o País as disposições constantes do despacho n.º 46/48, acerca da batata produzida no distrito de Setúbal, determina-se o seguinte:
+
+1.º Nenhuma batata de produção nacional poderá ser vendida senão por intermédio ou com conhecimento dos grémios da lavoura dos respectivos concelhos, que passarão para cada remessa documento comprovativo de que a transacção foi realizada nessas condições.
+
+2.º A Junta Nacional das Frutas só procederá à verificação e selagem dos lotes destinados ao abastecimento das cidades de Lisboa e Porto quando se encontrem nas condições do número anterior.
+
+Ministério da Economia, 26 de Maio de 1948.—.0 -Subsecretário de Estado do Comércio e Indústria, José Augusto Correia de Barros.

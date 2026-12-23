@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/948-1914-488811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/948-1914-488811
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18700/09470947.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c6dec208cb47d7fb830ed34efbde71ba97a88b895ee72b6ab6bb54b54166c9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:03Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 948
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18700/09470947.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18700/09470947.pdf)
+
+Atendendo à anormalidade das circunstâncias resultantes da actual guerra europeia e tornando-se indispensável assegurar o abastecimento de géneros de primeira necessidade: hei por bem, sob proposta do Ministro das Finanças, de acôrdo com o parecer do Conselho de Ministros, e usando da faculdade concedida ao Govêrno pela lei n.º 271, de 8 de Agosto último, decretar o seguinte:
+
+Artigo 1.º É prolbida a reexportação, do continente da República, ilhas adjacentes e províncias ultramarinas, para o estrangeiro, de arroz, açúcar, bacalhau, cereais, legumes e medicamentos.
+
+Art. 2.º O presente decreto entra em execução desde a data em que fôr publicado.
+
+Os Ministros de todas as repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 14 de Outubro de 1914.== Manuel de Arriaga=-Bernardino Machado == Eduardo Augusto de Sousa Monteiro== António dos Santos Lucas= António Júlio da Costa Pereira de Eça== Augusto Eduardo Neuparth= À. Freire de Andrade== João Maria de Almeida Lima Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid.

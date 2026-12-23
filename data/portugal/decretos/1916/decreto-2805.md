@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2805-1916-258312
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2805-1916-258312
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23800/10601060.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc1a889e518a655a17b0ba011277d3cdff143bc0f2d3f23ce1cf4bf5c9daf5cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:49Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10601060.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10601060.pdf)
+
+Tendo em atenção o que propôs o governador geral de Angola sôbre a necessidade da criação de dois lugares de professores de ensino primário em Cabinda e Landana;
+
+Ouvido o Conselho de Ministros e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob: proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º São criados dois lugares de professor de ensino primário na colónia de Angola, distrito do Congo, sendo um em Cabinda e outro em Landana, com os voncimentos de 3505 anuais.
+
+S único. Se os lugares a que êste artigo se refere forem exercidos pelos funcionários mencionados no § único do artigo 7.º do decreto com fôrça de lei, de 17 de Agosto de 1912, serio estes abonados apenas da gratificação estipulada no mesmo decreto.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das: Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Novembro de 1916. -— BesNaRDINO MACHADO — António José de Almeida. cana iptmanm

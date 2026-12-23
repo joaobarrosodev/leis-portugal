@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29771-1939-202249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29771-1939-202249
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/16900/07560757.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 82cece34d15627eba800e29d4c4ba4ea1a739ca81af9e60628654e706ea6c76a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:29Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29771
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/16900/07560757.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/16900/07560757.pdf)
+
+Sendo manifesta a conveniência de aplicar aos territórios do nosso Império Colonial o disposto no decreto-“lei n.º 25:461, de à de Junho de 1935, que instituiu os exames de admissão aos liceus ;
+
+Devendo, porém, na aplicação do mesmo decreto ter-se em vista as condições particulares das colónias, como se estabelece no artigo 91.º da Carta Orgânica do Império Colonial Português ;
+
+Nos termo: do mesmo artigo e usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º ido seu artigo 80.º, o seguinte:
+
+Artigo único. Será publicado e pôsto em vigor nas colónias de Augola, Cabo Verde, Estado da Índia, Macau e Moçambique o decreto-lei n.º 25:461, de 5 de Junho de 1935, com o modêlo anexo, devendo observar-se na sua aplicação as normas seguintes:
+
+1.º Os exames de admissão aos liceus realizar-se-ão imediatamente a seguir aos exames liceais, devendo os candidatos requerê-los no prazo fixado pelo governador da colónia e de duração não inferior a quinze dias ;
+
+2: Nas colónias em que houver mais de um Jiceu o respectivo governador determinará em portaria a zona de influência de cada um dêles para o efeito de fixar em qual devem ser requeridos os exames de admissão aos liceus e prestadas as competentes provas ;
+
+3.º Os prazos constantes do referido decreto-lei n.º 25:461 serão adaptados ao ano escolar de cada colónia conforme fôr determinado em portaria pelo respectivo governador ;
+
+4.º As quantias constantes do mesmo decreto e expressas em escudos serão convertidas em moeda local, ao câmbio do dia anterior, nas colónias em que vigorar moeda diferente da da metrópole;
+
+2.º Os pontos a que se refere o artigo 6.º do citado decreto serão organizados e fornecidos pelo Ministério idas Colónias, devendo os reitores dos liceus requisitá-
+
+-los com quatro meses de antecedência, por intermédio do govêrno da colónia, indicando a data da realização dos exames. No caso de os pontos não chegarem à colónia até um mês antes da realização dos exames, cn eee are e eee mem em eee serão os mesmos organizados por uma comissão composta por dois professores do ensino liceal e um professor do ensino primário, nomeados em portaria pelo respectivo governador;
+
+6.º As provas dos exames de admissão aos liceus serio julgadas e classificadas em conformidade com as normas de julgamento que acompanharem os pontos referidos na regra anterior;
+
+7.º Eliminar-se-á o artigo 13.º;
+
+8.º No § único do: artigo 6.º serão suprimidas as palavras «a partir do ano lectivo de 1936-1937» ;
+
+9.2 A resolução dos casos omissos competirá ao Ministro das Colónias, ouvido o respectivo governador.”
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» das colónias de Angola, Cabo Verde, Estado da Índia, Macau e Moçambique.
+
+Paços do Govêrno da República, 21 de Julho de 1939. — Anróxio pE Orrverra SaLazar — Manuel Rodrigues Jênior.
+
+lmirBENSA NACIONAL DE LISBOA é

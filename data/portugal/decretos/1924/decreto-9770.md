@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9770-1924-544114
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9770-1924-544114
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12500/08030803.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 36b8ec976d3794c3370baf08b99bacf22629e4f0a4885d79823d2fb360d51cf4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:04Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9770
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12500/08030803.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12500/08030803.pdf)
+
+Tendo o Banco Regional do Sado, sociedade anónima de responsabilidade limitada, com sede em Setúbal, requerido autorização para a sua definitiva constituição, nos termos do artigo 18.º da lei de 3 de Abril de 1896;
+
+Examinado o projecto dos estatutos por que há-de re- ger-se o referido Banco;
+
+Satisfeito o disposto no decreto n.º 9:602, de 17 de Abril de 1924;
+
+E conformando-me com o parecer da Secção do Comércio do Conselho Superior do Comércio e Indústria:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, conceder a permissão requerida nas seguintes condições:
+
+O Banco adoptará os estatutos na conformidade do projecto que foi junto ao requerimento, porém com as seguintes alterações:
+
+No artigo 32.º devem ser substituídas as palavras «vinte acções» por «cem».
+
+No artigo 34.º, § 4.º, acrescentar no final do parágrafo as palavras «excopção feita aos valores imobiliários descritos nos balanços, como constituindo activo e passivo do Banco, para cuja alienação será sempre necessária a autorização da assemblea geral».
+
+O Banco fica inteiramente sujeito às disposições da carta de lei de 3 de Abril de 1896 e respectivo regulamento de 27 de Agosto do mesmo ano, como está preceituado no artigo 29.º do dito regulamento.
+
+O Banco enviará à Direcção Geral do Comércio e Indústria a cópia da escritura da constituição do Banco, dentro do prazo de quinze dias.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, à de Junho de 1924. — MAnvEL TEIXEIRA Gomes — Nuno Simões.

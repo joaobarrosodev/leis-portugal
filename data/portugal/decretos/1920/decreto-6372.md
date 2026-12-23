@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6372-1920-633310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6372-1920-633310
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/02100/01980198.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffab4c946b237d1d3cff25ff6a4e9895ec93250f8354a200bed645fa1b78575c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:39Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6372
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/02100/01980198.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/02100/01980198.pdf)
+
+Tendo a experiência demonstrado os inconvenientes que resultam das determinações expressas no decreto n.º 3:547, do 14 de Novembro de 1917, publicado na Ordem do Erército n.º 15, 1.º série, do mesmo ano, que criou o quadro privativo da Escola Militar : hei por bem, sob proposta do Ministro da Guerra, e em harmonia com o n.º 15.º do artigo 17.º do decreto n.º 5:787 4-0, que organiza a mesma escola, deerotar v seguinte:
+
+Artigo 1.º O pessoal necessário aos serviços do vigilância, limpeza e vários outros serviços escolares constituirá um destacamento, cujo efectivo será variável de ano para ano, conforme as necessidades da Escola o com próvia aprovação do Ministro da Guerra.
+
+Art. 2.º Os oficiais e sargentos constantes do quadro do destacamento, anexo a êsto decreto farão parte do pessoal permanento da Escola Militar, à qual terão passagem, sendo abatidos ao efectivo das unidades, As restantes praças serão consideradas em diligência na Escola, sendo fornecidas pelns unidades que o Ministério da Guerra determinar.
+
+Art. 3.º As praças reformadas cm serviço na Escola Militar estarão adidas para efeitos de disciplina, abonos e aquartelamento ao destacamento.
+
+Art. 4.º Os oficiais em servico no destacamento da Escola Militar perceberão os mesmos vencimentos que os oficiais da sua patente das unidados aquarteladas em Lisboa e conservarão todos os direitos e regalias dos oficiais arregimentados.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 27 de Janeiro de 1920. — AnTÓNIO José DE ALMEIDA — Helder Armando dos Santos Ribeiro.
+
+Quadro do destacamento da Escola Militar eau
+
+Desigonção E 3 Observações
+
+Comandante-capitão 4) De artilbyria de campanha, cavalaria ou infantaria.
+
+Subaltornos ...,..| 3/1 de artilharia de campanha,
+
+1 de cavalaria e 1 de infantaria.
+
+Primeiros sargentos. .. 3 | 1 de cavalaria e 2 deinfantaria. Segundos sargentos. . . | 26 | 3 de artilharia de campanha,
+
+. 9 de cavalaria e 14 de infantaria.
+
+Ferradores. . . .... fe
+
+Clarins e eornoteiros . = ) Variável com as exigências do Cabos... nr | serviço,
+
+Soldados. +... 0. |

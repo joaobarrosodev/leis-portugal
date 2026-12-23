@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37184-1948-369403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37184-1948-369403
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/27400/13021302.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f87e18d1c8a317487f726d164198a324be9189251e637661111bd145cf670dfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:20Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37184
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27400/13021302.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27400/13021302.pdf)
+
+Convindo introduzir no estatuto do Cofre de Previdência do Ministério das Finanças algumas alterações, cuja finalidade a obter é a de permitir mais ampla aplicação de capitais e o consequente aumento de rendimentos, revestindo-se, porém, as respectivas operações das necessárias cautelas ;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 26.º do estatuto do Cofre de Previdência do Ministério das Finanças, aprovado pelo Decreto-Lei n.º 14:558$, de 10 de Novembro de 1927, e alterado pelo Decreto n.º 33:668, de 24 de Maio de 1944, passa a ter a seguinte redacção :
+
+Os fundos do Cofre, à medida que sejam capitalizáveis, podem ser convertidos :
+
+1.º Até um terço, em casas de habitação para os associados, nos termos dos artigos 4.º, 5.º e 6.º do citado Decreto n.º 33:668.
+
+Quando este limite não seja atingido, pode a diferença ser empregada na aquisição de imóveis, sem pagamento de qualquer imposto, mediante prévia autorização do Ministro das Finanças.
+
+2.º E o restante em títulos da dívida pública e de empréstimos dos serviços autónomos do Estado. Art. 2.º Não poderão ser penhorados os capitais do Cofre de Previdência nem os bens em que os mesmos sejam invertidos, ficando uns e outros e seus respectivos rendimentos isentos de qualquer contribuição ou imposto.
+
+Art. 3.º A certidão da parte da acta contendo a deliberação da direcção autorizando a entrega do subsídio a que se refere o artigo 5.º do Decreto n.º 33:668, de 94 de Maio de 1944, e mencionando os beneficiários é título bastante para prova da transmissão do prédio que fizer parte do subsídio e para se efectuar o competente registo na respectiva conservatória do registo predial.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Novembro de 1948. — AntónIO Óscar DE FraGoso CarMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite-— Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Iima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

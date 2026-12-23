@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4827-1927-459201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4827-1927-459201
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/05000/03650366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93fab05b3b611c517c1ed76156bb5a9020b7137e4fbc1c60217f60a528d3d0c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:09Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4827
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05000/03650366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05000/03650366.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que, em virtude do disposto no n.º 4.º do artigo 31.º e artigo 94.º do de-. ereto com fôrça de lei n.º 5:786, de 10 de Maio de 1919, sejam abertos ao serviço público, a títalo precário, os postos telefônicos (cabines), estabelecidos nas estações telégrafo-postais de Furnas, Maia e Povoação, do distrito de Ponta Delgada, e que às suas conversações, bem como às conversações das cabines já existentes e autorizadas por portaria de 8 de Dezembro de 1925, sejam aplicadas as tarifas seguintes:
+
+Por cada período indivisível de três minutos
+
+De Ponta Delgada para, ou vice-versa:
+
+- Feteiras ou Capelas . ...... 2800
+
+Ribeira Grande ou Vila Franca . . 2850 Maia, Furnas ou Povoação . .... 3800
+
+De Feteiras. para, ou vice-versa:
+
+Capelas, Ribeira Grande ou Vila Franca 2850 Maisa, Furnas ou Povoação . ... 3850 De Capelas para, ou vice-versa:
+
+Ribeira Grande ou Vila Franca . . . 2850 Maia, Furnas ou Povoação . .... 3550 De Ribeira Grande para, ou vice-versa:
+
+Maia. ..ccccccrrcre. 2800 Vila Franca. +... cc cc. 2850 Furnas ou Povoação . . +... .... 3850 De Vila Franca para, ou vice-versa:
+
+Furnas. . cc. cc... cc 2500 Povoação. «cc rc. 2550 Maia. ....... rca 3800 De Maia para, ou vice-versa:
+
+Furnas ou Povoação . +... cs. 8850 De Furnas para, ou vice-versa:
+
+Povoação. . +... cc... 2800 Paços do (Crovêrno da República, 8 de Março de 1927. — O Ministro do Comércio e Comunicações, Júlio César de Carvalho Teixeira,
+
+(Para o engenheiro administrador geral dos correios e telégrafos).

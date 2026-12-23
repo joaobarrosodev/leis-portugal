@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26245-1936-688024
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26245-1936-688024
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/01700/00870088.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:32:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6c95d28d28c331d1a72b5d01feb219e7b0c91f7930f77f7c394e59a84a3bd26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,106 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:32:16Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26245
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01700/00870088.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01700/00870088.pdf)
+
+Com fandamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 87.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. São autorizadas no orçamento do Ministório da Instrução Pública para o ano económico do 1934-1935 as seguintes transferências de verba:
+
+CAPÍTULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instrução universitária
+
+Universidade de Lisboa
+
+Faculdade de Letras
+
+Despesas com o pessoal:
+
+Do artigo 184.º — Remunerações certas 30 pessoal em exercício :
+
+1) Pessoal dos quadros aprovados porlei. .......... 4.650$00
+
+Do artigo 185.º— Remunerações acidentais:,
+
+1) Gratificações pela acumulação do serviço de regências . 1.450$00
+
+6.100$00 Para o artigo 185.º — Remunerações acidentais:
+
+2) Gratificações pela regência de cursos práticos 6.100$00 pasa Faculdade de Direito
+
+Despesas com o pessoal:
+
+Do artigo 200.º— Remunerações certas ao pessoal em exercício :
+
+1) Pessoal dos quadros aprovados por lei .. 12.000$00 Para o artigo 201.º--. Remunerações acidentais:
+
+1) Gratificações pela acumulação do serviço de regências . ......ccccccca
+
+Universidade do Pôrto
+
+Faculdade de Ciências
+
+- Despesas com o pessoal: .
+
+Do artigo 825.º — Remunerações certas ao pessoal em exercício :
+
+1) Pessoal dos quadros aprovados por lei . . .« 8.976$00 Para o artigo 327.º — Remunerações acidentais :
+
+1) Gratificações pela acumulação do serviço de regências . . .« .« 8.200$00
+
+2) Gratificações pela regência de cursos práticos. . . . +. 776500 8.976$00
+
+Faculdade de Farmácia
+
+Despesas com o pessoal:
+
+Do artigo 380.º — Remunerações certas ao pessoal em exercício :
+
+1) Pessoal dos quadros aprovados por lei. . . .' 5.200$00 Para o artigo 382.º — Remunerações acidentais :
+
+1) Gratificações pela acumulação do serviço de regêneias +. cc cccccccrero 5.200$00
+
+CAPÍTULO 5.º
+
+Direcção Geral do Ensino Técnico -
+
+Escolas industriais, comerciais, e industriais
+
+. e comerciais
+
+Despesas com o pessoal:
+
+Do artigo 706.º — Remunerações certas ao pessoal em exercício:
+
+1) Pessoal dos quadros aprovados por lei . . 150.000$00 Para o artigo 716.º — Remunerações certas ao pessoal em exercicio :
+
+2) Pessoal contratado . . .... cce. 150.000$00 fiste decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Janeiro de 1986. — AxtóxIO Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Eusébio Tamagnini de Matos Encarnação.
+
+MINISTÉRIO DA AGRICULTURA
+
+11.3 Repartição da Direcção Geral da Contabilidade Pública

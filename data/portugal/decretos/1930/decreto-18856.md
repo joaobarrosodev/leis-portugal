@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18856-1930-655717
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18856-1930-655717
+  content_url: https://files.diariodarepublica.pt/1s/1930/09/21400/18761876.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:57:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a2e14581dbdc203d1b4c6eef892f18ed86235be767d3eeb356a5ccaaeb7faa8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:57:12Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18856
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/21400/18761876.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/21400/18761876.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do deereto n.º 15:381, de 9 de Abril de 1928: hei por bem, sob proposta dos Ministros de todas as Repartições, decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aprovada, para ser ratificada pelo Poder Executivo, a Convenção Geral de Navegação Aérea entre Portugal e a Espanha, assinada em Madrid, em 28 de Maio de 1930, pelos Plenipotenciários de Portugal e de Espanha.
+
+Art. 2.º Fica revogada a legislação em contrário. -
+
+Determina-se portanto a todas as autoridades a quem . o conhecimento e execução do presente decreto com fôrça de lei pertencer -o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, ém 8 de Setembro de 1930. — ANTÓNIO ÓsCax DE Fragoso CarMoNA — Domingos dugusto Alves da Costa Oliveira — António Lopes Mateus—Luis Maria Lopes da Fonseca — António de Oliveira Salazar — Jodo Namorado de Aguiar — Luis António de Magalhães Correia — Fer- nando Augusto Branco — João Antines Guimarães — Eduardo Augusto Marques — Gustavo Cordetro Ramos — Henrique Linhares de Lima.
+
+Secretaria Portuguesa da Sociedade das Nações
+
+Por ordem superior se faz público que, segundo comunica o secretário geral da Sociedade das Nações, a Finlândia ratificou em 28 de Agosto findo o Protocolo relativo à revisão do Estatuto do Tribunal Permanente - de Justiça Internacional, de 14 de Setembro de 1929, e o Protocolo de Adesão dos Estados Unidos da América ao mesmo Estatuto, de idêntica data.
+
+Secretaria Portuguesa da Sociedade dãs Nações, 11 de Setembro de 1930. — Pelo Director Geral, F. de Calheiros e Meneses.
+
+"* Por ordem superior se faz público que, segundo comunica o Govêrno da República Francesa, o Estado Livre da Irlanda aderiu ao Protocolo relativo à proibição do emprêgo na guerra de gases asfixiantes, tóxicos ou | “similares, assinado em Genebra a 17 de Junho de 1925, sob as reservas, primeiro de que o referido Protocolo sômente o obrigará perante os Estados que o ratificarem ou a êle aderirem e segundo de que o megmo deixará de ser obrigatório em relação a qualquer Estado inimigo cujas fôrças armadas ou cujos aliados não respeitem as proibições constantes do Protocolo.
+
+Secretaria Portuguesa da Sociedade das Nações, 11 de Setembro de 1930.-- Pelo Director Geral, F. de Calheiros e Meneses. o, .

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8710-1923-337378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8710-1923-337378
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/05200/02830284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 407bde6ad979e32832fd02c2c4e88dc8e221f014cc6431169203e584d4fee1ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:00Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8710
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/05200/02830284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/05200/02830284.pdf)
+
+Sob proposta do Ministro das Finanças, com funda mento na parte final do artigo 13.º da lei n.º 1:311, da 14 de Agosto de 1922: hei por bem, tendo ouvido. . Conselho do Ministros, decretar o seguinte: .
+
+E aberto no Ministério das Finanças, e à seu favor, um crédito especial da pantia de 1:000.000$, a fim de reforçar a verba de 1:740.000$, inscrita no capítulo 82.º, artigo 91.º-A, do orçamento do mesmo Ministério para o actual ano económico de 1922-1923 (despesa extraordinória), sob a rubrica «Encargos resultantes da lei n.º 1:311, de 14 de Agosto de 1922 — Abonos relativos a anos económicos findos — Ajudas de custo de vida».
+
+Esto crédito foi registado na Direcção Geral da Contabililade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro .de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alí. nea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919. . .
+
+O Presidente do Ministório c Ministro do Interior e os e
+
+Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Março de 1923. — AnTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — António Abranches Hprrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria — Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz ' Guedes — Alfredo Rudrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11803-1926-153930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11803-1926-153930
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13900/06450645.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b539bc4175aaf292d620e628a2e8e6c9b2fffe1dfa0f3691ffcbf3180ede986
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:08Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11803
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06450645.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06450645.pdf)
+
+. Considerando que é indispensável modificar a constituição do Conselho Superior de Disciplina de modo-a permitir uma uniformidade de critério no afastamente dos oficiais que, pelo seu procedimento desonesto, desprestigiam as instituições militares: .
+
+O. Govêrno da República Portuguesa, soh proposta dos Ministros da Guerra e da Marinha, decreta o seguintes
+
+Artigo 1.º O Conselho Superior de Disciplina Militar, a que se refere o artigo 141.º do regulamento de disciplina militar, será constituído por cinco oficiais generais, devendo dois dos seus vogais pertencer ao exército, dois à armada e o presidente a qualquer destas corporações, nomeado de acôrdo entre os respectivos Mi-Distros.
+
+Art. 2.º fisto Conselho funcionará na sede do Sue premo Tribunal Militar, tendo por secretário o secretário do mesmo Tribunal.
+
+Art. 3.º O prazo a que se refero o § 3.º do artigo 153.º do citado regulamento é reduzido a cinco dias.
+
+- Art. '4.º Para o caso da alínea d) do artigo 149.º daquele regulamento será constituído um conselho especial, cujos vogais serão nomeados pelo Ministério a que pertencer o oficial.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Os Ministros da Guerra e da Marinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1926. — Manuel de Oliveira Gomes da Costa -— Jaime Afreixo. .

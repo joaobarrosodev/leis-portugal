@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30290-1940-189141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30290-1940-189141
+  content_url: https://files.diariodarepublica.pt/1s/1940/02/03500/01310132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:35:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5da433f73a0a82429b7ac5705ffae2ab4295dc182cad2ddd50f7c6ba56a07061
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -115,18 +118,100 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:35:58Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30290
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/03500/01310132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/03500/01310132.pdf)
+
+Numerosas disposições têm sido decretadas em benefício da importante indústria dos bordados da Madeira, mas torna-se ainda necessário completá-las, alargando as isenções de direitos já concedidas e tomando medidas convenientes para evitar possíveis abusos.
+
+Considerando que a concessão de novas isenções não prejudica as receitas do Estado, porquanto a importação dos tecidos agora beneficiados se não tem podido fazer por não poder a indústria suportar o elevado encargo dos respectivos direitos de importação;
+
+Considerando que tal medida de protecção contribuirá certamente para o maior desenvolvimento e melhor situação económica da indústria dos bordados, que representa um dos mais fortes esteios da economia da Madeira;
+
+Considerando, por outro lado, a conveniência para os serviços e para os industriais de reúnir num único diploma todas as disposições que se encontram estabelecidas para regular a importação de fios e tecidos destinados a bordados nos Arquipélagos da Madeira e Açõres; :
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro; Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São isentos de direitos de importação e de todas as imposições de carácter local quando importados nos Arquipélagos da Madeira e dos Açõôres:
+
+1.º Os fios de algodão compreendidos nos artigos 439 a 447 da pauta de importação;
+
+2.º Os fios de algodão, em negalhos ou meadas, ineluídos no artigo pautal 448;
+
+pautais 489, 498, 499 e 500;
+
++.º Os lenços de linho, em peça, incluídos no artigo 502. |
+
+Art. 2.º São igualmente isentos de direitos de importação e de todas as imposições de carácter local no Arquipélago da Madeira:
+
+1.º Os tecidos de algodão compreendidos nos artigos 456 a 467 e 473 da pauta de importação;
+
+2.º Os tecidos de algodão tintos, de uma só côr, compreendidos nos artigos pautais 475, 476 e 478;
+
+3.º Os tecidos de sêda, natural ou artificial, crua, branca e tinta, de uma só côr, incluídos nos artigos pautais 419 a 422.
+
+Art. 3.º São também isentos de direitos de importação e de todas as imposições de carácter local no Arquipélago de Madeira:
+
+1.º Os fios de sêda;
+
+2.º Os tecidos cortados, embainhados ou com qualquer outra obra realizada no país de origem, destina- dos à exportação depois de bordados;
+
+3.º Os fios de lã compreendidos nos artigos 897 e 398 da pauta de importação e os tecidos de talagarça denominados canevas, utilizados para bordados com os respectivos fios de lã;
+
+4.º Os modelos bordados.
+
+Art. 4.º Às isenções estabelecidas por êste decreto são únicamente de conceder aos fios e tecidos próprios e destinados a bordar e como tais reconhecidos pelos funcionários que intervierem no despacho. !
+
+Art. 5.º À utilização dos fios e tecidos para fins diferentes dos autorizados no presente diploma será punida como -descaminho de direitos, com o máximo da multa aplicável. A condenação no processo de descaminho implica o encerramento imediato do estabelecimento, se o houver, e deixar o delinquente de ser considerado industrial de bordados.
+
+Art. 6.º As importações de matérias primas para a indústria de bordados — fios, tecidos e modelos bordados —, com isenção de direitos ao abrigo das disposições vigentes, só poderão ser efectuadas por industrials de bordados e no Arquipélago da Madeira mediante autorização do Grémio dos Industriais de Bordados da Madeira, que julgará da sua oportunidade e qualidade, competindo-lhe ainda a fiscalização do exacto cumprimento das várias medidas de protecção concedidas à indústria dos bordados madeirenses.
+
+§ único. Consideram-se industriais de bordados, para efeitos dêste decreto, na Madeira as entidades inscri-«tas no respectivo Grémio, nos termos do decreto-lei n.º 25:643, de 20 de Julho de 1935, e nos Açõôres as inscritas nas delegações do Instituto Nacional do Trabalho e Previdência, nos termos do decreto-lei n.º 29:235, de 8 de Dezembro de 1938.
+
+Art. 7.º Para os efeitos do disposto nos artigos 1.º e 2.º dêste decreto, e pelo que se refere ao Arquipélago E a == da Madeira, o Grémio dos Industriais dos Bordados da Madeira organizará, em triplicado, uma colecção de amostras dos tecidos que possam ser empregados no fabrico de bordados.
+
+§ 1.º Acompanhadas de parecer fundamentado deverão aquelas amostras ser entregues na Alfândega do Funchal, que às remeterá com a sua informação à 3.º Repartição da Direcção Geral das Alfândegas, que, por sua vez, emitirá parecer, sendo a respectiva aprovação feita por decreto.
+
+§ 2.º As três colecções de amostras, devidamente autenticadas, serão distribuídas respectivamente pela Direcção Geral das Alfândegas, Grémio dos Industriais dos Bordados da Madeira e Alfândega do Funchal.
+
+§ 3.º As amostras em poder da Alfândega do Funchal servirão para esta casa fiscal determinar, por meio de confronto no acto do despacho, quais os tecidos que, compreendidos nos artigos pautais a que se referem os artigos 1.º e 2.º, gozarão de isenção de direitos.
+
+§ 4.º As dúvidas que se suscitem na concessão da isenção de direitos serão resolvidas pelo Conselho do Serviço Técnico Aduaneiro.
+
+Art. 8.º Quando as exigências da moda e dos mercados consumidores impuserem a conveniência de estender para o Arquipélago da Madeira a isenção estabelecida no presente decreto a mais algumas variedades de tecidos compreendidos nos artigos pautais a que se referem os artigos 1.º e 2.º dêste diploma, as respectivas amostras, seguindo os mesmos trâmites, serão acrescidas às colecções existentes por simples despacho ministerial.
+
+Art. 9.º Os tecidos e os modelos bordados incluídos respectivamente nos n.ºº 2.º e 4.º do artigo 3.º dêste decreto serão selados, no acto da importação, na respectiva alfândega.
+
+Art. 10.º Deverão ser exportados, com isenção de direitos, no prazo de seis meses os modelos bordados para a indústria que emprega os tecidos de talagarça denominados canevas importados com isenção de direitos ao ' abrigo do disposto no n.º 4.º do artigo 3.º e os bordados efectuados nos tecidos já cortados, embainhados ou com qualquer outra obra.
+
+Art. 11.º Para que se verifique que as condições impostas no artigo 10.º foram satisfeitas deverá a alfândega elaborar os necessários registos e contas correntes.
+
+§ único. Excedidos que sejam os prazos de seis meses, dos saldos residuários, se os houver, deverão cobrar-se os direitos devidos, definidos pelas verificações exaradas nos competentes despachos de importação.
+
+Art. 12.º São isentos de todas as imposições de carácter local, na exportação, os bordados dos tecidos abrangidos pelo presente diploma.
+
+Art. 13.º Os fios a que alude o artigo 1.º e os tecidos compreendidos nos artigos pautais 489, 498, 499, 500 e 502, quando procedentes dos Arquipélagos da Madeira e dos Açôres, ficam sujeitos, na sua entrada no continente da República, aos direitos da pauta máxima de importação e aos da pauta mínima sem o agravamento das taxas correspondentes à obra os bordados dos mesmos tecidos, as respectivas obras não especificadas e os lenços bordados, com excepção dos tecidos de fabrico açoreano ou madeirense e respectivas obras, cuja entrada é livre no continente da República.
+
+Art. 14.º Os fios e tecidos a que se refere o artigo 3.º e os tecidos compreendidos nos artigos pautais 456 a 467, 473, 475, 476, 478 e 419 a 422, quando proceden-tes da Madeira, ficam igualmente sujeitos à sua entrada no continente e no Arquipélago dos Açôres aos direitos da pauta máxima & aos da pauta mínima sem . o agravamento das taxas correspondentes à obra os bordados dos mesmos tecidos e as respectivas obras, especificadas ou não.
+
+Art. 15.º A isenção de direitos estabelecida para os tecidos abrangidos pelos artigos pautais 456 a 463, 473, 478 e n.º 3.º do artigo 3.º dêste decreto é concedida durante o prazo de dois anos, contados a partir da data de entrada em vigor do presente diploma.
+
+Art. 16.º Ficam revogados os decretos n.º 13:144, de 16 de Fevereiro de 1927, 16:305, de 28 de Dezembro de 1928, 16:606, de 15 de Março de 1929, 18:867, de 8 de Setembro de 1980, 19:897, de 17 de Junho de 1931, 22:140, de 19 de Janeiro de 1933, 27:052, de 29 de Setembro de 1936, 27:853, de 13 de Julho de 1937, e 29:835, de 17 de Agosto de 1939.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Fevereiro de 1940. — AxtTÓóNIO ÓscCAR DE FraGoOso CARMONA — AÁntónio de Oliveira Salazar.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26856-1936-359968
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26856-1936-359968
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/17800/09000901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fa02682a6e7ef14243cce0b420175d40360c511ce596a0e1375c8707f52733d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:53Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26856
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17800/09000901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/17800/09000901.pdf)
+
+Com fundamento nas disposições do $& 3.º do artigo 9.º. do decreto n.º 26:177, de 81 de Dezembro de 1935, ouvido o Conselho de Ministros, nos termos do mesmo parágrafo; '
+
+Usando da faculdade conferida pelo n.º 3.º. do ar-[0 mm amarem metro rt tro tt, rea petit rt tt a tigo 109.º da Constituição, o Govêrno decreta e cu promulgo o seguinte:
+
+Artigo único. É autorizado o dispêndio total da verba inscrita no capítulo 5.º, artigo 722.º, n.º 3) «Abonos para pagamento de serviços não especificados — Salários» respeitantes ao Institato Superior de Agronomia, do orçamento em vigor no actual ano económico do Ministério da Educação Nacional.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Julho do
+
+1986. — ANTÓNIO ÓsCAR DE FRAgosO CARMONA — António de Oliveira Salazar — António Faria Carneiro Pacheco..
+
+Publica-se, de harmonia com as disposições do artigo 7.º do decreto-lei n.º 25:299, de 6 de Maio de 1935, que por despacho de 25 do mês corrente foi autorizada a transferência de 59.670$ do n.º 3) para o n.º 1) do artigo 854.º «Remunerações certas ao pessoal em exercício», capítulo 7.º, do orçamento do Ministério da Educação Nacional para o ano económico de 1936.
+
+10.º Repartição da Direcção Geral da Contabilidade
+
+Pública, 27 de Julho de 1936. — O Chefe da Repartição,
+
+Carlos Bandeira Codina.
+
+Publica-se, de harmonia com as disposições do artigo 7.º do decreto-lei n.º 25:299, de 6 de Maio de 1935, que por despacho de 25 do mês corrente foi autorizada a transferência de 9003 da alínea d) para a alínea a) do n.º 1) do artigo 24.º «Aquisições de utilização perma-
+
+Impaensa NACIONAL DE LISBUA * nente», capítulo 2.º, do orçamento do Ministério da Edu. cação Nacional para o ano económico do 1936.
+
+10.º Repartição da Direcção Geral da Contabilidade Pública, 27 de Julho de 1936. — O Chefe da Repartição, Carlos Bandeira Codina.
+
+ILIDCDODEDLOGDODOOS SO SS SECO SO SDS SS

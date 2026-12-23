@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42020-1958-340593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42020-1958-340593
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27300/14131413.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff41e7e17454ff280dd1aa5f56ea988b78408770c14b9dd09b558e3e9dd3e4d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:41Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14131413.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27300/14131413.pdf)
+
+Considerando que vai ser adjudicado à firma Compagnie pour la Fabrication des Compteurs et Matériel d'Usines à Gaz, de Paris, o fornecimento de materiais para uma carreira de desmagnetização de draga-minas e respectiva instalação;
+
+Considerando que o prazo de satisfação total da encomenda e as condições a contratar dão lugar a que venham a efectuar-se pagamentos no actual ano económico, em 1959 e em 1960;
+
+Considerando que não é ainda possível fixar o preço definitivo da encomenda;
+
+Tendo em vista o disposto no artigo 22.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção do Serviço de Material de Guerra e Tiro Naval a celebrar contrato com a firma francesa Compagnie pour la Fabrication des Compteurs et Matériel d'Usines à Gaz para o fornecimento de materiais e a instalação de uma carreira de desmagnetização de draga-minas, até à importância limite correspondente a 6:000.000$..
+
+Art. 2.º O pagamento da encomenda e dos encargos inerentes efectuar-se-á na seguinte conformidade:
+
+Em 1958 .. 1:750.000$00 Em 1959. 1:500.000$00 Em 1960 . 2:750.000$00 § único. As importâncias fixadas para 1959 e 1960 podem ser aumentadas das que deixarem de ser satisfeitas nos anos anteriores.
+
+Art. 3.º Os encargos da encomenda em 1959 e 1960 serão pagos pelas verbas qué para o efeito forem inscritas no Orçamento Geral do Estado.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Dezembro de . 1958. — Américo Deus Ropricues THomaz — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa — Fernando Quintanilha Mendonça Dias.

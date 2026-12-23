@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12792-1949-386203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12792-1949-386203
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/08600/02900290.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54e2007f710bc5cabf129c0f5c10ce3bc52506846b978aa6c6fe9d10a5cb9b11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:34Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08600/02900290.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08600/02900290.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do disposto no artigo 91.º da Carta Orgânica do Império Colonial Portngaês, que seja tornado extensivo à colónia de Angola, para nela ter execução, o Decreto-Lei n.º 29:981, de 15 de Setembro de 1939, com as alterações constantes do Decreto-Lei n.º 32:768, de 30 de Abril de 1943, e da Portaria n.º 12:726, de 27 de Janeiro do corrente ano, entendendo-se que o governador-geral exercerá a competência conferida ao Subsecretário de Estado das Corporações e Previdência Social no primeiro daqueles decretos.
+
+Para ser publicada no «Boletim Oficial» da colónia de Angola.
+
+Ministério das Colónias, 25 de Abril de 1949. — O Ministro das Colónias, Teófilo Duarte.

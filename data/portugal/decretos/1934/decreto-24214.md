@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24214-1934-467867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24214-1934-467867
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:18:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0210b9a571c271f137376e0301975259d22bf08c0868f3f99242f6dfc6285674
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:18:43Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17200/13941394.pdf)
+
+Usando da faculdade conferida pelos artigos 10.º e 91.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Em harmonia com o disposto no artigo 5.º do decreto-lei n.º 23:762, de 12 de Abril de 1934, a im. portância a entregar pelas colónias para as despesas a realizar no corrente ano económico com o destacamento de tropas vindo à metrópole para abrilhantar a 1.º Exposição Colonial Portuguesa é fixada pela seguinte forma:
+
+Cabo Verde 14.000$00 une. +... 21.000$00
+
+— Angola. .... 28.000$00 .
+
+Moçambique. ... 77.000$00
+
+India. ..... 21.000$00
+
+Macau - 14.000$00 4750005007 Art. 2.º As verbas fixadas no artigo anterior deverão ser entregues à metrópole, pela forma estabelecida, dentro do corrente ano econômico.
+
+“Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 24 de Julho de 1934. — Axróxio Óscar DE FRracoso CARMONA — António de Oliveira Salazar — Armindo Rodrigues Mon-

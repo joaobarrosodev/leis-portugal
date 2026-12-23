@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28507-1938-229901
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28507-1938-229901
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/04900/05310531.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cdee6623cd23458a94cd06679a4cf46958b401f563c7c33f44860f40fba57fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:15Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28507
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/04900/05310531.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/04900/05310531.pdf)
+
+Atendendo ao que a Companhia de Moçambique solicitou no sentido de os direitos de importação do papel no território sob a sua administração serem equiparados aos que vigoram no restante território da colónia, a fim de naquele ser convenientemente protegida a indústria de impressão;
+
+Tendo em atencão a informação favorável do governador geral da colónia de Moçambique;
+
+Considerando a vantagem da uniformidade de regime pautal em todo o território da referida colónia;
+
+Ouvido o Conselho do Império Colonial;
+
+Tendo em'vista o disposto no artigo 28.º do Acto Colonial e nos termos do artigo 171.º da Carta Orgânica do Império Colonial Português ;
+
+Usando da faculdade conferida no n.º 4.º do § 1.º do artigo 10.º da mesma Carta Orgânica, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. Às taxas das alineas 4) e B) do artigo 126 da pauta À de importação, aprovada pelo decreto n.º 7:393, de 9 de Março de 1921, são alteradas como segue:
+
+Artigo 126 -— Papel e cartão de qualquer qualidade :
+
+A) Para escrever, compreendendo os sobrescritos sem quaisquer dizeres impressos — ad valorem, 20 por cento.
+
+B) Para escrever, compreendendo os sobrescritos tendo dizeres impressos e incluindo os chamados impressos avulsos — ad valorem, 50 por cento.
+
+S único. As taxas de importação do papel nos territórios da Companhia de Moçambique serão sempre iguais às que vigorarem na parte da colónia directamente admi- . nistrada pelo Estado.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do (Govêrno da República, 2 de Março de 1938. — AxTÓNxIO Oscar DE Pragoso CARMONA — Anitomio de Olireira Salazar — Francisco José Vieira Machado.

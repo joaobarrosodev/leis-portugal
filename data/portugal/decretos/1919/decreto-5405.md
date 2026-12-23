@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5405-1919-204616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5405-1919-204616
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/07800/06460646.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43466ffc6e932901a558ff42691926f369433119723040038a1f488949526de0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:32Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5405
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07800/06460646.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07800/06460646.pdf)
+
+Tendo-se reconhecido a necessidade de modificar o decreto n.º 5:122, de 22 de Janeiro último, publicado com o fim de atenuar os prejuízos que de facto dá guerra resultaram para os alunos dos estabelecimentos de ensino superior, dependentes do Ministério da Agricultura, que foram obrigados a abandonar os trabalhos escolares;
+
+Considerando que o referido decreto permite que só os alunos que estiveram em campanha na França ou em rica sejam dispensados da froghênvia das cadeiras dum ano, sem prejuízo da prova final da sua habilitação nas immesmas, e não concede essa permissão a alunos que, embora não estivessem em serviço de campanha naqueles dois locais, foram eontudo obrigados a interromper os seus cursos por efeito da mobilização, ficando prejudicados com a perda da frequência de um e mais anos ;
+
+Considerando ainda que o referido decreto concede a regalia citada apenas durante o ano escolar de 1918-1919, quando há alnnos ainda em França e na África que por êsse facto ficam impossibilitados de gozar a justa regalia que lhes é concedida;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 4i.º da Constituição Política da República Portaguesa : '
+
+Hei por bem decretar, sob proposta do Ministro da Agricultura, o seguinte:
+
+Artigo 1.º À doutrina do artigo 1.º do decreto n.º 5:122 é extensiva a todos os alunos que demonstrem ter perdido a fretôncia dos seus cursos, durante um ou mais anos, por motivo da mobilização militar a que foram vbrigados por causa da guerra, quer êsses alunos tivossem estao om campanha ou não na África ou na França.
+
+Art. 2.º As disposições do decreto n.º 5:122 e as do presente serão válidas não só no ano escolar de 1918-1919, mas ainda nos seguintes, emquarito os alunos a que são aplicáveis não terminarem os respectivos carsos, podendo ntilizá-las no ano que mais lhes convenha;
+
+Art. 3.º Continuam em vigor as restantes disposições do citado decreto n.º 5:122, que não são modificadas pelo presente.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura o faça publicar. Paços do Govêrno da República, 9 de Abril de 1919. — João po Castro E CastRO SILVA ANTUNES — Jorge de Vasconcelos Nunes.
+
+- PLS LS LDA SE ASAS ad RO NIDA RENA dora

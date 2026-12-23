@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24494-1934-444966
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24494-1934-444966
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21900/17351735.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a2ba99a02aafc7019efe8f129547b3e41a54c86f942f88e438a80557ff1a3cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:17Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24494
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21900/17351735.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21900/17351735.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Asso-. ciação do Resgate (Instituto Conde de Agrolongo), de Lisboa, e bem assim os respectivos: vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 regente 2. 2.400$00 3 professores, a 1.800$. | 5.400$00" 2 vigilantes, a 1.200$ . - . 2.400$00 1 capelão ... cc... 0... +. 1.800$00 l escriturário. +... ..... 0... 1.200$00 lcrado. ....cccc.c... . 720800 1 cozinheira ... « .1.200800 Icriada. ...... 600800 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Setembro de 1934. — AxtóNiIO Óscar DE FRAGOsSO CARMONA — Antonino Raúl da Mata Gomes Pereira.

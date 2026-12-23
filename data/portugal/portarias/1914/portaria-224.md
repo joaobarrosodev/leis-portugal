@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/224-1914-490736
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/224-1914-490736
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16100/08030804.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0393bf88f25c9f38512c496b3c5dc0475a8325379d9b260998c0e848ff77dbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:53Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16100/08030804.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16100/08030804.pdf)
+
+Atendendo" a que o artigo 2.º do decreto de 5 de Junho de 1913 detormina que as disposições, sôbre anulações e recursos extraordinários, do Código da Contribulcão Predial, aprovado por ôsse decreto, regularão, na parto aplicável, para todas ak demais contribuições directas do Estado, até que sejam revistos ou reorganizados os respectivos diplomas ;
+
+Atendendo à que o artigo 189.º do referido Código preceitua que, por duplicação ou crros de colectas, das decisões das competentes Juntas cabo recurso para o' Conselho da Direcção Geral das Coiitribuições e Impos-. tos e deste para o Supremo Tribunal Administrativo, pela forma e prazos, a que o mesmo artigo se refere; 6 “Atendendo a que, já depois da publicação do mencionado Código se interpuseram recursos para o juiz de direito, supondo-se ainda em vigor, para as hipóteses aludidas, o disposto no artigo 45.º do regulamento de 3 de Júlho de 1896 sôbre contribuição de juros, 45.º do regulamento de 2 de Novembro: de 1899 sôbre contribuição sumptuária e 203.” do regulamento de 16 de Julho de 1896 sôbre contribuição industrial, quando, nesses casos cessou a competência do juiz de direito, em virtude do preceituado no artigo 189.º do mesmo Código: - Manda o Govêrno da República Portuguesa, pela” Dirécção Geral das Contribuições e Impostos, que séja rigorosamente observado o estabelecido no artigo 189.%do Código da Contribuição .Prédial; isto é, que, das: decisões das Juntas, sôbre duplicação ôu erros de coleétas e em todas -e quaisquer reclamações qué motivem anulações ordinárias, sé interponham recursos para o Ognselho da Direcção Geral das Contribuições e Impostos e não para O juiz de direito, visto quê, pelo citado artigo 189.º do Código da Contribuição Predial, está revogada a, disposição dos' artigos 45.º do regulamento de:3 de Julho de 1896, 45.º do regulamento de.2 de Novembro | de 1899, e 203.º do regulamento de 16 de Julho: de. 1896, com rêlação às mencionadas hipóteses..
+
+. Dada nos Paços do Governo da República, e publicada -em, 7 de-Setembro dê 1914.== O Ministro das Finanças, António dos Santos Lucas.

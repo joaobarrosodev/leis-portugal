@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5414-1928-589352
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5414-1928-589352
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/12700/13251325.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f826ca81350f08a76a1269f6631629ca85e55d677de3dfd4adc4713d8e96cd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:24Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5414
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12700/13251325.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12700/13251325.pdf)
+
+Não indicando o decreto n.º 13:601, de 12 de Maio de 1927, que criou a Comissão Liquidatária dos Caminhos de Ferro do Estado, quem deve substituir os seus membros nos seus impedimentos, e sendo necessário que os, trabalhos da referida Comissão não sejam atrasados: | manda o Govêrno da República Portuguesa, pelo Minis- ' tro do Comércio e Comunicações, que o presidente da referida Comissão seja substitaído pelo vogal engenheiro e êste ou ambos pelos engenheiros em serviço na Comissão Liquidatária mais graduados ou antigos e com sede em Lisboa e o vogal contabilista pelo contabilista dos Caminhos de Ferro do Estado em serviço na mesma Comissão mais graduado. ou antigo, com sede em Lisboa.
+
+§ único. Quando em Lisboa se não encontrem os elementos necessários para a constituição da Comissão serão chamados os mais graduados ou antigos da mesma categoria com sede no-Pôrto, em serviço na Delegação da Comissão Liquidatária.
+
+Paços do Govêrno da República, 28 de Maio de 1928. — O Minisiro do Comércio e Comunicações, José Bacelar

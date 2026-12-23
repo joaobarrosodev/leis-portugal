@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8242-1935-536455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8242-1935-536455
+  content_url: https://files.diariodarepublica.pt/1s/1935/10/23900/14861486.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:21:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0434124afccbbc818f91effa9d4e4df87000e7c299782136bd54a7c0a4afa0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:21:55Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8242
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/23900/14861486.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/23900/14861486.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, em execução do disposto no decreto-lei n.º 25:627, de 17 de Julho de 1985, fixar as dospesas a realizar até 31 de Dozombro de 1935 com a missão especial das cartas magnéticas de Angola e Mocambique, na importância de 143.826$, a saber:
+
+Despesas com o pessoal:
+
+Vencimento ordinário, subsídio especial e ajudas de custo a abonar ao chefe da missão. . .. . . 25.626$00
+
+Despesas com o material:
+
+Material de acampamento e outro, incluindo uma máquina de escrever, uma máquina fotográfica e um receptorde T.S.P. cc... 25.000$00
+
+Gasolina e óleos. .. cc... 15.000$00 -
+
+Reparações eventuais na camioneta . . '6.100$00
+
+Material para pequenas ontras reparações, sobressalentes, expediente, livros, cartas, etc. ... cc... 10.000$00 56.100 500
+
+Pagamento de serviços:
+
+Passagem de Lisboa para
+
+Loanda. ........ 5.000$00
+
+Bagagens. +... ..... 2.000$00 7.000$00
+
+Transportes do pessoal componente da missão na colônia . ........ 8.000$00
+
+Aluguer de uma camioneta para o serviço de campo. +... .... Po. 6.100$00
+
+Pagamento de serviços diversos, incluindo portes. . . ........ 40.000$00 61.1005C0
+
+Total. . . cc cc. 143.826,800 2. No material que deva ser adquirido em Lisboa para o apetrechamento da missão deverão ser observadas as normas legais.
+
+ô. As verbas para as despesas com o material e pagamento de serviços poderão ser alteradas por snbseqiente autorização, concedida em despacho ministerial, sob proposta do chefe da missão. ,
+
+Para ser publicada no «Boletim Oficial» da colónia de Angola. , Ministério das Colónias, 15 de Ontubro de 1935. — O Ministro das Colónias, José Silvestre Ferreira Bossa.

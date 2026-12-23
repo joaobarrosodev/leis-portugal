@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40634-1956-231315
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40634-1956-231315
+  content_url: https://files.diariodarepublica.pt/1s/1956/06/11300/06670668.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52bdfe0a86dc95ea440bd567ded6c74b5bd6d3f9c0e2eaf916ae75b719c59435
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,86 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:20Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40634
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/06/11300/06670668.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/06/11300/06670668.pdf)
+
+Determina o artigo 8.º do Decreto-Lei n.º 36 155, de 10 de Fevereiro de 1947, que as dotações dos grupos dos quadros dos CTT sejam revistas de dois em dois anos e aprovadas mediante diploma de igual valor.
+
+Efectuada uma primeira revisão parcial pelo Decreto-Lei n.º 38 536, de 24 de Novembro de 1951, após um período de restrições e baixa de tráfogo, entendeu-se cautelosamente adiar a revisão geral.
+
+Todavia, o desenvolvimento realizado e projectado da rede telefónica nacional, os respectivos trabalhos de montagem e conservação, exigiram sucessivas admissões de engenheiros e condutores electrotécnicos, bem como de electricistas.
+
+Está também ultrapassada a dotação do grupo de carteiros provinciais, devido ao desenvolvimento crescente da rede postal rural. :
+
+Reconhece, por isso, o Governo ser oportuno rever a constituição dos grupos correspondentes, ajustando-a às actuais exigências.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e êu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Nos termos do artigo 8.º do Decreto-Lei n.º 36 155, de 10 de Fevereiro de 1947, os grupos 4, 9, 13 e 28 dos quadros do pessoal dos CTT, referidos no artigo 5.º do diploma citado e no artigo 1.º do Decreto-Lei n.º 38 536, de 24 de Novembro de 1951, passam a ter à composição seguinte:
+
+Grupo 4:
+
+16 engenheiros electrotécnicos de 1.º classe.
+
+32 engenheiros electrotécnicos de 2.º classe.
+
+48 engenheiros electrotécnicos de 3.º classe.
+
+96
+
+Grupo 9:
+
+8 chefes de serviço técnico de 1.º classe.
+
+16 chefes de serviço técnico de 2.º classe.
+
+20 condutores electroténicos de 1.º classe.
+
+40 condutores electrotécnicos de 2.º classe.
+
+60 condutores electrotécnicos de 3.º classe.
+
+144. | o
+
+. Grupo 18:
+
+40 electricistas principais.
+
+80 electricistas de 1.º classe. '
+
+120 electricistas de 2.º classe.
+
+160 electricistas de 3.º classe.
+
+400
+
+Grupo 28:
+
+300 carteiros provinciais de 1.º classe.
+
+600 carteiros provinciais de 2.º classe.
+
+900 carteiros provinciais de 3.º classe..
+
+1800
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Junho de 1956. — Francisco HrsGINO UravEIRO Lores — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela-— António Manuel Pinto Barbosa— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aquiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

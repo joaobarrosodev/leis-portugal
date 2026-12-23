@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22278-1933-265933
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22278-1933-265933
+  content_url: https://files.diariodarepublica.pt/1s/1933/03/05200/02840284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d7ca9f4f0342815447d0e6669f12fde5ccfcb1c88654b4102179a7f1eca57481
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:00Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22278
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/05200/02840284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/05200/02840284.pdf)
+
+Atendendo a que, em virtude da reforma das escolas do magistério primário, só no mês de Janeiro corrente se realizaram os exames de admissão à 1.º classe do curso do magistério elementar em ensino particular ;
+
+Sendo de justiça tornar extensiva aos referidos exames a doutrina do & 4.º do artigo 17.º do decreto n.º 21:695, de 19 de Setembro de 1932, que fixa a gratificação a abonar aos membros dos júris dos exames de admissão à frequência das escolas do magistério primário ;
+
+sando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:881, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É fixado o dia 15 de Março de 1983 para encerramento do prazo para as inscrições de alunos da 1.º classe do curso do magistério primário elementar, em ensino particular, referentes ao ano lectivo corrente, nas condições previstas pela alínea d) do artigo 26.º do decreto n.º 20:613, de 5 de Dezembro de 1931 (Estatuto do Ensino Particular).
+
+Art. 2.º É extensiva a doutrina do § 4.º do artigo 17.º do decreto n.º 21:695, de 19 de Setembro de 1932, aos membros dos júris dos exames de admissão realizados em obediência às disposições da portaria n.º 7:485, de 13 de Janeiro de 1933.
+
+§ único. O encargo proveniente da execução dêste artigo será satisfeito pela dotação inscrita no orçamento do Ministério da Instrução Pública, capítalo 6.º, artigo 822.º, para gratificação pelo serviço de exâmes.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Fevereiro de 1933. — ANTÓNIO Óscar pE FRAGOSO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Aníbal de " Mesquita Guimarâis — César de Sousa Mendes do Amaral é Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos -— Sebastião Garcia

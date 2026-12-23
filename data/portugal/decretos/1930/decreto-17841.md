@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17841-1930-433602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17841-1930-433602
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/00600/00280028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:32:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b989dff9a5e3474383cefc5addee479f70b62d77aa443b5859c2ae11126c3981
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:32:33Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17841
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/00600/00280028.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/00600/00280028.pdf)
+
+Posteriormente à lei n.º 1:440, de 12 de Junho de 1923, que atribuiu aos grumetes dois vencimentos, consoante tivessem mais ou menos de quatro anos de serviço, foi publicado o regulamento geral orgânico das brigada da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro do 1924, em que se estabeleceu o princípio de que os grumetes só eram readmissíveis se estivessem habilitados com um curso por êle criados. |
+
+Dificuldades de recrutamento do pessoal têm impedido que em todas as brigadas tal princípio se cumpra T1gorosamente, mas, dada a orientação que o citado regulamento veio estabelecer, entende-se ser necessário 6 Justo que alguma diferença dove ser criada entre os grumetes que se mostraram aptos à promoção o aqueles que se mostraram ineptos; nestes tormos,
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O pré de grumete com mais de quatro anos de serviço continua a ser o dos grumetes que perfizerem êsso tempo, quando tenham sido aprovados num dos cursos de especialização criados pelo regulamento geral orgânico das brigadas da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro de 1924, ou no exame de que trata o decreto n.º 14:674, de 6 de Dezembro de 1927.
+
+Art. 2.º (transitório). Aos actuais grumetes com mais de quatro anos de serviço, não especializados ou sem o exame do decreto n.º 14:674, é garantido o pré nos termos da legislação em vigor à data do presente decreto.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 8 de Janeiro de 1930.— António Ós-CAR DE Fragoso Carmona — Artur Ivens Ferraz — Luis Maria Lopes da Fonseca-—Antônio de Oliveira Salazar— Hamilcar Barcínio Pinto Luis António de Magalhães Correia Jaime da Fonseca Monteiro—Jodo Antunes Quimardes— Eduardo Augusto Marques— Vitor Hugo Duarte de Lemos— Henrique Linhares de Lima.
+
+ECCCCOSCOSDSSIOCTSDIOOCEOET
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

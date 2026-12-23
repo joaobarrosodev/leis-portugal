@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7886-1921-578927
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7886-1921-578927
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24800/14691470.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6a5726a30e9641cafec3651c5a8d8237fb3a0b55cddbc94fa7d46803b04af3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:27Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7886
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24800/14691470.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24800/14691470.pdf)
+
+Tendo o Conselho Legislativo da província da Guiné deliberado que o cargo de chefe da Repartição Militar da referida província fósse desempenhado por um oficial superior, deliberação esta que, nos termos do n.º 2.º do artigo 81.º da Carta Orgânica da Província e nos do artigo 16.º da lei n.º 1:022, de 20 de Agosto de 1920, não é executória sem aprovação do Govêrno da metrópole ;
+
+Considerando o Governo da República que não há inconveniente na aprovação da citada deliberação ;
+
+Usando da faculdade conferida ao Poder Executivo pelo artigo 16.º da lei de 20 de Agosto de 1920 e em harmonia com o disposto no n.º 2.º do artigo 67.º-C da Constituição Política da República Portuguesa, e tendo em vista a doutrina do 8 1.º do artigo 3.º da lein.º 1:022,. de 20 de Agosto de 1920:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º O cargo de chefe da Repartição Militar da província da Guiné será exercido em comissão por um oficial superior do exército com o curso da arma, com: preferência dos que forem diplomados com o curso do estado maior, já tiverem servido no ultramar e em especial na referida província.
+
+Art. 2.º O artigo anterior substitui o artigo 112.º da Carta Orgânica da Guiné, que por tal motivo fica revogado.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 8 de Dezembro de 1921. — António José DE ALMEIDA — Carlos Henrique da Silva Maia Pinto — Vasco' Guedes de Vasconcelos — Francisco Xavier Peres Trancoso — João E. Pinto de Magalhies — João Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.

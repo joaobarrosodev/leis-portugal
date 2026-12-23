@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34945-1945-467010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34945-1945-467010
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/21600/07750776.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a1b8626fca4fae42df67a7382e2320f9d45a9497d90a80653feab75a3ae33023
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +94,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:32Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21600/07750776.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21600/07750776.pdf)
+
+Considerando que so torna necossário acautelar os interôsses do Estado o a cficiência do desempenho das funções públicas quando os funcionários que requereram passagem à licença ilimitada pretendam rCgressar ao serviço;
+
+Considerando que é indisponsávol defender o nivel cultural do funcionalismo público. pela exigência, em tudos os casos, das habilitaçõos literárias estabelecidas na reforma de 109035;
+
+Considerando quo é preciso evitar o aviltamento de remunorações por parte de alguns serviços que, aproveitando disponibilidades em dotações globais, recrutam pessoal por conta do tais disponibilidades e por quantitativos mensais que não se devem consentir;
+
+Considerando, finalmente, quo é necessário fixar o prazo para tomar posse e fixar regras uniformes para a sua prorrogação;
+
+Usando da faculdade conferida pela 2.º parte do nº 2.º do artigo 100.º da Constituiçio, o Govêrno decreta e eu promulgo, para valer como lei, o seguiute:
+
+Artigo 1.º Os funcionários que, após estarom mais de duis anos na situação de licença ilimitada, pretondam regressar ao serviço não o poderão fazer sem prévia inspecção médica e, no caso de terem funções de dirceção ou chefia, toarão de demonstrar que têm actualizados os conhecimentos necessários ao exercício das suas funções, por meio de provas a fixar por despacho do Ministro da pasta, sob proposta do serviço interessado.
+
+Art. 2.º À todos os servidores do Estado, ainda que pagos por verbas globais, são do exigir as habilitações referidas no artigo 21.º do decreto-lei n.º 26:115, de 28 do Novembro de 1935.
+
+Art. 3.º Dentro da regra estabelecida pelo artigo 18.º do decreto-lei n.º 26:115, do 23 do Novembro de 1935, não poderão OS Serviços recrutar pesso:l não pertencentu aus quadros com remunerações inferiores àquelas percebidas no mesmo serviço por servidores de igual categoria nas mesmas condições.
+
+Art. 4.º Salvo disposição especial existente nas organizações dos serviços, ó de trinta dias o prazo para tomar posse de funções públicas, findos os quais se considerará abandonado o lugar.
+
+& único. Os Ministros poderão prorrogar, excepeionalmente, êste prazo até mais sessenta dias quando se dê a hipótese de doença prolongada devidamente comprovada.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 27 de Setembro de 1945. — AntTóNIO Óscar DE FraGoso CarRMONA— Ántónio de Oliveira Salazar — Júlio Carlos Alves Dius Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

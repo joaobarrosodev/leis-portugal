@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28547-1938-229168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28547-1938-229168
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06900/06000600.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: edc21688c023e3d118c7e677a96946b7cb4cc38a724467d278ec3308760560b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:20Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06900/06000600.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06900/06000600.pdf)
+
+Tendo em atenção o que dispõe a alínea -b) do artigo 42.º do regulamento dos serviços da Direcção do Crédito e das Instituições Sociais Agrícolas, aprovado pelo decreto n.º 4:523, de 20 de Muio-de 1918, e verificando-se que a situação financeira: do Sindicato Agricola: db concelho. da Vidigueira se agrava cada vez mais por falta de cumprimento das deliberações tomadas pela respectiva assemblea geral;
+
+“Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, 6 Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. São retirados e declarados de nenhum efeito os alvarás de 17 de Dezembro de 1920 e 14 de Agosto de 1924, que aprovaram os estatutos do Sindicato Agricola do concelho da Vidigueira.
+
+Publique-se e cumpra -se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Março de 1938. — AxtóxiO ÓsCAR DE Fragoso CARMONA — Antó-. mo de Oliveira Salazar — Rafael da Silva Neves Duque. Imprtxsa NacioxaL DE LisBOA

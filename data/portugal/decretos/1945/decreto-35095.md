@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35095-1945-465804
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35095-1945-465804
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/24200/08880888.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:13:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c97f3fcbd07fa4dc382fdda2cc8ae8efa671452ee6d1e8dd3d40160f03b51fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:13:47Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24200/08880888.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24200/08880888.pdf)
+
+Considerando que a verba inscrita no actual orçamento do Ministério das Obras! Públicas o Comunicações para pagamento dos encargos com a concessão do «Abono de família» aos respectivos funcionários 6 insuficiente para fazer face à despesa à reulizar até 31 de Dezembro próximo, pelo que é urgente proceder-se ao respectivo re-“fôrço;
+
+“Com fundamento no artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, “dépois de ouvido o Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e en promulgo o seguinte:
+
+Artigo 1.º K aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um erédito especial. da quantia de 1:400.000$, que reforçará a dotação do capítulo 8.º, artipo 142.º «Despesas com o abono de família aos funcionários», do orçamento. do segundo: dos referidos Ministérios em vigor para O corronte ano econômico.
+
+Art. 2.º Por contrapartida são feitas as seguintes eliminações nos orçamentos dos Ministérios abaixo indicados:
+
+Das Finanças:.
+
+Capitulo Le, artigo 1º, nº BD). cc. 1:200.000$00 Da Marinha:
+
+Capítulo 10.º, artigo 274º 200.000$00
+
+1:400.000$00 Êste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se o cumpra-se como nêle se contém,
+
+Paços do Govêrno da República, 1 de Novembro de “1945. — Antóxio Óscar DE Fragoso Carmona — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Perreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata —, | Clotário Luiz Supico Ribeiro Piito.

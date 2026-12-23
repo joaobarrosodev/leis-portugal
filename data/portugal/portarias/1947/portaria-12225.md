@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12225-1947-639530
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12225-1947-639530
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/30300/14051405.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18b14d246882b07cbe9879982727e9882849894672ee5dc36cb1225dddb6a82c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:16Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12225
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/30300/14051405.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/30300/14051405.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, o seguinte:
+
+Nos termos do § 1.º do artigo 9.º do decreto n.º 35:7T0, de 29 de Julho de 1946, reforçar com a quantia de 30.000,00 a verba do capítulo i0.º, artigo 990.º, n.º 1), alínea a) «Encargos gerais — Diversas despesas — Álimentação, passagens e repatriação de indigentes europeus e assimilados — A pagar na metrópole», da tabela de despesa ordinária do orçamento geral da colónia de Angola em: vigor, por transferência de igual quantia da do capítulo 7.º, artigo 745.º, n.º 1) «Pagamento de serviços — Diversos serviços — Estudos de diversos assuntos de economia geral e inquéritos», da mesma tabela de despesa;
+
+Nos termos do artigo 183.º do mesmo decreto n.º 35:770, abrir na colónia de Moçambique um crédito especial de 20.000$, destinado a «Encargos gerais — Diversas despesas — Alimentação, passagens e repatriação de indigentes europeus e assimilados — A pagar na metrópole», servindo de contrapartida as disponibilidades da verba do capítulo 4.º, artigo 380.º, n.º 2) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal destacado de outros serviços», da tabela de despesa ordinária do orçamento geral daquela colónia em vigor.
+
+Para ser publicada no «Boletim Oficial» das colónias de Angola e Moçambique.
+
+Ministério das Colónias, 31 de Dezembro de 1947, — O Ministro das Colónias, Teófilo Duarte.

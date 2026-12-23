@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25059-1935-375823
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25059-1935-375823
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/03900/02950296.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:42:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b02e751f3b10ed6f33e9b52afa9ad0a662abcc24a395c882d01755ac0c58723f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:42:50Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25059
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03900/02950296.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03900/02950296.pdf)
+
+À tabela n.º 1 dos vencimentos anuais de categoria e de exercício dos funcionários e empregados dos quadros dos serviços públicos da colónia de Angola, anexa ao decreto n.º 23:940, de 31 de Maio de 1934, fixou, no seu n.º 20, ao chefe dos serviços de cadastro os seguintes vencimentos:
+
+De categoria. . . . ........ 15.600,00 De exercicio . ... cc... - 28.200,00
+
+Total .. - 43.800,00 Estes mesmos vencimentos foram designados àquele chefe no quadro n.º 1, do pessoal dos quadros da Repartição dos Serviços de Cadastro, da tabela de despesa ordinária do orçamento geral da colónia de Angola para o corrente ano econômico — colunas dos « Vencimentos individuais»; mas na coluna do «Total por classes» do mesmo quadro, em vez dos referidos 43.800,00, figuram, com uma diferença para menos de 5.400,00, apenas 38.400,00, importância que foi considerada no total, e que, conforme o artigo 318.º, n.º 1), alínea a), da mesma tabela de despesa, não poderá ser ultrapassada. -
+
+Considerando que se trata de um lapso que se torna necessário remediar ;
+
+Atendendo ao que propôs o governador geral de Angola;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Ussndo da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português, e por motivo de urgência, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os vencimentos do chefe dos serviços de cadastro da colónia de Angola são os constantes da tabela n.º 1 dos vencimentos anuais de categoria e de exercicio dos funcionários e empregados dos quadros dos serviços públicos da colónia de Angola, anexa ao decreto n.º 23:940, de 31 de Maio do 1934, no total de 43.800,00.
+
+Art. 2.º Para liquidação dos vencimentos mencionados no artigo anterior o governador geral de Angola é autorizado a reforçar, observadas as formalidades legais, a verba do capítulo 7.º, artigo 318.º, n.º 1), alínea a), da tabela de despesa ordinária do orçamento geral em vigor, com a quantia de 5.400,00, que para compensação do refórço será anulada na verba consignada nos mesmos capítulo e artigo, n.º 3), alínea a).
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno ds República, 18 de Fevereiro de 1935. — AnTÓNIO ÓscaR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Armindo Fodrigues Monteiro.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7636-1933-317931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7636-1933-317931
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15800/13881389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:51:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 297639ee67824ec18668959ccfb06db9e8e3388e358d61787417e85bb1e6e9d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:51:09Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7636
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15800/13881389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15800/13881389.pdf)
+
+Atendendo ao que representou o governador geral de Angola sôbre a conveniência de reduzir ao mínimo os encargos fiscais que oneram os combustíveis e óleos lubrificantes importados através do pôrto do Lobito;
+
+Considerando que a deminuição de receita, resultante da redução dêsses encargos, virá a ser compensada pelo maior movimento do pôrto e aumento de tráfego do Caminho de Ferro de Benguela:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, reduzir de 40 por cento o imposto sôbre os transportes, criado pelo diploma legislativo n.º 613, de 16 de Agosto de 1927, e alterado, quanto às taxas, pelo diploma legislativo n.º 196, de 12 de Março de 1931, a aplicar ao carvão, gasolina, petróleo e óleos lubrificantes em trânsito pelo Caminho de Ferro de Benguela, a fim de facilitar a importação dos mesmos produtos através do pôrto do Lobito.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Ministério das Colónias, 15 de Julho de 1933. — O Ministro das Colónias, Armindo Rodrigues Monteiro.

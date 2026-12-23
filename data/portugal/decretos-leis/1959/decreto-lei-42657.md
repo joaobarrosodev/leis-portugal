@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42657-1959-439627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42657-1959-439627
+  content_url: https://files.diariodarepublica.pt/1s/1959/11/26700/17331734.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:49:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5cce637811c886c18b765e2b1f80ac3824097bce14e0d96885eaf9a320e49642
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:49:34Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42657
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/26700/17331734.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/26700/17331734.pdf)
+
+Considerando que a última reorganização da Guarda Nacional Republicana, constante do Decreto-Lei ' n.º 33 905, de 2 de Setembro de 1944, não inclui o cargo de oficial mecânico auto no regimento de cavalaria;
+
+Considerando que o aumento progressivo da motorização da Guarda Nacional Republicana, e em especial do regimento de cavalaria, torna indispensável a existência nesta unidade de um oficial especializado em mecânica auto para a direcção da manutenção dos veículos com motor; :
+
+Considerando que este cargo se encontra previsto na organização em estudo do quadro de material da Guarda Nacional Republicana; |
+
+Considerando, porém, que o seu preenchimento é em absoluto necessário e urgente para a boa manutenção e aproveitamento do material auto do regimento de cavalaria da Guarda Nacional Republicana, com vista à sua eficiência e economia para a Fazenda Nacional;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aumentado ao quadro orgânico do regimento de cavalaria da Guarda Nacional Republicana, anexo ao Decreto-Lei n.º 33 905, de 2 de Setembro de 1944, na alínea c) « Estado-Maior» o cargo de oficial mecânico auto, que será preenchido por um capitão ou subalterno do serviço de material (serviços técnicos de manutenção — especialidade mecânico auto).
+
+Art. 2.º Os encargos resultantes deste decreto-lei serão suportados no corrente ano económico pelas disponibilidades das dotações inscritas no n.º 1) do artigo 85.º, capítulo 7.º, do actual orçamento do Minis tério do Interior. :
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Novembro de 1959. — AmérICO Deus RoprIGUES THOMAZ — ÁAntónio de Oiveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela— António Manuel Pinto Barbosa — Afonso M agalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Diás Júnior — Carlos Gomes. da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

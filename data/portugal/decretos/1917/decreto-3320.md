@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3320-1917-498292
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3320-1917-498292
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/14600/07370738.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 515bef31f9336b598275ceba681a2bfbfc226bcc2d1c46360bbaa49aa6c22a91
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:37Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3320
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/14600/07370738.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/14600/07370738.pdf)
+
+Convindo regular a forma de promoção das praças reservistas reconduzidas ao serviço;
+
+Considerando que aquelas que se-acham no efectivo não devem ser prejudicadas na promoção por as que, não tendo pedido recondução, passaram à reserva é depois foram chamadas ao serviço;
+
+Tendo em consideração que o decreto n.º 2:489, de 1 de Julho de 1916, determina que os reservistas chamados ao serviço fiquem supranumerários e assim continuem mesmo depois de promovidos e no seu preâmbulo mostra não querer prejudicar na sua promoção as praças do efectivo ;
+
+Usando da faculdade que me confere a lei n.º 491, de 12 de Março de 1916: hei por bem, sob proposta do “Mi. nistro da Marinha o ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo K º Os reservistas da armada chamados ao serviço efectivo, em virtude do estado de guerra,-e que tenham sido reconduzidos ao serviço, ficam servindo no corpo de marinheiros nas condições do decreto n.º 2:489, - de 1 de Julho de 1916.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham ontendido e façam executar. Paços do Govêrno da República, 29 de Agosto de 1917. — BekwaRDINO MACHA-DO— Afonso Costa — Artur R. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos— José António Arantes Pedroso — Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

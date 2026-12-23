@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17312-1929-290801
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17312-1929-290801
+  content_url: https://files.diariodarepublica.pt/1s/1929/09/20600/19571957.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff23d7baea39afc2714fee7d742ea7098da029ce6905f199711c96f5e3f9ac22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:49Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17312
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/09/20600/19571957.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/09/20600/19571957.pdf)
+
+Considerando que é indispensável tornar tam eficaz quanto possível a fiscalização da Bôlsa Agricola, em justo benefício do consumidor e do comércio honesto ;
+
+Considerando que a prolongada permanência do mesmo fiscal em serviço numa dada área ou concelho pode oferecer inconvenientes de várias ordens, com possível prejuizo do fim que se pretende obter, mediante. essa fiscalização, e com manifesto desprestígio para o Estado ;
+
+Considerando que se afigura mais prático, para conseguir o fim em vista, que os agentes de fiscalização maudem de área e concelho em curtos períodos de tempo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto -n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Agricultura: o
+
+Hei por bem decretar O seguinte :
+
+Artigo 1.º Os agentes de fiscalização da Bôlsa Agricola, tanto em Lisboa como nas suas delegações. pas-“sam a concentrar-se nas respectivas sedes, sendo daí deslocados, por escala, para as correspondentes áreas e concelhos limítrofes, por períodos de um ou mais meses, “conforme as circuntâncias o aconselhem e fôr superiormente determinado. |
+
+Art. 2.º Os agentes de fiscalização destacados para os concelhos limitrofes terão direito ao transporte de ida e volta, para o mesmo concelho, e também a um subsídio mensal correspondente a cinco. dias de ajuda de custo.
+
+Art. 3.º Todo o agente de fiscalização é obrigado a apresentar semanalmente, ao seu chefe imediato, um diário do serviço realizado e um relatório sucinto que, pelas vias competentes, será levado ao visto do presidente do conselho de administração da Bolsa Agricola.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura assim o tenha entendido e faça execntar. Paços do Govêrno da República, 7 de Setembro de 1929. — AxtónIO Óscar DE Fragoso CARmona — Henrique Linhares de Lima.

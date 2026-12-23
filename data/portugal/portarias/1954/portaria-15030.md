@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15030-1954-679670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15030-1954-679670
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/20200/10791079.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2af7c4dcb6e1a546022980586847f998fb64fe9b93c17e3e29e127d5ff891e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:46Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15030
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20200/10791079.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20200/10791079.pdf)
+
+Na redacção agora dada à alínea a) do artigo 69.º do Regulamento da Escola Naval suprimiu-se a condição que impedia: de serem admitidos aos concursos para cadetes os candidatos que fossem filhos de pais não europeus.
+
+Não se justificando que idêntica modificação se não faça na admissão a outros cursos da Armada:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, que a condição 1.º do artigo 6.º das instruções aprovadas e mandadas pôr em execução pelas Portarias n.º 12 509, de 28 de Julho de 1948, n.º 12 588, de 28 de Agosto de 1948, e n.º 12 883, de 2 de Julho de 1949, e a condição 1.º do artigo 8.º das instruções aprovadas e mandadas pôr em execução pela Portaria n.º 12 907, de 3 de Agosto de 1949, passem a ter a se-“guinte redacção:
+
+Ser cidadão português e filho de pais portugueses ; Ministério da Marinha, 11 de Setembro de 1954. — O Ministro da Marinha, Américo Deus Rodrigues Thomas. GG SGSGGSGSGLSGGSGGS GG GG LDGSGG GS SGSSSS GS SS SGSSGSSSC

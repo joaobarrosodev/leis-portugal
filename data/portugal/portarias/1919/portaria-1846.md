@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1846-1919-364323
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1846-1919-364323
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11600/15891589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67b392a9975046953b8368b13d2184de02a4453c1c1502deb46ca7496fe8a5d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:17Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1846
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/15891589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/15891589.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, sob proposta da Direcção da Escola Naval, que o disposto no § 1.º do artigo 49.º da poitaria do 12 de Outubro de 1918 seja substituído pelo seguinte:
+
+1.º O aluno que no fim do período não obtenhã a cota de 8 deixa de receber 50 por cento do vencimento, emquanto não obtiver cessa cota em um período seguinte.
+
+2.º O aluno que no fim de dois períodos consecutivos não obtenha a cota de 8 perde no fim do segundo período a totalidade dos vencimentos, emquanto não obtiver essa cota em um período seguinte.
+
+Paços do Govêrno da República, 18 de Junho de 1919. — O Ministro da Marinha, Vitor José de Deus de Macedo Pinto.

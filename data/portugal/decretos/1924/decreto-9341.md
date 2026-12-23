@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9341-1924-236348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9341-1924-236348
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00400/00090009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c0f43821e2e24306526cc4d6bc968408ca532b7e7f23688346f76e4d954e51e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:18Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9341
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00090009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00090009.pdf)
+
+Tendo sido anuladas, por acórdão do Supremo Tribumal. Administrativo, as eleições de verendores às câmaras municipais e procuradores à Junta Geral do distrito de Ponte Delgada, nos concelhos de Ribeira Grande e Vila Franca do Campo:
+
+Considerando que posteriormente à publicação do decreto n.º 9:279, de 10 de Dezembro de 1993, se reconheceu, por informações oficiais, que foram cumpridas dentro dos prazos legais todas as operações de recenseaménto eleitoral de 1923, nos concelhos de Ribeita Grande e Vila Franca do Campo, e, ainda que fora do prazo legal, a formalidade a qué se refere o artigo 15.º da lei n.º 3, de 8 de Julho de 1913, o que não inutiliza o recenseamento de 1923;
+
+Considerando que, visto este decreto só entrar em vigor dez dias depois da partida do vapor que levar & participação oficial, o prazo marcado no citado decreto é excessivamente exíguo para que se possa proceder aos actos preparatórios da eleição na data fixada no mencionado decreto:
+
+Hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, designar o dia 2 de Março do corrente ano para a realização das eleições nos referidos concelhos e pelo recenseamento actualmente em vigor.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Janeiro de 1924. — MaxueL Teixerra Gomes — Alfredo Emesto de Sá Cardoso. :

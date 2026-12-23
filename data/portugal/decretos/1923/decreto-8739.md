@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8739-1923-337833
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8739-1923-337833
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/06300/03210321.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25517865b04de4677d93d7438570b0c630f2a81a96bd3afa86a7b557fdac425f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:45Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8739
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06300/03210321.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06300/03210321.pdf)
+
+Considerando que actualmente não se acha prestando serviço Junto da Relação de Lisboa nenhum juiz agre-' gado ; :
+
+Considerando que os actuais três inspectores prestan-' do serviço no Conselho Superior Judiciário pertencem ao quadro da mencionada Relação não se verificando a hipótese estabelecida no 8 1.º do artigo 8.º do decreto n.º 71:725, de 6 do Outubro de 1921; SN
+
+Considerando que a ausência de três juízes no quadro da mencionada Relação origina perturbáção permanente na boa ordem dos serviços àquele Tribunal confiados:
+
+Hei por bem, sob proposta-do Ministro da Justiça e dos Onultos e tendo ouvido o Conselho de Ministros, usando da faculdade que confere ao Govêrno o n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, transferir da verba destinada a vencimentos dos juízes agregados à Relação de Lisboa (capítulo 5.º do artigo 12.º do orçamento do Ministério da Justiça e dos Cultos para o actual ano económico), para a dotação do pessoal do Conselho Superior Judiciário, .artigo 11.º do citado ca-. pítulo, a quantia de 3.800$, destinada à satisfação dos vencimentos dos mesas de «Abril a Junho do actual ano económico dos três inspectores em serviçó nho mentionado Conselho Superior. ss “o.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim ó tenham entendido e façam executar. Paços do Govêrno da República, 26 de Março de 1923:-— ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — António Abranches Ferrão -— YFitorino Máximo de Carvalho Guimarães — Fernando Auquesto Freiria— Vítor Ilugo de Azevedo Coutinho— Domingos Leite Pereivra— João Teixeira de Queiroz Vaz Guedes — Alfredo Rodriques Gaspar — João José da Conceição Camoesas — Alberto da Cunka Rocha Saraiva — Abel Fontoura da Costa. | '

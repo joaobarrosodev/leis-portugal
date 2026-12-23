@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15774-1956-306253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15774-1956-306253
+  content_url: https://files.diariodarepublica.pt/1s/1956/03/05600/03380338.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 775fb015ae97dfe6aba7c55a01e1217dd3748b76be9400d3493e290eddef3a47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:08Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05600/03380338.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05600/03380338.pdf)
+
+Convindo extinguir o lugar de desenhador-arquivista do quadro do pessoal civil, presentemente vago na lotação da Escola Naval, e aumentar de uma unidade o número de terceiros-oficiais do mesmo quadro;
+
+Convindo ainda atender ao que foi exposto peia Direcção do Serviço de Electricidade e Comunicações quanto à necessidade de alterar a sua lotação de pessoal assalariado ; .
+
+Ouvido o Ministério das Finanças, que deu o seu acordo: Manda o Governo da República Portuguesa, pelo Ministro da Marinha, nos termos do artigo 27.º do Decreto-Lei n.º 36 081, de 31 de Dezembro de 1946, o seguinte:
+
+1.º E extinto o lugar de desenhador-arquivista do grupo C) «Desenhadores» do mapa 1 anexo ao referido decreto-lei.
+
+2.º 13 aumentado de um lugar o número de terceiros-Oficiais do grupo 4) «Pessoal de secretaria» do mesmo mapa.
+
+3º Ao grupo Q) «Mestrança e operários» também do referido mapa são aumentadas as seguintes unidades :
+
+1 mestre;
+
+1 operário de 2.º classe;
+
+1 operário de 3.º classe; e diminuídas estas:
+
+1 operário especial;
+
+2 operários de 1.º classe.
+
+4.º Os encargos resultantes da execução deste diploma serio suportados no ano econômico corrente pelas disponibilidades do capítulo 5.º, artigo 174.º, n.º 1), da actual tabela orçamental do Ministério da Marinha,
+
+Ministério da Marinha, 16 de Março de 1956. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2182-1916-233885
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2182-1916-233885
+  content_url: https://files.diariodarepublica.pt/1s/1916/01/00700/00200020.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99f7e1eb7eaf197ce30a137fe4d1b169622ff4abc9341a53fe48fdfa8ab0b964
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:54Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2182
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00700/00200020.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00700/00200020.pdf)
+
+Tendo o governador da província de Cabo Verde exposto a conveniência que para o serviço público haveria em que, a exemplo do que se pratica nas capitanias da metrópole, as licenças de pesca relativas a espinéis, rêdes de xávega, covos é cercos americanos, cuja concessão cabe presentemente ao Gtovêrno provincial em virtude das disposições contidas no regulamento de pesca nas águas territoriais da referida província, aprovado por deereto com tôrça de lei de 25 de Outubro de 1899, sejam concedidas pela respectiva capitania dos portos;
+
+Tendo ouvido as estações competentes;
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º As licenças para armações fixas e de arrasto a vapor, bem como as relativas a aparelhos que não sejam conhecidos ou empregados nas águas do arquipélago de Cabo Verde, serão concedidas pelo Govêrno provincial, podendo, porêm, a respectiva: capitania dos portos conceder as que se referem à pesca por qualquer dos outros sistemas usados, ficando assim modificadas as disposições respectivas do regulamento para a pesca nas águas do mesmo arquipélago, aprovado por decreto com tôrça de lei de 25 de Outubro de 1899.
+
+Art. 2.º Fica revogada a legislação em contrário. O mesmo Ministro assim q tenha entendido e faça executar. Paços do Govêrno da República, 13 de Janeiro de 1916. — Bernardino Machado — Alfredo Rodrigues Gas-

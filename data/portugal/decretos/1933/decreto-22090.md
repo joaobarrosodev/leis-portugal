@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22090-1933-478593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22090-1933-478593
+  content_url: https://files.diariodarepublica.pt/1s/1933/01/00800/00350035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 77478c56d9fc4bbb54ff91b22242705969f1aaf8069abc4b2defaf2ca7f9ef44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +92,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:53Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22090
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00800/00350035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00800/00350035.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º As caixas económicas anexas às associações de socorros mútuos que suspenderem pagamentos ficam sujeitas a regime especial de liquidação, aplicável no prazo de três dias, a contar da comunicação respectiva ao Institato de Seguros Sociais Obrigatórios e de Previdência Geral, levada a ofeito pela circunscrição de previdência.
+
+Árt. 2.º Será nomeada pelo Ministro das Finanças, por intermédio do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, uma comissão liquida! ária constituida pelo chefe de circunscrição de previdência, que servirá de presidente, pelo presidente da direcção da associação de socorros mútuos a que pertence a caixa económica e por um representante dos credores.
+
+§ único. Quando a caixa económica tenha direcção privativa, também o respectivo presidente da direcção deverá fazer parte da mesma comissão liquidatária.
+
+Art. 3.º No prazo de oito dias, após a posse da comissão liquidatária, será por esta dado balanço à caixa económica, examinado o activo e passivo e elaborado em. conseqiência o respectivo relatória, o qual será remetido ao conselho de administração do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, para ser submetido a despacho do Ministro das Finanças,
+
+Art. 4,º Se a situação financeira da caixa económica anexa à associação de socorros mútuos que se achar em regime de suspensão de pagamentos tornar possível a sua reconstituição, a comissão liquidatária formulará no seu relatório as respectivas conclusões, para serem apreciadas pelo Ministro das Finanças.
+
+Art. 5.º Na hipótese de acôrdo com a maiorio dos eredores poderá êste ser homologado por simples despacho do Ministro das Finanças quando represente mais de dois terços da importância total dos créditos, lavrando-se porém a acta respectiva, de que será remetida uma cersão autêntica à comissão liquídatária no prazo de cinco ias.
+
+O acôrdo, uma vez homologado pelo Ministro das Finanças, considerar-se-á obrigatório para todos e quaisquer credores não aceitantes, independentemente mesmo da situação privilegiada dos seus créditos.
+
+§ único, Às custas e selos dos actos a que êste artigo se refere serão pagos a final pela parte decaída, nos termos legais.
+
+Art. 6.º As caixas económicas das associações de socorros mútuos que suspendam pagamentos e que não possam realizar à sua remodelação financeira por acôrdo homologado nas condições dos artigos 1.º, 2.º, 3.º e 4.º dêste diploma entrarão no regime de liquidação, seguindo, na parte aplicável, os preceitos dos decretos-leis n.º 19:212 e 20:944.
+
+Art. 7.º À comissão liquidatária submeterá à apreciação do Ministro das Finanças, por intermédio do Institnto de Seguros Sociais Obrigatórios e de Previdência Geral, as bases da reconstituição das caixas económicas mutualisftas que se encontrem em regime de suspensão de pagamentos, devendo o conselho de administração do Instituto elaborar o respectivo parecer, sendo êste publicado no Diárto do Govêrno.
+
+Art. 8.º Às funções da comissão liquidatária cessam logo que estejam cumpridas as cláusulas da concordata ou do açôrdo, nos termos e condições em que foram homologados pelo Ministro das Finanças. Em tudo o mais não especialmente previsto neste decreto são aplicáveis as disposições contidas nos decretos n.º 19:212, de 8 de 1aaeiro de 1931, e n.º 20:287, doe 7 de Setembro de 1931. '
+
+Art. 9.º Fica revogada a legislação em contrário, Determina-se portanto a todas as autoridades à quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam emmprir e guardar tam inteiramente como nêle se eontém.
+
+Os Ministros de todos as Repartições 0 façam imprimir, pnblicar e correr. Dado nos Paços do Govêérno da República, em 10 de Janeiro de 1933.— AnTÓNIO OsGAR DE FrAGOSO CaRMONA — Áuiónio de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodriques Júnior — Daniel Rodrigues de Sousa— Anthal de Mesquita Guimardis — César de Sousa Mendes do Amaval e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastido Garcia Ramires.

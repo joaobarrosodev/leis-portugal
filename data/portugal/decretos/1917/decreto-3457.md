@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3457-1917-495536
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3457-1917-495536
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17700/10071007.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:36:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1cb5d86c74621329411fecd8aeb61795442c1fcff8f3cfb995f4d6fc2e684765
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:36:47Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3457
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17700/10071007.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17700/10071007.pdf)
+
+Atendendo ao que representou o governador da província da Guiné sôbre a conveniência de fixar o quadro privativo dos serviços de Fazenda da colônia, em harmonia com o disposto no & 1.º do artigo 78.º do decreto n.º 3:059, de 30 de Março de 1917;
+
+Sob proposta do Ministro das Colónias, nos termos do artigo 38.º, 8 3.º, da Constituição Política da República Portuguesa e do artigo 87.º da mesma Constituição, havemos por bem decretar o seguinte:
+
+Art. 1.º O quadro privativo dos serviços de Fazenda da província da Guiné é fixado pela forma seguinte: dois primeiros oficiais, oito segundos oficiais, quatro terceiros oficiais, cinco primeiros aspirantes, quatro segundos as-“pirantes e dois terceiros aspirantes.
+
+Art. 2.º Os vencimentos do pessoal designado no artigo 1.º são os estabelecidos na tabela G anexa ao decreto n.º 3:059, de 30 de Março de 1917.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Outubro de 1917. — José Mendes Ribeiro Norton de Matos — Artur R. de Almeida Ribeiro — Alexandre Braga — José António Arantes Pedroso — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena —José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto de Lima Basto.
+
+O se. asse ne

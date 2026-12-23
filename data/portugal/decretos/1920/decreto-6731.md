@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6731-1920-346965
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6731-1920-346965
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/14100/09030903.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72cce0e475cf2e05f9b47a63eec4d17c92f37d50ce7793edf1a023a22238cbf1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:10Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6731
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14100/09030903.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14100/09030903.pdf)
+
+“Tendo sido resolvido em 1904 proceder-se à ocupação militar da região compreendida entre os-rios Cunene e Cubango, no distrito da ITuila, da provincia de Angola, submetendo os povos cuanhamas é cuamatas a fim de tornar efectivo o nosso domínio nessa região;
+
+Tendo para tal fim sido organizada uma coluna que, apesar dos seus esforços, não conseguiu atingir o objectivo visado, dada n superioridade numérica das fôrças indígenas inimigas que massacraram quási completamente um forte destacamento da coluna que realizava um reconhecimento ofensivo alêm Cunene;
+
+Considerando que às subsequentes expedições que tentaram a ocupação foram concedidas medalhas comemorativas;
+
+Considerando que estas medalhas não são um prémio, mas sim a comemoração de sacrifícios v esforços militares.;
+
+Considerando ainda que a referida campanha de 190t está nas condições de merecer comemoração especial por ter .ficado intacta a honra militar e digniticada pelo sangue dos duzentos e cinquenta e quatro soldados portugueses que nela perderam a vida num combate desproporcional, contando-se entre êsses mortos dezasseis oficiais;
+
+Em harmonia com o artigo 6.º do decreto n.º 2:870, de 80 de Novembro de 1916, e com as disposições do regulamento para. a concessão das medalhas comemorativas do exército português, aprovado por decreto n.º 2:040, de 18 de Janeiro de 1917;
+
+Usando da faculdade que mo confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que moditicou a Constitulção Política da República Portuguesa:
+
+Hei por bem conceder, sob proposta do Ministro das Colónias, aos oficiais e praças que tomaram parte nu campanha de 1904 contra os povos cuanhamas é cuamatas, uma medalha comemorativa com a seguinte legenda: «Alêm Cunene — 1904».
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 8 de Julho de 1920. — Antoxio Jost DE ALMEIDA Vasco Guedes de Vasconcelos.
+
+E LGSGDSSCOCSCDSDCDTDEDDOD ID TOC Tea

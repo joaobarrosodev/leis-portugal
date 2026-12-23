@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/205-1913-624221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/205-1913-624221
+  content_url: https://files.diariodarepublica.pt/1s/1913/11/25900/41824183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:21:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e84510c902cc688eca6fc2664e2ce3fcf2b60cf56912980dd9065c61b747acc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:21:20Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 205
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/25900/41824183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/25900/41824183.pdf)
+
+O decreto de 14 de Dezembro de 1912 determinou que nas províncias de Angola e Moçambique faz parte do Conselho do Governo, do Conselho de Província, do Con-'selho Técnico de Obras Públicas e do Tribunal Superior do Contencioso Fiscal, o inspector de fazenda do distrito, em que os referidos corpos se reunirem, nas mesmas condições que naquelas colónias estavam estabelecidas, para os inspectores de fazenda provinciais ;
+
+Considerando, porêm, ter-se reconhecido, na prática daquela determinação, a conveniência, para o mais regular funcionamento dos serviços públicos, de que seja antes O inspector superior de fazenda que faça parte dos aludidos corpos, especialmente do Conselho do Govêrno-“e do Conselho Téchico de Obras Públicas, não só por ser o representante supremo da Fazenda, nu respectiva província, como tambêm por ter melhor conhecimento de todos os serviços da mesma província; é :
+
+Atendendo ao que foisponderado pelo Governador Geral da Província de Moçambique:
+
+Hei por bem, sôbre proposta do Ministro das Colónias, nos termos do n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º Nas províncias de Angola e Moçambique faz parte do Conselho do Governo, do Cônselho de Província, do Conselho Técnico de Obras Públicas e do Tribunal Superior do Contencioso Fiscal, o respectivo inspector superior de fazenda, nas mesmas condições que naquelas colónias estavam estabelecidas, para os inspectores de fazenda provinciais. -
+
+Art. 2.º O inspector superior de fazenda podcrádelegar no inspector de fazenda distrital da sede da respeetiva província a sua representação, junto do Conselho de Província e do Tribunal Superior do Contencioso Fiscal.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, o publicado em 5 de Novembro de [913.== Manuel de Arviaga == Artur R. de Almeida Ribeiro.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7064-1931-212387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7064-1931-212387
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/07600/05630563.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c91b6039bb3b60a7571d479f88d87a1c0c6512e399a6c5c2c268f5acbeea9aa9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:29Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/07600/05630563.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/07600/05630563.pdf)
+
+Manda o Govêrno da República Portuguesa, pelos Ministros das Finanças o da Guerra, que na observância do determinado no decreto n.º 19:208, de 7 de Janeiro do presente ano, se cumpram as disposições seguintes:
+
+a) As alfândegas, quando enviarem armas para as estâncias militares competentes, devem verificá-las e numerá-las, escriturando-as convenientemente em livro apropriado, do qual deverão constar os respectivos direi-“tos.
+
+§ único. As armas a que se refere esta alínea, quando recebidas nos comandos militares, deverão ser remetidas para a Direcção da Arma de Artilharia (Secção de Cadastro de Armamento), acompanhadas de guia em duplicado, enviando as alfandegas à mesma Direcção uma cópia dos lançamentos feitos no respectivo livro.
+
+b) Quando a Direcção da Arma de Artilharia enviar às alfindegas os direitos ou os autos de inutilização, con-“forme os casos previstos no decreto n.º 19:208, de 7 de Janeiro de 1981, indicará os números das armas a que respeitem os direitos ou os autos.
+
+§ único. A importância dos direitos será enviada pela - Direcção da Arma de Artilharia com guia de talão, fi: tando a guia em poder da alfândega e sendo o talão devolvido depois de nêle ser passado o competente re: tibo.
+
+e) As armas que tenham sido enviadas à Direcção da. - Arma de Artilharia antes de estas instruções entrarem em vigor serão verificadas e numeradas pelas alfândegas, procedendo-se, na parte aplicável, de conformidade com as alíneas que antecedem.
+
+d) A Direcção da Arma de Artilharia mandará inutilizar as armas cuja qualidade ou estado não indiquem a sua utilização, as quais são livres de direitos, nos termos do artigo 3.º do decreto n.º 19:208, de 7 de Jameiro de 1931.
+
+Paços do Covêrno da República, 31 de Março de 1931. — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo.
+
+ECO OG Eos os as ” DEDE > OK d

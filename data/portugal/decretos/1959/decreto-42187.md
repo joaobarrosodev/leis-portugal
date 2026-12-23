@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42187-1959-586775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42187-1959-586775
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/06200/02780278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:26:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7795141092b5490b1f06b7e2bda8514dcf4820667e0c6ac9c2dd1c03e5b3848
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:26:28Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42187
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06200/02780278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06200/02780278.pdf)
+
+Sendo mister regular a forma de execução do disposto no n.º 5.º da base Iv da Lei n.º 2094, de 25 de Novembro de 1958;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Durante o período de execução do Plano de Fomento, a que se refere a Lei n.º 2094, de 25 de Novembro de 1958, ficam sujeitas a autorização prévia do Governo, nos termos deste diploma, as emissões de acções ou obrigações de quaisquer empresas privadas, desde que o seu valor, dentro do período de um ano, atinja 10:000.000$. . o
+
+§ único. O disposto neste artigo é aplicável às emissões de acções ou obrigações de empresas privadas com sede nas províncias ultramarinas quando se realizem por meio de subscrição pública na metrópole.
+
+Art. 2.º Os pedidos para a autorização a que se refere este diploma serão apresentados na Inspecção-Geral de Crédito e Seguros, que, tratando-se de emissões não previstas no programa anual de financiamento do Plano de Fomento, os enviará, com o seu parecer, à Presidência do Conselho para apreciação pelo Conselho Económico, nos termos do n.º 5.º da base vi da referida Lei n.º 2094.
+
+Art. 8.º Apreciado o pedido pelo Conselho Económico, o processo baixará ao Ministério das Finanças para, verificado o cumprimento das formalidades legais, ser proferida a decisão.
+
+Art. 4.º A autorização das emissões abrangidas por este decreto será concedida por portaria do Ministro das Finanças, e só após a sua publicação se poderá proceder ao registo a que se refere o n.º 6.º do artigo 49.º do Código Comercial. |
+
+§ único. Salvo se outro for fixado na respectiva portaria, o prazo de validade da autorização é de noventa dias. Este prazo, atentas as circunstâncias, poderá ser prorrogado por portaria do Ministro das Finanças.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Março de 1959. — Américo Deus RonriguEs THoMAZ — António . de Oliveira Salazar — Pedro Theotónio Pereira —António Manuel Pinto Barbosa — Fernando Quintanilha Mendonça Dias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo.

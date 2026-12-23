@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11346-1946-157857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11346-1946-157857
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/10600/03690369.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 823df883ff4f74503d3bac5a221949628ab8bbb201e3085f73057cb9379dcde5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:29Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11346
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10600/03690369.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10600/03690369.pdf)
+
+Sendo conveniente dar maior maleabilidade ao estabelecido no & 2.º do artigo 84.º do Estatuto dos Oficiais da Armada: manda o Governo da República Portuguesa, pelo Ministro da Marinha, revogar a portaria n.º 10:837, de 15 de Janeiro de 1945, e, ao abrigo do disposto no artigo 185.º do Estatuto dos Oficiais da Armada, dar ao 8 2.º do artigo 84.º do mesmo Estatuto a seguinte redacção :
+
+Para que o embarque de um oficial dê lugar à “contagem de tirocínio é normalmente indispensável que esse oficial pertença à guarnição do navio ou da força naval em que o navio estiver integrado ou se encontre embarcado em diligência e desempenhe a bordo as funções que competem aos oficiais da lotação do navio ou da força naval. Poderá, no entanto, mediante despacho do Ministro da Marinha em cada caso, ser mandado contar como tirocínio o embarque efectuado noutras circunstâncias, desde que a proposta feita nesse sentido pela Superintendência dos Serviços da Armada justifique a contagem. Ministério da Marinha, 16 de Maio de 1946. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

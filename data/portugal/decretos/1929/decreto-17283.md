@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17283-1929-293095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17283-1929-293095
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19900/19291929.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8b0f24512068793b6c3ac02f4aaa707b962e0dceed7936c41e07532a8a566bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:58:42Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17283
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19900/19291929.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19900/19291929.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de , 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:331, de 9. de Abril de 1928: hei por bem decre- . tar, scb proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, que seja declarado nulo e sem efeito o decreto n.º 7:949, de 28 de Dezembro de 1921, cedendo à -Junta de Freguesia de Ermezinde; concelho de Valongo, . distrito do Pôrto, a antiga ermida de S. Silvestre, da mesma freguesia, para construção de uma escola, visto - ter-se verificado que a entidade cessionária nenhuma apli- .
+
+cação deu à erm'da que lhe foi cedida, que regressa à posse do Estado até destino ulterior.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido o faça executar. Paços do Govêrno da República, 30 de Agosto de 1929... AnTÓNIO Óscar DE FRAGoso Carmona — Luis Maria Lopes da Fonseca.

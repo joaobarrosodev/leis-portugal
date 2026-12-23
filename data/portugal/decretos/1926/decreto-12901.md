@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12901-1926-142762
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12901-1926-142762
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 191692d1df8cc104f08fa2348af852baae3a2fa24aaf0f118f3ba93002851049
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:20Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12901
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23632363.pdf)
+
+Verificando-se que a importância em verba principal da liquidação de 1925-1926 das contribuições industrial (taxa anual e complementar) e predial (rústica e urbana), e dos impostos sôbre a aplicuçio de capitais e sôbre o valor das transacções, com relação à ireguesia de 8. João da. Madeira, constituída em concelho pelo decreto n.º 12:456, de 11 de Outubro último, foi de 123.064$11 e de 2:402 o número de conhecimentos processados no, mesmo ano:
+
+- O Governo da República Portuguesa, sob proposta do Ministro das Finanças, decreta que o referido concelho de S. João da Madeira seja considerado de 3.º classe para efeitos fiscais.
+
+"- O Ministro das Finanças assim o tenha entendido e. faça executar. Paços do Govêrno da República, 17 de Dezembro de 1926. — ANTONIO Óscar DE FRAGOSO CAR-MONA — «José Ribeiro Castanho — Manuel Rodrigues Já-. nior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — Antônio Maria de Bettencourt, Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

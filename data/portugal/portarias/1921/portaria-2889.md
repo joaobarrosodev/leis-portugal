@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2889-1921-510456
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2889-1921-510456
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/17400/10701070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2cf7a030e107a65340ce7b3141ab8a23f36f288d2ab77cce253affadabbeda64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:03Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2889
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17400/10701070.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17400/10701070.pdf)
+
+Tendo chegado ao conhecimento do Govêrno que em algumas colónias se tem adoptado à prática de os pareceres ou consultas emitidos pelos auditores fiscais serem discutidos e novamente apreciados, quer pelas próprias repartições por onde correm os assuntos sôbre que êsses. funcionários são consultados pelo gorêrno da colónia, quer por ouiras entidades oficiais estranhas àquelas, prática que não pode deixar de se considerar prejudicial ao regular andamento dos serviços públicos e à justa resolução de assuntos pendentes ;
+
+Considerando que, pelas leis em vigor, é sómente aos auditores fiscais que, em matéria, de administração financeira das colónias, compete emitir pareceres e consultas, sempre que os respectivos govornadores lhos solicitem, acêrca da interpretação e aplicação da lei;
+
+Considerando que os governadores, quando não se conformem com êsses pareceres, devem, ouvido o respeetivo Conselho Executivo e assumindo inteira responsabilidade civil é criminal do seu acto, publiear no Boletim Oficial uma portaria justificativa da sua resolução;
+
+Considerando, porém, que para resolução definitiva do assunto é indispensável naquela hipótese a vinda do processo para a apreciação do Ministro das Colónias;
+
+Considerando que na organização administrativa do Estado estão por lei definidas as atribuições e a competência de cada funcionário ou de cada repartição, não lhos sendo, por isso, lícito exorbitar -dessas atribuições, pois que isto importaria a subversão das normas do disciplina e de harmonia que são indispensáveis em todos os serviços públicos:
+
+Manda o Govêrno da República Portuguesa que se observe o segninte:
+
+1.º Os governadores das colónias consultarão os auditores fiscais respectivos, sempre que discordarem da informação do director: dos serviços de fazenda, ou quando o julgarem necessário ;
+
+2.º Emitido pelo auditor fiscal o seu parecer, mas não se conformando com êle o governador, publicará ôste uma portaria justificativa da sua resolução, para execução provisória, depois de ouvir o Conselho Executivo e assumindo inteira responsabilidade civil e criminal do seu acto, e enviará na primeira mala todo o processo, com as cópias da acta do Conselho Executivo, à Auditoria Geral de Fazenda, a fim de o assunto ser submetido à apreciação e resolução definitiva do Ministro das Colônias, passando esta resolução a constituir, definitivamente, jurisprudência fiseal, que terá execução em todas as colónias, para o que será publicada nos respectivos Boletins Oficiais;
+
+3.º Depois dos pareceres dados pelo auditor fiscal, e salvo o disposto no número anterior, não é lícito a qualquer autoridade ou repartição prestar sôbre êles novas informações.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+raços do Govêrno da República, 27 de Agosto de 1921.— 00 Ministro das Colónias, Celestino Germano Pais de Almeida.

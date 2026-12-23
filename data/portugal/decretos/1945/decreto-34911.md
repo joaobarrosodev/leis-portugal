@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34911-1945-468443
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34911-1945-468443
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/20400/07390739.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6bd113fc1365a5431349e4bf9a106f69ef695c4561311a37c805bf10c37da49c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:42Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34911
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20400/07390739.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20400/07390739.pdf)
+
+Sendo insuficiente a verba de 2003 inscrita no actual orçamento do Ministério das Obras Públicas e Comunicações para ocorrer às despesas de conservação de mobiliário do Conselho de Tarifas de Portos;
+
+Com fundamento no disposto no § 1.º do artigo 17,º do decreto n.º 16:670, de 97 de Março de 1929, e no anigo 37.º do decreto n.º 18:881, de 24 de Maio de
+
+1
+
+Usaudo da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. No capítulo 4.º do actual orçamento do Ministério das Obras Públicas e Comunicações é reforcada com a quantia de 4008 a verba da alínea a) do n.º 1) do artigo 87.º «Despesas do conservação e aproveitamento de material», por transferência da dotação do artigo 36.º «Aquisições de utilização permanente», n.º 1).
+
+Este decreto foi registado na Direcção Geral da Con. tabilidade Pública, nos termos da parte final do artigo 7.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Pagos do Govêrno da República, 12 de Setembro de 1945. — AxtóNIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cancela de Abreu.

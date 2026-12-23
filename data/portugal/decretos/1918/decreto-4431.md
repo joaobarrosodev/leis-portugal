@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4431-1918-172284
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4431-1918-172284
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13500/09270927.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1836265980cd7aea2be80c65a889fb5e4fe504062679b92c35ced87ebc3a2041
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:36Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4431
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13500/09270927.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13500/09270927.pdf)
+
+Considerando que e artigo 8.º do Código Civil dispõe que a lei civil não tem efeito retroactivo, excepto a lei interpretativa, a qual à aplicada retroactivamente, salvo se dessa aplicação resultar ofensa de direitos adquiridos;
+
+Considerando que, é de boa jurisprudência que as causas já intentadas ao tempo da promulgação da lei nova sejam regidas pela legislação anterior;
+
+Considerando que, tendo o decreto com fôrça de lei de . 3 de Novembro de 1910 estabelecido o divórcio por mútuo consentimento, com o fim altamente moralizador de conservar ocultas as causas que o determinam, mantendo o bom nome e reputação dos cônjuges, iguais fundamenbens por mútuo consentimento, tanto mais que às crenças religiosas de grande número de cidadãos portugueses repugna aquele meio de dissolução de casamento: .
+
+O Govêrno da República Portaguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As disposições contidas no decreto n.º d:174, de 6 de Abril de 1918, não têm aplicação 'às causas pendentes em juízo à data em que o mesmo decreto começou a vigorar, devendo os tribunais julgá-las exclusivamente à face das leis anteriores.
+
+Art. 2.º E permitida aos cônjuges a separação de pessoas e bens por mútuo consentimento, nos mesmos termos e pela mesma forma do processo do divórcio por mútuo consentimento.
+
+8 1.º No requerimento a que se refere o artigo 36.º do decreto de 3 de Novembro de 1910 far-se hã a indicação das seis pessoas que devem formar o conselho de família.
+
+8 2.º Os dois homens bons a que se referem os artigos 37.º e 40.º do mesmo decreto são substituídos pelo conselho de família.
+
+§ 3.º A separação de pessoas e bens por mútuo consentimento tem os mesmos efeitos da separação litigiosa de pessoas e bens.
+
+“Art. 3.º Fica revogada a legislação em contrário. “Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Ctovêrno da República, 30 de Maio de 1918. — Srpónio Pais — João Tamagnini de Sousa Barbosa Alberto de Osório Castro — Francisco Xavier Esteves — Amilcar de Castro Abreu e Mota — José Carlos da Maia — Joaquim do Espírito Santo Lima— Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá -— José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — Antônio Maria de Azevedo Machado Santos.

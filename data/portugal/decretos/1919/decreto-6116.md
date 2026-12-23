@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6116-1919-359114
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6116-1919-359114
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/19100/19991999.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 155a465186d36b8ded6877da6fcbd91c7f1c1fdd69184663e488af5410abec24
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:58Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19100/19991999.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19100/19991999.pdf)
+
+Não se tendo realizado, no dia fixado, as eleições das Juntas de Freguosia nas freguesias do Ermida e Vade, do concelho do Ponto da Barca, c Gavieira, do concelho de Arcos de Valdovez: hei por bem, sob proposta do-Ministro do Interior, e no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, fixar o dia 2 de Novembro para a realização das eleições das mencionadas Juntas de Froguesia.
+
+O Prosidente do Ministério o Ministro do Interior assim o tenha entendido o faça excceutar. Paços do Govêrno da República, 20 de Setembro de 1919.— João DO CANTO E CASTRO SILVA ANTUNES — Alfredo Ernesto de Sá Cardoso. :
+
+Para os devidos efeitos se declara que no decreto n.º 6:102, de 16 do corrento, publicado no Diário do, Govêrno do mesmo dia, fixando ao .dia 26 de. Outubro para as eleições de várias Juntas de Jreguesia do dis-

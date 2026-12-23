@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6996-1931-425918
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6996-1931-425918
+  content_url: https://files.diariodarepublica.pt/1s/1931/01/00800/00610062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 24de77007a0b7c33831f435cb137ebd10d4549fd4bea11641ac95602ff69f323
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:45Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6996
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00800/00610062.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00800/00610062.pdf)
+
+Suscitando-se critérios divergentes quanto à responsabilidade por custas nas avaliações requeridas por inguilinos ou senhorios, nos termos e para os efritos do artigo 22.º do decreto com força de lei n.º 16:73], de 13 de Abril de 1929; e
+
+Considerando que o § único do referido artigo limita-se a dizer que as avaliações de que se trata serão efectuadas nos termos do Código da Contribuição Predial;
+
+Considerando que o artigo 180.º deste Código preceitua que as despesas dus avaliações requeridas dos recursos interpostos pelos contribuintes ficam a seu cargo quando se verifique que o rendimento real do prédio ou prédios avaliados é igual ou superior à totalidade do rendimento contestado; “
+
+Considerando que, embora as avaliações em referência não resultem de um acto voluntário do senhorio ou do inquilino, estes têm incontestável interêsse na elevação dos respectivos rendimentos matriciais ;
+
+Considerando que aqueles rendimentos são geralmente inferiores aos dos prédios a que respeitam e que, dado o interêsse do proprietário em elevá-los, 0 acto de requerer a avaliação deve considerar-se uma contestação dos mesmos rendimentos, cabendo portanto a aplicação do disposto no artigo 180.º do Código citado:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, esclarecer que as despesas das avaliações requeridas pelos senhorios ou prlos inquilinos e dos recursos por estes interpostos para o efeito do traspasse ou novo arrendamento, nos termos do artigo 22.º e respectivo parágrafo do decreto com fôrça do lei n.º 16:781, de 13 de Abril de 1949, ficam a seu cargo quando so verifique a hipótese prevista no artigo 180.º do Código da Contribuição Predial.
+
+Paços do Governo da República, 10 de Janeiro de 1931.- O Ministro das Finanças, António de Oliveira

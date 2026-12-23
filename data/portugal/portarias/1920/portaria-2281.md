@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2281-1920-347919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2281-1920-347919
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10100/06910692.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4cc4db393eabf5766d1d96a1431b1dea0751b9bff0700f29667b3a0173dfeea7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:46Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10100/06910692.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10100/06910692.pdf)
+
+Não tendo o decreto n.º 6:263, de 2 de Dezembro de 1919, que criou o Conselho Fiscalizador do Comércio
+
+Geral e Câmbios, estabelecido normas sôbre o modo do funcionamento da mesmo Conselho ;
+
+Convindo que essas normas sejam fixadas, para que o trabalho dasse Conselho seja mais metódico e uniforme;
+
+Atendendo ao que foi ponderado pelo presidente do referido Conselho e usando das atribuições conferidas pelo artigo 14.º do citado decreto de 2 de Dezembro de 1919:
+
+Manda o Govêrno da República Portuguesa, pelo Mi- | nistro das Finanças, que sejam observadas as seguintes regras:
+
+a) O Conselho Fiscalizador dv Coméreio Geral e Câmbios terá uma comissão executiva composta de quatro dos actuais vogais: o governador do Banco de Portugal, director geral da Fazenda Pública, director geral das alfândegas, director geral do comércio;
+
+b) O governador do Baneo de Portugal será tambêm o presidente da comissão executiva; .
+
+c) A comissão executiva funcionará todos os dias úteis; d) O Conselho Fiscalizador do Comércio Geral e Câmbios terá uma sessão mensal plenária obrigatória no primeiro dia útil de cada mês, à hora quo o seu presidento préviamente fixar, reinindo tambêm em sessão plena todas as mais vezes que o mesmo presidente entenda necossárias;
+
+e) O julgamento dos antos de transgressão será efeetuado sempre em sessão plenária do Conselho; todas as mais atribuições do Conselho serão esercidas pela sua - comissão executiva, sem prejuízo da competência do Conselho, quando reúnida, em sessão plenária;
+
+f) A secretaria do Conselho Fisealizador do Comércio Geral e Cambios será directamente subordinada ao mesmo Conselho, quando reunido em sessão plenária, e à sua comissão executiva ;
+
+9) Os funcionários civis ou militares requisitados como auxiliares do Conselho poderão receber a delegação da sua comissão executiva para despachos de mero expediente; . .
+
+h) A secretaria do Conselho terá um chefe escolhido entre os seus empregados, pela comissão executiva, que tambêm dosignará quem o há-do substituir nos seus impedimentos ;
+
+à) Os empregados da secretaria do Conselho estão sujeitos às regras gerais do regulamento disciplinar dos funcionáriós civis; .
+
+3) O chefe da secretaria do Conselho terá à sua guarda o sêlo, e é sob a sua responsabilidade que dêle fari uso, exelusivamente para execução das resoluções do Conselho;
+
+à) O uso do sélo por parto de qualquer funcionário da secretaria do Conselho, fora das condições da alínea anterior, constituirá infracção disciplinar para os dovidos efeitos legais.
+
+Paços do Governo da República, 15 de Maio de 1920. — O Ministro das Finanças, Hrancisco de Pina Esteves Lopes. —— ema —

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6773-1920-347116
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6773-1920-347116
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/14900/09330933.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e1662f22fa0d67c885dfa3ea3317e201175e8fc0ec9b573f1ab2294b2e42df8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:31Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09330933.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09330933.pdf)
+
+Artigo 1.º — E aberto no Ministério das Finanças, a favor do Ministério da Justiça e dos Cultos, um crédito especial, na importância de 45:000$00, afim de reforçar a verba inscrita no capítulo 2.º da despesa extraordinária, da proposta orçamental para o ano económico de 1919-1920 do referido Ministério da Justiça e Cultos, com aplicação aos déficits das dotações para material e diversas despesas dos estabelecimentos e serviços prisionais, correccionais e protecção a menores.
+
+Art. 2.º —Fica revogada a legislação em contrário.
+
+Os Ministros da Justiça e Finanças a façam imprimir, publicar e correr. —Paços do Govêrno da República, 29 de Julho de 1920. — António José DE ALMEIDA. — Artur Camacho Lopes Cardoso, Inocêncio Camacho Rodrigues.

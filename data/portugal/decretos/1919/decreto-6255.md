@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6255-1919-350551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6255-1919-350551
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0312e75ea313564755372ee3d0c978a924bf66be0111a548d9551dcb97b3eb43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:20Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf)
+
+Tendo o Governador Civil de Lisboa ponderado a. conveniência do adiamento das eleições de procuradoros à Junta Geral do Distrito e de veróadores à Câmara Municipal pelo concelho do Barreiro, designadas para o, dia 80 do corrente mês, por virtudo do decreto n.º 6:169, publicado no Diário do Govêrno de 18 do mês de Outubro próximo passado: hei por bem, no uso da fa- . euldado que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa, fixar o dia 14 do Dezembro próximo para a realização das mencionadas eleições.
+
+Fica, portanto, por êste decreto anulado o do n.º 6:169, Já reforido, publicado no Diário do Govêrno n.º 212, de 18 de Ontubro passado, na parte referento ao dia da eleição. , .
+
+O Presidento do Ministério e Ministro do Interior as-
+
+RO — 805
+
+O preçó dos anúboios 6 do $24 a Inha, acres. Semestre ...... 12850 .
+
+» Ficar Pr * sido de $01(5) de sãlo por cada um, dovendo vir , coco e h$0Q acompantados das respestivas importâuoias. As . tire 3550 Publicações literárias do que se recebam £ exem-(3 por enda 2 pág. ou fracção | Plares anunciam-se gratuitamente. .
+
+sim o tenha entendido e faça cxecutar. Paços do Govêrno da República, 28 do Novembro de 1919. — ANTÓNIO JOSÉ DE ALMEIDA Alfredo Ernesto de Sá Cardoso.
+
+MENISTÉRIO DA GUERRA

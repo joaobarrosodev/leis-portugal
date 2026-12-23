@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/908-1914-491451
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/908-1914-491451
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/17700/09000900.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ea68f2f9bf04df10bfc1b8340f6f653eab057ce471258fb0851bd751d525dbf3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:33Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 908
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/17700/09000900.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/17700/09000900.pdf)
+
+- Tendo em atenção as funções atribuídas por lei às câmaras municipais e que os funcionários dessas corporações nas colónias tem direito a aposentação, desde que as respectivas câmaras tenham receita superior a 10.000$;
+
+Considerando, portanto, que não é justo deixar de contar para a aposentação o tempo de serviço prestado . nas câmaras municipais por funcionários que mais tarde se impossibilitem servindo em lugares do Estado;
+
+Considerando, porêm, que a dar-ses a aposentação a funcionários que prestarem serviço a câmaras municipais e ao Estado é eguitativo dividir os encargos dessa aposentação pelas entidades referidas, proporcionalmente ao tempo que despenderam com cadit uma dessas entidades;
+
+Tendo ouvido: o Conselho Colonial e o Conselho de “Ministros; e :
+
+Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º O tempo de serviço prestado nos corpos administrativos por funcionários que posteriormente vierem servir o Estado será contado para efeitos de aposentação, dividindo-se os encargos desta pelas entidades que os mesmos funcionários serviram, proporcionalmente aos anos de serviço prestado a cada uma.
+
+§ único. Êste artigo só terá aplicação aos corpos administrativos cuja receita anual exceda 10.000$.
+
+Art. 2.º Os corpos administrativos inscreverão como despesa obrigatória nos seus orçamentos ordinários ou suplementares as despesas que se liquidarem com as aposentações feitas nos termos dêste decreto. '
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e * faça executar. Dado nos Paços do Govêrno da República, e publicado em 30 de Setembro de 1914. Manuel de -Lrriaga = .Lfredo .lugusto Lisboa de Lima.

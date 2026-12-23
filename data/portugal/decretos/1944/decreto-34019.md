@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34019-1944-561797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34019-1944-561797
+  content_url: https://files.diariodarepublica.pt/1s/1944/10/22300/09750975.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:00:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 257da18f3a8d84791c2f941b1a609a4d0842299ac1f51f47e97996fc209ba389
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:00:54Z'
+  checked_at: '2026-12-23T14:48:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34019
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/10/22300/09750975.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/10/22300/09750975.pdf)
+
+Com fundamento no disposto no axtigo 2.º do decretolei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; Vo
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 72.505$, destinado à satisfação de subsídios para uniformes a abonar ao pessoal dos quadros do tráfego e do serviço fluvial e marítimo das alfândegas, devendo a mesma importância constituir, pela forma abaixo designada e sob a xubrica «Subsídio para uniformes, nos termos do artigo 316.º da Reforma Aduaneira, com a nova redacção dada pelo decreto-lei n.º 38:723, de 20 de Junho de 1944», as seguintes dotações do orçamento do aludido Ministério para o actual ano económico:
+
+Capitulo 15.º, artigo 295.º, n.º 3), alinea c) . . 49.280$00 Capitulo 15.º, artigo 806.º, n.º 3), alinea c) . . 28.225$00
+
+72.505$00 Art. 2.º É anulada a quantia de 72.505$ na verba inscrita na alínea b) do n.º 2) do artigo 283.º, capípeitante ao ano económico corrente.
+
+Este crédito foi registado na Divecção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Outubro de 1944. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

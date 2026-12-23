@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9819-1924-542620
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9819-1924-542620
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/13500/08560856.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:32:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f74c032ccf2ab73ddf67867d6673ac78c7624635e313ed9dcd6dd22022e53a2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:32:54Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13500/08560856.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13500/08560856.pdf)
+
+Sob proposta do Ministro das Finanças, com fundar mento no artigo 8.º do decreto n.º 9:649, de: 7 de Maio de 1924: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+E aberto no Ministério das Finanças, c a seu favor, um crédito especial da quantia de 2:000,0008, a fim do reforçar a verba de 60.000$; inscrita no orçamento da despesa ordinária dêste Ministério para o ano económico de 1923-1924, no capítulo 6.º, artigo 29.º-A, para «Fundo de amortização pela lei de 29 de Julho de 1899 e decreto de 24 de Dezembro de 1904».
+
+* À aludida quantia será inscrita sob e sub-rubrica «Importância a aplicar nos termos da parte final do artigo 1.º do decreto n.º 9:649, de 7 de Maio do 1924.
+
+Esto crédito foi registado na Direcção Geral da Contabilidade Pública, nos: termos do artigo 1.º do decreto n.º 2 de 15 do Dezembro de 1894, o examinado e visado pelo Conselho Superior de Finanças, nos da alfnea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919,
+
+“O Presidonto do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham ontendido o façam exceutar. Paços do Govêrno da República, 18 de Junho do 1924.--MaxueL TeIxEIRA Go-MES— Álvaro Xarier de Castro — Alfredo Ernesto de Sá Cârdoso — José Domingues dos Santos — Américo Olavo Córreia de Azevedo — Fernando Augusto Pereira da Silva— Domingos Leite Pereira — Nuno Simões— Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque-—Joaguim Antonio de Melo e Castro Ribeiro.
+
+CEBHCO ACTA COAST TD

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9912-1924-548598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9912-1924-548598
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/15700/09770977.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:40:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fea00bb27e38df1de128719b5a01caf4b8dec254154e5cadfd386872712f094e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:40:26Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9912
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15700/09770977.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15700/09770977.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 de Abril de 1911:
+
+Hei por bem decretar que à Junta de Freguesia de Nogueira, concelho de Maia, distrito do Pôrto, sejam definitivamente cedidos 50 metros quadrados de terreno do quintal do antigo presbitério da freguesia para alargamento dum caminho paroquial, mediante as seguintes condições:
+
+1.º O terreno cedido é o que, na planta junta ao respectivo processo, se acha limitadó pelas letras a, d, c
+
+23 A entidade cessionária construirá à sua custa um muro na linha a bd, indicada na planta, e reconstruirá um pequeno mirante ou varanda existente no extremo demarcado polas letras c e d, podendo aproveitar para êsse fim os materiais da parte a demolir;
+
+3.: O muro a construir ficará com a altura e espessura do que actualmente existe;
+
+4.º A ramada que cobre a parte do terreno que é cedido será fechada, à custa da cessionária, na linha a d, da planta;
+
+5.º As obras indicadas serão principiadas e concluídas no prazo máximo de, respectivamente, quatro o seis meses, a contar da publicação dêste diploma ;
+
+6.2 A cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Maia, e para os efeitos do artigo 194.º da lei citada, a quantia de 2008;
+
+-7.2 Esta cedência será declarada sem efeito, sem que a cessionária tenha direito a qualquer indemnização ou restituição, se alguma das condições deixar de ser integralmente cumprida.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Julho de 1924. —ManvuEeL TetxeIRA GOMES —Jodo Catanho de Meneses.

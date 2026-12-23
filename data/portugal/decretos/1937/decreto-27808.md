@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27808-1937-428816
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27808-1937-428816
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/15100/06330634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d14aea12ffab2f8ff2a2aab6ba12fe846f3d4389963d6651d924b9a938fed772
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:21Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27808
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/15100/06330634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/15100/06330634.pdf)
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro: Usando da faculdade conferida pelo n.º 3.º do ar- tigo 109.º da Constituição, o Govêrno decreta e eu promulgo & seguinte:
+
+Artigo 1.º A rubrica do indice remissivo da pauta de importação «Faróis para iluminação de portos e costas» é substituida por «Faróis, rádio-faróis, aparelhos sonoros para sinalização de portos e costas, e respectivos acessórios»,. quando importados conjuntamente, mantendo-sê a remissão para os artigos 656 a 660. .
+
+Art. 2.º São introduzidas no índice remissivo da pauta de importação as rubritas seguintes e respectivas remissões:
+
+Aparélhos sonoros para sinalização de portos e costas e respectivos acessórios, quando importados conjuntamente — rtigos 656 a 660, . i
+
+Rádio-faróis para sinalização de portos e costas e respectivos acessórios tquando importados conjuntamente — Artigas 656 a 660. . Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, | de Julho de 1937. — Anróxio Óscar DE Fracaso CARMONA — António de Oliveira Salazar.

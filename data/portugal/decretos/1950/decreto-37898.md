@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37898-1950-481311
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37898-1950-481311
+  content_url: https://files.diariodarepublica.pt/1s/1950/07/14600/04730473.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba94566f406ebbc93874e74e071cc2e6707cd7e490c5eb7fb8e83d86aba31477
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:34Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37898
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/14600/04730473.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/14600/04730473.pdf)
+
+Atendendo ao que foi exposto pelo Ministério da Economia;
+
+Visto o n.º 10.º do artigo 4.º e § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31:665, de 22 de Novembro de I94L;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministro das Finanças, ouvido o Ministério da Economia, a conceder isenção de direitos à sardinha conservada pelo frio, destinada à in-
+
+Art. 2.º O peixe a que se refere este diploma, quando desviado do destino mediante o qual beneficiou de isenção de direitos, considera-se em descaminho de direitos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Julho de 1950. — Axróxio Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite.

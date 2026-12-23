@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2062-1919-350310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2062-1919-350310
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/23400/24152415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d9b1c93634755a8c8dda01957501f0ded253d6f57a3fb2c294e8e52ba31c1d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:18Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23400/24152415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23400/24152415.pdf)
+
+Tendo a Companhia de Seguros La Union y el Fenix Espafiol, com sede em Madrid, autorizada a exercer a sua indústria em Portugal pela portaria de 14 de Fevereiro de 1908, requerido para tornar extensivo o seu exercício ao risco de transporte de volumes por desastres sucedidos aos combóios que os conduzirem: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer favorável do Conselho de Seguros, autorizar à Companhia de Seguros La Union y el Fenix Espaiiol, com sede em Madrid, a ex-Plorar o risco de transporte de volumes por desastres sucedidos aos combóios que os conduzirem, conforme os documentos que apresentou e ficam arquivados na Direcção dos Serviços de Seguros Industriais.
+
+Paços do Govêrno da República, 17 de Novembro de 1919. — O Ministro do Trabalho, José Domingues dos Santos.

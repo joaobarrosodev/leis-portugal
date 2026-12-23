@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4389-1918-171878
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4389-1918-171878
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12800/08940894.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4701f0eef374a3d1e63520ee2fa4d62371c5f9dcb7cbfca6a5906a4a516c8f9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:12Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4389
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12800/08940894.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12800/08940894.pdf)
+
+- Atendendo a que o comêço da execução do decreto regulamentar últimamente publicado para a exploração dos caminhos de ferro do continente da República Portuguesa tem suscitado reclamações, e que o mresmo sucedeu com a organização da Direcção Geral dos Transportes Terrestres, no tocante à constituição e serviços das Direcções dos Caminhos de Ferro do Estado, e a algumas disposições relativas aos serviços policiais é fiscais dos caminhos de ferro do continente; e
+
+Considerando que se torna necessário apreciar o valor e justiça de tais reclamações ; ,
+
+Atendendo a que não é conveniente iniciar a prática das disposições que ainda não entrarâim em execução antes de serem apreciadas aquelas reclamações; e
+
+Considerando que para se fazer com ponderação o estado delas, como é mester, convêm preparar um período de acalmação em que elas possam ser julgadas com imparcialidade e serenidade:
+
+Hei por bem decretar o seguinte:
+
+“Artigo 1.º Fica suspensa a execução :
+
+a) Do decreto n.º 4:205, de 4 de Maio do corrente ano, que aprovou o actual regulamento dos caminhos d ferro do continente da República Portuguesa ; :
+
+b) Do título ur, e dos capítulos II a VII, XI e XII do título Im da organização dos transportes terrestres, que foi aprovado pelo decreto n.º 4:206 da mesma data, ficando-lhe anexa.
+
+Art. 2.º Ficam provisóriamente subsistindo todas as disposições de carácter legislativo -ou regulamentar em vigor no dia 4 de Maio do corrente ano, com excepção apenas das que ficaram revogadas por virtude das disposiçõos do decreto n.º 4:206 que não são suspensas: pelo artigo 1.º
+
+Art. 3.º Será nomeada uma comissão que, tendo em atenção às disposições dos citados decretos, e apreciando as reclamações que o seu conhecimento e execução suscitarem, proponha todas as modificações, supressões ou acrescentamentos que julgue deverem ser feitos às prescrições que ficam suspensas e às que com elas se relacionem.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fórça de lei pertencor, o cumpram e façam cumprir e guardar tam inteiramente como nelle se contêm,
+
+O Secretário de Estado, interino, das Subsistências e Transportes o faça publicar. Paços do Govêrno da República, 11 de Junho de 1918. Sipóxro Pais. — Eduardo. Fernandes de Oliveira. , add A dA cad A ad dad e a a a a dão de aa nd AR

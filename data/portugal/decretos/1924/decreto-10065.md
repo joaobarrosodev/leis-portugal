@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10065-1924-546666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10065-1924-546666
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/19900/12381238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 818d641912cde12a9e672ae4c3aa4699b2db4a0de1c7bd8c40e44e09e9b44692
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:45Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10065
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/19900/12381238.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/19900/12381238.pdf)
+
+Considerando que as disposições da lei n.º 861, de 27 de Agosto de 1919, não foram observadas em regulamentos dos estabelecimentos de ensino industrial e comercial, que consignaram restrições à livre escolha dos respectivos directores por parte do Govêrno, o que evidentemente não está no espírito da referida, lei;
+
+Considerando que convém ao ensino modificar as referidas disposições restritivas, de acôrdo com a legislação em vigor;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Sob proposta do Ministro do Comércio e Comunicações: ,
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São de livre nomeação do Govêrno os directores dos es' belecimentos de ensino industrial'e comercial, '
+
+§ único. O lugar de director é de comissão.
+
+Art.-2.º Ficam revogadas pelo presente decreto todas as disposições em contrário e especialmente o artigo 101.º do regulamento do Instituto Industrial de Lisboa, aprovado pelo decreto n.º 5:100, de 11 de Janeiro de 1919, o artigo 58.º do regulamento do Instituto Comercial de Lisboa, aprovado pelo decreto n.º 5:162; de 14 de Fevereiro de 1919, o artigo 77.º do regulamento do Instituto Industrial do Pôrto, aprovado pelo decreto n.º 6:099, de 15 de Setembro de 1919, o artigo 15.º do regulamento das escolas comerciais, aprovado pelo decreto n.º 6:284, de 19 de Dezembro de 1919, o artigo 10.º do regulamento das escolas preparatórias para 0 énsino comercial o industrial, aprovado pelo decreto n.º 6:285, de 19 de Dezembro de 1919, o artigo 29.º do regulamento das escolas industriais, aprovado pelo decreto n.º 6:286, de 19 de Dezembro de 1919, o artigo 26.º do regulamento da Escola Normal para o Ensiro de Desenho, aprovado pelo decreto n.º 6:414, de 23 de Fevereiro de 1920, o artigo 70.º do regulamento do Instituto Comercial do Pórto, aprovado pelo decreto n.º 7:073, de 29 de Outubro de 1920, e o artigo 110.º do regulamento do Instituto Industrial e Comercial de Coimbra, aprovado pelo decreto n.º 8:423, de 10 de Outubro de 19292.
+
+O Ministro. do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Gevêrno da República, 3 de Setembro de 1924. —Manver TEIXEIBA Gomes — Henrique Sátiro Lopes' Pires Monteiro.

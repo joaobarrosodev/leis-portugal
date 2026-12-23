@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3236-1917-499830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3236-1917-499830
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11100/05190520.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 707a6ef789636580c185924e4992682110d3bc73137b70e62fde9cfba0b46f51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:02Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3236
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11100/05190520.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11100/05190520.pdf)
+
+Tendo resultado do actual éstado de guerra à impos-" sibilidade de preencher as vacaturas de guardas, ocorridas no-corpo de polícia cívica de Lisboa, por candidatos com a altura de 12,64 e a idade de vinte o um aos trinta anos, o que tem ocasionado prejuizos ao serviço de segurança pública a cargo da mesma polícia: hei por bem, no uso das faculdades concedidas ao Govêrno pelas leis n.º 373, de 2 de Setembro de 1915, e 491, de 12 de Março do 1916, e com o voto do Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Emquanto durar o estado de guerra, as vacaturas de 'guardas no corpo de polícia cívica de Lisboa, às quais não houver concorrentes nas condições dos decretos de 27 de Maio de 1911 e 16 de Março de 1912, serão preenchidas por homens que, tendo altura não inferir a. 1",60 e entre vinte e um e trinta e cinco anos completos de idade, satisfaçam os demais requisitos exigidos pelos mesmos decretos.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Julho de 1917. — BerNARDINO MAacHADO — Áriur R. de Almeida Ribeiro, — op

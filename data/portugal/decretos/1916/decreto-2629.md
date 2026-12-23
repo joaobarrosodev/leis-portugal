@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2629-1916-269427
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2629-1916-269427
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/18900/08790879.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4f96db7be71b8818bd46425b33455676a70a9ae7e1f98274f15d80c235001a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:22Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2629
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18900/08790879.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18900/08790879.pdf)
+
+Não tendo sido incluídas nas disposições dos decretos n.º* 2:290, de 20 de Março de 1916, c 2:338, de 17 de Abril do mesmo ano, algumas classes do pessoal que compõe as tripulações dos navios empregados no serviço do Estado e sob sua administração directa, e sendo certo que êsse pessoal corre os mesmos perigos que os das classes mencionadas nos citados decretos: hei por bem, pela lei n.º 491, de 12 de Março de 1916, e sob proposta do Govêrno, decretar o seguinte:
+
+Artigo 1.º São extensivas as disposições do artigo 1.º do decreto n.º 3:290, de 20 de Março de 1916, aos individuos das classes abaixo designadas e respectivas famílias, com as pensões mensais que lhes vão indicadas, quando se verificarem as condições expressas no mesmo artigo:
+
+Praticantes de pilôto ou de maquinista 15300 Enfermeiros. . . .. . . . . . . . 14800 Telegrafistas sem fios auxiliares . . . 11800 Ajudantes de despenseiros. . . . . . 11800 Ajudantes de cozinheiros . . . . . . 6800 Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 16 de Setembro de 1916.— BeERNARDINO MacCHADO — Afonso Costa— Brás Mousinho de Albuquerque— Luis de Mesquita Carvalho— José Mendes Ribeiro Norton de Matos— Vítor Hugo de Azevedo Coutinho — Augusto Luís Vietra Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins— António Maria de

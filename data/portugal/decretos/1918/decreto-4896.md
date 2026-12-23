@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4896-1918-178124
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4896-1918-178124
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22400/18131813.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7acb49932f7543c34e260d4b328cdf4f5afb5d40d327eae33e65647ca8f67d92
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:03Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22400/18131813.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22400/18131813.pdf)
+
+Atendendo a que o actual movimento de saída de mercadorias dos entrepostos da Exploração do Pórto de Lisboa não tem correspondido por forma alguma ao movimento de entradas, o que tem dado origem ao congestionamento dos armazêns dos referidos entrepostos;
+
+Atendendo a que êste congestionamento tem prodazido inconvenientes de ordom vária, entre os quais predomina o de prejudicar a rápida descarga dos navios, tanto nacionais como estrangeiros, obrigando-os a prolongarem as suas estadias no pôrto de Lisboa;
+
+Sob proposta do Secretário de Estado do Comércio e ouvido o (Conselho de Administração do Porto de Lisboa, hei por bem decretar o seguinte:
+
+Artigo 1.º São mantidas as taxas de armazenagem actualmente em vigor na Exploração do Porto de Lisboa, durante o primeiro mês.
+
+Art. 2.º As taxas de armazenagem durante o segundo mês serão acrescidas de uma sobretaxa de 100 por cento sôbre as do primeiro.
+
+Art. 3.º As mercadorias que não fôrem retiradas ao fim de dois meses serão vendidas em hasta pública por conta e risco dos proprietários, continuando nas mesmas condições para efeitos de armazenagem até serem retiradas pelos compradores.
+
+Art. 4.º As mercadorias leiloadas que não fórem retiradas no prazo de vinte dias depois da hasta pública passam a ser propriedade do Estado.
+
+Art. 5.º As disposições dêste decreto aplicam-se a todas as mercadorias que entrarem nos entrepostos depois da data da sua publicação e às que neles actualmente se encontrem e não forem retiradas no prazo de trinta dias, que será considerado como primeiro mês para os efeitos de aplicação de taxas.
+
+Art. 6.º Exceptuam-se das disposições deste decreto as mercadorias descarregadas dos navios ex-alemães, para as quais continuam a vigorar as taxas especiais estabelecidas pelo decreto n.º 2:625, de 19 de Setembro de 1916, e bem assim as mercadorias coloniais destinadas a reexportação.
+
+Art. 7.º Fica revogada a legistaçio em contrário o nomeadamento o decreto n.º 1:097, de 25 de Novembro de 1914, e a doutrina do artigo 357.º do decreto n.º 1, de 27 de Maio de 1911.
+
+O Secretário de Estado do Comércio assim o tenha entendido e faça publicar. Paços do (Ctovêrno da Ropública, 30 de Setembro de 1918.-- Sipónio Pais — Jouquim Mendes do Amaral.
+
+me PPS DLL DD PDS LISAS DISSE «

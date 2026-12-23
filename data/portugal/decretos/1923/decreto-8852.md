@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8852-1923-316523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8852-1923-316523
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/10700/05590560.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e929276d689b22ea812d5caecac6bf5ec276b4e51774173a6e61ae5472925136
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:03Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8852
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10700/05590560.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10700/05590560.pdf)
+
+Com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Ontubro de 1920, preceitnando sobre a colocação dos funcionários do quadro especial que transitou do extinto Ministério dos Abastecimentos e Transportes para o Ministério da Agricultura;
+
+Sob proposta dos Ministros das Finanças, da Instração Pública e da Agricultura:
+
+Hei por bem decretar, tendo ouvido o Cônselho de Ministrós, -que sejam transferidos dos capítulos 2.º e 16.º, artigos 6.º e 40.º, do orçamento do Ministério du Agricultura para o ano económico de 1922-1923, respectivamente as quantias de 9608 e 7:153$02, correspondentes à importância dos vencimentos e melhorias, respeitantes aos meses de Abril a Junho de 1923, de dois agentes de fiscalização e quatro terceiros oficiais do quadro especial anteriormente designado que, por virtude dos decretos de 19 e 29 de Fevereiro de 1923, foram transforidos para o Ministério da Instrução Pública, devendo ser descritas aquelas quaútias na tabela orgamental desta Ministério, do ano económico de 1922-1928, nos termos seguintes ;
+
+Despesa ordinária -
+
+CAPÍTULO 2.º
+
+Secretaria Geral e Direcções Gerais do Ministério |
+
+ARTIGO 4.º
+
+Pessoal em disponibitidade
+
+Em serviço (do quadro especial do extinto Ministério dos Abastecimentos e Transportes) :
+
+2 Agentes de fiscalização: |
+
+Vencimentos, a 7208 (Abril a Junho) . +... +.
+
+CAPÍTULO 7.º
+
+Estabelecimentos e serviços especiais de instrução
+
+Biblioteca Nacional
+
+Artigo 64,º-A
+
+Pessoal em disponibilidade
+
+* Em serviço (do quadro especial do extinto Ministério dos Abastecimentos e Transportes):
+
+&4 Terceiros oficiais:
+
+Vencimentos, a 8008 (Abrila Junho) . ....« 60300
+
+Despesa extraordinária
+
+CAPÍTULO 10.º
+
+ARTIGO 7.º
+
+Melhorias de vencimentos do pessoal das Direcções
+
+Gerais, Repartições e estabelecimentos dependentes do Ministério, nos termos das leis n.%* 1:305 e 1:356, dq 15 de Setembro de 1922, . 2... cc... + 7.153$02 O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Maio de 1923. — AnTÓNIO JOSÉ DE ALMEIDA — -António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria — Vitor Hugo de Azevedo Coutinio — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa.

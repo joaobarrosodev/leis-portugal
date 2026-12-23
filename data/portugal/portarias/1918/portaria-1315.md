@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1315-1918-404283
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1315-1918-404283
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08100/04140414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b967e7ee3720559f6c5635bb775f3e4759c0a0415e70636e2def05be51f5eb4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:21Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1315
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08100/04140414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08100/04140414.pdf)
+
+Tendo o decreto n.º 3:692, de 21 de Dezembro de 1917, encarregado o tesoureiro do quadro do pessoal administrativo da Direcção Geral da Agricultura, que presta serviço na Direcção dos Serviços Florestais, de fazer os pagamentos das despesas urgentes e miúdas dos serviços internos do Ministério do Trabalho, ao qual pertencia então a. Direcção Geral da Agricultura ;
+
+Havendo esta transitado para o Ministério da Agricultura, a que o mesmo funcionário pertence, e sendo necessário satisfazer do pronto o pagamento das despesas urgentes e miúdas dos serviços internos dêste Ministório:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que o mesmo tesoureiro fique encarregado de ocorrer aos referidos pagamentos, fazendo organizar mensalmente o respectivo processo de reembolso.
+
+Paços do Govêrno, da República, 16 de Abril de 1918. — O Ministro da Agricultura, Eduardo Fernandes de Oliveira..
+
+E a a a a
+
+IMPRENSA NZCIONAL DE LISBOA

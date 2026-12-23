@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40264-1955-236541
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40264-1955-236541
+  content_url: https://files.diariodarepublica.pt/1s/1955/07/16700/06300630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 198350679f451cf142486accd8fec723ff3b2b0a3b67dca8b26e3fdedc10ab77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:53Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40264
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/16700/06300630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/16700/06300630.pdf)
+
+Visto o n.º 8.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 81 665, de 22 de Novembro de 1941;
+
+Usando. da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É concedido o regime de draubaque na importação de aço em varões sextavados com furo no sentido do comprimento que se destinem ao fabrico de barrenas com aplicação de tungsténio.
+
+§ único. Os referidos varões devem ser de 1 polegada ou 7/s de polegada, medidos na secção entre duas faces paralelas, com o diâmetro do furo de 6,35 mní ou 7,14 mm, respectivamente.
+
+Art. 2.º É igualmente concedido o regime de draubaque na importação de aço em esboços de forja que se destinem ao fabrico de brocas com aplicação de tungsténio.
+
+Art. 3.º Por cada 98,5 kg de barrenas exportadas (peso real) restituir-se-io os direitos correspondentes a 100 kg de varão importado.
+
+- Art. 4.º Por cada broca exportada serão restituídos ds direitos correspondentes ao respectivo esboço de forja importado. no
+
+Art. 5.º Para efeito de confrontações ficarão depositadas nas alfândegas por onde se realizem. os despachos amostras das barrenas e brocas e das respectivas matérias-primas, amostras que serão autenticadas pela Direcção-Geral das Alfândegas.'
+
+Publique-sa e cumpra-se como nele se contém.
+
+Paços do Governo da Repáblica. 80 de Julho de . 1955. — Fraxecrsco Higino Craveiro Lopes — Antônio de Oliveira Salazar — António Manuel Pinto Barbosa. SGGSSSSSS SS Ssooesssssss eso ses sosssssssssssf

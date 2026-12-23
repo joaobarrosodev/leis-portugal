@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28745-1938-365552
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28745-1938-365552
+  content_url: https://files.diariodarepublica.pt/1s/1938/06/13000/09530953.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55261cecfbbe6abc776600d0ea07ea9f2816ae9b4957052af08d6d9bafdf8057
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:16Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/13000/09530953.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/13000/09530953.pdf)
+
+Sendo necessário aclarar o alcance do artigo 1.º do decreto n.º 28:429, de 21 de Janeiro de 1988, pois diversamente tem sido interpretada a expressão «verba especificadamente descrita no orçamento», considerando-se o têrmo «especificadamente» como sinónimo de «individualmente», quando, em verdade, tal significado não se quis dar-lhe;
+
+Tendo em vista o artigo 28.º do Acto Colonial;
+
+Usando da faculdade conférida pelo artigo 10.º da Carta Orgânica do Império Colonial e nos termos do artigo 11.º, 8 1.º, n.º 19.º, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Para os efeitos do disposto no artigo 1.º do decreto n.º 28:429, de 21 de Janeiro de 1938, entendem-se como gratificações e emolumentos com verba especificadamente descrita no orçamento todos os que no orçamento têm dotação própria, ainda que não venham referidos a certa e determinada categoria ou cargo, mas sim atribuídos a serviços ou funções em globo.
+
+§ único. Em caso algum podem abonar-se emolumentos e gratificações que excedam a totalidade da verba consignada no orçamento para cada serviço, cargo, função ou categoria.
+
+Publique-se e cumpra-se como nêlê se contém.
+
+Paços do Govêrno da República, 7 de Junho de 1938. — Anmónio Óscar DE FRAGoso CARMONA — Antónão de Oliveira Salazar — Francisco José Vieira Machado.

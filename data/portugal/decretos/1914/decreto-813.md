@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/813-1914-486768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/813-1914-486768
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/15600/07770777.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 29fd9c9f9f848623e9639872c483f10e6f95c8a3959bf6c957f1699af5d5aa95
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:34Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15600/07770777.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15600/07770777.pdf)
+
+Sendo de reconhecida necessidade providenciar-se para que seja facilitada a exccução do artigo +." do regimento do Conselho Colonial, aprovado por decreto de 30 de Junho de 1911, quanto à elcição dos vogais colo riais o substitutos nas províncias ultramarinas não divid das em distritos, visto que aos eleitores que residem a grandes distâncias das capitais das mesmas províncias ou fora destas sc torna dificil e até mesmo impossível comparecer nas respectivas assembleas para darem pessoalmente os seus votos; «
+
+Considerando que na província de Timor c em cada um dos distritos do estado da Índia não há maiores contribuintes, cm número suficiente para perfazer o número de eleitores, estabelecido no citado regimento : hei por bem, sob proposta do Ministro das Colónias, ouvido o Conscho de Ministros, « usando da autorização conferida no guesa, decretar o seguinte:
+
+«Artigo 1.º Os eleitores residentes longe das capitais das províncias ultramarinas não divididas em distritos. a que alude o artigo +.º do decreto de 30 de Junho de 1911, rosidontes fora delas, poderão tomar parte na eleição dos vogais o substitutos do Conselho Colonial, fazendo apresentar nas respectivas assembleas, por intermédio de qualquer dos eleitores que estejam nas referidas capitais ou dalgum funcionário ali em serviço, a sua declaração de voto, datada o assinada c com a assinatura devidamente autenticada.
+
+Art. 2.º 15 fixado em vinte o número de eleitores na província de Timor, podendo ainda, quando assim seja indispensável para haver eleição. ser êsse número reduzido pelo respectivo Governador, em conselho.
+
+Art. 3.º No estado da India a assemblea conjunta, a que se refere o artigo +.º do citado regimento de 30 de Junho de 191+, compor-se há de'seis representantes, eleitos pelos vinte maiores contribuintes dos distritos, sendo um por cada um dos distritos de Damão c Diu e quatro pelo distrito da capital.
+
+Art. +.” Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da Repúblia, o publicado em 31 de Agosto de 1914. = - Manuel de Arriaga == .Mfredo lugusto Lisboa de Lima.

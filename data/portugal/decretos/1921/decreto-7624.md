@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7624-1921-509466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7624-1921-509466
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15500/10011002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4e81b580378768cd43a9e088402427291f50ae3a28dc3105df1d1363ef8f56d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:34Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10011002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10011002.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Cezimbra seja cedida, para abertura duma rua de ligação com a Rua de Ferrer e ampliação do Largo de Afonso Costa, da vila de Cezimbra, uma faixa de terreno do adro da igreja paroquial da mesma vila, com a área de 152 metros quadrados, mediante a indemnização única, para os efeitos do citado artigo, de T68, que a cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da Comissão sua delegada no mencionado concelho, devendo o terreno ser delimitado com a assistência desta Comissão, Concolhia e as obras começar no prazo de seis meses, a contar da data da publicação deste decreto, que será anulado, sem indemnização à cessionária, se esta der ao terreno aplicação diferente daquela para que o pediu, ou se as obras não principiarem no prazo assinado. .
+
+Paços do Govêrno da República, 30 de Julho de 1921. — Axróxio José DE ALMEIDA — José do Vale de Matos Cid.

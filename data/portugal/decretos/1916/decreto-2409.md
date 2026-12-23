@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2409-1916-266656
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2409-1916-266656
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/10400/05020502.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce9b1e738fff3b240487fc045c4d074f63969e41e8d342d9d1ce8ded62c13275
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:27Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2409
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/10400/05020502.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/10400/05020502.pdf)
+
+Atendendo ao que me representaram os Ministros de todas as Repartições, e usando das autorizações concelidas pelas leis n.º 373, de 2 de Setembro de 1915, o n.º 491, de 12 de Março de 1916: hei por bem, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Os artigos 12.º a 14.º do decreto n.º 2:350, de 20 de Abril de 1916, são considerados e declarados extensivos a quaisquer actos jurídicos, sob forma contratual ou outra, em que outorguem súbditos inimigos ou pessoas domicilindas cm território inimigo, com ou sem intervencão de cidadãos portugueses ou de outra nacionulidade, « quer êsses actos tenham sido praticados em território da República, quer nele hajam de produzir: os seus cieitos.
+
+Art. 2.º As disposições dos decretos n.º 2:350, 2:355, 2:866 o 2:377, de 20 o 23 de Abril, 4 e 9 de Maio de 1916, sôbre capacidade, regime de bens o requisição e carga de navios aplicam-se, desde a data do presente decreto, aos súbditos das nações aliadas da Alemanha,
+
+Art. 3.º Os depósitos de dinheiro e outros valores, resultantes da execução deste decreto e dos referidos no artigo anterior; serão sempre feitos à ordem do Ministro das Finanças e comunicados desde logo pelo estabelecimento depositário à Intendência dos Bens dos Inimigos.
+
+Art. 4.º Este decreto entra imediatamente em vigor é revoga toda a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrmo da República, 26 de Maio de 1916. — Bernardino Machado — Antônio José de Almeida —- António Pereira Reis-— Luis de Mesquita Carvalho— Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Fugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — - Joaquim Pedro Martins — António Maria da Silva.

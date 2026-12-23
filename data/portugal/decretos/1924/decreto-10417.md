@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10417-1924-562782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10417-1924-562782
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/28800/18971897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:02:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 851e465b50f15e9591841ed47b964f1305ef0d066b91f4e8f92e9c37b0c99d1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:02:44Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10417
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28800/18971897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28800/18971897.pdf)
+
+Havendo o artigo 1,º, § 10.º, da lei n.º 1:631, de 16 de Julho de 1924, autorizado o Govêrno a criar a Caixa de Aposentações dos Oficiais de Justiça; e
+
+Ateúderido a qué é urgente remediar os inconvenientes que resultam do actual sistema de substituições, pelo que respeita à situação económica dos oficiais de justiça que se impossibilitam do exercício das suas funções;
+
+Atendendo a que já no parecer da Comissão de Le-"gislação Civil e Comercial da Câmara dos Deputados, de 19 de Julho de 1922, sôbre a proposta de lei de 8 de Maio do mesmo ano, se considerava a criação da Caixa de Aposentações dos Oficiais de Justiça uma medida de subida importância, satisfazendo uma velha é justificada aspiração da classe, envolvendo também um princípio moralizador por emancipar os substituídos dos substitutos;
+
+Atendendo a que neste sentido têm sido dirigidas ao Ministério da Justiça e dos Cultos representações dos oficiais de justiça de grande número de comarcas:
+
+Hei por bem, ao abrigo da disposição da lei citada, o sob proposta dos Ministros da Justiça e dos Cultos e das Finanças, decretar o seguinte:
+
+Artigo 1.º É criada a Caixa de Aposentações dos Oficiais de Justiça, cujo fundo inicial será constituído pelo saldo que ficar do cofre de emolumentos depois de com-Ppletados os mínimos estabelecidos no artigo 4.º do decreto n.º 8:495, de 20 de Novembro do 1922, e 8 6.º do artigo 1.º da lei n.º 1:681, de 16 de Julho de 1924.
+
+Art. 2.º O fundo a que se refere o artigo anterior será administrado pelo Conselho Superior Judiciário até a regulamentação definitiva da Caixa do Aposenta- ções, na qual o Govêrno estabelecerá as condições de administração, contribuição de cotas e fixação de pensõos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros da Justiça e dos Cultos e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Dezembro de 1924, — MANUEL TeixeIRA GOMES — Pedro Augusto Pereira de Castro — Manuel Gregório Pestana Júnior.

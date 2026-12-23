@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12349-1948-152103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12349-1948-152103
+  content_url: https://files.diariodarepublica.pt/1s/1948/04/08300/02810282.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:45:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35300cb1e97c017bbe13a455abc46a1472bca6b85e81d612e869e212226ed181
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:45:13Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12349
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/08300/02810282.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/08300/02810282.pdf)
+
+Considerando a necessidade de condicionar a pesca de arrasto costeira com propulsão mecânica, de modo a assegurar, na medida do possível, o abastecimento das diversas regiões do País, sem deixar de garantir, o que é fundamental, a conservação dos: recursos naturais da costa continental portuguesa: manda o Governo da República Portuguesa, pelo Ministro da Marinha, que, de harmonia com a faculdade conferida pelo artigo 7.º do decreto n.º 36:615, de 24 de Novembro de 1947, o registo das unidades da pesca de arrasto costeira com propulsão mecânica e a descarga da pescaria por elas colhida fiquem sujeitos às normas seguintes:
+
+I— A costa continental de Portugal é dividida, para efeito das presentes normas, em três zonas, a saber:
+
+a) Zona norte — abrangendo todos os portos. desde Caminha a Peniche;
+
+b) Zona centro-— abrangendo Lisboa e suas delegações marítimas e Sesimbra;
+
+c) Zona sul — abrangendo todos os portos desde Setúbal até Vila Real de Santo António. II —O número máximo de barcos da pesca de arrasto costeira com propulsão mecânica que podem registar em cada uma das zonas definidas na norma anterior fica limitado como segue:
+
+Zona norte — 36.
+
+Zona centro — 24.
+
+Zona sul — 6.
+
+III — A distribuição das unidades pelas três zonas será feita até 30 de Junho de 1948, por despacho ministerial, sob proposta do Grémio dos Armadores da Pesca de Arrasto, atendendo-se, tanto quanto possível, à escolha dos respectivos armadores e tendo em atenção os portos onde as diversas unidades têm descarregado, até à data e habitualmente, a sua pescaria.
+
+IV — Os barcos registados na pesca de arrasto costeira com propulsão mecânica não podem descarregar nem vender o produto da sua pesca em portos situados em zona diversa daquela onde estejam registados, salvo em caso de força maior devidamente comprovado pela autoridade marítima do porto onde descarreguem ou vendam o referido produto da pesca.
+
+V-—O disposto na norma 1V considera-se abrangido pelo n.º 2.º do artigo 4.º do decreto n.º 29:755, de 17 de Julho de 1939, e as infracções à mesma norma serão punidas com as penas previstas no artigo 24.º do referido «decreto. No caso de multa, esta será de 25 por cento do valor obtido pela venda do pescado feita em contravenção da norma IV, não podendo, porém, exceder a importância de 10.000$ para cada infracção.
+
+VI— Os barcos pertencentes às escolas de pesca e por estas empregados não são abrangidos pelas presentes normas.
+
+VII — Quaisquer dúvidas na interpretação ou na execução das presentes normas serão resolvidas por despacho ministerial.
+
+VIIT— As presentes normas vigoram até 31 de Dezembro de 1948 e poderão ser- prorrogadas para anos futuros mediante despacho ministerial proferido até 15 de Dezembro do ano decorrente.
+
+Ministério da Marinha, 10 de Abril do 1948.— O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

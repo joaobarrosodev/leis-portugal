@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11035-1925-212432
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11035-1925-212432
+  content_url: https://files.diariodarepublica.pt/1s/1925/08/18700/10641064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:22:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26ce5c9a0e8202e3176ed2416274e0124c7feec0e3f0956027568ac747b62781
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:37Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/18700/10641064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/18700/10641064.pdf)
+
+Considerando que os funcionários civis que fazem parte do corpo de fiscalização privativa dos fósforos, constituído de conformidade com o disposto no artigo 69.º do decreto n.º 10:838, de 9 de Junho último, são para todos os efeitos considerados agentes da, autoridade pú blica;
+
+Considerando ainda que, pela função especial que lhes incumbe como organismo de fiscalização dos interôsses do Estado, por vezes estão expostos a sérios perigos - no seu permanente contacto com os contraventores das leis e regulamentos fiscais ;
+
+Considerando, do mesmo modo, que é naturalmente justo e intuitivo, que às exigências imperiosas do dever devem corresponder os subsequentes direitos e regalas;
+
+Tendo em vista as autorizações concedidas ao Govêrno pela lei n.º 1:770, de 25 de Abril pretérito :
+
+Hei por bem decretar o seguinte :
+
+Artigo 1.º Aos funcionários civis do corpo de fiscalização privativa dos fósforos é extensiva a fiel observância dos deveres impostos aos demais funcionários congéneres dos outros Ministérios pela doutrina do decreto n.º 5:266, de 16 de Março de 1919, e mais legislação aplicável.
+
+Art. 2.º Aos aludidos funcionários, bem como aos do quadro da Inspecção Geral dos Fósforos, são igualmente aplicáveis as prerrogativas e direitos consignados no artigo 63.º do decreto n.º 5:024, de 8 Maio do mesmo ano.
+
+Art. 3.º Êisto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Agosto de 1925. — MaNuEL TEIXEIRA GOMES — António Alberto Tôrres Garcia.
+
+BECO TODO COCO CO

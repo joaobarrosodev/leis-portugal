@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/737-1916-271024
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/737-1916-271024
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/15700/07710772.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a98da5f77a0d9bfcb69183f0eb78723972e3d29df9cd8cc3064a0199732e7170
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:16Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 737
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15700/07710772.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15700/07710772.pdf)
+
+Tendo a Sociedade Jardim Zoológico e de Aclimação cm Portugal, sociedado anónima de responsabilidade Jlimitada, com sede em: Lisboa, pedido autorização para emitir 1:348 obrigações hipotecárias do valor nominal de 508, cada uma, e na importância total de 67.400$, destinadas parte à aquisição das propriedades onde se acha instalado o Jardim Zoológico, e parte ao pagamento de empréstimos anteriores c ao melhoramento das propriedades referidas, vencendo o juro anual de 6 por cento, cativo do imposto de rendimento, pagável aos semestres, amortizáveis no prazo máximo de cinghenta anos por sorteios anuais ou compra no mercado, com garantia de hipoteca daqueles bens imóveis, reservando-se a faculdade de antecipar em qualquer época a amortização dos referidos títulos;
+
+Tendo sido apresentados pela Sociedade requerente todos os documentos exigidos pela lei de 3 de Abril do 1896 e respectivo regulamento, aprovado por decreto de 21 de Agosto do mesmo ano;
+
+Visto o artigo 19.º da lei citada e o artigo 7.º do referido regulamento c seus números e parágrafos aplicáves:
+
+Concede o Govêrno da República Portuguesa à Sociedade Jardim Zoológico e de Aclimação em Portngal, so-Tiz ciedade anónima de responsabilidade limitada, com sede em Lisboa, autorização para emitir 1:348 obrigações hipotecárias do valor nominal de 508, cada uma, e na importância total de 67.400$, destinadas parte à aquisição das propriedades onde se acha instalado o Jardim Zoológica, e parte ao pagamento de empréstimos anteriores e ao melhoramento das propriedades referidas, vencendo o juro anual de 6 por cento, cativo do imposto de rendimento, pagável aos semestres, amortizáveis no prazo máximo de cinquenta anos por sorteios, anuais ou compra no mercado, com garantia de hipoteca dos bens imóveis da Sociedade, reservando-se a esta a faculdade de antecipar em qualquer época a amortização dos referidos títulos..
+
+Esta autorização é dada nas seguintes condições : 1.º Que da omissão nenhuma responsabilidade, de qualquer natureza ou espécie, resultará para o Estado;
+
+2.º Que a emissão só poderá ter lugar depois de dar entrada na Repartição do Comércio o documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como dispõe o n.º 6.º do artigo 49.º do Código Comercial;
+
+3.º Que, nos termos da lei de 29 de Julho de 1299, a Sociedade ficará obrigada a pagar o imposto de rendimento de todas as obrigações que criar e emitir, ainda que Os juros ou coupons não sejam satisfeitos em Portugal, ou, sendo-o, possam tambêm ser exigidos em país estrangeiro, devendo no texto de cada título ser inscrita a declaração de que os juros ou coupons ficam sujeitos, em qualquer hipóteso, ao pagamento do imposto de rendimento, ,
+
+Paços: do Govêrno da República, 7 de Agosto de 1916. — O Ministro do Fomento, Francisco José Fernandes Costa. — Doce— —

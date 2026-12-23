@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21933-1932-597278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21933-1932-597278
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/28300/23652366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:50:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0cb7b03bf104e1027c8e7a6fabcf7c034f05e0007220a647d4c15d01cbd75463
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:50:58Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28300/23652366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28300/23652366.pdf)
+
+Tendo-so reconhecido a conveniência de efectuar no orçamento do Ministério da Guerra para o corrente ano econômico as alterações abaixo designadas ;
+
+Usando da faculdade que me confere o n.º 2.º do ar-1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º No orçamento do Ministério da Guerra para o ano económico de 1932-1933, nas dotações atribuídas ao batalhão de aerosteiros, é transferida a quantia de 30.000 da alínea a) «Máquinas, aparelhos, instrumentos e utensílios — Para compra de garrafas para hidrogénio comprimido», do n.º 1) «Aquisição de móveis», do artigo 248.º «Aquisições de utilização permanente», capítulo 12.º «Serviços de aeronáutica», para a alínea a) «Reparações nos aparelhos e material», do n.º 3) «De material de defesa e segurança pública», do artigo 249.º «Despesas de conservação e aproveitamento do material», daquele capítulo.
+
+Art. 2.º As importâncias destinadas no orçamento do Ministério da Guerra para o ano económico de 1932--1933 ao pagamento de despesas com o material da Escola de Transmissões, na totalidade de 15.000$, capitulo 11.º «Serviços de engenharia», artigos 217.º a 219.º, são substituídas pelas seguintes :
+
+Despesas com o material
+
+Artigo 217.º — Aquisições de utilização permanente:
+
+1) Aquisição de móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios :
+
+Aquisição de material técnico e .
+
+de ensino. . ... 0.00» +. 4000800 Artigo 218.º — Despesas de conservação é aproveitamento do material :
+
+1) De móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios +
+
+Conservação e reparação do mate- . = rial de instrução . . . cc. 8.000.300 Artigo 219.º — Material de consumo corrente t
+
+1) Impressos . . acess 500800
+
+2) Artigos de expediente, encadernações, assinatura de. publicações, pequenas reparações eventuais. +. cre cet 4.500$00 5.000$00
+
+15.000$00 Art. 8.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Novembro de 1932. ANTÓNIO ÓsCAR DE Fragoso CARMONA — António de Oliveira Salazar— Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita G'uimoráis — César de Sousa Mendes do Amarate Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.
+
+DEDO ETOILE DDS PDD

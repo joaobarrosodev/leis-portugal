@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15381-1955-235694
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15381-1955-235694
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/10800/04000400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fb5d2d5f525a0851b1e2e974cdf1bd5379b7141f6fc678550a25a61b187a6d04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:23Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10800/04000400.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/10800/04000400.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, sob proposta da Junta das Missões Geográficas e de Investigações do Ultramar, em harmonia com o disposto no artigo 32.º do Decreto-Lei n.º 35 395. de 26 de Dezembro de 1945, o seguinte:
+
+1.º É criada a missão de geografia da Índia, com o objectivo de estudo da geografia física e humana do território de Goa e eventualmente dos restantes territórios daquele Estado.
+
+2.º A missão será composta de um chefe e dois adjuntos.
+
+§ único. O chefe da missão será substituído nas faltas, ausências e impedimentos temporários pelo adjunto que por ele for indicado.
+
+8.º O pessoal da missão terá direito aos vencimentos, subsídios, ajudas de custo e abonos estabelecidos pelã Portaria n.º 12 215, de 26 de Dezembro de 1947, esclarecida pela Portaria n.º 12 276, de 5 de Fevereiro de 1948, excepto o subsídio de trabalho de gabinete, que não será atribuído. Os subsídios diário e de campo serão dos quantitativos seguintes:
+
+a) Subsídio diário:
+
+Chefe da missão . 200800 Adjuntos 150800 b) Subsídio de campo:
+
+Chefe da missão . 150800 Adjuntos 150800 4.º A missão terá a duração de dezoito meses, sendo seis de trabalhos, de campo, seguidos de doze de trabalhos de gabinete, na metrópole.
+
+§ único. Dos trabalhos de campo organizará o chefe da missão um relatório sucinto, que deverá ser enviado à Junta até três meses após o regresso à metrópole, elaborando-se entretanto, e até ao termo da missão, os resultados científicos obtidos na investigação local e na pesquisa bibliográfica, que poderão constituir o relatório final da missão.
+
+5.º Poderá ser autorizada, por despacho ministerial, a deslocação ao estrangeiro do chefe da missão ou de qualquer dos adjuntos, sempre que tal seja considerado conveniente, correndo todos os encargos por conta do orçamento de receita e despesa privativo da missão.
+
+6.º Por atribuição de subsídios o chefe da missão poderá ser autorizado, por despacho ministerial, a satisfazer encargos na metrópole, no ultramar ou no estrangeiro, para pagamento de serviços que incidam sobre o material da missão ou que possam eficazmente contribuir para os resultados dos seus trabalhos.
+
+Ministério do Ultramar, 17 de Maio de 1955. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial do Estado da Índia. — R. Ventura.

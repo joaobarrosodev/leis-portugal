@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20139-1931-529671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20139-1931-529671
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/17600/17941795.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:14:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d252c853bffdbb8fd641a4247aa6a7be07a325a3aedf19d4a5a79e88bd37314e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,86 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:14:25Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20139
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17600/17941795.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17600/17941795.pdf)
+
+Tornando-se necessário reforçar o orçamento do Ministério da Cuerra para O ano económico de 1930-1931 com a quantia de 3:827.479$50, sendo anulados, no mesmo orçamento, saldos disponíveis que somam aquela importância ; |
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte: ,
+
+Artigo 1.º O orçamento do Ministério da Guerra para o ano económico de 1930-1931 é reforçado com a quantia de 3:827.479$50, pela forma seguinte:
+
+CAPÍTULO 6.º
+
+Armas e serviços técnicos
+
+Arma de artilharia
+
+Artigo 101.º Material de consumo corrente:
+
+1) Artigos de expediente, eucadernações, assinatura de publicações, compra de livros,
+
+* pequenas reparações eventuais, etc. : ,
+
+» Para a direcção da arma e unidades. . 27479850
+
+CAPÍTULO 10.º
+
+Classes inactivas
+
+Artigo 277.º Remunerações certas ao pessoal fora do serviço: oo
+
+1) Pessoal em qualquer outra situação :
+
+Vencimentos e pensões dos oficiais da reserva, reformados e mutilados de guerra. . 3:300,000800
+
+: Vencimentos, perisões e ausziílios das praças reformadas e mutilados de guerra. . 300.000$00 3:800.000$00
+
+Soma do refôrço . . o B897.47995 easier
+
+=—"D[DDD DDD" anna pi A re e er ata ta ret e re ee a tm ra pimenta ea a ie NA rt erre
+
+Art. 2.º No mesmo orçamento é anulada a correspondente importância, pela forma abaixo designada:
+
+CAPITULO 6.º
+
+Armas e serviços técnicos
+
+Arma de infantaria
+
+Artigo 96.º Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei . . 500.000$00 2) Pessoal de nomeação vitalícia além dos quadros +... cr 2:500.000$00 Artigo 98º Outras despesas com o pessoal:
+
+4)' Subsídio de alimentação a 2:577 sargentos 400 000500 7) Pão a 11:896 praças. +... cc... 300.000$00 Artigo 100.º Despesas de conservação e aproveitamento do material: : ' ,
+
+2) De semoventes:
+
+a) Animais: ,
+
+405:150 rações de forragens para
+
+1:110 solipedes, a 6815. +... 127.479$50
+
+Soma das anulações . . 3:827.479$50 Art. 3.º Jisto decreto entra imediatamente em vigor e - revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 29 de Julho de 1931. — AnTÓNIO ÓSCAR DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Luiz Antônio de Magalháis Correia — Fernando Augusto Branco — João Antunes Guimaráis — Armindo Rodrigues ' Monteiro — Gustavo Cordeiro Ramos — Henrigue Linhares de Lima, EDICIOHICATOETOIOAIDOSIMIAS SS aeee

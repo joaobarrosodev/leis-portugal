@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/538-1915-420646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/538-1915-420646
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/25800/13511351.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be957d96cbba761fa9df9d4e95b4776a6d356e8fb237723767493e447f16a77e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:52Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 538
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25800/13511351.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25800/13511351.pdf)
+
+Tendo o director interino dos hospitais civis de Lisboa determinado em ordem de serviço:
+
+1.º Que os médicos, que actualmente servem nos hospitais com o título de “internos, passem a agrupar- se sob a designação de assistentes auxiliares;
+
+2.º Que as respectivas nomeações sejam foitas: para . as enformarias,. tambêm mediante proposta dos directores, indicando um e outro o número dos assistentes auxiliares, qué julguem necessários para O seu serviço;
+
+3.º Que as nomeações sejam válidas únicamente por un aúo, entendendo-se que as deste primeiro ano caducarão em 30 de Novembro de 1916, se antes disso qualquer remodelação dos serviços. clínicos outra côusa, não vier determinar;
+
+4.º Que'as nomeações dêste anó, bem cómo às dos anos fúturos, caso se mântenha a actual organização de serviços, serão feitas de entre os internos que se achem livres dos trabalhos escolares, não incluindo a tese; c
+
+5.º Que as nomeações não garantirão quaisquêr direitos, que não sojam os que 'os nômeados já tinham como internos;
+
+E atendendo a que, não obstante as boas intenções que presidiram à elaboração das.determinações supra, são estas excessivas do- que sôbre a matéria dispõem os regulamentos dos serviços clínicos, de 10 de Setembro e “DA «de, Dezembro de 1911;
+
+Atendendo ainda, na n “medida do possível,. às reclamações que sôbre aquela ordem de serviço foram formuladas perante o Parlamento e o Ministro do Interior:
+
+Manda o Govêrno da República Portuguesa pelo mesmo. Ministro:
+
+1.º Que sejam anuladas as disposições da referida ordem de serviço;
+
+2.º Que seja imediatamente aberto concurso para preenchimento das vacatúras existentes no Banco do Hospital, nos termos do citado regulamento de 24 de Dezembro de 1901; e
+
+3.º Que entretanto seja: rostabelecida a prática seguida anteriormente à ordem de serviço por esta forma anulada..
+
+Dada nos Paços do G Jovêrno da República, e publicada cm 20 de Dezembro de 1915. — O Ministro do Interior, Artur R. de Almeida Ribeiro.
+
+VOO maiDECe

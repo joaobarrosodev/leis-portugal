@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5239-1928-646556
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5239-1928-646556
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05500/04750476.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:55:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e86fcf3f49072d9512ab92b3983aca47af854c2c35010ff01e5c6f7258f4857
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:55:45Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04750476.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04750476.pdf)
+
+A bem do serviço público: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que nos distritos onde não existam agentes de passagens e passaportes legalmente habilitados os requerimentos para a * concessão de passaportes, vistos e prorrogação de prazos de validado deverão ser feitos pelos próprios interessados, sabondo escrever, nos termos do artigo 11.º do decreto n.º 14:107, de 15 de Agosto de 1927, e, não sabendo, por outrem a seu rôgo, dado êste perante duas testemunhas, em conformidade com o disposto no § único do artigo 22.º do regulamento dos serviços de emigração, aprovado pelo decreto n.º 5:886, de 19 de Julho de 1919.
+
+- Pagos do Govêrno da República, 3 de Março de 1928. — O Ministro do Interior, José Vicente de Freitas.
+
+— ADD
+
+Direcção Geral de Saúde
+
+Repartição de Saúde
+
+Rectificação
+
+Para os devidos efeitos se rectifica que na publicação da portaria n.º 4:989, de 6 de Agosto de 1927, no Diámo do Govêrno n.º 171, 1.º sério, de 10 do mesmo mês e ano, onde se 18: «decretos n.º 8:435 e n.º 9:166$, deve ler-se: «decretos n.º 8:435 e n.º 9:116$.
+
+Direcção Geral de Saúde, 6 de Março de 1928. — O Director Geral, Ricardo Jorge.

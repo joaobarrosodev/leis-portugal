@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12689-1926-160877
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12689-1926-160877
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25900/19241925.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 408c6ecf225eaf89336cf27eadc8d6e3dcbcb167968295eea3050d41f72f247a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:15Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12689
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19241925.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19241925.pdf)
+
+Tendo-se suscitado dúvidas sôbre a legitimidade constitucional do n.º 13.º do artigo 52.º do regulamento da Caixa Geral de Depósitos, aprovado pelo decreto n.º 8:162, do 29 de Maio de 1922, que, reproduzindo a doutrina do n.º 10.º do artigo 4.º do regulamento de 9 de Dezembro de 1909, confere funções notariais ao chefe da secretaria daquele importante estabelecimento do Estado (regime análogo ao das secretarias dos corpos administrativos); e considerando que é absolutamente necessária a manutenção daquelas atribuições, não só para perfeiçio do serviço da Caixa, mas também para comodidade dos seus numerosos clientes, sendo certo aliás que já nos livros respectivos são lavrados todos os contratos de crédito com as entidades oficiais, corpos e corporações administrativas, impõe-se a promulgação de um preceito que remova aquelas dúvidas e fixe a doutrina já consagrada em casos análogos.
+
+- Por outro lado, convindo determinar o processo para a liquidação dos imobiliários que, por virtude das operações de crédito que a Caixa realiza, entram na posse e propriedade déste estabelecimento do Estado, não se compadecendo a sua alienação com as morosas e com-Pplexas formalidades quo regem a venda dos bens da Fazenda Pública, é indispensável adoptar uma norma acomodada à índole administrativa daquela instituição de crédito, que ao mesmo tempo seja simples, expedita e cautelosa, pois não se concebe a função de negociar oporações mercantis e bancárias quando desacompanhada da faculdade do as liquidar intogral e oportunamente. Nostas condições:
+
+Em nomo da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Os actos e contratos celebrados na Caixa Geral de Dopósitos entro a respectiva Administração o as entidades públicas, corpos e corporações administrativas e quaisquer possoas, colectivas ou singulares, sôbre operações de cródito e transacções da compotôncia deste estabelecimento do Estado, quo devam constar de instrumentos ou escritura pública, quer avulsos, quer lan. gados em nota, poderão ser lavrados pelo chefe da respectiva secretaria, o qual nesta função tem atribuições - de notário privativo para todos os efeitos legais, com inteira fé pcrante os tribunais e repartições públicas, fcando tais instrumontos e escrituras com fórça executória,
+
+Art. 2.º O chefo da secretaria da Caixa torá, nesta qualidade, os livros de notas e os mais quo forem necessários para nêles serem oxarados os referidos actos e contratos.
+
+8 único. Estes livros terão termos de abertura o encerramento, assinados pelo administrador geral da Caixa -Geral de Depositos, o as suas folhas serão isontas de sêlo e rubricadas pelo mesmo administrador.
+
+Art. 3.º Pelos actos e contratos em que intervenham entidades que por aqueles não sejam iscntas de imposto de sêlo cobrar-se hão também emolumentos de harmonia com as respectivas tabelas do notarindo em vigor.
+
+8 1.º Seja porém qual fôr o valor do acto ou contrato realizado, 70 por cento do emolumento referido neste artigo portencerão ao Estado e os restantes 30 por cento entrarão nos cofres da Caixa Geral de Depósitos.
+
+§ 2.º À parte que pertence uo Estado será paga no acto do contrato e nos termos da legislação em vigor sôbre o imposto do sêlo.
+
+-Art. 4.º Os bens imobiliários que são pertença da Caixa Geral de Depósitos, especialmente os que êste estabelecimento do Estado adquirir no curso das suas oporações, ou por via delas, poderão ser alienados, em basta pública, pelo Conselho de Administração da mesma Caixa, depois do parecor favorávol do respectivo conselho fiscal, o sem à intervencão do outras entidades.
+
+§ 1.º A venda o as condições da mesma serão anunciadas pela Administração da Caixa, por óditos publicados no Diário do (Govêrno e em outro jornal da localidade, com 4 autocedôncia de vinte dias.
+
+§ 2.º Do acto: da venda será lavrada a respectiva escritura no livro de notas da Caixa, pela entidade a que se refere 0 artigo 2.º desta docreto.
+
+Art. 5.º Fica revogada à logislação em contrário.
+
+Determina-so portanto a todas as autoridados à quem o conhecimento e exvcução do presente decreto com força de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nôle se contóm,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, 19 de Novembro do 1926. — António Oscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

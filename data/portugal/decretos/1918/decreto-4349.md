@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4349-1918-171741
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4349-1918-171741
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12200/08610862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:18:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e91c7e48e11d3c1b717cf93b7829051c31c6cfdcc40efec2c6db87b0849095b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:18:51Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4349
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12200/08610862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12200/08610862.pdf)
+
+Achando-se aberto concurso, nos termos da lei n.º 42, de 12 de Julho de 1913, para admissão de engenheiros ses ajudantes de obras públicas do corpo de engenharia civil da Secretaria de Estado do Comércio;
+
+Considerando que a êste concurso são admitidos os indivíduos habilitados com o curso de engenharia civil do Instituto Superior Técnico e diplomados nos termos do artigo 37.º do decreto regulamentar de 14 de Julho de 1911, ou nos termos do decreto com fôrça de lei n.º 3:894, de 28 de Fevereiro do corrente ano, sendo as preferências entre uns e outros reguladas pelo artigo 3.º deste decreto e artigo 2.º do decreto com fôrça de lei n.º 4:010, de 28 de Março último;
+
+Considerando que os indivíduos habilitados com o curso de engenharia civil pela antiga Academia Politécnica do Pôrto, pela extinta Escola de Engenharia anexa à Faculdade de Sciências da Universidade do Pórto e pela actual Faculdade Técnica da mesma Universidade só podem ser admitidos ao concurso aberto apresentando o diploma de engenheiro civil passado depois de conclufdos todos os trabalhos escolares, missões e tirocínios; e nestas condições ficariam impossibilitados de concorrer individuos habilitados com todas as cadeiras do curso, mas que por circunstâncias a que são alheios, como a mobilização militar, não puderam prestar as provas é tirocínios finais do mesmo curso, ficando assim em condições inferiores às dos habilitados pelo Instituto Superior Técnico que igualmente não tenham prestado tais provas;
+
+Nestes termos, e sob proposta do Secretário de Estado do Comércio, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º No concurso aberto, nos termos da lei n.º 42, do 12 de Julho de 1913, para admissão de engenheiros ajudantes de obras públicas do corpo de engenharia civil da Secretaria de Estado do Comércio serão admitidos os indivíduos habilitados com todas as cadeiras que constituem Oo curso de engenharia civil da antiga Academia Politécnica do Pôrto, da extinta Escola de Engenharia anexa à Faculdade de Sciências da Universidade do Pôrto e da. actual Faculdade Técnica da mesma Universidade, que apresentem documento que prove aquela habilitação e do qual conste a classificação final constituída pela média das classificações numéricas obtidas em cada cadeira.
+
+Art. 2.º Na classificação do concurso para admissão de engenheiros ajudantes terão a preferência sôbre os concorrentes de que trata o artigo anterior os candidatos diplomados pelas escolas ali mencionadas, no curso de engenharia civil com todas as provas é tirocínios finais do mesmo curso.
+
+§ único. Não são abrangidos pela doutrina dêste artigo os candidatos que mostrem não ter podido concluir as provas e tirocínios finais do curso por motivo de terem sido mobilizados.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que.todas as autoridades, a quem o conhecimento e execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm. -
+
+O Secretário de Estado do Comércio o faça publicar. Paços do Govêrno da República, em 25. de Maio de, 1918. — Sipóniro Pais — Joaquim Mendes do Amaral. LDODODLDDODI SSD

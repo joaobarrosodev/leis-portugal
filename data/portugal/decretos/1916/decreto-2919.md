@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2919-1916-261898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2919-1916-261898
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/25700/11991199.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66b4690bd6529346fe22670ff0d28f329e7a7c1d66eff6a80a2265a2b24a7b5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:28Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2919
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25700/11991199.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/25700/11991199.pdf)
+
+Tendo sido deferidos, a titulo provisório, nos termos do artigo 44.º do regulamento para a cultura do arroz, aprovado pelo decreto n.º 2:223, de 17 de Fevereiro de 1916, os requerimentos de licença recebidos até 15 de Março do mesmo aro;
+
+Verificando-se que, não obstante o elevado número de arrozais vistoriados de harmonia com as disposições do citado regulamento, estão ainda muitas propriedades por inspeccionar pelos peritos, a que se refere o artigo 5.º do mencienado diploma, e que, em vista da inundação da maior parte dêsses terrenos, se torna impossível proceder ao exame de todos êles até a época da próxima sementeira ;
+
+Considerando que do caso de fórça maior, acima refcrido, nenhuma responsabilidade tem os orizicultores que requereram as respectivas licenças em devido tempo ;
+
+Tendo em vista a conveniência de, pelos factos apontados, não prejudicar a próxima faina agricola do arroz;
+
+Tomando em consideração o parecer da Comissão Central de Orizicultura, e
+
+Sob proposta do Ministro do Fomento :
+
+Hei por bem decretar que seja prorrogado o prazo de validade das lirenças para cultura do arroz, obtidas a tftulo provisório por virtude do disposto no artigo 44.º do regulamento aprovado pelo decreto n.º 2:223, de 17 de Fevereiro de 1916, até qne seja concluído, em conformidade com o mesmo regulamento, o processo para a concessão das licenzas definitivas.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Dezembro de 1910. — BERNARDINO MACHADO — Francisco José Fernandes Costa. os

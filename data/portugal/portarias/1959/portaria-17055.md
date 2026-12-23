@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17055-1959-590536
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17055-1959-590536
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/05100/02460246.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97d9762271d7dcd263e06460a4bb95acfd2f3fde1b11c53152fda9d3ae56e9db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:15Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17055
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05100/02460246.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05100/02460246.pdf)
+
+Pela Portaria n.º 9974, de 24 de Dezembro de 1941, e nos termos da última parte do § 2.º do artigo 4.º do Decreto-Lei n.º 31 422, de 26 de Julho de 1941, foi criada a ria radiotelegráfica de recurso Portucale-NAV, . para troca de telegramas particulares com às guarnições dos navios da Armada fora das bases do continente. -
+
+São frequentes os fretamentos pelo Estado de navios mercantes para armar em transportes de tropas e são semelhantes, no que se refere à Portaria n.º 9974, de 24 de Dezembro de 1941, as situações do pessoal militar neles embarcado e das guarnições dos navios da Armada, pelo que se entende deverem conceder-se a uns e a outros iguais facilidades de comunicações.
+
+Ouvidos o Grémio dos Armadores da Marinha Mer- cante e a Companhia Portuguesa Rádio Marconi:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Marinha e das Comunicações, o seguinte:
+
+1.º E tornada extensiva ao pessoal militar embarcado em transportes de tropas a utilização da via radiotele-“gráfica de recurso Portucale-NAV, criada pela Portaria . n.º 9974, de 24 de Dezembro de 1941.
+
+2.º Para efeitos do consignado no número anterior, os transportes de tropas e o pessoal militar neles embarcado consideram-se equiparados respectivamente aos navios da Armada e às suas guarnições, e as entidades exploradoras das estações radiotelegráficas daqueles dispensam, tal como o Ministério da Marinha, os utentes da via Portucale-NAV do pagamento de quaisquer taxas de «bordo».
+
+3.º Com vista à execução do estipulado na base vir da Portaria n.º 9974, de 24 de Dezembro de 1941, as entidades exploradoras das estações radiotelegráficas dos transportes de tropas enviarão, no fim de cada viagem, à Direcção do Serviço de Electricidade e Comunicações do Ministério da Marinha uma relação dos telegramas emitidos via Portucale-NAV'e a respectiva receita.
+
+Ministérios da Marinha e das Comunicações, 6 de Março de 1959. — O Ministro da Marinha, Fernando Quintanilha Mendonça Dias. — O Ministro das Comunicações, Carlos Gomes da Silva Ribeiro.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1854-1919-367037
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1854-1919-367037
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/12000/16521652.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e46042bea0fa8dc86974f8453847dfcc1a1483c508326119dcc005c4123fce6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:50Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1854
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12000/16521652.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12000/16521652.pdf)
+
+Tendo a sociedade mútua do seguros A Mutualidade Portuguesa, com sede em Lisboa, roscindido o contrato que tinha com as Companhias Reunidas Gás o Eleetricidade, o havendo por isso deixado de ter responsabilidade no pagamento de diversas pensões de acidentes, é tendo requerido, por êste fundamento, ao Conselho de Seguros para que o depósito quo constituiu na Caixa Geral de Depósitos para garantia das mesmas pensões seja transferido para o nome das referidas Companhias, pertencendo-lhes tambêm os juros do mesmo depósito: manda o Govêrno da República Portuguesa, em harmonia com o parecer favorável do Conselho de Seguros, autorizar a Caixa Geral de Depósitos a transferir para - o nome das Companhias Reinidas Gás e Electricidade o depósito constituído pela sociedade mútua de seguros À Mutualidado Portuguesa, com sede em Lisboa, em 24 de Julho de 1916, do bilhete do Tesouro n.º 20:570 de 10.000$, à ordem do Conselho de Seguros, para garantia das pensões estabelecidas om conformidade com a lei n.º 83, de 24 de Julho de 1913 sóbre acidentes no trabalho, devendo do futuro pagar-se-lhes os juros de reforma do referido bilhete que constitui o depósito:
+
+Paços do Govêrno da República, 23 do Junho de 1919. — O Ministro, interino, do Trabalho, Jorge de Vasconce- tos Nunes.
+
+KIDD CDC DTD | DD

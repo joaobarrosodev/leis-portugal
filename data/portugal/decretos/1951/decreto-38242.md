@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38242-1951-331395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38242-1951-331395
+  content_url: https://files.diariodarepublica.pt/1s/1951/05/08800/03070308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7a9f1224b32a59b45faa01252e3f727620d907535802cc4fc98f5a9360d6fec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:29Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38242
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/05/08800/03070308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/05/08800/03070308.pdf)
+
+* Considerando que foi adjudicada à firma Presa, L.s, a empreitada do Instituto Maternal (sede e maternidade, 1.º fase — obras de adaptação);
+
+WWW
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de quinhentos e quarenta dias, que abrange parte do ano econômico de 1951 e do de 1952;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edifi- . cios é Monumentos Nacionais a celebrar contrato com a firma Presa, L.º', para a execução da empreitada do Instituto Maternal (sede e maternidade, 1.º fase — obras de adaptação), pela importância de 813.000$.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 400.000$ no corrente ano e 413.000$, ou o que se apurar como saldo, no ano de 1952.
+
+Pablique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Maio de 1951. — AxTónIO DE OLIVEIRA SALAZAR — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

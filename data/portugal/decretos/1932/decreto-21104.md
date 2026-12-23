@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21104-1932-524381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21104-1932-524381
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/08900/06250626.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:04:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c19989e5ba32459a4f3555a52d7c5d4770cd7e01b996b0209e7a0bca59af45f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:04:32Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21104
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08900/06250626.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08900/06250626.pdf)
+
+Convindo que de futuro o pessoal de vigilância do Conservatório Nacional passe a sor livremente admitido e dispensado quando não convenha ao serviço, e achando-se actualmente vago um dos lugares de vigilante do quadro daquele estabelecimento de ensino;
+
+E encontrando-se igualmente vago um lugar de terceiro oficial da secretaria do mesmo Conservatório ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+lei por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º E extinto desde já o lugar do vigilante do Conservatório Nacional que se encontra vago, devendo. ser igualmente extinto o outro lugar existente de vigilante, logo que êle vague.
+
+Art. 2.º O pessoal de vigilância do Conservatório Nacional passa a ser assalariado, pela livre escolha do Govêrno, sendo já provido nestas condições o lugar vago e de futuro o que venha a vagar.
+
+Art. 3.º Nenhuma vigilante poderá ser assalariada com vencimento anual superior ao estabelecido no artigo 23.º do decreto n.º 19:967, de 29 de Junho de 1931.
+
+Art. 4.º A verba resultante da extinção imediata do lugar de vigilante que se encontra vago será desde já inscrita na tabela orçamental do respectivo serviço, sob a rubrica «Para o pagamento do pessoal assalariado incumbido do serviço de vigilância».
+
+Art. 5.º À verba resultante da extinção do outro lugar, logo que a respectiva vaga se dê, será igualmente inscrita na tabela orçamental em refôrço da verba subordinada à mesma rubrica.
+
+Art. 6.º Fica o Ministro da Instrução Pública autorizado a mandar contratar para o lugar vago de terceiro oficial existente na secretaria do Conservatório Nacional um indivíduo da sua livre escolha, sem dependência do estatuido no decreto D.º 15:179, de 23 de Março de 1928, e do disposto no artigo 4.º do decreto n.º 16:563, de 2 . de Março de 1929.
+
+Art. 7.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Abril de 1932. — Axtóxio Oscar pe Fragoso CarmoNa — Domingos Argusto Alves da Costa Oliveira — Mário Pais de Sousa —José de Almeida Ensébio — Antônio de Oliveira Salazar — António Lopes Mateus - Luiz António de Magalhãis Correia — Fernando Augusto Branco -Jodo Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Ilenrique Linhares de Lima.

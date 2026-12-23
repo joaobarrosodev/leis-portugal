@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5062-1927-678388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5062-1927-678388
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/23400/20682068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94d776bf5e6ab01661c9668f107b501a8f5c91fd2024d4c2e75a3762023ed7e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:18Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23400/20682068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23400/20682068.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a canhoneira Damão passe ao estado de meio armamento, com a seguinte lotação ;
+
+Uficiais
+
+Primeiro tenente, encarregado de comando . . 1 Segundo tenente ou guarda-marinha engenheiro maquinista, ou segundo tenente ou guarda-
+
+-marinha maquinista condutor .....
+
+Brigada de marinheiros
+
+Primeiro ou segundo sargento de manobra .
+
+Primeiro ou segundo sargento artífice carpinteiro PPP
+
+Cabo de manobra. . 1... ... unem IR m Marinheiros de manobra. +. +, «à a . .. e e.
+
+Marinheiro sinaleiro. . +... 1... ...
+
+Grumetes do manobra. . .....cc.c.s.
+
+Despenseiro . ...ccrvcrccalcos
+
+Segundo cozinheiro . .. . cc... fmá,
+
+Brigada de artilheiros
+
+Primeiro ou segundo sargento artilheiro ou de serviço geral. . . . cnc.
+
+Cabo artilheiro. +. . cs ccrcccc.s.
+
+Marinheiros artilheiros. . . . cc. 000.
+
+Brigada de mecânicos
+
+Primeiro sargento condutor de máquinas . . . lonn ha DO Pe pa DO Ho Segundos sargentos condutores de máquinas. .
+
+Cabo fogueiro . ....lcclclc.c.
+
+Marinheiros fogueiros . . ... cc...
+
+Marinheiros torpedeiros . . +... cc...
+
+Grumetes fogueiros. . ..cc cc... 14
+
+, Total +... cc... ... 86 inda Paços do Govêrno da República, 22 de Outubro de 1927. — O Ministro da Marinha, Agnelo Portela.

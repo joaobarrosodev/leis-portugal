@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36311-1947-185707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36311-1947-185707
+  content_url: https://files.diariodarepublica.pt/1s/1947/05/12300/04840484.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 097d1303feb4cd31da003e7957127f473b262d5d8452a9f307e0e2656c75345c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:09Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36311
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/12300/04840484.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/05/12300/04840484.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição e artigo 468.º do decreto-lei n.º 26:043, de 28 de Maio de 1936, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. A percentagem destinada à Associação do Patronato das Prisões, a que se refere o § 1.º do artigo 5.º do decreto n.º 27:928, de 5 de Agosto de 1937, bem como as receitas provenientes da cobrança de senhas de visitas extraordinárias aos presos, nas respectivas cadeias, ou de quaisquer outras com aplicação àquela Associação, serão entregues na Caixa Geral de Depósitos, Crédito e Previdência, suas filiais, agências ou delegações, directamente pelos serviços, por meio de guia, em triplicado, passada à ordem da Direeção Geral dos Serviços Prisionais, para serem levadas à sua conta de depósitos obrigatórios.
+
+§ 1.º Os prazos de entrega das receitas referidas neste artigo serão :
+
+a) Para os serviços com autonomia administrativa, mensalmente, até ao dia 10 do mês imediato ;
+
+b) Para as cadeias comarcãs e dos julgados municipais, quanto ao imposto de carceragem, semestralmente, até 10 de Janeiro e 10 de Julho; e, quanto às demais receitas, trimestralmente, até 10, respectivamente, dos meses de Abril, Julho, Outubro e Janeiro seguintes.
+
+S§ 2.º Na parte não alterada por este decreto continua em vigor o estabelecido no & 1.º do artigo 5.º do decreto n.º 27:998.
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 30 de Maio de 1947. — António Óscar DE FRAGoSO CARMONA — António de Oliveira Salazar — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite.

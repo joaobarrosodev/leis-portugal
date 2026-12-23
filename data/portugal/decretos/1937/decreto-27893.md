@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27893-1937-428467
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27893-1937-428467
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/17300/07310731.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:27:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0f6c9a3f0322e58373e0ad3f2db43b2ff151c9c942f70c438bca80af29ed1b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:27:36Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/17300/07310731.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/17300/07310731.pdf)
+
+Atendendo ao que representou a Junta de Freguesia de S. João da Fresta, concelho de Mangualde, por intermédio da comissão administrativa dos bens cultuais dêsse concelho, no sentido de lhe ser cedida uma parcela do antigo passal da mesma freguesia, a fim de ser possível prosseguir a construção de um caminho vicinal;
+
+Considerando que tal obra é de manifesta utilidade, o que já foi reconhecido pelo Ministério das Obras Públicas e Comunicações e determinada a construção do dito caminho pela Junta Autónoma de Estradas; .
+
+Usando da faculdade que me confere o n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a cedência à Junta de Freguesia de S. João da Fresta, concelho de Mangualde, mediante a indemnização para o Estado de 440 por metro quadrado, de uma parcela do antigo passal da freguesia de Chãs de Tavares, com a área de 2:580 metros quadrados (516 metros de comprimento por 5 “de largura), para prosseguimento da construção de um caminho vicinal que ligará a povoação'dos Casais à estrada nacional n.º 8-1.º, em Chãs de Tavares.
+
+Art. 2.º A indemnização referida deverá ser paga à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão administrativa dos bens cultuais do concelho de Mangualde. .
+
+Art. 3.º Será considerada nula e de nenhum efeito a cedência se, no prazo de seis meses a contar da publicação dêste decreto, não tiver sido aplicado o terreno cedido à abertura do aludido taminho e não tiver sido paga a indemnização.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do (Govêrno da República, 27 de Julho de 1937. — AxTÓxIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Manuel Rodrigues Júnior. CSDESDOOIOAIOHICATIAO ÇA DITOS DEITADA CTT

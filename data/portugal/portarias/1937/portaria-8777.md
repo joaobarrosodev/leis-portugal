@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8777-1937-427668
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8777-1937-427668
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18700/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3381756d1f24cc83596ad7529967fe62eceada2ce608f852614d3597f658a015
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,90 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:06Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8777
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18700/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18700/08220822.pdf)
+
+Considerando que, ao abrigo das bases IL V e vi da portaria n.º 8:192, de 7 de Agosto de 1935, vários organismos do Estado pediram aumento das dotações de água que lhes estavam atribuídas, outros novas dotações e duas instituições de assistência a concessão da dotação gratuita até metade do seu consumo verificado em cáda mês, e tendo ainda sido solicitadas as rectificações constantes do respectivo mapa, que acompanha esta portaria: manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, aprovar os mapas anexos a esta portaria, que dela ficam fazendo parte integrante.
+
+Ministério das Obras Públicas e Comunicações, 12 de Agosto de 1937. — O Ministro das Obras Públicas e Comunicações, Joaquim José de Andrade e Silva Abranches.
+
+Mapa dos organismos a quem foi concedido aumento de dotação, ao abrigo das bases Il e V da portaria n.º 8:192
+
+Nova dotação Ministérios Deslguação Sodo atribuida dos organismos em mê Marinha . . | Arsenal da Mari- | Rua do Arsenal 85:000 nha.
+
+Mapa dos organismos do Estado a quem é concedida dotação de água gratuita
+
+Designação Sede Dotação anual Ministérios 3 dos organismos
+
+Educação | Escolas primárias | Belém 1:900
+
+Nacional, n.º 107 e 108.
+
+Idem. . . . | Mocidade Portu- — 2:000 guesa (acampamento anual).
+
+Obras Pú- Bairro das | Ajuda.
+
+blicas e Casas Eco-
+
+Comuni- nómicas:
+
+cações. Esquadra da po- — 1:090 lícia. .
+
+Quartel dos bom- — 540 beiros.
+
+Lavadouro — 18:000 Balneário. ... —. 900 Pátios (área) . . — 1:100 Pavimentos . .. — 5:000 Interior . . | Junta Central da | Calçada da Es- 1:100
+
+Legião Portu- trêla, 80.
+
+uesa, incluino o comando distrital.
+
+Idem Junta Central da — 2:000
+
+Legião Portuguesa (acampamento anual).
+
+Relação dos estabelecimentos de interêsse público, de beneficência, instrução e caridade a quem se concede dotação gratuita de água até metade do seu consumo verificado em cada mês
+
+Designação “Sedo
+
+Amparo da Criança — Creche da Rua dos Sete Moinhos, letras
+
+Providência. A. M. €. à Cascalheira. Serviço de assistência do bata- Rua de S. Bernardo, 25.
+
+lhão n.º 6 da Legião Portuguesa.
+
+Mapa das rectificações a fazer nas relações que fazem parte da portaria n.º 8:192, publicada no «Diário do Govêrno» n.º 181, 1.º série, de 7 de Agosto de 1935
+
+Ministérios Designação dos organismos Dotação anual Agricultura. . | Laboratório da Inspecção Geral 1:800 das Indústrias e Comércio Agricolas (a).
+
+Idem. .... Laboratório Químico Central da 2:400
+
+Direcção Geral dos Serviços
+
+Agricolas (a).
+
+Justiça Direcção do Arquivo Geral do 60
+
+Registo Criminal e Policial
+
+(edifício do Govêrno Civil) (b).
+
+(a) Tendo sido extinta a Estação Agrária Contral, passa a dotação de 4:200 metros cúbicos, que lhe foi atribuida pelo Diário do Gorêrno n.º 181, 1.º sério, de 7 do Agosto de 1935, a ser distribuída por estes dois laboratórios.
+
+b) Passa para esta Direcção do Arquivo Geral a dotação de 60 metros cúbicos atribuida ao Instituto de Criminologia de Lisboa para o pósto da Boa Hora (Diário do Govêrno n.º 181, 1.º série, de 7 de Agosto de 1985), em virtude do êste pósto tor passado É fazer parte integrunte daquela Direcção. .
+
+Ministério das Obras Públicas e Comunicações, 12 de Agosto de 1937. — O Ministro das Obras Públicas e Comunicações, Joaquim José de Andrade e Silva Abranches.

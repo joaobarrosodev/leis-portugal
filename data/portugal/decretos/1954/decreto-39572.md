@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39572-1954-216896
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39572-1954-216896
+  content_url: https://files.diariodarepublica.pt/1s/1954/03/06000/03720372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:29:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b61fb6b7092cb2f23c9007a00ae01cec69c91a1f5f12e3174f5752a209ce957
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:29:50Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39572
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/06000/03720372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/06000/03720372.pdf)
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. A alinea n) do n.º 2 do artigo 137.º e o artigo 165.º do Estatuto do Ensino Liceal (Decreto
+
+Impaensa NACIONAL DE LISBOA n.º 36 508, de 17 de Setembro de 1947) passam a ter a seguinte redacção :
+
+Art. 137.º — 1, n) Professores colocados nas condições previstas no Decreto-Lei n.º 36135, de 5 de Fevereiro de 1947, ou no artigo 7.º e seus parágrafos do Decreto-Lei n.º 36 147, da mesma data.
+
+Am: 165.01. clllll
+
+2. Os professores de serviço eventual, nos grupos 1.º a 9.º, não agregados, incluindo os de Religião e Moral, aos quais não possa ser distribuído todo o serviço obrigatório, terão o vencimento proporcional ao número de horas de serviço que lhes for distribuído, tomando-se por base o vencimento mensal de 1.600$.
+
+3. Os professores de serviço eventual de Canto Coral, Educação Física e Lavores Femininos nas condições do número anterior terão o vencimento proporcional ao número de horas de serviço que lhes for distribuído, tomando-se por base o vencimento mensal atribuído aos professores contratados sem diuturnidades, constante da tabela n.º 4 anexa

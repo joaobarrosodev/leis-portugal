@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10830-1925-213449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10830-1925-213449
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12300/06230623.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c43dea284ddbe712afedfbcd80224864167e607ec02c4a07f748d7a04e880f7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:23Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12300/06230623.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12300/06230623.pdf)
+
+Considerando quo as praças das extintas companhias de saúde das colónias se encontram em manifesta inferioridade em relação às do exército metropolitano no que diz respeito a readmissões de serviço para efeito de ubonos, porquanto lhe são exigidos cinco anos para O primeiro período de readmissão, ao passo que às praças do exército é apenas exigido um ano;
+
+Sendo, portanto, de toda a justiça e equidade tornar extensivas às praças dus colónias as regalias que usafruem as do exército;
+
+Usando da faculdade que me confere o artigo 67-B da Constituição Política da República Portuguesa e tendo em vista o disposto na secção 1.º da base 5.º do decreto n.º 7:008, de 9 de Outubro de 1920, modificado pelo artigo 10.º da lei n.º 1:511, de 13 de Dezembro de 1923:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º É concedido às praças das extintas companhias de saúde das colônias o direito de se readmitirem para efeitos de abonos nas condições. e circunstâncias que a lei facultar às praças do exército metropolitano, devendo, porém, para as que forem oriundas da classe de praticantes de enfermeiros contar-se o primeiro ano para readmissão a partir da data em que forem aprovadas no exame no Hospital Colonial.
+
+Art. 2.º Continuam em vigor as disposições dos arti- gos 157.º, 158.º e 219.º da carta de lei de 28 de Maio de 1896 que regulam não só os prazos, durante os quais as praças das extintas companhias de saúde são obrigadas a servir, mas ainda as condições e períodos de readmissão para efeito de serviço.
+
+Art. 3.º As disposições do presente decreto só são aplicáveis a partir da data em que fôr publicado, considerando-se, portanto, o presente diploma sem efeito retroactivo.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Junho de 1925. — ManvEL Teixeira Gomes — Henrique Monteiro Correia da Silva. -DOCOSS COCO SDS DOSES

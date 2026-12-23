@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (4 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13243-1950-481150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13243-1950-481150
+  content_url: https://files.diariodarepublica.pt/1s/1950/08/15200/05090512.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59ffdd80a143922db05cd01f297b7b4f0d006a67fa924ab02133f636c8f2764f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:00Z'
+  checked_at: '2026-12-23T14:49:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13243
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/15200/05090512.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/15200/05090512.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças, nos termos do Decreto n.º 37:769, » de 28 de Fevereiro do corrente ano:
+
+1.º Ap rovar os impressos a seguir discriminados, destinados ao processamento de despesas públicas, conforme os modelos anexos :
+
+Modelo F 6 — Folha de rendas de casa.
+
+de 195 O Pnet BF 1-5 abego
+
+PT TI TITE IT
+
+Modelo F 7 — Folha para despesas diversas.
+
+Modelo F 7-A — Folha intercalar para o modelo E' 7, 2.º Aplicar a estes impressos as normas estabelecidas nos n.º 2.º e 3.º da Portaria n.º 13:173, de 26 de Maio do corrente ano.
+
+Ministério das Finanças, 1 de Agosto de 1950. — O Ministro das Finanças, João Pinto da Costa Leite.
+
+emana area ear | e e mp nnaa o
+
+— [10210121] Dl 221 me amarem mean | ea
+
+Importa esta folha na quantia tutal de
+
+Note, e O repençárc! pole presescamente dereré robricar 6 final cias Of-erpações,

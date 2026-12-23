@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25296-1935-373178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25296-1935-373178
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/09800/05710572.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f19c75da5e4b5d8291408292afdb3816ac55166443f8d69e54afabfbaa4ccd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:46Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25296
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09800/05710572.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09800/05710572.pdf)
+
+Atendendo ao que dispõem o § 3.º do artigo 89.º e o 8 4.º do artigo 91.º da Carta Orgânica do Império Colonial Português ;
+
+Considerando a urgente necessidade de, no interêsse do intercâmbio comercial entre a metrópole e as colónias, organizar ràpidamente as Casas da Metrópole em Angola e Moçambique ;
+
+Atendendo às dificuldades que têm surgido na interpretação do artigo 15.º do decreto-lei n.º 23:445, de 5 Coca TannlracÃda TQUA «-
+
+Pan MC PECA Ra an ”
+
+57Z
+
+Tendo em conta o dispósto no artigo 28.º do Acto Colonial; .
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O pessoal das Casas da Metrópole em Loanda e Lonrenço Marques deverá ser recrutado, por meio de contrato, entre portugueses maiores de dezóito anos de idade que tenham as noções práticas e a experiência de ordem comercial: que o Ministro das Colônias julgar conveniente, sob informação do agente geral das colónias. ne
+
+8 1.º Em cada Casa da Metrópole haverá, além do director, um oficial principal com a categoria de primeiro oficial e um segundo olicial.
+
+& 2.º Estes oficiais perceberão, além dos vencimentos correspondentes à sua categoria, a gratificação que lhes fôr atribuída pelo Ministro das Colónias, tendo em atenção o custo da vida na localidade onde estiverem colocados. .
+
+§ 8.º Os contratos serão feitos pela Agência Geral das Colónias, com a devida autorização do Ministro das Colónias, nos termos do artigo 128.º, 8 1.º, da Carta Organica do Império.
+
+§ 4.º As passagens, licenças e subsídios de embarque do pessoal das Casas da Metrópole aplicar-se-á a lei geral em vigor para as colónias.
+
+§ 5.º O pessoal de cada Casa da Metrópole, além do indicado no § 1.º, será o que as necessidades do serviço, reconhecidas pelo Ministro das Colónias, exigirem de modo imprescindível, enquanto a experiência não permitir fixar os seus quadros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Cficiais» de todas as colônias.
+
+Paços do Govêrno da República, 30 de Abril de 1935. — AxtTóxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Anibal de Mesquita Guimarâis — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

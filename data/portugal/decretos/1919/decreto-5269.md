@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5269-1919-205024
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5269-1919-205024
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05700/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68144c145052d90c754c15b0e29e605b8f92a1cb3fa4f54dcc2b0a227e3fb833
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:23Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5269
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05700/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05700/04310432.pdf)
+
+Considerando que é uma velha aspiração dos povos de Grândola a restauração da sua comarca;
+
+Considerando que esta foi criada em 1890 e suprimida em 1895, juntamente com outras que posteriormente foram, quási todas, restabeolecidas, apesar de serem de muito menos importância ;
+
+Considerando que se Grândola não foi incluida neste número se tem de atribuir ao facto dôsse concelho ser um baluarte republicano, tornando-se por isso justo corresponder às (suas honrosas tradições, como foi deliberado em Conselho de Ministros;
+
+* Considerando que se em 1890 havia motivos para à criação da comarca de (Grândola agora mais razão há porque a sua população duplicou, sendo actualmente de mais de 10:000 habitantes, isto é, superior à de muitas outras comarcas do país: .'
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É restaurada a comarca de 3.º classe de Grandola, com a actual área do concelho do mesmo nome:
+
+8 único. À comarca terá dois escrivães.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 18 de Março de 1919. — João Do Canto E CASTRO SILVA ANTUNES — José Lrelvas — Francisco Manuel Couceiro da Costa -— António de Paiva Gomes — Antônio Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocinio Martins — José Carlos da Maia — Domin. gos Leite Pereira— Angusto Dias da Silva — Jorge de Vasconcelos Nunes. ge

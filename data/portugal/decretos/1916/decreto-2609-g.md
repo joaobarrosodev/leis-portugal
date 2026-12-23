@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-g-1916-626025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-g-1916-626025
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/17903/848DDD848DDD.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:24:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 630bbe77f63769ab3a1f7fa2ed8dc5972d7bd85a854c727b20438db0af512abd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:24:12Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2609-G
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17903/848DDD848DDD.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17903/848DDD848DDD.pdf)
+
+Atendendo ao que me representaram os Ministros de todas as Repartições, e usando das autorizações concedidas pelas leis n.º 373, de 2 de Setembro de 1915, é 1:491, do 12 de Março de 1916: hei por bem, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º E criada, para os fins indicados no artigo 2.º, no Ministério dos Negócios Estrangeiros, uma comissão com o nome de Comissão Portuguesa de Acção Económica contra o Inimigo, composta do director geral dos Negócios Comerciais e Consulares, que servirá de presidente, dum funcionário superior das altândegas, dum economista distinto, dum professor de direito internacional, dum comerciante e dum industrial de provada experiência e autoridade na sua classe e do delegado de Portugal ao Comité Permanent International d' Action Economigue. sempre que se encontrar em Lisboa.
+
+g 1.º Esta comissão terá como secretário, sem voto, um funcionário do Ministério dos Negócios Estrangeiros.
+
+5 2.º No caso de impedimento ou ausência será o direetor geral dos Negócios Comerciais e Consulares substituído, com a referida qualidade de presidente, pelo funcionário superior do mesmo Ministério, que o respectivo Ministro designar. .
+
+Art. 2.º E da competência desta comissão:
+
+1.º A coordenação de todas as providências até agora adoptadas em Portugal o suas colónias, tendentes a dificultar o abastecimento do inimigo e a combatê-lo no campo econômico, e especialmente as proibições ou restrições da exportação, reexportação ou trânsito de mercadorias ; '
+
+2.º A coordenação e preparação de todas as providências até agora adoptadas em Portugal e suas colónias, tendentes a impedir a entrada de mercadorias inimigas, e, dum modo geral, a proibir o comércio com o inimigo em território português. como seja a instituição da exigência do certificados de origem das mercadorias provenientes dos paises noutros limitrofes do inimigo, destinadas a Portugal ou que por êle transitem e a coordenacão duma lista, equivalente nos seus efeitos à lista negra inglesa, das firmas comerciais em Portugal ou no ostrangeiro, que se verifique continuarem a comerciar com O inimigo ;
+
+3.º O estudo c preparação das modificações e ampliações das providências indicadas nos números anteriores, de maneira a aperfeiçoá-las e torná-las mais eficazes ;
+
+4.º À organização das listas de contrabando de guerra, ouvidos os pareceres das diversas estações oficiais interessadas ;
+
+d.º Preparar e propor as disposições necessárias a completar, por parte de Portugal, a efectivação das resoluções do grupo À da Conferência Econômica dos Aliados, de 17 de Junho último;
+
+6.º Preparar as informações e documentos necessários à colaboração de Portugal no Comité Permanent International d' Action Economigue o, c dum modo geral, coordenar todos os subsídios de estudo de interêsse para o mesmo comité, propondo ao Ministro dos Negócios Estrangeiros os trabalhos de tradução e impressão -que se lhe mostrarem convenientes. .
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Setembro de 1916. — BERNARDINO MACHADO — Antônio José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — Afonso Costa José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva. É mma DEC — ——

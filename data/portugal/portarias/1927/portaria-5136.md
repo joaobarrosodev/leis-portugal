@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5136-1927-682463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5136-1927-682463
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/29000/24492449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6aa9eedcac272fc24d2061dcb1c37ae9d2c4747e4a3902186619998b62dbc6b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:00Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5136
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/29000/24492449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/29000/24492449.pdf)
+
+Tendo a Casa da Moeda e Valores Selados ponderado mais uma vez que, devido ao grande número de requisi-“ções das novas estampilhas que têm afluído àquele estabelecimento, vindas dos vários distritos do País, se lhe torna completamente impossível satisfazer todas essas requisições até 31 do corrente;
+
+Considerando que, por tal motivo, se torna necessário' “prorrogar o prazo de validade das actuais estampilhas fiscais em uso:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que o prazo fixado na portaria n.º 5:067, de 26 de Outubro do corrente ano, seja prorrogado, pela última vez, até 81 de Janeiro de 1928, sem embargo de se considerarem em vigor a partir de 1 de Janeiro próximo as novas estampilhas já fornecidas às tesourarias, devendo por isso considerar-se prorrogados respectivamente até 28 de Fevereiro e 30 de Abril de 1928 os prazos fixados nos n.º 2.º e 3.º do decreto n.º 14:313, de 24 de Setembro do corrente ano.
+
+Paços do Govêrno da República, 29 de Dezembro de 1927. — O Sub-Secretário de Estado das Finanças, Siúvino Artur Calheiros da Câmara. '

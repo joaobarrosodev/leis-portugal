@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12266-1926-164830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12266-1926-164830
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/19600/12631263.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1376b3c5d72f0822abebd89104fcdeb336a7f39b6a4d5427db951024f03815d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:32Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12266
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12631263.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12631263.pdf)
+
+De harmonia com o disposto na base Iv do decreto n.º 12:051, de 31 de Julho último, o Govêrno da República Portuguesa, sob proposta do Ministro da Agricultura, decreta o seguinte:
+
+Artigo 1.º E autorizada a importação desde já de 112.000:000 de quilogramas de trigo exótico, não podendo a importação mensal exceder a 12.000:000 de quilogramas.
+
+Art. 2.º À aquisição de trigo a que se refere o presente decreto será feita, mediante concurso público, por uma comissão presidida pelo presidente do conselho de administração da Bolsa Agricola e tendo por vogais um representante da Direcção Geral da Fazenda Pública, o director da Manutenção Militar, um representante da Associação Industrial Portuguesa e outro da Associação Industrial do Pôrto, servindo de secretário o chete da Divisão dos Serviços Comerciais da Bolsa Agrícola.
+
+Art. 3.º A distribuição do trigo exótico adquirido nas condições do artigo anterior será feita conforme o preceituado na base v do referido decreto n.º 12:051, ficando sob a responsabilidade das entidades a quem o trigo fôr distribuido a garantia do abastecimento público de farinha em condições normais.
+
+§ único. A recusa, por parte das emprêsas de moagem, do fornecimento de farinhas à indústria de panificação nas percentagens estabelecidas pelo diagrama de extracção em vigor será punida pela primeira vez com a multa de 1.000$ e em caso de reincidêúácia com multa de igual quantia e suspensão de laboração da fábrica por trinta dias.
+
+Art. 4.º Em caso algum poderá ser feito o despacho alfandegário do trigo a importar sem que prôviamente seja efectuado pelas entidades a quem o trigo tiver sido distribuído o pagamento do direito a que se refere o 8 2.º da base Iv do decreto n.º 12:051, que será fixado conforme as indicações da Bôlsa Agrícola, ficando a liquidação do mesmo direito sujeita entretanto à verificação final do pêso e qualidade.
+
+Art. 5.º Provisóriamente, emquanto não fôr fixada definitivamente a taxa de moagem, o preço do trigo exótico -convertido em moeda portuguesa será fixado, para efeito do pagamento do direito a que se refero o § 2.º da base 1v do mencionado decreto, em 1838, pôsto nas fábricas. '§ único. Serão computadas em 805 e 408 as importâncias das despesas a que se refere o citado § 2.º da base 1v do mencionado decreto para o trigo despachado respectivamente nas Alfândegas de Lisboa e do Pôrto.
+
+O Ministro da Agricultura assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Setembro de 1926. — António Oscar de Fragoso Carmona — Felisberto Alves Pedrosa.

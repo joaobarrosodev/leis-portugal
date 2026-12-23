@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3381-1922-207859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3381-1922-207859
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/24100/13541354.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fbb1f08bcd00a2a0fd2a64aaf9e0a3f9a4daf8c25b82009b1811b7bb7938e15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:49Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24100/13541354.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24100/13541354.pdf)
+
+Atendendo a que se acham actualmente vagos os hagares de escrivão do terceiro ofício da comarca de Barcolos e de oficial substituto do sexto ofício da mesma comarca ;
+
+Atendendo a que o artigo 2.º da lei n.º 1:388 considera extintos um lugar de escrivão e outro de oficial de diligências dessa comarca quando vagarem ; |
+
+Atendendo a que é preciso ressalvar os direitos do oficial substituído do sexto ofício :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que o cartório do sexto ofício passe a denominar-se terceiro, passando para êle o actual escrivão do sexto ofício e continuando a exercer ali as suas funções o oficial de diligências dêsso offcio; que os papéis.e processos dêsso ofício sejam distribuídos pelos restantes cinco cartórios, sob à superintendência do juiz de direito; quo em todos os papéis avulsos e processos seja, do que pertencer a cada um dos restantes cinco oficiais, contada uma décima parte para o actual oficial substituído do sexto ofício, correspondente: a metade dos emolumentos que lho competiam por lei.
+
+O Ministro da Justiça e:dos Cultos assim o tenha entendido é faca 'exeentar. Paços do Guvêrno da República, 22 de Novembro de 1922. — O Ministro da Justiça e dos Cultos, João Catanho de Meneses.
+
+COSELSSESDSSCSSSCSCOC SOCO SOS cad

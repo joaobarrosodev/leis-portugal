@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23694-1934-672629
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23694-1934-672629
+  content_url: https://files.diariodarepublica.pt/1s/1934/03/06800/03690370.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:08:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54306e21d2e7c05f39212f92edee59025da34dfb7003e96b405ccc5635a8ba3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,58 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:08:30Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23694
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06800/03690370.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06800/03690370.pdf)
+
+É preocupação dominante do Govêrno dotar os serviços com economia, mas sem prejuízo da sua eficiência. Dentro desta orientação, mantém-se o princípio estabelecido no decreto-lei n.º 22:728 sôbre a remuneração aos propostos de tesoureiros da Fazenda Pública de 3,º classe, mas torna-se variável o seu quantitativo em harmonia com o movimento das tesourarias, por parecer que esta fórmula é mais equitativa e satisfaz melhor as exigências do serviço.
+
+Sentiu-se por outro lado a necessidade de remediar a situação resultante da ausência por doença prolongada dos exactores nas tesourarias de 3.º e ainda à da posse fora do apertado prazo de cinco dias estabelecido no decreto n.º 6:496, também por motivo de doença, semelhantemente ao que está prescrito para todas as outras categorias de funcionários.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A remuneração dos propostos dos tesoureiros da Fazenda Pública de 3.º classe é variável em Íunção do movimento na respectiva tesouraria dos documentos de receita e despesa, nos termos constantes das alíneas seguintes :
+
+a) 1.500$ anuais nas tesourarias de movimento inferior a 10:001 documentos;
+
+b) 2.400$ anuais nas tesourarias de movimento entre 10:001 a 13:000 documentos;
+
+c) 3.000$ anuais nas tesourarias de movimento entre 13:001 e 16:000 documentos;
+
+d) 3.600$ anuais nas tesourarias de movimento entre 16:001 e 20:000 documentos;
+
+e) 7.050$ anuais nas tesourarias de movimento superior a 20:000 documentos.
+
+8 único. Não é aplicável a estas tesourarias o disposto no & 3.º do artigo 52.º do decreto-lei n.º 22:728. |
+
+Art. 2.º À remuneração constante das alíneas c), d) e e) do artigo anterior é paga directamente aos propostos em duodécimos como vencimento e a das restantes é abonada da mesma forma aos tesoureiros conjuntamente com o vencimento. !
+
+Art. 3.º Os propostos dos tesoureiros com remuneração inferior a 3.000$ anuais não são obrigados a prestar serviço diâriamente, devendo apenas comparecer nas tesourarias quando forem convocados.
+
+Art. 4.º Para execução do artigo 1.º serão fixadas no decreto a publicar anualmente, nos termos do artigo 52.º do decreto n.º 22:728, as verbas correspondentes a cada proposto, de harmonia com o movimento da tesouraria no ano económico anterior.
+
+Art. 5.º O tesoureiro da Fazenda Pública promovido ou transferido que não possa tomar posse do novo lugar dentro do prazo estabelecido pelos $$ 2.º e 3.º do artigo 3.º do decreto n.º 6:496, de 1 de Abril de 1920. por motivo de doença grave reconhecida pelo Ministro das Finanças, tem direito a receber o vencimento correspondente aos dias que decorrerem até ao da posse além daquele prazo, sem prejuízo das disposições do decreto n.º 19:478, de 19 de Março de 1931.
+
+Art. 6.º Quando os propostos dos tesoureiros incluídos nas alíneas a) e b) do artigo 1.º substituírem estes, impedidos de exercer o cargo por período superior a quatro meses, têm direito nos meses subsequentes à remuneração fixada na alínea c) do mesmo artigo.
+
+Art. 7.º Ficam revogados o & único do artigo 51.º e o 8 4.º do artigo 52.º do decreto-lei n.º 22:728, de 24 de Junho de 1933.
+
+Art. 8.º Os artigos 1.º, 2.º, 3.º e 7.º dêste decreto-lei entram em vigor no dia 1 de Julho do ano corrente.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Março de 1934.— AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántónto de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira— Aníbal de Mesquita GQuimarãis— José Caeiro da Mata— Duarte Pacheco— Armindo Rodriques Monteiro— Alexandre Alberto de Sousa Pinto— Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

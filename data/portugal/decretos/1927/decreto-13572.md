@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13572-1927-467390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13572-1927-467390
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09400/07130713.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 604d51ddd35af63a0ed2dd50923b0e21067d48ae68ad168ef21e6279b09e32f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:09Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13572
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09400/07130713.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09400/07130713.pdf)
+
+Considerando que, pelo disposto no artigo 23.º do decreto n.º 4:658, de 14 de Julho de 1918, o diploma de farmacêutico-químico era obtido mediante a aprovação no respectivo exame de Estado ;
+
+Considerando que, pelo artigo 2.º do decreto com fórça de lei n.º 12:698, de 17 de Novembro de 1926, os cursos professados nas Faculdades de Farmácia dão direito à obtenção do grau de licenciado em farmácia, grau que habilita actualmente para o exercício profissional:
+
+Atendendo porém a que o referido diploma não prevê a situação anormal em que ficam os alunas que, tendo obtido o grau de licenciado ao abrigo da legislação anterior, não podem pela actual legislação realizar o exame de Estado; os
+
+Atendendo ainda ao parecer da Facnldade de Farmácia da Universidade de Coimbra de que é justo aplicar-se aos licenciados em farmácia pela legislação anterior o disposto no § único do artigo 2.º do decreto com fórça de lei n.º 12:698, do 17 de Novembro de 1926;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fórça de lei n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Art. 1.º Aos alunos das Faculdades de Farmácia das três Universidades da República que tenham obtido o grau de licenciado no ano lectivo de 1925-1926 tem aplicação o disposto no artigo 2.º do decreto com fôrça de lei n.º 12:698, de 17 de Novembro de 1926, ficando assim habilitados para o exercício profissional de farmacêutico.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução dêste decreto com tórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Maio de 1927. — AnTóNIO ÚscaR DE Fragoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Juime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José álfredo Mendes de Magalhães — Felisberto Alves Perosa.

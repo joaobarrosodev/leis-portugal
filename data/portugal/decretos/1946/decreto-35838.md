@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35838-1946-156984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35838-1946-156984
+  content_url: https://files.diariodarepublica.pt/1s/1946/08/19500/07910792.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8ad754a2a0167908a3a9726089f98c4ad64533e3405e0818b16db457d7a2fcaf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:03Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/19500/07910792.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/19500/07910792.pdf)
+
+Verifica-se que da aplicação das disposições do artigo 9.º do decreto n.º 31:472, de 21 de Agosto de 1941, pelo qual foram introduzidas algumas modificações no regulamento para O serviço dos correios, aprovado por decreto de 14 de Junho de 1902, resultam prejuízos para os usuários do serviço de cobrança de títulos, por se condicionar desnecessàriamento o seguimento de uns à rectificação de erros de que outras enfermam.
+
+Por outro lado, reconhece-se vantagem, para facilitar a execução e fiscalização do serviço de cobranças, em reunir num só vale de liquidação as importâncias cobradas de um ou mais objectos ou encomendas postais expedidos pelo mesmo remetente.
+
+Convindo, portanto, modificar disposições vigentes, e com fundamento no artigo 23.º do decreto-lei n.º 24:890, de 9 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O artigo 9.º do decreto n.º 31:472, de 21 de Agosto de 1941, passa a ter a seguinte redacção:
+
+Artigo 9.º Quando no acto da conferência de que trata o artigo 8.º se verificar:
+
+1.º Falta de impressos modelo n.º 1 ou seu irregular preenchimento ;
+
+2.º Diferença entre o número de documentos relacionados e os efectivamente recebidos ;
+
+3.º Diferença entre as indicações constantes dos pocumentos e as inscritas nas guias modelo D.º 1;
+
+4.º Falta de cumprimento das disposições estabelecidas no artigo 569.º do regulamento dos correios;
+
+5.º Falta de cumprimento das disposições estabelecidas no artigo 567.º do regulamento dos correios e no artigo 10.º deste decreto, quando todos os documentos de que se compuser a remessa se encontrem nessas condições;
+
+deverá o encarregado deste serviço devolver ao expedidor, em sobrescrito modelo n.º 109, sem inutilizar os selos representativos da taxa de apresentação, o conteúdo do sobrescrito modelo n.º 2, acom- * panhado de notificação indicativa do motivo da devolução, porteando a remessa com a importância de 29.
+
+§ 1.º A importância do porteado a que se refere este artigo será cobrada nos termos do § 3.º do artigo 8.º
+
+§ 2.º Se o caso previsto no n.º 5.º deste artigo apenas se verificar em parte dos documentos de uma remessa, indicar-se-á no verso destes a natureza da irregularidade o promover-se-á a cobrança dos restantes, operando-se a liquidação nos termos ordinários.
+
+Art. 2.º Sempre que se trate da entrega de objectos ou do encomendas postais sujeitas a cobrança expedidos por um mesmo remetente e da mesma localidade, deverão reunir-se num só vale as importâncias das cobranças realizadas no mesmo dia, contanto quo não exceda os limites da emissão, descontando-se o prémio correspondente aos CTT assim como o selo fiscal correspondente ao valor do vale a emitir.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 29 de Agosto de 1946. — Antóxio Oscar DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cancella de Abreu.

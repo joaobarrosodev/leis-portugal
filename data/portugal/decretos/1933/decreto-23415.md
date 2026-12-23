@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23415-1933-325733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23415-1933-325733
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/29500/22172217.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:29:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9080a2b307875ba94f230780f8bf0f63a456770045e451d44470ab62b3f238e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:29:57Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23415
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29500/22172217.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29500/22172217.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E transferida do n.º 5) do artigo 13.º do capítulo 4.º do orçamento da Agência Geral das Colónias para o corrente ano económico de 1933-1934, sob a rabrica «Despesas com a publicação das separatas da legislação colonial, respectivos índices e reportórios, expedição dos respectivos volumes e uma assinatura da 1.º série do Diário do Govêrnov, a quantia de 44.000$ para refôrço das verbas do mesmo orçamento, sendo : a) 2.000$00 para o n.º 2) do artigo 11.º do capítulo 4.º, sob'a rubrica «Compra de livros para a biblioteca, assinaturas de publicações, endereços e diversos não especificados, incluindo encadernações» ;
+
+d) 7.000$00 para o u.º 1) do artigo 12.º do capítulo do, soba rubrica «Portes do correio do Boletim Geral das Colôniasa ;
+
+e) 35.000$00 para o n.º 2) do artigo 13.º do capítulo 4.º, sob a rubrica «Publicação de relatórios e de outros trabalhos (decreto n.º 21:988, de 15 de Dezembro de 1932, artigos 45.º e 49.º)n,
+
+44.000$00
+
+Art. 2.º Êsto decreto entra imediatamente em vigor. Paços do Govêrno da República, 27 de Dezembro de 1933. — AnTÓNIO AR DE FRAGOSO (CARMONA — A7mindo Rodrigues Monteiro.
+
+Inraansa Bácionas às Ldfilts

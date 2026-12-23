@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29916-1939-187529
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29916-1939-187529
+  content_url: https://files.diariodarepublica.pt/1s/1939/09/21200/09750976.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:32:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93948e7158ee46e9d7f01252369978932b77932de02b653f6de1a5e3d952f130
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:32:58Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29916
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/21200/09750976.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/09/21200/09750976.pdf)
+
+Considerando que o § único do artigo 61.º do decreto n.º 28:263, de 8 de Dezembro de 193%, com a redacção modificada pelo artigo 39.º do decreto n.º 29:244, de 8 de Dezembro de 1938, estabelece que a pensão provisória de aposentação ou reforma dos funcionários desligados do serviço, nos termos do artigo 61.º do primeiro dos referidos decretos, será paga pelas verbas orçamentais que lhes estavam consignadas na colónia onde últimamente prestava serviço, as quais se considerarão livres logo que seja publicado o diploma definitivo da sua aposentação ou reforma, ou que a referida pensão possa ser paga por quaisquer verbas aplicáveis do capitulo 3.º das tabelas de despesa das colónias que hão-de suportar o encargo, disposição esta que foi tornada extensiva aos militares atingidos pelo limite de idade, nos termos dos decretos de 14 de Novembro de 1901, de 19 de Dezembro de 1907 e n.º 19:650, de 25 de Abril de 1931, pelo artigo 39.º do decreto n.º 29:924$ acima referido ;
+
+Considerando que da classificação de aposentação ou reforma dos mesmos funcionários, em função do número de anos de serviço prestado e dos aumentos correspondentes aos períodos de serviço colonial, pode por vezes resultar uma pensão de quantitativo incomportável pelas verbas que para êsses funcionários estavam orcamentadas quando em efectivo serviço;
+
+E convindo interpretar a mesma disposição no sentido de que o limite máximo a considerar para efeitos do abono da pensão provisória de aposentação ou reforma, seja o do quantitativo das verbas que para os funcionários desligados do servico ou atingidos pelo limite de idade estavam orçamentadas na colónia onde Ultimamente estavam prestando serviço;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial ;
+
+Usando da faculdade conferida pelo n.º 3.º do & 1.º do artigo 10.º e nos termos do & 4.º do artigo 91.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo, nos termos do & 2.º do artigo 80.º da Constituição, o seguinte:
+
+Artigo único. O abono da pensão provisória de aposentação ou reforma a que se refere 0 § único do artizo 61.º do decreto n.º 28:263, de 8 de Dezembro de 1937, modificado pelo artigo 39.º do decreto n.º 29:214$, de 8 de Dezembro de 1938, considera-se limitado ao quantitativo das verbas orçamentais que, na colónia onde ultimamente prestavam serviço, estavam consignadas aos funcionários desligados do serviço, nos termos do artigo 61.º do decreto n.º 28:268$, de 8 de Dezembro de 1937, e do artigo 39.º do decreto n.º 29:241. de 8 de Dezembro de 1938.
+
+& único. Em caso algum, e ainda que da classificação de aposentação ou reforma dos mesmos funcionários, em função do número de anos de serviço e dos aumentos provenientes dos períodos de serviço colonial, possa resultar uma pensão de importância superior à daquelas verbas, poderão as mesmas ser excedidas.
+
+Publique-se e cumpra-se como néle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colônias. .
+
+Paços do Govêrno da República, 9 de Setembro de 1939, — Axtóxio DE OLIVEIRA SALAZAR — Manuel Rodrigues Júnior.

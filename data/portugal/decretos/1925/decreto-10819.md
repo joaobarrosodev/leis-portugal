@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10819-1925-213463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10819-1925-213463
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12000/06100610.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0bb50c386b1dab8f94b5189222999e98922097a44ebe5e014b32e2fce7507460
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:28Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12000/06100610.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12000/06100610.pdf)
+
+Considerando que as actuais dotações da Administracão Geral dos Edifícios e Monumentos Nacionais são insuficientes pára que as óbras, sô possam manter abertas até o fim do actual ano tconômico;
+
+Considerando que não deseja o Govêrno ordenar o encerramento dessas obras, por isso que com essa medida iria lançar na miséria muitas famílias, em consequência da crise com que lutani as classes da construcão civil;
+
+Considerando que ao Estado compete atenuar e não agravar a crise de trabalho que se faz sentir em todo o país e especialmente em Lisboa, e assegurar a ordem social e tranquilidade pública:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, tendo .ouvido o Conselho de Ministros, e usando da autorização concedida uo Governo pelo artigo 2.º da lei n.º-1:775, de 30 de Abril último, decretar o seguinte: .
+
+Artigo único. E .aberto no Ministério das Finanças & favor do do Comércio e Comunicações um crédito extraordinário de 300.000$, a inscrever no capítulo 5.º do orçamento do segundo dos referidos Ministérios em vigor para o actual ano económico, pela” seguinte forma:
+
+Artigo 45.º — Construção, reparação e melhoramentos é conservação de edifícios públicos . . 200.000$00 Artigo 55.º — Construção, reparação e melhoramentos de edificios dos estabelecimentos de ' ensino técnico, industrial e comercial . . . . 100.000$00 Este crédito foi devidamente registado na Direcção Geral da Contabilidade Pública, tendo a respectiva minuta sido visada pelo Conselho Superior de Finanças.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Maio de 1925. ManvEL TEIXEIRA GOMES — Vitorino Máximo de Carvalho Guimarães — Vitorino Henrigues Godinho — Adolfo Augusto de Oliveira Coutinho — António Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva -— Joaquim Pedro Martins — Frederico Antônio Ferreira de Simas — Henrique Monteiro Correia da Silva -— Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Chelho do Amaral Reis. =

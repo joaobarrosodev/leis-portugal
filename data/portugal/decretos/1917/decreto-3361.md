@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3361-1917-497645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3361-1917-497645
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15700/08330834.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97dfca7c0c53a332dfc23fafb3af0795a6adc3fef4d09f809efa1a361aae05b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:08Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3361
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15700/08330834.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15700/08330834.pdf)
+
+. Usando da faculdade concedida ao Governo pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916: hei por bem, sob proposta do Presidente do Ministério e Ministro das Finanças, de confórmidade com o parecer do Conselho de Ministros, decretar o seguinte: e
+
+Artigo 1.º O disposto nos artigos 31.º e 82.º da lei de 14 de Junho de 1913 poderá deixar de aplicar-se aos empregados nomeados interinamente para quaisquer funções públicas por motivo de escassez de pessoal derivada do estado de guerra, quando ôsses empregados tenham desempenhado correctamente as suas funções e a sua falta se torne prejudicial ao serviço do Estado.
+
+Art. 2.º O determinado no precedente artigo só vigorará emquanto durar o estado de guerra.
+
+Art. 3.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Finanças é os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Setembro de 1917. —BERNARDINO MA-CHADO — Afonso Costa — Artur R. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos-—José António Arantes Pedroso — Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena —José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.
+
+DecRrE?TO N.º 3:361
+
+A considerável diminuição dos efectivos da guarda fiscal e a crescente dificuldade no recrutamento de praças do exército ou da armada que voluntáriamente se ofereçam para prestar serviço neste corpo especial de fiscalização, obrigam a adoptar algumas providências especiais, tanto mais urgentes quanto mais se avolumam dia a dia as exigências da fiscalização, defesa e manutenção da ordem pública.
+
+Com este intuito, hei por bem, no uso das autoriza» ções concedidas pelas leis n.º 3783, dé 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916, sob proposta do Ministro das Finanças, e com o voto do Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º As fórças da guarda fiscal consideram-se mobilizadas para serviço no país, não podendo ser distraídas para fora dêste sem decreto especial.
+
+§ único. Esceptuam-se do disposto na parte final dôste artigo os destacamentos e diligências que forem autorizados pelo Ministro das Finanças e os destacamentos de polícia que façam parte dos quartéis generais de corpos expedicionários, nos termos do regulamento de mobilização.
+
+Art. 2.º Ermquanto durar o estado de guerra o serviço na guarda fiscal considera-se serviço militar obrigatório, podendo ser mandadas encorporar nola as praças de pré necessárias para o complemento dos seus efectivos e que satisfaçam às condições exigidas pelo decreto n.º 3:001, de 27 de Fevereiro do corrente ano, para a admissão na mesma guarda.
+
+Art. 3.º A partir de 1 de Setembro de 1917, e emquanto durar o estado de guerra, é concedido a todas as praças de pré da guarda fiscal, em serviço na mesma, um subsídio especial de 410 diários.
+
+Art. 4.º As-praças da guarda fiscal que saírem do seu efectivo em consequência de punição sofrida e deverem regressar ao exército por estarem ainda obrigadas ao serviço poderão ser mandadas prestá-lo nas colónias, se assim fôr julgado conveniente, tendo-se em atenção o número e a qualidado das faltas cometidas.
+
+Art. 5.º O prego de cada uma das forragens é computado, desde 1 de Setembro de 1917; e emquanto durar o o estado de guerra, em S70 diários.
+
+Art. 6.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros do Interior, Guerra, Marinha e Colônias assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Setembro de 1917. — Ber-NARDINO MACHADO — Afonso Costa — drtur 'R. de Almeida Ribeiro — José Mendes Ribeiro Norton de Matos — José António Arantes Pedroso — Ernesto Jardim de Vilhena.

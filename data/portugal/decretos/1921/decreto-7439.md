@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7439-1921-359167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7439-1921-359167
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/07200/05780578.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf83ea4884a78e377aed3cc5c6c456f84f130ad8fa3609dfb5e38f9df4047389
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:17Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7439
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/07200/05780578.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/07200/05780578.pdf)
+
+Considerando que nas tabelas anexas ao decreto n.º 7:371, de 28 de Fevereiro último, algumas alterações se tornam indispensáveis para regularidade do serviço e equitativa distribuição de proventos;
+
+Usando da faculdade estabelecida no § único do artigo 2.º do decreto n.º 4:560, de 8 de Julho de 1918:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º É alterado o artigo 28. º da tabela de taxas de tráfego anexa ao decreto n.º 7:371, que passa a ter a seguinte redacção :
+
+Gado saíno, 100) quilogramas +... ... 920
+
+Art. 2.º A observação 10.º à tabela de que trata o artigo antecedente passa a ter a seguinte redacção:
+
+«As taxas das alíneas q) e b) do artigo 29.º desta tabela terão a distribuição como segue: nas sedes das alfândegas de Lisboa e Pôrto e delegações urbanas, nos serviços em que houver, verificação e reverificação, portencerá ao artífice do reverificador
+
+10 por cento, ao artífice do verificador 33 por cento, aos chefes do tráfego e empregados em serviço de eserituração nas secretarias do tráfego das alfândegas de Lisbea e Pôrto 7 por cento, ao Estado 5O por cento.
+
+Nos serviços realizados nas sedes das alfandegas de Lisboa e Pôrto e delegações urbanas em que houver só serviço de verificação pertencerá ao artífice de verificador 33 por cento, aos chefes de tráfege e empregados gm serviço de escrituração nas secretarias do tráfego das mesmas alfândegas 4 4/4 por cento, ao Estado 62.4/a por cento.
+
+Nos serviços fora das localidades acima indicadas, só de verificação ou nos de verificação e reverificação, portencorá ao artífico que desempenhar o serviço 33 por cento, ao Estado 67 por cento.
+
+As quantias provenientes das percentagens acima indicadas destinadas ao pessoal em serviço nas secretarias do tráfego das alfândegas de Lisboa e
+
+Porto serão distribuídas sômento pelos empregados em efectividade de serviço c na proporção dos seus
+
+RMB viges
+
+IMPRENSA NÁCIONAL DE LISBOA vencimentos, não podendo ultrapassar 25 por cento das quantias limites mencionadas no mapa anexo ao decreto n.º 7:372, de 28 de Fevereiro último, devendo o excedente, quando o houver, constituir receita do Estado.
+
+As quantias a distribuir em cada uma das secretarias do tráfego das alfândegas de Lisboa e Porto são sómente as que provierem da aplicação das percentagens indicadas sôbre os emolumentos pessoais do tráfego. cobrados nas respectivas sedes das alfândegas e suas delegações urbanas.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrdo da República, 8 de Abril de 1921. — AxtóxiO José DE ALMEIDA — António Maria da Silva.

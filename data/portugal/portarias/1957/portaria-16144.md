@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16144-1957-655167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16144-1957-655167
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/02000/00630063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d0267ba377dee8954c023aaf4c7b4d3a708f1c9bded8e761a0539c208f08f50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:26Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16144
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/02000/00630063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/02000/00630063.pdf)
+
+A Portaria n.º 9845, de 26 de Julho de 1941, que aprovou as bases a incluir nos convénios a celebrar entre as administrações postais da metrópole e do ultramar € as empresas portuguesas de navegação para o transporte de remessas postais, estabeleceu, na alínea b) da sua base Iv, que as companhias de navegação deixariam de executar 0 serviço privativo de encomendas e pequenos volumes.
+
+Reconhecendo-se a conveniência de pôr termo a esta restrição :
+
+Manda o Governo da República Portuguesa, pelos Ministros da Marinha, do Ultramar e das Comunicações, que, independentemente das resoluções que venham a ser tomadas pela comissão que está a proceder à revisão do actual regime de transportes postais marítimos, seja revogada a alinea b) da base Iv da Portaria n.º 9845, de 26 de Julho de 1941.
+
+Ministérios da Marinha, do Ultramar e das Comunicações, 24 de Janeiro de 1957. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura, — O Ministro das Comunicações, Manuel Gomes de Araújo.

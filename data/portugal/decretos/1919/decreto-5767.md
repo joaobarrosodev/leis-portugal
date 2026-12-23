@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5767-1919-275200
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5767-1919-275200
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09814/12281229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6885fb117004050bf20d866ab639a4d24a7105d2e88385a572587a7a964ada73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:45Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5767
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12281229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12281229.pdf)
+
+Sendo necessário ocorrer ao encargo do vencimento de um chefe de missão de 1.º classe, colocado na situa» cão de disponibilidade por decreto de 30 de Abril próximo findo, nos termos do n.º 3.º do artigo 87.º do decroto com fórça de lei de 26 de Maio de 1911, a liquidar de harmonia com o disposto no artigo 89.º do mesmo decreto com fôrça de lei:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta e eu promulgo, para valer como lei, o seguinte: , .
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do dos Negócios Estrangeiros, um crédito especial da quantia de 383433 a inscrever no artigo 28.º, capitulo 4.º, do orçamento da despesa ordinária do segundo dos ditos Ministérios para o ano económico de 1918-1919, consignada ao pagamento do vencimento de um chefe de missão de 1.º elasso na situação de disponibilidade fora do serviço. .
+
+Art, 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades, a quem o conhecimonto o a execução do presente decreto com fórça de lei pertencor, o cumpram e façam cumaprir é guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — JoÃo DO Caxto E CastTRO SILVA ANTUNES — Domingos Leite Pereira -—- António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Jámior - Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

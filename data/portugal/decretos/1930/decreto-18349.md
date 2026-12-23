@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18349-1930-225014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18349-1930-225014
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/11400/08990899.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:37:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be3c82feb411ff5a460983b0f5b35bfa86232490eabaa2e20a53f80f59323602
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:28Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18349
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11400/08990899.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11400/08990899.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do ar tigo 2.º do decreto n.º 12:740, de 26 de Novembro e 1926, por fórga do disposto no artigo 1.º do decreto n.º 15:381, de 9 do Abril de 1928: bei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo de 1596, aprovar o quadro do pessoal da Misericórdia do Aldeia Galesa da Merceana, concelho do Alenquer, e bem assim os respectivos vencimentos anuais, o qual fica constituído da seguinto maneira:
+
+1 médico do hospital 120800 Ãos enfermeiros 1.3005400 1 criado. 480200 1 lavadeira Ce 360500 1 capelio de Ribafria . , 96500 1 ermitoa . Cr. 2540 1 capelão do hospital 183500 1 acólito. R 12500 O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Maio de 1930. — AxtóxiO Oscar DE Fragoso CARMONA— António Lopes Muteus.

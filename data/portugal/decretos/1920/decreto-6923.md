@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6923-1920-346142
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6923-1920-346142
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/17800/20202020.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:51:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc99624c5c6f1b54b5ab176f94483401e080bca212d85240960ee5c1dd109b4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:51:01Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6923
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17800/20202020.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17800/20202020.pdf)
+
+Dispondo o artigo 6.º dá lei n.º 971, de 17 de Maio último, que, desde essa data, cessam todas as comissões remuneradas de serviço público não inerentes ao cargo ou não autorizadas por lei especial de organização de “erviço, com excepção das comissões que o Govêrno, em Conselho do Ministros, resolva deverem continuar, por serem necessárias à defesa dos superiores interesses da Naçiio, como preceitua o & 2.º do artigo 6.º da mencionada lei;
+
+Considerando que ne Ministério do Comércio e Comu-Licações existem serviços especiais que não têm ainda organização definitiva, como os do Pórto de Lisboa e Transportes Marítimos do Estado, e que outros com autonomia administrativa são dirigidos por comissões, que recebem uma gratificação como remuneração do seu tra-Halho, como os de construção de casas económicas e do vdifício da Morgue de Lisboa;
+
+Considerando que seria inconveniente que tais serviços tivessem de ser suspensos e que nió é razoável que, continuando, deixem de ser abonadas as respectivas remeanerações a quem os executa:
+
+Hei por bem decretar, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, e usando da faculdade concedida pelo 4 2.º do artigo 6.º da Iwi n.º 951, de 17 de Maio último, o seguinto:
+
+Artigo 1.º Até disposição em contrário, os serviços de Transportes Marítimos do Estudo e do pôrto de Lisboa »erão exeentados como actualmente, enntinuando neles a permanverr o respectivo pessoal, vxerpto no caso de dever ser substituido por não convir aos mesmos serviços. l
+
+Art. 2.º As comissões administrativas da construção de casas económicas em Lisboa e do edifício da Morgue da mesma cidade continuarão a ser abonadas, desde 17 de Maio último, as remunerações que receberam até aquela data.
+
+O Presidente do Ministério e Ministro da Agricultura e os Ministros das demais Repartições assim v tenham entendido e façam executar. Paços do Governo da República, 10 de Setembro de 1920. — Axróxio José DE ALMEIDA — António Joaquim Granjo— Felisberto Alves Pedrosa — drtur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Suntos Ribeiro — Ricardo Pais Gomes — João Carlos de elo Barreto — Francisco Gonçalves Velhinho Correia— Manuel Ferreira da Rocha— Artur Octávio do Rêgo Chagas —dJúlio Ernesto de Lima Duque.
+
+CDC TDT SODA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/122-1914-663733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/122-1914-663733
+  content_url: https://files.diariodarepublica.pt/1s/1914/03/03600/01410142.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cb99a892f4ebce500d8cc0a6a664068c3d0525e3d070f453fb643ae3b55b9bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:04Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03600/01410142.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03600/01410142.pdf)
+
+Cumprindo regulamentar o processo de execução dos serviços de .instalação, regulação ec compensação das agulhas magnéticas a bordo dos navios do Estado e dos mercantes, nos térmos da portaria de 26 de Outubro de 1898; e .
+
+| Sendo óbvia a necessidade de assegurar plenamente a imediata execução dos serviços de regulação que sejam reclamados; . o
+
+142 '
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que, como complemento do determinado na portaria de 26 de Outubro de 1898, se observe o se» uinte :
+
+8 1.º Ao encarregado da 2.º Secção da 3.º Repartição da Majoria General da Armada incumbe a direcção técnica dos serviços de instalação, regulação e compensação das agulhas magúéticas a bordo dos navios do Estado, e dos navios mercantes que por estes fôr requisitado.
+
+2.º Dois primeiros ou segundos tenentes da armada, habilitados com os tirocínios para o pôsto imediato, servirão como adjuntos da 3.º Repartição da Majoria General da Armada, e concorrerão alternadamente com o chefe da secção na prática dos trabalhos de qualquer natureza, tendentes ao bom estabelecimento da regulação das agulhas a bordo. .
+
+3.º Os pedidos referentes aos serviços técnicos da regulação serão satisfeitos sem demora, mas os armadores, capitães, ou agentes dos navios formularão requisições para êsses efeitos, preenchendo os modelos que lhes serão ministrados na 3.º Repartição, e assinarão, sob »ua responsabilidade, as requisições que fizerem.
+
+4.º As importâncias recebidas como retribulção dos serviços prestados continuarão reguladas pela disposição 6.º da portaria de 26 de Outubro de 1898, constituindo 50 por cento da receita do Estado, 10 por cento para aquisição de publicações relativas à técnica aplicada aos desvios das agulhas magnéticas, 25 por cento para remuneração do director técnico do serviço, 15 por cento para remuneração do adjunto que colaborar nos trabalhos a bordo. .
+
+5.º Quando, por impedimento do director técnico, sejam os serviços desempenhados sómente pelos oficiais adjuntos, caberá ao que substituir o director técnico a remuneração que a êste pertenceria, e ao outro oficial adjunto os 15 por cento a que se refere o número anterior.
+
+6.º Quando nos termos do n.º 5.º, e por impedimento dum dos oficiais adjuntos, sómente possa ser desempenhado o serviço pelo outro adjunto, perceberá êste a remuneração de 25 por cento, e os restantes 15 por cento reverterão para o fundo destinado à aquisição das publicações a que se refere o n.º 4.º
+
+Dada nos Paços do Govêrno da República, e publicada em 9 de Março de 1914.==0 Ministro da Marinha, Augusto Eduardo Neuparth.

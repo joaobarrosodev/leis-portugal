@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7345-1932-557022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7345-1932-557022
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/11500/08700870.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:36:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce5590df7981b97bae5249f36c101a1c3efec1b23b9c4cdd392d66a101bd7acd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:36:40Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7345
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11500/08700870.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11500/08700870.pdf)
+
+Tendo-se reconhecido que o dispêndio de louça do folha ou de ferro estanhado nos ranchos de bordo c estabelecimentos da marinha pelo seu rápido consumo era cnorme; é
+
+Tendo-so observado que a louça de ferro esmaltado determinada para o serviço das enformarias navais, pola facilidade quo o esmalte tem de estalar, se torna projudicial pura a saúde devido aos sais do chumbo que cntram na composição do csmalte;
+
+E tendo cm atenção as qualidades da louça do alumfnio, quo a torna recomendável não só pelo scu aspecto, mas também pela sua duração:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que sejam substituídas nas tabelas de armamonto e sobrossulontos, aprovadas por docreto de 21 de Junho de 1906, nos diversos serviços de bordo c cstabelccimentos da marinha, as louças de ferro cstanhado, esmalte e do fôlha por louça de alumínio, sendo altoradas nesse sentido as tabelas III (a), XIV, XXIII, -NXIV e XXV.
+
+Outrossim ordena que sejam seguidos no tratamento. da louça de alumínio os seguintes preceitos:
+
+1.º Não se deve raspar nem limpar com esponja dura do arame;
+
+2.º Não deve ser usada soda no estado sólido ou dissolvida, como também não devem ser cozinhados aliméntos com soda;
+
+3.º Não deve também ser empregada louça de alumínio para o serviço de ácidos. que tenham em presença a otassa, porque dissolvem o alumínio, o que explica a atção prolongada do vinagre de vinho (ácido acético com bitartrato de potássio) “sôbre o alumínio ;
+
+4.º A louça do alumínio devo ser interna e externamente esfregada com aroia fina e dopois lavada e enxugada com água quente e, finalmente, perfeitamente enxuta;
+
+5.º Uma vez por semana deve a parte externa da louça de alumínio ser limpa com um pouco de pulimento de motais e dar-lhe pulimento diâriamente com um pano, para deminuir a irradiação do calor.
+
+1, finalmente, determina que à louça de alumínio seja marcada a duração mínima de cinco anos, deixando por-tanto de ser classificada como material de consumo.
+
+Paços do Govêrno da República, 18 do Maio de 1932. — O Ministro da Marinha, Luiz Antônio de Magalhãis Correia.

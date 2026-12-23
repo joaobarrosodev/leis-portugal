@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2796-1916-258321
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2796-1916-258321
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23800/10571057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d68da9a32d1d2053c462f14d46f4898f2c91c846bea57f2418d5f91e39f10cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:56Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2796
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10571057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10571057.pdf)
+
+Tendo o decreto n.º 2:671, de 13 de Outubro de 1916, reorganizado o que se refere à existência de pessoal civil servindo no Hospital da Marinha, e convindo especificar como se deve proceder para cumprimento do § único do n.º 4 do mesmo decreto: hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+1.º As praças que destacam do corpo de marinheiros “para o Hospital da Marinha, a fim de servirem como serventes, devem ser segundos grnmetes ;
+
+2.º Como gratificação pelo serviço hospitalar será abonada a cada um, pelo Hospital, a quantia necessária . para completar o vencimento que actualmente tem os serventes civis que é o do segundo marinheiro na situação de quartel ; '
+
+3.º Quando a urgência do serviço o exigir, a instrução militar de recruta deve ser o mais resumida possfvel a fim dêste pessoal entrar no Hospital sem demora.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Novembro de 1916. — BeRNARDINO MACHADO — Vítor Hugo de Azevedo Coutinho. aee — :

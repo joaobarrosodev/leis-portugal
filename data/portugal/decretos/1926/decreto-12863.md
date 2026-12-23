@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (21 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12863-1926-142922
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12863-1926-142922
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28500/22392259.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30214f801cc77e7fadaebc9359ea5a3ba843e5df617dcad0ffcf22d28c24e946
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -99,18 +102,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:55Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12863
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28500/22392259.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28500/22392259.pdf)
+
+Considerando que a nova tarifa geral, comum a todas as emprêsas ferroviárias do continênte, bem conió a tarifa de transporte fluvial nos Caminhos de Ferro dd Estado, revistas nos termos do decreto n.º 12:103, de 5 de Agosto último, pela comissão nomeada por portaria de 19 do mesmo mês, mereceram parecer favorável do Cónselho Superior de Caminhos de Ferro; :
+
+Considerando que se reconheceu que o coeficiente de 1,06 instituído na alínea 1.º, artigo 11.º, do já citado decreto para a transformação das taxás, de modo a nelas serem incluídos todos os impostos, incidindo sôbre as receitas de caminhos de ferro, ocasionava um ligeiró aumento das bases de preço a aplicar, devendo por iêsse motivo ser reduzido .a 1,05, como propôs a referida co- missão revisora;' o
+
+Considerando que as referidas tarifas têm de entrar em .vigor no dia 1 do próximo mês-de Janeiro de 1927, como determina o citado decreto, e estão nos termas de ser aprovadas: os
+
+O Governo da República Portuguesa, em nome da Nação decreta, para valer como lei, o seguinte:
+
+Artigo. 1.º. À tarifa geral, comum a todas as emprêsas- ferroviárias do continente, bem como a tarifá de “ transporte fluvial nos Caminhos de Ferro do Estado, entratão em vigor no dia 1 de Janeiro próximo, precedendo os respectivos avisos ao público por parte das 'emprêsas, nos prazos legais. o | Art. 2.º O coeficiente 1,06 a que se refere a, alínea 1.º do artigo 11.º do, decreto n.º 12:103, de 5 de Agosto áltimo, será substituído pelo coeficiente 1,05. o
+
+Art. 3.º Continuam em vigor as actuais Classificação Geral e Tarifa de Despesas Acessórias comuns a todas as emprêsas, bem como para cada emprêsa as actuais tarifas ôspeciais, cujo exame está ainda pendente da co-. missão revisora e da apreciação do Conselho Superior de " Caminhos de Ferro, devendo entrar seguidamente em vigor, em substituição das actuais.
+
+Art. 4º Fica revogada a legislação em contrário.. Determina-se portanto a todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o-cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Dezembro de 1926. — ANTÓNIO OSCAR DE FRAGOSO Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa— Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira— João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]
+
+
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]
+
+dae rea ea rate tr ri a a tr rem rr retro eta ria mm amiga Preços e condições de aplicação

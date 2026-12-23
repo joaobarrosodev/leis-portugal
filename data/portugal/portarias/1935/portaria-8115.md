@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8115-1935-576326
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8115-1935-576326
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/12000/07460746.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c22dfbbf0b72c819e88359a271e32e383bdadb06ae8c6df6318a81580eaa8b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:10Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/12000/07460746.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/12000/07460746.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, que se adoptem, para execução do artigo 3.º e § 1.º da lei n.º 1:901, de 21 de Maio de 1935, os modelos anexos, sendo o n.º 1 para os funcionários e contratados do Estado e dos corpos e corporações administrativas e o n.º 2 para os que pretenderem ser providos em qualquer cargo público.
+
+Só terão validade e poderão ser aceites os termos ou declarações que constem dos modelos fornecidos pela Imprensa Nacional.
+
+Ministério da Justiça, 27 de Maio de 1985.—-O Ministro da Justiça, Manuel Rodrigues Juntor.
+
+MODÊLO N.º 1 N.º 617 do catálogo-Diversos
+
+Preço $10 (Exclusivo da Imprensa Nacional de Lisboa)
+
+(a) ...
+
+Nome (em letra legivel) ...
+
+Lugar que exerce ...
+
+Nos termos do & 1.º do artigo 3.º da lei n.º 1:901, de 21 de Maio de 1935, declaro, sob minha palavra de honra, que não pertenço nem jamais pertencerei à associações ou institutos secretos, como são definidos no artigo 2.º da lei acima mencionada. —
+
+«11... de... deio3..
+
+Declaro que a presente assinatura foi feita na minha presença.
+
+*” — (Assinatura do chefe respectivo) (a) Ministério, corpo administrativo ou corporação administrativa.
+
+(5) Direeção, repartição, serviço ou estabelecimento.
+
+MODÊLO N.º 2 N.º 618 do catálogo-Diversos
+
+Preço $10 (Exclusivo da Imprensa Nacional de Lisboa)
+
+(a) ...
+
+6)...
+
+Nome (em letra legível) ...
+
+Lugar que pretende ...
+
+Aos ... dias do mês de ... de mil novecentos e trinta e ... compareceu perante mim (c) . . ., estando presentes as testemunhas abaixo indicadas, o Sr. ..., o qual declarou, sob sua palavra de honra, que não pertence nem jamais pertencerá a associações ou institutos secretos, como são definidos no artigo 2.º da lei n.º 1:901.
+
+Testemunhas presentes: (d) ... e ...
+
+(Assinatura do funcionário) (Assinatura do declarante) (Assinatura das tostemunhas) (a) Miniatério, corpo administrativo ou corporação administrativa.
+
+(ô) Direcção, repartição, serviço ou estabelecimento.
+
+(c) Nome e cargo que exerce.
+
+(d) Nomes das testemunhas, indicação de serem maiores ou emanoipadas, e do seu estado e profissão.

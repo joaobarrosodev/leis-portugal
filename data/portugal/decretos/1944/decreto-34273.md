@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34273-1944-569082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34273-1944-569082
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28100/12841284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:10:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 217a9312331cb07c315160fd15d95c6548819df058a500dfd88895532e55b61c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:10:31Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34273
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28100/12841284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28100/12841284.pdf)
+
+Considerando o disposto no decreto-lei n.º 34:101, de 11 de Novembro do corrente ano;
+
+Com fundamento nas disposições do artigo 85.º e sua alínea a) do decreto n.º 18:381, de 24 de Maio de 1930, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1983;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, um crédito especial da quantia de 3.300$, destinado a inscrever o seguinte no n.º 1) do artigo 520.º do orçamento do segundo dos mencionados Ministérios para o corrente ano económico:
+
+CAPÍTULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Academia Portuguesa da História
+
+Artigo 520.º — Remunerações certas ao pessoal em exercício:
+
+1) Pessoal dos quadros aprovados por lei:
+
+b) Pessoal administrativo e menor:
+
+1 chefe de secretaria 1.200$00
+
+1 terceiro oficial, .. 900800
+
+1 aspirante ..... 700800
+
+1 contínuo de 2.º classe 500800 8.800$00 Art. 2.º É anulada a importância de 3.300$ na alínea a) «liratificações ao pessoal de conselhos consultivos ou deliberativos» do n.º 1) «Pessoal dos quadros aprovados por lei» do artigo 520.º « Remunerações certas ao pessoal em exercício» do capítulo 8.º « Direcção Geral do Ensino Superior e das Belas Artes» do actual orcamento do Ministério da Educação Nacional.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:38], de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Dezembro de 1944. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — José Caeiro da Mata.

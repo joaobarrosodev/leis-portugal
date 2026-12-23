@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30534-1940-189698
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30534-1940-189698
+  content_url: https://files.diariodarepublica.pt/1s/1940/06/14500/07050706.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:36:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e59b0f1328d08ca5a78f08662878a4f3cf147d4abdf7a1171e14b16055d0132
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:36:43Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30534
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/06/14500/07050706.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/06/14500/07050706.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea c) do decreto n.º 18:381, de 24 de Maio de 1930, e nas do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933, e do citado artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Comércio e Indústria, um crédito especial da quantia de 80.000$, destinado a ocorrer a despesas de ajudas de custo e transportes da Direcção Geral da Indústria, devendo a mesma importância ser adicionada às dotações descritas no capítulo 5.º do orçamento respeitante ao corrente ano econômico do segundo dos mencionados Ministérios como segue:
+
+Artigo 48.º — Outras despesas com o pessoal:
+
+1) Ajudas de custo:
+
+a) Pessoal dos quadros . . ....... 60.000$00 Artigo 54.º — Despesas de comunicações:
+
+3) Transportes .....c.ccccclcccs. 20.000$00
+
+80.000$00 Art. 2.º Nos mesmos capítulo e orçamento é anulada a importância de 80.000$ no n.º 3) «Inquérito industrial» do artigo 58.º «Outros encargos».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Junho de 1940. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

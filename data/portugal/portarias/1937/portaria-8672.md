@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8672-1937-418829
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8672-1937-418829
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/07600/03010302.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e70a63938ef95ff73e4d5e3b545c509ddf8bd950ee5c7ef3c4e42ac09af575d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:05Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/07600/03010302.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/07600/03010302.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 4.º do decreto-lei n.º 23:440, de 4-de Janeiro de 1934, que sejam criados e postos em circulação, cumulativamente com as fórmulas de franquia em vigor, bilhetes postais ilustrados para serviço nacional, constituindo uma série experimental (série A), com as seguintos características : a) Material: cartolina nacional;
+
+b) Dimensões: 14M >< gm;
+
+c) Processo gráfico: of-set;
+
+-. d) Processo de corte: farpado;
+
+ta" ve) Desenho: reprodução a negro de cinquenta —=——m nn 1001110 [ND desenhos a lápis, originais de artistas portagueses, de monumentos, costumes regionais o paisagens típicas nacionais. :
+
+Estes bilhetes postais têm impresso o omblema dos C. T.T. e o sêlo de franquia de 425, emissão «Estado Novo», e serio vendidos ao preço de 875, incluindo o custo da aludida franquia. º facultada a expedição para o estrangeiro e colónias portuguesas dêstes bilhetes postais ilustrados desde que, para o efeito, a respectiva franquia seja completada.
+
+Ministório das Obras Púbicas e Comunicações, 2 de Abril de 1937.—. 0 Ministro das Obras Públicas o Comunicações, Joaquim José de Andrade e Silva Abranches.

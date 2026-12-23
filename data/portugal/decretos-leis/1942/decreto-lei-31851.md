@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31851-1942-167654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31851-1942-167654
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/01200/00310032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:36:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7dc13a1bdbef5694194023ba3d4b420c52e7c2289a9b4cdffd00c0722f4104f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:36:30Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31851
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01200/00310032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01200/00310032.pdf)
+
+Considerando que faltam actualmente segundos e primeiros pilotos na classe dos oficiais náuticos da marinha mercante; :
+
+Convindo por isso ampliar para a obtenção da carta de segundo e primeiro pilôto as facilidades que foram concedidas pelo decreto-lei n.º 26:605, de 18 de Maio de 1936, em relação à carta de terceiro pilôto;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 81.º do decreto-lei n.º 23:764, de 18 de Abril de 1984, artigo que se encontra alterado pelo decreto-lei n.º 26:605, de 18 de Maio de 1936, é substituído pelo seguinte:
+
+Artigo 81.º As condições exigidas aos inscritos marítimos para haverem as categorias de oficiais náuticos são: ' a) Para primeiro pilôto — 180 derrotas completas no alto mar como segundo pilôto, sendo 30, pelo menos, em embarcação a motor; !
+
+b) Para segundo pilôto — 180 derrotas completas no alto mar como terceiro pilôto, sendo 30, pelo menos, em embarcação a motor;
+
+c) Para terceiro pilôto — 365 derrotas completas no alto mar, como praticante, das quais 180, pelo menos, feitas depois de obtida aprovação no curso elementar de pilotagem e, destas, 30, pelo menos, em embarcação à vela; as restantes 185 derrotas poderão ser feitas antes de conseguida a carta de curso e, destas, até 75 em embarcação de pesca a motor.
+
+§ 1.º Pode também ser passada carta de terceiro pilôto ao praticante que não tenha derrotas em embarcação à vela, desde que haja feito em embarcação a motor todas as derrotas mencionadas na alínea c). Na carta será então averbada esta circunstância, e, se o terceiro pilôto assim formado ascender sucessivamente a segundo e a primeiro pilôto, o averbamento será reproduzido na respectiva carta. |
+
+§ 2.º Se, posteriormente à passagem da carta nas condições do parágrafo anterior, o pilôto fizer, como praticante, 30 derrotas, pelo menos, em embarcação à vela, será anulado o referido averbamento.
+
+§ 3.º Os primeiros pilotos apenas com derrotas à motor não poderão obter a carta de capitão de que trata o artigo 74.º do decreto-lei n.º 23:764. Esta só lhes será concedida depois de anulado o averbamento, como se indica no § 2.º
+
+§ 4.º Os primeiros, segundos e terceiros pilotos a quem fôr passada carta nos termos do § 1.º só poderão desempenhar em embarcação a motor as funções discriminadas nos artigos 83.º, 84.º e 85.º « Art. 2.º Fica revogado o decreto-lei n.º 26:605, de 18 de Maio de 1936.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Janeiro de 1942. — AnTÓóNIO Óscar DE FraGOSO CARMONA -— AÁntónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra-— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

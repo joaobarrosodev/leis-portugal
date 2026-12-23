@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26703-1936-360695
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26703-1936-360695
+  content_url: https://files.diariodarepublica.pt/1s/1936/06/14200/06910691.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d73133529eb77c5aa3455113bcb62a26fea3e9fc987976a00d69019e39ac6062
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:25Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26703
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14200/06910691.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14200/06910691.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do - artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Adminisnistrativo de 1896 é aprovado o quadro do pessoal da Misericórdia de Viana do Castelo, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Secretaria :
+
+1 cartorário. Re - 5.040$00 1 ajudante do cartorário 1.200$00
+
+Hospital : .
+
+1 director clínico e... . 1.300$80 2 clínicos, a 1.200$ +... . 0... 2.400$00 -2 clínicos substitutos (serviço gratuito) (a).
+
+1 directora . cc + + 9260800 5 enfermeiras, a 7208 . 3.600$00 1 enfermeiro o. 960800 1 ajudante do enfermeiro . 600800 1 cozinheira. PP 720800 À ajudante da cozinheira ... - 420800 5 criadas, a 4205 +... - 2.100$00 Acriado . cc... cc... 860800 1 Javandeira +... c cc... 0. 540800 1 ajudante da lavandeira . . ..... 480800 1 porteira Cc 420800 l barbeiro +... cc... cc... 360800 l guarda. cc... cc... 360200
+
+Balneário :
+
+1 duchista ......c.... 600800 1 ajudante do duchista . . ..... 360800 l duchista .....cc....... 600800 1 ajudante da duchista . . ...... 360500 lfogueiro ...cccccc o... 540800
+
+Igreja:
+
+l capelão. ....... cc... 0... 372800 lservo ....cccl. cc... 960800 (a) Os elinicos substitutos deverão auxiliar e substituir os efectivos no serviço do hospital, ficando com direito a serem providos em médicos efectivos quando se derem vagas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Junho de 1936. — AxTónIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.

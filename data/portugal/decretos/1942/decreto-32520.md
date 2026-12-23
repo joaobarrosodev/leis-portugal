@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32520-1942-344768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32520-1942-344768
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/29000/15431544.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:48:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 794d76855e247014fbd99a5ae1fe704707e53f386c4b58c85262a76511015e28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:48:13Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32520
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29000/15431544.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29000/15431544.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: ,
+
+Artigo único. No orçamento em vigor do Ministério da Economia é transferida a importância de 4.000$ para ocorrer ao pagamento de ajudas de custo aos técnicos do Instituto Português de Combustíveis encarregados da fiscalização das provas de estrada para aprovação de tipos de gasogénios e suas adaptações, bem como das vis-1544 eme ima meme ———— ee ——— eee mem mate eme mr q ms torias é inspecção do fabrico dos mesmos fora da área de Lisboa, como segue: "
+
+CAPÍTULO 13.º " Instituto Português de Combustiveis
+
+Despesas com o pessoal:
+
+Do artigo 258.º — Remunerações acidentais:
+
+1) Gratificações aos membros da Junta encarre-
+
+- gados detrabalhos . .......c.., 4.000$00 Para o artigo 254.º — Outras despesas com o pessoal:
+
+1) Ajudas de custo .....icccco.. 4.000$00 Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Dezembro de 1942. — AntTóNiIO Oscar DE FRAGosO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9680-1924-545221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9680-1924-545221
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10600/06540654.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d86b5f541f7c54408b9e656d578537adab0b3543795b0c3c607a54361663672
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:55Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10600/06540654.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10600/06540654.pdf)
+
+Convindo acautelar os interêsses do Estado e dos corpos e corporações udministrativas, de forma que as arrematações de bens e foros a que se referem as leis do desamortização e nomeadamente o decreto-lei de 25 de Janeiro de 1911-se efectivom de maneira à obrigar os arrematantes a comprirem os contratos que firmam;
+
+Considerando que àltimamente algans compradores, e não muito poucos, para iludirem a lei, abusam de procurações, cujos constituintes nenhuns haveres possnem e, conseqitentemente, sem responsabilidade para solver os seus compromissos, arrematando por todo o preço os bens e foros de que se trata, só pagando depois aqueles que conseguem vender a terceiros por quantias olevadas, dando-so até o caso extraordinário de contratarem & venda e receberem dinheiro de bens que ainda lhes não pertencem, por não terem pago o respectivo preço;
+
+Considerando ainda que se torna indispensável prestigiar os serviços do Estado, moralizando assim os das arrematações, que, a continuarem como nos últimos tempos, trarão fatalmente o descrédito das praças, afastando delas as pessoas quo na sua boa fó ali concorrem;
+
+Mas atendendo an que as alterações 6.º e 9.º do artigo 1.º do decreto-lei do 25 do Janeiro de 1911, que tratam da forma de pagamento dos bons e foros citados, ainda não foram regulamentadas, urgindo, portanto, faz6-lo imediatamente, a fim de evitar os abusos que em quási todas as praças se estão cometendo do doterminaos indivíduos arrematurem vários bens, abandonando depois os processos sem pagarem os preços:
+
+Hei por bem, usando da faculdado que me confere o 8 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º Continuam om vigor as disposições que regunlam o pagamento das arrematações de bens, foros, censos, pensões, quinhões, etc., a quo so referem as leis de desamortização e nomeadamente o decreto-lei de 25 de Janeiro do 1911, com as seguintes modificações.
+
+Art. 2.º De futuro nenhuma arrematação ou adjudicação de bens, foros, ete., a que se refere o artigo 1.º, se poderá efectivar sem que os arrematantes entreguem, no acto da arrematação, 25 por cento do: respectivo preço, que, em seguida à praça, será depositado nos cofres do Estado ou da Caixa Geral de Depósitos, segundo a entidade a que pertencerem os mesmos bens ou foros. Esta importância reverterá n favor da entidade a que pertencer, se os arrematantes não entregarem nos cofres citados, e nos prazos que as leis determinam, os restantes 75 por conto, salvo em processos de responsabilidade por falta de pagamento, pois, neste caso, será lovada em conta ao arrematante omisso, deduzindo-se da importância por que é responsável.
+
+Art. 3.º Não é aplicável aos remidores de foros, censos, etc., o que fica determinado neste decreto para os arrematantes.
+
+* Art. 4.º A taxa de juro anual pela compra em prestações de bens e foros de que se trata no presente decreto será, de futuro, a que o Estado abona pela emissão de bilhetes do Tesouro.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Maio de de 1924. -— MANUEL TENXeIRA: GOMES — Álvaro Xavier de Castro.

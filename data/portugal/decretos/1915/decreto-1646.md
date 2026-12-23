@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1646-1915-409955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1646-1915-409955
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/11300/05360537.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d2f6687a1c4bcdd8309dc72c300068855c4d39f0807c36baf6c9debdd4b43251
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:08Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1646
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05360537.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05360537.pdf)
+
+Considerando que não há disposição legal a regular o prazo em que devem reassumir as suas funções os magistrados e mais. funcionários dependentes do Ministério da Justiça e dos Cultos, que hajam terminado o exercicio de qualquer comissão para que hajam sido nomeados;
+
+Considerando que é de trinta dias no continente c de sessenta dias entre o continente e as ilhas, o prazo em T[[ 681 [ [—— quo 08 indivíduos nomeados ow trausteridos para qual: quor lugar do justiça, podendo suceder que fiquo sem etoito wma nomeação antes da tomada da posse, 0 comecar dosde ossa anulação o prazo do trinta ou sessenta dias pira a posse do novo lugar;
+
+Considerando que as dilações de trinta dias para o continento o do sessenta dias para as has, estabelecidas para a posso dos magistrados e mais funcionários do justica, tendo om vista facilitar o deslocamento q nova instalação dôstos, não procisam sor mantidas inteiramente quando os mosmos tenhiumn já [oito, com a sua posso, instalação nas comarcas donde houverem saldo para OXCUCOL Novas comissões :
+
+lei por bem, sob proposta do Ministro da Justica O dos Cultos, decretar:
+
+1.º Dusdo que torminar o oxereleio de qualquer comissão legal, os funcionários dependentos do Ministério da Justiça o dos Cultos tem o prazo de quinze dias para roassumir as suas funções privativas, sondo estas 0 à comissão dentro do continente da Ropública; o 0 prazo do trinta dias, se o seu lugar fôr vo continente o à comissão nas ilhas, ou vice-versa.
+
+2.º Quando ums nomeação ou transferência seja doclavada sem ofoito a requerimento do respoctivo funcionário, sendo êsto colocado em outro lugar, o prazo para u posse do segundo contir-se há desdo a nomeação ou transforôncia para 0 primeiro; so à anulação não foi roquorida, manter-so hão os prazos ató agora ostabelocidos.
+
+O Ministro da Justiça 0 dos Cultos assim o tonha cntondido o faça oxecutar. Dado nos Paços do Govêrno da República, o publicado om 15 de Junho do 1915. — Joaquim Teófilo braga Paulo José Haledo.

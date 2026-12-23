@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31536-1941-370812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31536-1941-370812
+  content_url: https://files.diariodarepublica.pt/1s/1941/09/22700/08610862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:37:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff1cfcca4151de56d18e603803f90f1965536992cace89a3ef1b86c144ad5381
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:37:45Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31536
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/22700/08610862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/22700/08610862.pdf)
+
+Com fundamento nas disposições do artigo 35.º e suas alíneas 4) e c) do decreto n.º 18:381, de 24 de Maio de 1930, e do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril do 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e cu promulgo o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do Ministério da Justica, um crédito especial da quantia de 13.200$, destinado a reforçat as dotações abaixo designadas, devendo a mesma importância ser adicionada às verbas inscritas no capítulo 5.º do orça-. mento respeitante ao corrente ano económico do segundo dos mencionados Ministérios, pela forma seguinte: .
+
+Direcção Geral dos Serviços Pristonais
+
+Despesas com o material:
+
+Artigo 111.º — Material de consumo corrente:
+
+2) Artigos de expediente e diverso material não especificado ......ccccc. 7.000$00 Pagamento de serviços e diversos encargos:
+
+Artigo 112.º — Despesas de higiene, saúde e confôrto :
+
+1) Luz, aquecimento, água, lavagem e limpeza 3.000$00 Artigo 113.º — Despesas de comunicações :
+
+1) Correios e telégrafos ,. . ......... 200500 8) Transportes .....cccccccc. 3.000$00,
+
+13.200$00 metem , Art. 2.º É. anulada à importância do 13.200$ nab sos guintes dotações do capítulo 5.º do actual orçamento do Ministério da Justiça:
+
+Direcção Geral dos Serviços Prisionais
+
+Despesas com o material:
+
+Artigo 111.º — Material de consumo corrente :
+
+1) Impressos ....cccccllcccc o. 8.000$09
+
+Cadeias concelhias, comarcas e de julgados municipais
+
+Pagamento de serviços e diversos encargos :
+
+Artigo 191.º — Despesas de comunicações :
+
+1) Transportes ....cccccccc. 10:200$00 '
+
+13.200$00 Esto crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de. 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da: República, 29 de Setembro de 1941. — António Óscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pa-.checo — Francisco José Vieira Machado — Mário de Figueiredo — Rajael da Silva Neves Duque.
+
+DOES DOL DDD OO A) OLHO

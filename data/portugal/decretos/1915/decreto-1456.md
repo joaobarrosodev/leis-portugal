@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1456-1915-285733
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1456-1915-285733
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/06200/02830283.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab95b0ef5f97d9da5fda25989e09f2eedd15996e4e1d2de28b2a21715903d911
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:42Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1456
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06200/02830283.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06200/02830283.pdf)
+
+Tendo sido, pelo decreto de 3 de Agosto último, prolibida a exportação de gados com o fim de assegurar, quanto possível, o abastecimento dêste género indispensável à alimentação pública nos mercados do país, e atendendo a que o largo prazo estabelecido para a reimportação dos gados que saem do país para pastar podo prejudicar. em parte aquele abastecimento: hei por bem, sob proposta do Ministro das Finanças, de conformidade com o parecer do Conselho de Ministros, e usando da mana a ao ANP ON ÇA NONOAI AA ar de Agosto do ano próximo findo, decretar o seguinte:
+
+Artigo 1.º O prazo para a reimportação dos gados que saírem do país para pastar fica limitado a trinta dias.
+
+Art. 2.º O presente decreto entrará em exteução desde a data em que fôr publicado.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido o façam executar. Dado nos Paços do Govirno da República, e publicado em 29 de Março de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro— Pedro Gomes Teixeira — Guilherme Alves Moreira— José Jerónimo Rodrigues Monteiro — José Joaquim Navier de Brito — Teófilo Josi da Trindade — José Nunes da Ponte— José Maria Teixeira Guimarães — Manuel Croulart de Medeiros.
+
+—mg ii) 2Coe—————

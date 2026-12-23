@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22603-1933-320135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22603-1933-320135
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/12000/09250926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1dd530fb9fea4bab67c7c22eba68276b8ba6339c10a72e8d41adefdf022e74a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:03Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22603
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/12000/09250926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/12000/09250926.pdf)
+
+Atendendo ao que representou a Arquiconfraria do Santíssimo Sacramento da freguesia de S. Julião, da cidade de Lisboa, pedindo autorização para vender ao Banco de Portugal, com dispensa da hasta pública, o imóvel composto do edifício da igreja de S. J ulião, situado na freguesia do mesmo nome, desta mesma cidade, e dos seus anexos e dependências descritos na respectiva representação ;
+
+Atendendo a que o edifício em questão é absolutamente indispensável à ampliação das instalações do referido Banco e que a transacção a efectivar é manifestamente vantajosa para a peticionante;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É antorizada a Arquiconfraria do Santissimo Sacramento da freguesia de S. Julião, da cidade de Lisboa, a vender, directamente e com dispensa do disposto nas leis de desamortização e lei n.º 1:403, de 14 de Fevereiro de 1923, mandada aplicar pela lei n.º 1:667, de 8 de Setembro de 1924, ao Banco de Portugal o imóvel composto do edifício da igreja de S. Julião, suas dependências e prédio anexo, situados na freguesia de S&S. Julião e descritos no processo que acompanhou a respectiva representação.
+
+Art. 2.º As condições da transacção serão as constantos da acta ds sessão da comissão administrativa da referida Arquiconfraria de 12 de Maio de 1933, em que que foi deliberado efectivá-la.
+
+Art. 3.º Com o produto da transacção a que se refere o artigo 1.º fica a Arquiconfraria do Santíssimo Sacramento da freguesia de S. Julião autorizada a adquirir a quinta denominada do Canas, .ao Rêgo, freguesia de S. Sebastião da Pedreira, e descrita na representação, e bem assim a construir no terreno desta quinta um novo edifício destinado a igreja, a residência do pároco e sacristão e instalação dos seus serviços, adro e mais pertenças.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31l de Maio de 1933.— AnTÓNIO OsCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodriques Júnior— Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata— Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4151-1924-547632
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4151-1924-547632
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/17100/10321032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d70e593e78eb3639ea0418f67697d71e1e4e23065f5c4bbc908e2cadac558232
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:44Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4151
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10321032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10321032.pdf)
+
+Manda o Govêrno da República Portuguesa, pelos Ministros do Interior, das Finanças o da Guerra, que sejam aprovadas e postas em execução as alterações ao regulamento do campeonato do cavalo de guerra abaixo transcritas e que substituem, na. parte correspondenta, 0 aprevado por portaria n.º 2:907, de 17 de Setembro de 1921,
+
+Ee os * Alteração ao artigo 24.º vo?
+
+ro Core E
+
+Artigo 24.º Haverá cinco prémios pecuniários para os cinco concorrentes mais classificados, correspondendo a cada um dêles uma placa metálica para o cavalo em que montarem.
+
+£ 1.º Os prómios pecaniários são:
+
+1.º prémio. +. «0. «++ 2.0005800
+
+' 2.º prómio . +... .... 1:500$00
+
+- 3º prémio. . «+... f.000800
+
+" 4.º prémio. . ..... 0. 600800
+
+5.º prémio. . . +... co. 490800
+
+§ 2.º Independontemento da classificação geral do campeonato serão concedidos três. prémios, respectivamente de 5005, 3008, 2008, aos três concorrentes" do campeonato que forem mais classificados na 2.º parte da 1.º prova, obtendo nesta classificação igual ou superior & 18 valores, e que executem ainda a 2.º e 3.º provas sem.nclas serêm desclassificados.
+
+- Em caso de ignaldade nesta classificação sexá feito o desempate pela classificação relativa que obtiverem na 3.º prova.
+
+Alteração ao artigo [2.º
+
+Onde diz «14 valores», dizer «16 valores».
+
+Riteração ao artigo 17,º
+
+8 1.º Primeira prova:
+
+a) Primeira parte:
+
+- 1.º Onde diz «li4 valores» dizer «16».
+
+Ao concorrente que deixar de excentar um dos dois trabalhos — 15 valores. -
+
+Ao concorrente que deixar do executar três ou quatro trabalhos — 14 valores. .
+
+«* Ao concorrente que deixar de executar cinco ou
+
+“ peis trabalhos — 13 valores. '
+
+Ao concorrente que deixar de executar seto ou oito trabalhos — 12 valores.
+
+Ao concorrente que deixar de executar nove qu mais trabalhos — desclassificação.
+
+b) Segunda parte:
+
+Fica intacta até onde diz «De oito pontos, 16 valores», suprimindo-se o restante.
+
+Paços do Govêrno da República, 31 de Julho de 1924. O Ministro da Guerra, Ernesto Maria Vieira da Rocha.

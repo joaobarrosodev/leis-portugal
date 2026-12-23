@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40267-1955-236521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40267-1955-236521
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/16900/06360636.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c926e31b1c1a72775a0e05a6987289e1c1c43dd1524ee960f1c18fe17e19e3f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:42Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40267
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/16900/06360636.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/16900/06360636.pdf)
+
+Foi solicitada a submissão ao regime florestal de simples polícia das propriedades descritas no presente deereto.
+
+Reconhecido pelas estações competentes que a petição se encontra em condições de ser deferida e ouvido o Conselho Técnico Florestal e Aquícola;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, de harmonia com o disposto no Decreto-Lei n.º 39 931, de 24 de Novembro de 1954, o seguinte:
+
+Artigo 1.º São submetidas ao regime florestal de simples polícia as propriedades, pertencentes à Sociedade Agrícola D. Dinis, denominadas «Herdades da Ravasqueira», «Colos de Baixo», «Colos de Cima», «Pequenina», «Santo António» e «Palmeira», situadas na freguesia € concelho de Arraiolos, com a superfície de 815,95 ha, assim discriminadas: 104,92 ha de cultura agrícola, 68,90 ha de chaparral de azinho com cultura agrícola sob coberto, 26,9750 ha com oliveiras e chaparros de sobro, 33,8460 ha de olival, 9,6250 ha de olival, horta e pomar, 6,9750 ha de azinho, 214,0750 ha de montado de azinho e sobro, 1,9490 ha de horta e 0,70 ha de horta e pomar, como consta do respectivo processo, plano de arborização, tratamento e exploração e planta autêntica.
+
+Art. 2.º Nos termos do artigo 42.º do citado decreto, obriga-se a proprietária ao cumprimento das seguintes condições : .
+
+a) Dar execução ao que é sugerido no respectivo plano de exploração, encaminhando a utilização da herdade para a exploração silvo-pastoril;
+
+b) Promover e auxiliar a regeneração natural dos povoamentos de sobro e azinho;
+
+c) Nas parcelas com declives superiores a 20 por cento e nas que, com declives menores, são constituídas por solos esqueléticos o montado só poderá ser objecto de aproveitamento silvo-pastoril;
+
+d) Atender às práticas racionais de conservação do solo dentro dos montados ; e) Arborizar com espécies ripícolas as margens dos Tibeiros ; .
+
+f) Observar o cumprimento de todas as práticas cnlturais preconizadas pela Direcção-Geral dos Serviços Florestais e Aquícolas ;
+
+9) Mandar colocar no perímetro das referidas propriedades as tabuletas a que se referem o artigo 46.º, suas alíneas e parágrafos do citado Decreto n.º 39 981, postas de modo que de cada uma delas se possa avistar a imediata e a antecedente;
+
+h) Assumir o encargo de manter dois guardas florestais auxiliares para o devido policiamento e sujeitar-se à fiscalização do pessoal dos serviços florestais.
+
+Art. 3.º A execução do presente decreto só terá lugar decorrido o prazo de trinta dias, a contar da data da afixação dos editais regulamentares nos lugares públicos do costume dos concelhos e freguesias da situação da propriedade.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Agosto de 1955. — Francisco Higino Craveiro LOPES — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11461-1946-156050
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11461-1946-156050
+  content_url: https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67a321f087c5b3f3a517939c39169d04be820e5f5278637804e6d7936260be2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:39Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11461
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/08/18400/07420742.pdf)
+
+Verificando-se que deixou de haver inconveniente em permitir a concessão de cartas a novos condutores de automóveis ligeiros para serviços remunerados:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, o seguinte:
+
+1.º Cessa a suspensão da realização de exames para condutores de automóveis ligeiros para serviços remunerados, sendo consideradas nulas e de nenhum efeito as restrições constantes das actaais cartas de condutores de automóveis ligeiros.
+
+2.º As actuais cartas de condutor de automóveis a que se refere o número anterior poderão ser substituídas, a requerimento dos respectivos titulares.
+
+8.º Fica revogada a portaria n.º 11:378, de 1 de Junho de 1946.
+
+Ministério das Obras Públicas e Comunicações, 16 da Agosto de 1946.— O Ministro das Obras Públicas e Comunicações, Augusto Canceila de Abreu.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23246-1933-325286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23246-1933-325286
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/26800/20392039.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35cecc5e498c3190297cd3b589d858cf75cc2771584441aaf4269ddc782d494b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:46Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26800/20392039.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26800/20392039.pdf)
+
+Usando da faculdade .conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valor como lei, o seguinte:
+
+Artigo 1.º O Sub-Secretário de Estado das Corporações e Previdência Social, no que .respeita aos serviços do Sub-Secretariado e do Instituto Nacional do Trabalho e Previdência, tem, por delegação verbal ou escrita do Presidente do Conselho e do Ministro das Finanças, a competência atribuída aos demais Sub-Secretários de Estado. : :
+
+8 único. Qualquer despesa já realizada com despacho do Ministro on do Sub-Secretário de Estado das Finanças, e ainda não paga, será mandada satisfazer pela
+
+PREÇO BÊSTE NÚMERO — 690 ABSINATURAS tro cc. O proço dos anúncios (pagamonto adiantado) Seme BO cs - é do 2050 a linha, nerescido do rospectivo im-
+
+CR 436 posto do sôlo. Os anúncios a que se reforem os Dos 43 S§ 1.º e 2.º do artigo 2.º do decreto n.º 10:119, Avulso: Número de duas páginas 830; do 24-1x-1924, tôm 40 por cento do abatimento. do mais de duas páginas 630 por cada duas páginas
+
+2.º Repartição da Direcção Geral da Contabilidade Pública, sem dependência de quaisquer formalidades.
+
+Art. 2.º As inspecções, inquéritos ou sindicâncias a quaisquer. organismos dependentes do Sub-Secretariado das Corporações e Previdência Social e do Instituto Na-cional do Trabalho e Providência podem ser realizadas por funcionários requisitados an outros sorviços do Estado.
+
+§ único. Os funcionários requisitados nos termos do artigo anterior continuarão a ser abonados de todos os vencimentos pelos quadros e serviços a que pertencerem, devendo as despesas resultantes das deslocações dos mesmos funcionários (ajudas de custo, transportes ou quaisquer outras) ser satisfeitas pelas competontes verbas consignadas nos vários sorviços do Institato Nacional do Trabalho e Providência, independentemente de quaisquer outras formalidades.
+
+Art. 3.º É concedido no Institato Nacional do Trabalho e Previdência um fundo denominado «Fundo permanente de ajudas de custo da Inspecção de Previdência Social», constituído pelas importâncias requisitadas em conta da competente dotação orçamental, até à soma de dois duodécimos. &
+
+Art. 4.º Éste Fundo fica a cargo da Secretaria Geral do referido Instituto, devendo o saldo que se verificar em 30 de Junho de cada ano ser reposto nos cofres do Estado até 14 de Agosto seguinte.
+
+Art. 5.º Fica autorizada a 2.º Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer as despesas a que êste decreto se refere, já efectuadas ou ainda a efectuar.
+
+Art. 6.º Éste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Novembro de 1933. — AntTÓNIO OSCAR DE FRAGOSO CARMONA — AÁntónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereivra— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodriques Monteiro — Alexandre Alberto de Sousa Pinto -— Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

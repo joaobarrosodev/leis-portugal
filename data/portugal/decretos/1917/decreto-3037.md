@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3037-1917-270013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3037-1917-270013
+  content_url: https://files.diariodarepublica.pt/1s/1917/03/04000/01650165.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97614d9fd4842803ab50d0b37dd6a719294ce41e7c4cd66d744353cf21c4da05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:08Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3037
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/04000/01650165.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/04000/01650165.pdf)
+
+O auditor administrativo do distrito de Angra do Heroismo, por sentença de 12 de Fevereiro último, que dissolveu a Junta (reral daquele distrito, mandou proceder a nova eleição da mesma Junta Geral no prazo indicado no § único do artigo 17.º da lei de 7 de Agosto de
+
+1913, e por isso esta eleição deveria realizar-se no dia
+
+21 do corrente mês.
+
+Considerando, porêm, que a lei de 29 de Novembro de
+
+1916 reconheceu a inconveniência da realização de actos eleitorais nas actuais circunstâncias;
+
+Considerando que o decreto de 2 de Novembro do mesmo ano. por igual consideração, adiou as eleições dos corpos administrativos ;
+
+Considerando ainda a actual falta de comunicações maritimas entre as Ilhas de S. Jorge e a Graciosa;
+
+Usando da faculdade que me confere a lei de 2 de
+
+Setembro de 1915:
+
+Hei por bem, ouvido o Conselho de Ministros, adiar aquela eleição da Junta Geral do distrito de Angra do
+
+Heroismo para o dia que oportunamente venha a ser fixado para a realização das eleições gerais dos corpos
+
+DLL LIDL DS LIDLLLS DLL PLDLDLLSDA, publicações literárias de que se recebam 2 exemplaros annnciam-se grainitamente.
+
+administrativos, nos termos do § único do artigo 1.º da lei de 29 de Novembro de 1916.
+
+O Ministro do Interior assin o tenha entendido e faça executar. Paços do Govêrno da República, 16 de Março de 1917. — BrexaRDINO MAacHADO — Brás Mousinho de Albuquerque.

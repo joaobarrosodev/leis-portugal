@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8993-1923-317100
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8993-1923-317100
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae344b24de17cfc5ae609065a4c999a848656b3f541110e71550c1f39155aeb5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:56Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf)
+
+Tornando-se necessário introduzir algumas modificações no decreto n.º 6:186, de 30 de Outubro de 1919, ve alterava o decreto n.º 6:168,.de 30 de Outubro de 919;
+
+Considerando ser um acto de justiça que a medalha da Vitória seja também concedida a todos os militares a que se refere a lei n.º 1:123, de 4 de Março de 1921, os quais não puderam estar citados no decreto n.º 6:568, acima referido, por a data dêste ser anterior à daquela:
+
+Hei por bem decretar, sob proposta do Ministro da Guerra, o seguinte:
+
+Artigo 1.º As disposições do artigo 3.º do decreto n.º 6:568, de 24 de Abril de 1920, são também extensivas aos militares a que se refere a lei n.º 1:128, de 4 de Março de 1921. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 17 de Julho de 1923. — AnTóNIO José DE ALMEIDA — Fernando Augusto Freiria.

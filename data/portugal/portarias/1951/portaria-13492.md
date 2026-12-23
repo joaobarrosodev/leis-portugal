@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13492-1951-330873
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13492-1951-330873
+  content_url: https://files.diariodarepublica.pt/1s/1951/04/06400/02300230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:01:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 290d4cc34db03cf1cb6b8ac67e80c39fca6ceec65d3ef2b825ea719bc40a9a3b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:01:04Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13492
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/06400/02300230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/06400/02300230.pdf)
+
+Considerando que é possível rever os preços de venda de bacalhau ao público introduzindo apreciávais baixas na maior parte das qualidades: manda o Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no n.º 4.º do artigo 1.º do Desreto-Lei n.º 81:564, de'10 de Outubro de 1941, que os preços máximos de venda de bacalhan -sejam os seguintes:
+
+1.º Em Lisboa e Porto:
+
+a) Do armazenista ao retalhista, por fardo de 60 quilogramas:
+
+1.º qualidade:
+
+Crescido ....ccccs.. 792800 Corrente . ....cco.. 732300 Miúdo. +... cc... 648800 2.º qualidade:
+
+Sortido de 2.º. +. . +... 5588400 Alecrim. +... .... e. 438800 3.º qualidade :
+
+Sortido de 3.º... .4... 378800 b) Do retalhista ao público, por quilograma:
+
+- 1.º qualidade:
+
+Cresecido ...cccccsos. 14540 Corrente +... cc. 13340 Miúdo. ....ccc cc. 12800 2.º qualidade: *
+
+Sortido de 2.2... ........ 10850 Alecrim. +... cc... 8550 3.º qualidade:
+
+"* BSortido de 3.º... .... 2150) 2,º Nas restantes localidades do Pais:
+
+Os das alíneas do n.º 1.º, acrescidos das despesas de transporte que estejam autorizadas pela Intendência-Geral dos Abastecimentos e dos impostos municipais, quando os houver. Esta portaria entra imediatamente em vigor.
+
+Ministério da Economia, 3 de Abril de 1951. — Pelo Ministro da Economia, Jorge Pereira Jardim, Subsecretário de Estado do Comércio e Indústria.

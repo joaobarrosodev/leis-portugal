@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26392-1936-686425
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26392-1936-686425
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/05200/02710271.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:29:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8632c0a55857f6d75ba5bcfc221ff592b24f55c29677432eec708c0eae19011
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:29:19Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26392
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05200/02710271.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05200/02710271.pdf)
+
+Usando da faculdade conferida pelos n.º 8.º e 4.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896, é aprovado o quadro do pessoal da Irmandade do Santíssimo Sacramento e Nossa Senhora da Caridade da freguesia de S. Nicolau, da cidade de Lisboa, e bem assim os respectivos vencimentos anuais, 0 qual fica constituído da maneira seguinte :
+
+Cofre do culto:
+
+l capelão. ..... Cc + + 2.400$00 I capelão. .....ccccc(... 2.400$00 1 menino de capela (a). . ..... 1.800$00 lorganista. ....v....... 480500 I servente ......... 0... 1.440$00 Isineiro. ............ 480800
+
+Cofre da caridade :
+
+2 professoras, a 5.400$. . . ... .10.800500 2 ajudantes professoras, a 1.800$ . . 3.600$00 Imédico. ..... cc... .. 1.200$00 1 escriturário . . ......... 3.600$00 1 contínuo andador (a)... 1.800$00 l vigilante. ... Cc... 1.440$00 1 porteira (a). +... .. 2.4... 1.440$00 (a) Têm também casa de babitação.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Governo da República, 4 de Março de 1936. — AxTÓNiIO Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.

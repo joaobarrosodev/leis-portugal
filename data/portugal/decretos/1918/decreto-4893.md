@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (11 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4893-1918-178121
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4893-1918-178121
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22400/17931803.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46a9b6c90fa7b7da82e84ca9e54df0845f7a18835b7a63d3bf218507a962408a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,80 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:58Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22400/17931803.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22400/17931803.pdf)
+
+Tendo o Instituto de Medicina Legal de Lisboa apresentado aq Secretário de Estado da Justiça e dos Cultos o projecto de regulamento do decreto n.º 4:808, de 11 de Setembro de 1918, em cumprimento do artigo 15.º do citado decreto: hei por bem, sob proposta do Secretário de Estado da Justiça e dos Cultos, decretar que seja aprovado o proposto regulamento, que faz parte dôste decreto o vai assinado pelo Secretário de Estado da Justiça.e dos Cultos. |. .
+
+Paços do Govêrno da República, 28 de Setembro de 1918. — Sipóxio Pais — Alberto Osório de Castro.
+
+Regulamento dos serviços periciais do Instituto de Medicina-Legal de Lisboa o determinado por decreto de Il de Setembró de 1918
+
+CAPÍTULO I
+
+Disposições gerais
+
+- «Artigo 1.º Ao Instituto de Medicina-Legal de Lisboa competirá:
+
+1.º Proceder aos exames médico-forenses ordenados pelos juízes de direito dos juízos de investigação criminal, dos distritos criminais'e de transgressões da comarca de Lisboa, e que por lei não pertencerem ao Conselho Médico-Legal;
+
+2.º Prestar ao Conselho Médico-Legal de Lisboa todo o auxílio que por êste lhe fôr solicitado;
+
+3.º Instituir pesquisas scientíficas sôbre medicina fo-"rense;
+
+5.º Dirigir e manter uma publicação destinada a arquivar trabalhos scientíicos portugueses sôbre medicina. forense.
+
+Art. 2.º O Instituto de Medicina-Legal executará os seguintes serviços a requisição dos juízes referidos no artigo 1.º:
+
+1.º Exame em indivíduos vítimas de crimes contra a “segurança das pessoas e de crimes contra a honestidade;
+
+2.º Exumações e exames correlatos;'
+
+3.º Exames químicos, microscópicos, radiológicos, ou outros de laboratório quo respeitem à medicina forense;
+
+4.º Exames de testemunhas, de jupados ou do outros individuos.
+
+5.º Exame de locais de crime, de armas e instrumentos vulnerantes e de quaisquer vestígios de crime;
+
+6.º Exame de moeda, notas de banco e documentos falsificados. .
+
+Art. 3.º Os serviços a que se refere o artigo 2.º serão executados: .
+
+1.º Na sede do Instituto em todos os casos em que os indivíduos ou os objectos, sôbre que deva recair exame, ali possam ser apresentados; o
+
+2.º Fora da sede do Instituto em todos os outros ca sos.
+
+Art. 4.º Os relatórios dos exames efectuados por determinação dos juízes de direito e que os peritos não possam imecdiatamente entregar serão elaborados dentro dum prazo fixado pelo juiz, ouvidos os peritos.
+
+§ único. Todos os relatórios serio feitos em duplicado. Um exemplar será entregue ao juiz e o outro ficará arquivado no Instituto.
+
+CAPÍTULO II
+
+Serviço externo
+
+Art. 5.º O Instituto organizará -um serviço externo um serviço interno.
+
+Art. 6.º O juiz de direito requisitará ao director do Instituto, pelo menos:com vinte e quatro horas de antecedência; o pessoal e imaterial necessários para os exames que se devam efectuar fora da sede do Instituto. O júiz informará o director do Instituto da natureza do exame, à fim de que êste possa escolher os peritos mais idóneós. Os exames deverão fazer-se, sempre que possivel fôr, fora: das hóras a que, segundo êste regulamento, .se executarão os serviços de clínica médico-legal e de -autopsias. '
+
+Art. 7.º Para os casos em quo se torne necessário proceder urgeútemente a qualquer exame, haverá de prevenção durante as horas regulanientares de serviço o .pessoal necessário c o material adequado para a colheita, . o acondicionamento e o transporte de vestígios do crime.
+
+Art. 8.º Os exames urgentes serão requisitados ao direttor do Instituto, ou a quem suas vezes fizer, pelo juiz de .direito, pela via mais rápida, mesmo pelo telefone.
+
+Art. 9.º Para o desempenho do serviço urgente o director elaborará uma escala de serviço designando o dia que.compete a cada um dos chefes de serviço, assistentes, preparadores c serventes.
+
+CAPÍTULO III

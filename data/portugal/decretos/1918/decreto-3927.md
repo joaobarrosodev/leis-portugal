@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3927-1918-403518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3927-1918-403518
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81906e8f4faf9c9d855ffbbfbae4888a639254c8736d647f0ce3afb0a730da9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:48Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3927
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf)
+
+Atendendo a .que o decreto de 11 de Dezembro último, que mandou restituir aos seus lugares, no pleno g0zo de todas as garantias inerentes, todos os funcionários civis e militares, que deles foram separados por virtude das leis n.ºº 319, 820 e 321, de 16 de Junho de 1915, não abrangeu aqueles que, afastados do serviço por fórça destes diplomas legislativos, foram mais tarde readmitidos na efectividade do serviço; e
+
+Considerando que as razões de rigorosa justiça que determinaram aquela providência, por igual imperam para que a estes últimos sejam reconhecidos os direitos de que, no periodo -de afastamento do exercício das suas funções, foram iniguamente esbulhados :
+
+O Governo da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E extensivo, na parte aplicável, o disposto no decreto de 11 de Dezembro de 1917 a todos os funcionários que, separados do serviço por efeito das leis n.º 319, 320 e 321, de 16 de Junho de 1915, nele se achavam reintegrados já à data do citado diploma da Junta Revolucionária.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a guem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam: cumprir e guardar tam inteiramente nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Governo da República, 2 de Março de "1918. — Sidônio Pais — António Maria de Azevedo Mochado Santos — Alberto de Moura Pinto — Antônio dos Suntos Viegus — António resta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

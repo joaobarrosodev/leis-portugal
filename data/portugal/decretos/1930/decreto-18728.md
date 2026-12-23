@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18728-1930-659364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18728-1930-659364
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/18100/16001600.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:04:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93a612923d6e75b4b5b69bc4ec4f978782c730afc3ca11a7ae18065b11dbee80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:04:34Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18728
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/18100/16001600.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/18100/16001600.pdf)
+
+Atendendo às justas reclamações apresentadas ao Govêrno pela indústria nacional de rêdes de pesca contra -“à aplicação a produtos similares da sua indústria do regime de reexportação estabelecido no decreto n.º 3:292, de 14 de Agosto de 1917; .
+
+Ouvidos o Conselho do Serviço Técnico Aduaneiro e o Conselho Superior da Marinha Mercante;
+
+Usando da faculdade que me confere o n.º 2º do artitigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro das Finanças:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Aos navios nacionais não é permitido receberem para seu uso rêdes sob regime de reexportação.
+
+Art. 2.º Fica revogada a legislação em contrário e designadamento o decreto n.º 3:292, de 14 de Agosto de 1917, na parte aplicável. ,
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 6 de Agosto de 1980.— António Oscar DE Fragoso CaRmMoNA — Antônio de Oliveira Salazar. À
+
+COS GOOD SOON

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29495-1939-424714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29495-1939-424714
+  content_url: https://files.diariodarepublica.pt/1s/1939/03/06800/01890189.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:23:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 352e813db3ca836892ad40926d5a8e49af2909773175d205459634de5267965d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:23:12Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29495
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/03/06800/01890189.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/03/06800/01890189.pdf)
+
+Considerando que, posteriormente à publicação do decreto n.º 29:402, de 20 de Janeiro último, se reconheceu que nem todo o terreno do antigo passal da freguesia de Vila Chã, conceiho de Vila do Conde, pode voltar à posse do Estado e que não se verificam em relação a uma parte do dito terreno os motivos que determinaram a publicação do referido derreto;
+
+Considerando que, em consequência, há que restringir os efeitos da anulação dos decretos n.º 7:249 e 8:809, respectivamente de 26 de Janeiro de 1921 e 4 de Maio de 1923;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São declarados nulos e de nenhum efeito, nos termos dn artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, os decretos n.ºº 7:249 e 8:802, respectivamente de 26 de Janeiro de 1921 e 4 de Maio de 1923, mas só no que respeitam ao edifício da antiga residência do pároco e à parte que resta do antigo passal e que constitue actualmente um quintal.
+
+Art. 2.º Os bens mencionados no artigo anterior revertem à posse do Estado, por intermédio da Comissão Jurisdicional dos Bens Cultuais.
+
+Art. 3.º Fica desta forma alterado o decreto n.º 29:402, de 20 de Janeiro de 1939.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Março de 1959. — AxtôniO ()scar DE Fragoso CARMONA — António de Oliveira Suluzar — Manuel Rodrigues Júnior.

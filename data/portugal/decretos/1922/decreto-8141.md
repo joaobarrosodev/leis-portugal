@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8141-1922-544460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8141-1922-544460
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/09500/04690470.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 071a840f22fcfd4cae7103b4d85f7a211827cc3c9603a0be01a8206f329d1fe6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:20Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09500/04690470.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09500/04690470.pdf)
+
+Considerando que nos arquivos das câmaras eclesiásticas, dos seminários e cabidos continuaram os livros de registo e os documentos que neles existiam à data da Lei da Separação do Estado das Igrejas, salvo os que am era pra area amet e oo io pp tem ta ET DD [> passaram para O Estado, por efeito do Código do Registo Civil, e os ressalvados na portaria n.º 1:666, de 11 de Fevereiro de 1919. relativos à administração dos bens das igrejas;
+
+Atendendo, porém, à necessidade de instruir processos pendentes nas repartições públicas com certidões extraidas daqueles livros e documentos, e a que as entidades eclesiásticas, em face das leis vigentes, carecem de autoridade oficial para autenticar essas certidões, podendo apenas corresponder-se oficialmente com as autoridades, “ conforme o disposto no artigo 175.º da lei de 20 de Abril de 1911; ,
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 191.º da Lei da Separação do Eistado e das Igrejas:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Os interessados que pretendam instruir pro-.cessos ou requerimentos, pendentes ou a apresentar em repartições públicas, com certidões dos livros e documentos existentes nos arquivos eclesiásticos à data de 20 de Abril de 1911, requererão, pela Direcção Geral da Justiça o dos Cultos, que lhes sejam passadas as referi- das certidões, indicando, quanto possível, no requeri-“mento, os documentos de que devem ser extraídas e à entidade eclesiástica que superintende no respectivo arquivo.
+
+Art. 2.º A Direcção Geral da Justiça e dos Cultos, . - quando julgue justificado o pedido da certidão requerida, . requisitará oficialmente da entidade eclesiástica respectiva as informações necessárias, e sôbre elas certificará, arquivando-se em seguida. “
+
+Art. 8.º Se no prazo que lhe fôr assinado, nunca inferior a dez dias, a entidade eclesiástica competente não prestar os informes requisitados, poderá o Govêrno, por intermédio da autoridade administrativa local, avocar à Direcção Geral da Justiça e dos Cultos os livros ou documentos necessários, os quais serão devolvidos depois de extraída a certidão.
+
+Art. 4.º Quando a entidade eclesiástica competente, solicitada pela Direcção Geral da Justiça e dos Cultos, informar não existirem no seu arquivo os livros ou documentos necessários para satisfação do pedido, poderão os interessados substituir aquele meio de prova por justificação perante o administrador do concelho onde tiver sido prestado o serviço ou ocorrido o facto a certificar. Colhidas as provas, o administrador informará quanto se lhe ofereça sôbro a matéria da justificação, remetendo logo o processo ao director geral da Justiça e dos Cultos, que decidirá sôbre a sua procedência.
+
+Paços do Governo da República, 16 de Maio de 1922. — ANTÓNIO Josi DE ALMEIDA — João Catanho de Meneses.

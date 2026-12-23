@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4880-1918-178157
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4880-1918-178157
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22200/17801780.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e8ff3655b941cfd877b25c2fee9816917cc464a8797c5cb124f2da5a6eac7b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:13Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22200/17801780.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22200/17801780.pdf)
+
+Considerando que o decreto n.º 4:837, de 20 de Setembro de 1918, transferiu os serviços de estatística criminal para a Direcção Geral da Estatística da Secretaria de Estado das Finanças;
+
+Considerando que por virtude dessa transferência não ficaram perfeitamente definidas as atribuições do médico antropologista criminal, sob cuja direcção estavam êsses serviços ; º
+
+Considerando que as funções dêsse médico antropologista sómente se têm limitado ao que preceitua o 8 1.º do artigo 13.º da lei de 17 de Agosto de 1899, não se cumprindo o determinado no artigo 12.º do mesmo diploma;
+
+Considerando a extrêma importância dos estudos de antropologia crimins 1 e de psicologia criminal para o progresso das sciências jurídicas ;
+
+Considerando as qualidades que concorrem no actual director da Secção de Estatística Criminal, a sua especialização revelada nos trabalhos scientíficos que tem publicado e nos serviços públicos que tem desempenhado com louvor e desempenha no antigo Hospital de Rilhafoles, actual Manicómio Bombarda;
+
+Considerando que no Instituto de Medicina Legal existe o necessário material para se iniciar um laboratório de psicologia experimental; /
+
+Ao abrigo das autorizações parlamentares, atendendo aos mais altos interêsses sociais, e como complemento do decreto n.º 4:808, de 11 de Setembro próximo passado:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O actual médico antropologista criminal, direetor da extinta Secção de Estatística Criminal, será colocado como médico antropologista no Instituto de Medicina Legal de Lisboa, onde terá a seu cargo o labora-. tório de psicologia experimental.
+
+Art. 2.º Ao médico antropologista criminal do Instituto de Medicina Legal de Lisboa competirá:
+
+1.º Fazer parte do Conselho Médico-Legal, nos termos da legislação vigente;
+
+2.º Procedor aos exames antropológicos que forem requisitados ao Instituto ou que o director do Instituto lhe distribuir ; '
+
+3.º Proceder a estudos de investigação scientífica s0bre antropologia criminal e psicologia experimental, para o que poderá requisitar, por intermédio do direcior do Instituto, a permissão de examinar os presus que entender necessários para o seu estudo.
+
+Art. 3.º A actual gratificação do médico antropologista será elevada a 6005 anuais.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Secretário de Estado da Justiça e dos Cultos o faça publicar. Paços do Govêrno da República, 8 de Outubro de 1918. — Srpónio Pais — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota — Joaquim do Espirito Santo Lima — Joaquim Iendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11298-1925-203602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11298-1925-203602
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/25900/17231723.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6b76397e53dddc5d37c0c49d87eda61dee1839f52bde7ebb2c4236861084b68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:40Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/25900/17231723.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/25900/17231723.pdf)
+
+Considerando que os sargentos ajudantes, que se considorem prejudicados em antiguidades neste pôsto, e os primeiros sargentos, que se julguem ilegalmente preteridos na sua promoção, não têm direito de recurso, e sendo conveniento que êste direito lhos seja reconhecido :
+
+Hei por bem, sob proposta do Ministro da Guerra, ouvido o Conselho de Ministros, e usando da faculdade que me confere o artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º O n.º 1.º do artigo 4.º do Regulamento do Conselho Superior de Promoções, de 19 de Agosto de 1911, regulamento alterado pelo decreto n.º 6:869, de 1 de Outubro de 1920, e número substituído pelo artigo 1.º do decreto n.º 3:051, de 28 de Março de 1917, passa a ser substituído pelo seguinte:
+
+«Dos recursos apresentados pelos oficiais do exército, que se julguem ilegalmente preteridos em pôsto ou antiguidade, pelos sargentos ajudantes, que se considerem ilegalmente prejudicados em antiguidade ou na sua promoção a alferes, e pelos primeiros sargentos, que se julguem ilegalmente preteridos na sua promoção a sargentos ajudantes ou alferes».
+
+Art. 2.º O artigo 10.º do mesmo regulamento é substituído pelo seguinte:
+
+«O oficial do exército ilegalmente preterido em pôsto ou antiguidade, os sargentos ajudantes, que se considerem ilegalmente prejudicados em antiguidade ou na sua promoção a alferes, e os primeiros sargentos, que se julguem ilegalmente preteridos na sua promoção a sargentos ajudantes ou alferes, podem obter reparação, para qualquer efeito, por meio de recurso para o Conselho Superior de Promoções». Art. 8.º O artigo 11.º do citado regulamento é substituído pelo seguinte:
+
+«O prazo para interposição do recurso começa a correr:
+
+1.º Desde a publicação na Ordem do Exército do despacho que motiva a reclamação ;
+
+2.º Desde que na Ordem do Exército se declare publicado o Almanaque Militar ou seja publicada à lista de antiguidades dos sargentos ajudantes e primeiros sargentos, para os que se julguem mal colocados na respectiva escala;
+
+8.º Desde que na ordem regimental ou do estabelecimento seja publicada a preterição dos primeiros sargentos que se julguem ilegalmente preteridos na promoção ao pôsto de sargento ajudante». Art. 4.º Fica revogada a legislação em contrário. | O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Novembro de 1925. — MAanuEL TErxEIRA GOMES — José Esteves da Conceição Mascarenhas.

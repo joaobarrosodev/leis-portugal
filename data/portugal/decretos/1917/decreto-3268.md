@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3268-1917-497220
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3268-1917-497220
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12400/05890589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c70472b6cdec20318b0ad465634bd4e204f09965b31a89312017c23adfe547a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:36Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3268
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12400/05890589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12400/05890589.pdf)
+
+Tendo deixado de subsistir as razões que determinaram a declaração do estado de sítio na cidade de Lisboa e concelhos limítrofes, por decreto n.º 3:245, confirmado por lei n.º 740, respectivamente de 12 o 20 deste mês;
+
+Atendendo ao que mo representou o Presidente do -Ministério, o eom o voto do Conselho de Ministros, hei por bem decretar o seguinte:
+
+Artigo 1.º Na cidade de Lisboa e concelhos limítrofes cessa o estado de sítio, e são restabelecidas as garantias constitucionais suspensas desde 12 do corrente.
+
+Art. 2.º Este decreto entra imediatamente em vigor, ficando revogadas as determinações em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 28 de Julho de 1917. — BeRNARDINO MACHADO — Afonso Costa — Artur R. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos — José António Arantes Pedroso -— Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim le Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

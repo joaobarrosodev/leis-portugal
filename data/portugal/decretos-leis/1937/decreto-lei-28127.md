@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28127-1937-433240
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28127-1937-433240
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/25500/11441144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 644a022f580deb3ad56195193da47803e3723c535339d5bbaaa6b43d178086f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:57Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28127
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/25500/11441144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/25500/11441144.pdf)
+
+O Govêrno, ao promover em 1934 a publicação do decreto-lei n.º 23:676 restringindo a aquisição de navios usados aos de menos de dez anos, teve em vista que a marinha mercante ao ter que substituir os seus navios velhos e de pouco rendimento económico o fizesse apenas por novos ou quási novos.
+
+Passou-se, no entanto, o tempo sem que tal disposição tivesse ' chegado a produzir efeitos apreciáveis; as emprêsas — por falta de previsão administrativa, por dificuldades de exploração, ou por ambos os motivos — não realizaram fundos suficientes para, directamente on recorrendo ao crédito, renovarem as suas frotas.
+
+Entretanto, o custo da construção aumentou extraordinàriamente, chegando a atingir 100 por cento, assim se tornando mais duvidosa ainda a possibilidade de exploração remunerada de navios novos, mesmo com os actuais fretes, dados os elevadíssimos encargos de amortização num período normal de vinte anos. '
+
+Por outro lado, dificilmente se encontram neste momento à venda navios usados e os que aparecem, sobretudo no caso de terem poucos anos, atingem preços ex-. cessivos que chegam a ultrapassar o custo de construção.
+
+É pois oportuna a publicação de diploma que permita, emquanto durarem as circunstâncias anormais aqui referidas, autorizar a aquisição e o registo de navios de comércio de mais de dez anos, depois de ouvido, para cada caso, o Conselho Superior da Marinha Mercante.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O Ministro da Marinha, sob prévio parecer do Conselho Superior da Marinha Mercante, pode autorizar a compra e registo de navios de comércio de mais de dez anos, contados desde a data do lançamento ao mar, emquanto durar a actual situação anormal de mercado: de navios e de custo das construções navais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Novembro de 1937. — ANTÓNIO ÓscAaR DE FraAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Padheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

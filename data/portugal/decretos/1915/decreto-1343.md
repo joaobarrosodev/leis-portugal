@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1343-1915-284946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1343-1915-284946
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/03200/01820182.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc81def8a0d42a6d92680e131437ea8ee2d4e0e0164b028f8dc89934f0d221b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:56Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1343
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03200/01820182.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03200/01820182.pdf)
+
+. Sob proposta do Ministro da Justiça, com fundamento no artigo 56.º, da lei n.º 800, de 3 do corrente mês, usando da faculdade concedida ao Governo no n.º 1.º dó artigo 34.º da lei de diversas disposições de execução permanente de 9 de Setembro de 1908 e em harmonia com o estabelecido no artigo 4.º da lei de 29 de Abril dé 1913: hei por bem, tendo ouvido o Conselho de Ministros, decretar que seja: aberto, no Ministério das Fi-nânças, a favor do Ministério da Justiça e dos Cultos, um crédito especial da quantia de 3.216$65, devidamente registado na Direcção Geral da Contabilidade Pública, - nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezombro de 1894, para pagamento dos vencimentos do pessoal do quadro dos tribunais das transgressões, em conformidade com os artigos 47.º a 51.º, da lei n.º 300, durante os mescs de Fevereiro a Junho de 1915, adicionando-se a sua importância no orçamento do segundo dos - Yeferidos Ministérios; em vigor no corrente ano econó-, Mico no capítulo 5.º «Serviços de Justiça»; artigo 11.º «Pessoal do quadro dos juizes de 1.º instância, juízos das transgressões», 2.800$, c no mesmo capítulo e artigo «Pessoal do quadro dos delegados dos procuradores da República», 416565, e inscrevendo-se no orçamento das receitas ordinárias do Ministério das Finanças, do mesmo ano económico, no capítulo 9.º «Serviços que tem rendi. mentos próprios», artigo 148.º-A, sob a rubrica de «Tri. bunais das Transgressões», produto de multas e outras quantias cobradas em Lisboa e Porto, nos termos da lei n.º 300, de 3 de Fevereiro de 1915, importância igual à do aludido crédito.
+
+O Conselho Superior da Administração Financeira do Estado julgou êste crédito nos termos legais de ser de-. cretado. - .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, cm 13 e publicado em 18 de Fevereiro de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro— Pedro Comes Teixeira — Guilherme " Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito—José Jerônimo Rodrigues Monteiro — José Nunes da Ponte — Teófilo José da Trindade — Manuel Goulart de Medeiros.

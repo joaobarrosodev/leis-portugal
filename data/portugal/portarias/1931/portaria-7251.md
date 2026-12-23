@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7251-1931-506270
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7251-1931-506270
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/29300/27402740.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:59:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cdc3c487621be988a35546e34de98163d210fcef3305bc60fdf4221638edd2b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:59:57Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7251
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29300/27402740.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29300/27402740.pdf)
+
+Tendo pelo decreto n.º 20:078, de 17 de Julho do corrente ano, sido cedidos à Câmara Municipal do concelho de Santarém, a título definitivo, os terrenos a que o mesmo decreto se refere, para continuarem aplicados às instalações da Sociedade dos Bombeiros Voluntários da mesma. cidade e para alargamento das mencionadas instalações ;
+
+Atendendo a que fica assegurado no mesmo decreto que êsses terrenos regressarão à posse do Estado, sem. direito a qualquer indemnização ou restituição, se a importância da cedência não fôr paga ou se os terrenos não tiverem a aplicação aí declarada;
+
+Atendendo a que a Câmara Municipal de Santarém: veio pedir que êsses terrenos fôssem cedidos à mesma Sociedade nas condições constantes do citado decreto, pelo facto de esta Sociedade ter de fazer importantes e dispendiosos melhoramentos, o que, por ilegal, não podia. ser deferido;
+
+Considerando porém que a dita Sociedade quere ficar garantida a fim de no futuro não ser privada de nos terronos cedidos ter as suas instalações, garantia que já se depreendia do mesmo decreto n.º 20:078;
+
+Considerando que, nestas condições, pode o citado decreto ser esclarecido no sentido acima ihdicado, no que está de pleno acôrdo a comissão administrativa da mesma. Câmara, conforme consta do seu ofício de 2 do presente mês : .
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, esclarecer que o decreto º 20:078, de 17 de Julho do corrente ano, fica sem efeito só nos casos de a importância da cedência dos terrenos para as instalações da Sociedade dos Bombeiros Voluntários de Santarém ou para o alargamento das mesmas não ser paga, ou se a referida Sociedade deixar de ter no terreno cedido as suas instalações.
+
+Paços do Govêrno da República, 18 de Dezembro de 1931. — O Ministro da Justiça e dos Cultos, José de Almeida Eusébio.

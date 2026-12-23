@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5067-1927-678061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5067-1927-678061
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/23700/20902090.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ebef8043684f2ca42553c42790ca9139079a762b19e46d6110d2bdef3491f3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:10Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5067
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23700/20902090.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23700/20902090.pdf)
+
+Tendo a Casa da Moeda e Valores Selados ponderado que, devido ao grande número de requisições das novas estampilhas que ultimamente têm afluído àquele estabelecimento, vindas dos vários distritos do País, se lhe torna impossível satisfazer todas essas requisições a tempo de as tesourarias da Fazenda Pública estarem convenientemente abastecidas dêsses valores selados a partir de 1 de Novembro próximo futuro;
+
+Considerando que, segundo também declara a Casa da Moeda e Valores Selados, é importante o stock: de estampilhas antigas ainda existente não só naquele estabelecimento como em muitas tesourarias da Fazenda Pública dos vários distritos: .
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que o prazo fixado na portaria n.º 5:040, de 28 de Setembro último, seja prorrogado até 31 de Dezembro do corrente ano, devendo por isso considerar-se prorrogados respectivamente até 31 de Janeiro e 31 do Março de 1928 os prazos fixados nos n.º 2.º e 3.º do decreto n.º 14:313, de 24 de Setembro do corrente ano.
+
+Paços do Govêrno da República, 26 de Outubro de 1921. O Miristro das Finanças, João José Sinel de

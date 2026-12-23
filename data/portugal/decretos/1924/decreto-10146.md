@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10146-1924-557224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10146-1924-557224
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/22100/13951395.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:49:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca04cc21d668b49792039339aa9bc0aa0198a7ee94bdd6d3b8d347d90c914604
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:49:52Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10146
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/22100/13951395.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/22100/13951395.pdf)
+
+Considerando que a igreja do antigo convento de Santa Joana, de Lisboa, afecta ao culto público católico pelo | decreto n.º 4:391, de 6 de Junho de 1918, não é necessária para o exercício do mesmo, pois que a poucos - metros de distância dela existe a igreja paroquial do Coração de Jesus, freguesia de Camões, que aliás tem - capacidade mais que suficiente para a concorrência dos respectivos fiéis; não confiou à responsabilidade de corporação ou entidade determinada) foi cedida transitôriamente para aquele fim cultual porque ao tempo não estava aplicada a qualquer serviço de utilidade pública, e só por isso;
+
+Considerando que todo o edifício do antigo convento é já muito deficiente para a idónea instalação dos serviços públicos ali existentes, e de outros que urge ali acomodar ;
+
+Considerando que, tanto nos termos do artigo 172.º da Lei da Separação como por virtude doutros diplomas e despachos do Govêrno, numerosas cedências de casas, anteriormente destinadas ao serviço cultual, têm sido feitas, quer a título provisório quer definitivamente, para a sede e o arquivo das juntas de freguesia que não possuem edifício próprio; é
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte :
+
+Artigo 1.º É definitivamente desafectada do culto a igreja do antigo convento de Santa Joana, sita na freguesia de Camões, de Lisboa, a qual será destinada ao alargamento e melhor instalação dos arquivos do Ministório das Finanças.
+
+§ 1.º Do recheio da igreja será conservado devidamente, ou recolhido ao museu, segundo as indicações do “Conselho de Arte e Arqueologia, toda a obra de talha e mobiliário que tiver valor histórico ou artístico.
+
+g 2.º A chamada «casa do despacho», anexa à igreja, 6 cedida, a título provisório e gratuitamente, à Junta de Freguesia de Camões para ali realizar as suas sessões e guardar o seu arquivo.
+
+Art. 2.º Fica revogada a legislação em contrário, e nomendamento o decreto n.º 4:391, de 6 de Junho de 918.
+
+Os Ministros das Finanças e da Justiça e dos Cultos assim o tenham entendido e façam exocutar. Paços do Govêrno da República, 1 de Outubro de 1924. — MANUEL Terxerra Gomes —João Catanho de Meneses — Daniel José Rodrigues. .

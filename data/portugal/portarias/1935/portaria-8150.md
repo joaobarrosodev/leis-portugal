@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8150-1935-582207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8150-1935-582207
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/14500/09140914.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d484416c4d584482e3d4e73b751a11750feb91f627bc31b52df7a4d30b622d09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:09Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8150
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14500/09140914.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14500/09140914.pdf)
+
+Reconhecendo-se a necessidade de legalizar os funis utilizados na vazão para recipientes dos líquidos medidos por medidas aferidas, instrumentos que deverão obedecer às condições indispensáveis para não prejudicarem o rigor das medições ;
+
+Ouvida a Inspecção de Pesos e Medidas;
+
+Nos termos dos artigos 6.º e 7.º do decreto n.º 9:051, de 11 de Agosto do 1928:
+
+Manda o Govêrno da República Portuguesa, pelo Mi- nistro do Comércio e Indústria, que seja autorizado, para a vazão para recipientes de líquidos medidos por medidas aferidas, o uso de funis, os quais ficam sujeitos às condições seguintes :
+
+1.º Serem construídos com os mesmos materiais autorizados para o fabrico de medidas para liquidos ;
+
+2.2: Terom o pavilhão de forma cónica e não exceder 50º o ângulo formado pela geratriz do cone e o seu eixo;
+
+3.º Possuírem quaisquer dispositivos com o fim de facilitar a saída do ar dos recipientes à que forem aplicados;
+
+4.* No caso de terem ralo, êste não pode ter rebarbas de qualquer das faces;
+
+5.º Quando sejam metálicos devem ter o bico soldado pela parte exterior do pavilhão, não podendo ter rebarbas pela parte interior;
+
+6.º Terem aferição e conferição anuais;
+
+7.º Ser-lhes aplicada a taxa de aferição de 530 e metade na conferição.
+
+Ministério do Comércio e Indústria, 26 de Junho de 1935. — O Ministro do Comércio e Indústria, Sebastido Garcia Ramires.

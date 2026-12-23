@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9935-1924-549181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9935-1924-549181
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/16500/10141014.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:41:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1542dcaf8899b4f76c367233b00f533f8bd82ec10150a6e6bee4413f62a170c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:41:06Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9935
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16500/10141014.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16500/10141014.pdf)
+
+Reconhecendo-se, pela falta de concorrentes aos sucessivos concursos abertos no corpo de marinheiros para a admissão de pessoal para a banda de música da armada, ser insuficiente êste meio único para ser boneficiado na sua organização; o o
+
+Sendo certo que, para que a referida banda possa habilitar-so para poder convenientemente desempenhar a missão artística que lhe está confiada e lhe compete, torna-se necessário preencher o seu quadro, determinado pelo § único do artizo 2.º do decreto n.º 9:251, de 14 de Novembro do ano findo, com todos os elementos que o devem constituir:
+
+Hei por bem, sob proposta dos Ministros da Marinha é da Guerra, decrotar o seguinte:
+
+Artigo 1.º Por cada vez que seja aberto no Ministério da Marinha concurso para admissão de pessoal destinado à banda de música da armada c à ôsse concurso se nã apresentem candidatos, ou se apresentem em número insuficiente, é permitido, em ambos os casos, depois de realizado o concurso, a admissão de sargentos músicos do exército, mediante proposta do chefs da mesma banda.
+
+Art. 2.º À admissão a que se refere o artigo 1.º teita - 40 pôsto que tiver no exército o sargento a admitir.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros da Marinha e da Guerra assim o tenham entendido e façam exceutar. Paços do Govêrno da República, 24 de Julho de 1924. — MaxveL TEIXEIRA GoO-Mes — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva.

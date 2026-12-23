@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25139-1935-379355
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25139-1935-379355
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06200/03910392.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d07645cdd8181d7a8cd576f3a4acac014b5cb5952cb7cc6164c5a3acd79b37c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:46Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25139
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06200/03910392.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06200/03910392.pdf)
+
+Visto o disposto no artigo 15.º do decreto lei n.º 23:801, de 27 de Abril de. 1934;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinto :
+
+Artigo 1.º É concedida a isenção da taxa de salvação nacional devida pelo óleo mineral tributado pelo artigo 142-A da. pauta de importação sempre que o referido óleo se destino ao fabrico de insecticidas e seja importado nas condições do presente diploma.
+
+Art. 2.º Os industriais que pretenderem beneficiar da isenção de que trata o artigo anterior assim o requererão ao director da respectiva alfândega, que, tendo em vista. as necessidades da indústria, resolverá, para cada caso, em harmonia com as disposições legais vigentes.
+
+Art. 8.º A importação do óleo mineral nos termos do artigo 1.º deverá satisfazer às condições seguintes :
+
+1.º O óleo só poderá importar-se pelas sedes das alfândegas, delegações urbanas de Lisbua e Pórto e delegação de Leixões, depois de prêviamente adicionado do extracto de piretro na quantidade precisa para lhe comunicar côr amarelada e cheiro característico ;
+
+2.º O importador deverá declarar por escrito que se compromete a não lhe dar outro destino que não seja o consignado no artigo 1.º, lavrando perante a alfândega têrmo de responsabilidade para garantia do eventual pagamento de multa em que possa incorrer, nos termos do artigo 15.º e seu § único do decreto-lei n.º 23:801, do 2t de Abril de 1934;
+
+3.3 O importador deverá ainda organizar e ter em dia uma conta corrente do óleo importado nestas condições, contã corrente que a alfândega fiscalizará sempre que 0 julgar conveniente;
+
+4.2 O industrial que fôr condenado pelo delito previsto na parte final do artigo 15.º do decreto-lei n.º 23:801, de 27 de Abril de 1934, perderá imediatamente o direito à concessão de que fôr beneficiário, não podendo mais gozar da isenção consignada no presente diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Governo da República, 18 de Março de “1935. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar.
+
+DSCDCEDODIDSHD DDS DO DOADO

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8372-1922-167227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8372-1922-167227
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/19200/09880988.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:10:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79fda6620c979be22c71a920dd6b1977960a65b00a1124381bd3bdfeb0de77d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:10:17Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8372
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/19200/09880988.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/19200/09880988.pdf)
+
+Usando da faculdade que nos conferem os artigos 38.º, 8 8.º, 0 47.º, n.º 3.º, da Constituição Política da República Portuguesa: havemos por bem, sob proposta do Ministro do Trabalho, decretar que sejam elevadas as mensalidades que pagam os pensionistas surdos-mudos interhos e semi-internos da Casa Pia de Lisboa, a contar do princípio do ano lectivo, a 808 em relação aos primeiros o em 203 em relação aos segundos, tornando-se ostes quantitativos também extensivos aos pensionistas do Instituto Médico Pedagógico para educação de anormais, que o mesmo estabelecimento mantém no edificio de Santa Isabel.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Setembro do 1922. — António Maria da Silva — João Catanho de Meneses — Eduardo Alberto Lima Basto — António Xavier Correia Darreto— Vitor Hugo de Azevedo Coutinho — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.

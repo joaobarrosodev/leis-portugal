@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4004-1918-403763
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4004-1918-403763
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06500/03150316.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8450dbaf3d4cc814ad3bc7707f8e79a66ae85ef7ac405fbe23ab8ded55bbd82f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:41Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4004
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03150316.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03150316.pdf)
+
+Sendo necessário harmonizar o disposto no artigo 3.º do decreto para valer como lei, desta data, que cria a Biblioteca Popular de Lisboa, e no artigo.34.º db decreto com força de lei de 18 dg Março de 191t;
+
+Atendendo às repetidas reclamações do pessoal menor da Biblioteca Nacional de Lisboa, plenamente justificadas “pela exigiidade dos, seus vencimentos e pelas circubstâncias dificeis que às classes menos abastadas tém acar-. retado a crescento carestia dos géneros de primeira né-"cessidade :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lci, o seguinte : . . “ Artigo 1.º Até o fim do corrente ano económico, e em-"quanto não se reformarem os serviços biblioteconómicos do país, o pessoal da Biblioteca Popular de Lisboa, destacado da Biblioteca Nacional de Lisboa, é abatido ao quadro desta, que ficará constituido como segue, terá as designações e perceberá os vencimentos igualmente indicados a seguir : '
+
+1 Director Cc... 00... 900500 4 Primeiros conservadores, que correspondem aos antigos primei-
+
+- ros bibliotecários, a 8008. 3.200$00 3 Segundos conscrvadores, que correspondem aos antigos segundos bibliotecários, a 4505. . . 1.350$00 2 Bibliotecários, a 3005 +... 600500 1 Amanuense palcógrafo . , ... 360200 3 Primeiros. amanuenses, à 3005. 900800 2" Segundos amanuenses, a 2508., . 500500 1 Chefe do pessoal menor . 400800 '2 Primeiros continuos, a 3608. . 720500 4 Segundos continuos, a 3005. . 1.200$00 + Porteiro . Cn. 400500 1 Ajudante do porteiro 8360500 5 Serventes, a 2408. . 1.200$00
+
+12.090$00 Art. 2.º Passará à situação de adido o primeiro bibliotecário mais moderno, que ingressará no quadro dos primeiros conservadores quando se verificar a primeira vaga.
+
+árt. 3.º Para fazer face ao aumento dos vencimentos do pessoal menor serão reforçadas as verbas do capitulo “9.º, artigo 108.º, na parte referente à Biblioteca Nacional de Lisboa, do orçamento do Ministério da Instrução Pública, com as disponibilidades das verbas dos artigos 104.º e 105.º do capítulo 9.º, destinadas a viagens de empregados subalternos e a impressos e publicações.
+
+Art. 4.º O aumento de vencimentos do pessoal menor, consignado no artigo 1.º, não envolve prejuízo das subvênções e gratificações 'por serviços extraordinários que o mesmo pessoal'perceba à data da publicação dêste deereto.
+
+Art. 5.º fiste decreto entra imediamente em vigor. Art. 6.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento 'e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros das Finanças e da.Instrução Pública o façam publicar. Paços do Govêrno da República, 28 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves -— José Carlos da Maia — Manuel . José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior-— Eduardo Fernandes de Oliveira — António Marim de Azevedo Machado Santos.

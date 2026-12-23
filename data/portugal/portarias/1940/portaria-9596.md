@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9596-1940-190829
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9596-1940-190829
+  content_url: https://files.diariodarepublica.pt/1s/1940/07/16000/07850785.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45766ef7b4e46c537b94a37eb9a4fc5a42bfad7c85c8410150c13b4b40a6f60c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:05Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/16000/07850785.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/07/16000/07850785.pdf)
+
+Tendo-se realizado na colónia de Cabo Verde concurso para o provimento dos lugares de professores do ensino primário e havendo os seus termos corrido também no Ministério das Colónias, a pedido do govêrmno daquela colónia ;
+
+É verificando-se que êste graduou os candidatos da colónia e preenchen as vagas existentes sem aguardar a chegada à colónia dos documentos entregues neste Ministério, dentro do prazo legal, por outro concorrente:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do n.º 9.º do § 1.º do artigo 11.º da Carta Orgânica do Império Colonial Português, anular a portaria de 19 de Dezembro de 1939, publicada no Boletim Oficial n.º 1, de 6 de Janeiro de 1940, que nomeou para os lugares de professores primários oficiais provisórios de 2.º classe quatro concorrentes ao concurso aberto para estes lugares, e determina que se proceda a nova graduação dos candidatos, incluindo o que entregou, dentro do prazo legal, os documentos neste Ministério.
+
+Ministério das Colónias, 12 de Julho de 1940. — O Ministro das Colônias, Francisco José Vieira Machado.

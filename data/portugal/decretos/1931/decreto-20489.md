@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20489-1931-504136
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20489-1931-504136
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/25900/24822482.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:44:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6c9f3966be21b675bc39a5f777c4f6ce33a48cfd52674c986f5c03579983f05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:44:45Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20489
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/25900/24822482.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/25900/24822482.pdf)
+
+Tendo-se reconhecido ser insuficiente a verba atribuída para alimentação a cabos e soldados quando em marcha, ou nas situações em que não lhes pode ser abonada a - alimentação em género, a que-se refere o artigo 14.º do decreto n.º 12:949, de 16 de Dezembro de 1926, de que resultou -a necessidade imperiosa de por despacho ministerial se fixar a verba única de 108 diários, constantes da circular n.º 3 da 3.º Repartição da 2.º Direcção Geral do Ministério da Guerra, de 11 de Fevereiro de 1930, e convindo fixar em decreto a verba a atribuir a cabos e soldados nas condições acima referidas;
+
+Considerando que as actuais condições económicas justificam a fixação de verba um pouco inferior à estabelecida;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o se-" guinte:
+
+Artigo 1.º À partir de 1 de Novembro do corrente ano é fixada a verba única de 88 diários a abonar nas relações de vencimentos da respectiva companhia, esquadrão, bataria, esquadrilha ou formação, como subsídio de marcha e alimentação, aos cabos e soldados, quando em marcha lhes não possa ser fornecida alimentação em género.
+
+Art. 2.º Igual subsídio de marcha e alimentação será abonado às mesmas praças a quem se refere o artigo anterior quando fizerem parte de pequenos destacamentos isolados, cuja composição não vá além de sete praças, em carreiras de tiro, monumentos nacionais, etc., somente quando não haja na localidade unidade, outro destacamento ou fracção de tropas a que: possam adir para efeito de alimentação.
+
+S§ único. Aos cabos e soldados quando isolados, em diligência por efeito de serviço, em localidades onde não haja unidade, destacamento ou outra fracção de tropas a que possam adir para efeito de alimentação ser-lhes-á abonado igualmente o subsídio diário de marcha e alimentação.
+
+v Art. 8.º Cessa em 31 de Outubro do corrente ano o abono de 108 diários, mandados abonar por despacho ministerial do 8 de Fevereiro de 1930, em substituição das importâncias estabelecidas pelo artigo 14.º do de-creto n.º 12:949, de 16 de Dezembro de 1926.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o compram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 6 de Novembro de 1931. — AxTóxIO Ós-CAR DE FRAGosO: CARMONA — Domingos Augusto Alves da Costa Oliveira -— Mário Pais de Sousa — José de Al- meida Eusébio — António de Oliveira Salazar — Antómio Lopes Mateus'--Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Quimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+BECK DEAD LD OO

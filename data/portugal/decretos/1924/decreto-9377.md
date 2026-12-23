@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9377-1924-236531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9377-1924-236531
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00800/00410042.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4af0e6058d76a91fedaed137b0994fb2b46e5753f1ac8fa129af607c1c583417
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:49Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9377
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00800/00410042.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00800/00410042.pdf)
+
+Considerando que, pelas leis n.º 1:460, 1:464 e 1:467, rospectivamente de 16 e 18 de Agosto do 1923, forain alteradas as pensões de reforma dos oficiais e praças de pré da armada; ,
+
+Considerando que so torna necessário pôr em execução as disposições das referidas leis n.ºº 1:460, 1:404 e 1:467, relativamente aos anos económicos de 1921-1922 e 1922-1928; .
+
+Com fundamento no n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908:
+
+Hei por bem, sob proposta do Ministro da Marinha,'e tendo ouvido o Conselho de Ministros, decretar que seja aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 140.000$, a fim de reforçar a verba inscrita no capítulo 5.º do artigo 35.º "do orçamento da despesa ordinária dêste último Ministério para o ano económico do 1923-1924.
+
+Este crédito foi registado na Direcção (oral da Contabilidade Pública, nos termos do artigo 1,º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Goxvôrno da Repiblica, 11 do Janeiro de 1924. — ManugL Teixeira Go-42 ' ues— Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — António Germano Ribeiro de Carvalho — Fernando Augusto Pereira da Silva — Domingos Leite Pereira António Joaquim Ferreira da Fonseca— Mariano Martins — António Sérgio de Sousa— Júlio Ernesto de Lima Duque— Mário de Azevedo Gomes. )

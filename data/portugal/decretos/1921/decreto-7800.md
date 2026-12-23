@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7800-1921-612597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7800-1921-612597
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22701/13451345.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:10:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7fff8826a50503f5249f68d1262cd507152b09ada0e6c4d9be9a3337c435bb45
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:10:17Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7800
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22701/13451345.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22701/13451345.pdf)
+
+Considerando que é absolutamente necessário e urgente, por circunstâncias de fôrça maior, entregar aos
+
+Transportes Marítimos do Estado a quantia de 1:000.000$, em conta do débito do Ministério das Colónias aos referidos Transportes Marítimos, na importância aproximada de 1:476.000$, soma esta já autorizada em Conselho de
+
+Ministros e a pagar pela respectiva verba das «Despesas excepcionais resultantes da Guerra», mas ainda não satisfeita em consequência da demora na apresentação dos documentos originais que justificam as despesas efectuadas com diversos serviços de transportes:
+
+Hei por bem, sob proposta do Ministro do Comércio e
+
+DDD ADA VA VS AVAVA TAVA ANA VAN NANA VA ANA AA ARA A A A
+
+Comunicações, e tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º É desde já entregue aos Transportes Marítimos do Estado a quantia de 1:000.000$, em conta do crédito aproximadamente de" 1:476.000$ dos mesmos Transportes Marítimos do Estado sôbre o Ministério das Colónias por diferentes transportes fornecidos ao mesmo Ministério, apresentando oportunamente o referido serviço os documentos respectivos para final liquidação.
+
+Art. 2.º A referida importância será satisfeita em conta da verba de 10:000.000$ para «Despesas excepcionais resultantes da Guerra», de que trata o artigo 10.º da lei n.º 1:193, de 31 de Agosto de 1921, cumpridas que sejam as formalidades legais determinadas no referido artigo.
+
+Art. 3.º À liquidação final será efectuada logo que os referidos Transportes Marítimos apresentem no Ministé-" rio das Colónias os documentos a que se refere o artigo 1.º
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 10 de Novembro de 1921. — Anrónio JosÉ DE ÁL-MEIDA — Carlos Henrique da Silva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso — Jodo Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.

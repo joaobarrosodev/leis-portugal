@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23398-1933-325711
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23398-1933-325711
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/29300/21962201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:43:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8cc6b3e686d509b27b238bf2923f89ff58f28346c8db4c3b068ff2e00a81d2b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -118,18 +121,58 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:43:31Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29300/21962201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29300/21962201.pdf)
+
+Em Maio de 1931 publicou o Govêrno, pelo Ministér1io do Comércio e Comunicações, a reorganização do Conselho Superior de Obras Públicas.
+
+Posta à prova num período de excepcional actividade em trabalhos públicos, a reforma satisfez, nas suas grandes linhas, ao objectivo do Govêrno de realizar uma larga obra de fomento e de valorização do património nacional.
+
+Durante êste período porém foram criados, deslocados ou remodelados alguns serviços públicos, cuja acção há-de exercer-se em estreita ligação com o Conselho Superior de Obras Públicas.
+
+Assim, foi integrada no Ministério das Obras Públicas e Comunicações, que substituíu o antigo Ministério do Comércio, a Junta Autónoma das Obras de Hidráulica Agrícola ; foram criados, no Ministério do Comércio e Indústria, o Instituto Português de Combustíveis e, junto da Administração Geral dos Correios e Telégrafos, a Direcção dos Serviços Radioeléctricos ; foi publicado o decreto n.º 21: 698, que define a superintendência da Administração Geral dos Serviços Hidráulicos e Eléctricos nas obras de abastecimento de águas e saneamento; foi orientada num sentido mais conforme com as exigências da técnica a execução da rêde telefónica nacional e foram remodelados, mais ou menos profundamente, quási todos os serviços de obras públicas.
+
+Importa por isso introduzir no decreto n.º 19: 880 as alterações correspondentes às novas funções do Conselho ; do mesmo passo aproveita-se também a oportunidade para aperfeiçoar êsse decreto, nomeadamente no sentido de obter uma maior especialização do Conselho.
+
+O diploma que o Govêrno vai publicar ficará constituindo a lei orgânica do Conselho Superior de Obras Públicas, em substituição do decreto n.º 19:880, evitando-se assim a dispersão de matéria legislativa respeitante à mesma organização.
+
+Nestes termos:,
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:|
+
+Reorganização do Conselho Superior de Obras Públicas
+
+CAPÍTULO I
+
+Fins e organização do Conselho
+
+Artigo 1.º O Conselho Superior de Obras Públicas é o organismo, de carácter técnico, destinado a coadjuvar o Govêrno na resolução dos problemas relativos a obras públicas, emitindo pareceres fundamentados sôbre todos os projectos ou assuntos que, por virtude da lei ou por determinação do Ministro das Obras Públicas e Comunicações, lhe sejam cometidos.
+
+Art. 2.º O Conselho Superior de Obras Públicas terá representação no Conselho Superior de Economia Nacional, criado pelo decreto n.º 13:457, de 13 de Abril de 1927, por cada uma das secções e sub-secções enumeradas no artigo seguinte.
+
+Art. 3.º O Conselho funciona em sessão plenária, por secções ou sub-secções, compreendendo:
+
+CENT NA UNA Reese PS secção — Estradas e caminhos de ferro. = a an "e secção — Portos.
+
+secção — Hidráulica fluvial e agrícola.
+
+secção — Urbanização e salubridade.
+
+1.º sub-secção — Urbanização.
+
+2.º sub-secção — Salubridade.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12490-1926-159369
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12490-1926-159369
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/22900/15511552.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 577e31e4f22370dc66cf1ebc8ce19a7dc2ec74f303dddd5ce6ecdaeb0d53396c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:44Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12490
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22900/15511552.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22900/15511552.pdf)
+
+Sendo urgente a ultimação dos processos existentes no Ministério da Marinha, respeitantes ao pagamento de despesas com a manutenção da ordem pública:
+
+Considorando que na tabela da despesa do Ministério da Marinha para o corrente ano econômico não foi inscrita verba alguma para esta despesa:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+E aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 100.000$ destinado a despesas resultantas da manutenção da ordem pública, devendo a referida importância constituir o capítulo 12.º da despesa extraordinária do orçameuto do Ministério da Marinha para o ano económico de 1926-1997, sob a seguinte rubrica: aDespesas com a manutenção da ordem pública».
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e exceução do presente decreto com fôrga de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 14 de Outubro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Muria de Bettencourt Rodrigues — Abilio Augusto Vuldês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+EESGDSSIDOCO COCO INSS cO GEO Seca MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

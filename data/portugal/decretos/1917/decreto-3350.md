@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3350-1917-497615
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3350-1917-497615
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15400/08000801.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7db2cacc09e3e91b866c0aca8b7850a9f54c4f1fa8ee1aa889749d640110d5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:56Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15400/08000801.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15400/08000801.pdf)
+
+Usando da faculdade conferida ao Ctovêrno pela lei n.º 491, de 12 de Março de 1916, e pars execução das leis n.º* 787, de 24 de Agosto, e 788-À, de 25 de Agosto do corrente ano:
+
+Hei por bem, sob proposta do Ministro da Marinha, e ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Aos auxiliares carpinteiros e auúxilinros serralheiros são aplicáveis as disposições dos artigos 6.º, 7.º é 10.º do decreto com fôrça de lei n.º 2:423, de 2 de Junho de 1916.
+
+Art. 2.º O tirocinio a que se refere o artigo 8.º do decreto com fôrça de lei n.º 2:423, de 2 de Junho de 1916, passa a ser regulado como segue:
+
+a) Para o secretariado naval e auxiliares de manobra — três meses no Departamento Marítimo do Centro;
+
+b) Para os auxiliares telegrafistas e auxiliares torpedeiros — três meses de tirocínio na Escola de Torpedos;
+
+c) Para os auxiliares maquinistas — três meses de tirocínio na Direcção das Construções Navais;
+
+d) Para os auxiliares de saúde naval — três meses de tirocínio na 4.º Repartição da Majoria General da Armada.
+
+§ único. O tirocínio a que se referem 'as alíneas 5) e c) pode ser feito nos navios da divisão naval de defesa e instrução, durante o estado de guerra.
+
+Art. 3.º Para os auxiliares carpinteiros o auxiliares serralheiros o tirocinio será de três meses, feito na Direcção das Construções Navais.
+
+Art. 4.º Aos oficiais inferiores do corpo de marinheiros, actualmente em tirocínio, e que tiverem já completado três meses, é o tirocínio dado por findo. '
+
+§ único. Aqueles que ainda não tiverem completado três meses de tirocinio devem ser mandados imediatamente completar o que lhes faltar para três meses na situação determinada no artigo 2.º
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham mea ea mma eae arte erre e re er e reto e mar antera entendido e façam executar. Paços do Governo da República, 8 de Setembro de 1917, — BeRNARDINO MA-CHADO -— Áfonso Costa — Artur R, de Almeida ttibeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos — José António Arantes Pedroso — Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

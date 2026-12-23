@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7062-1931-212396
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7062-1931-212396
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/07300/05190519.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6d4a26ccbba4bdbeb0274f569497d64f109b3e67bbce13d61b2d385cfba2a47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:29Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07300/05190519.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07300/05190519.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que o contra-torpedeiro Vouga passe ao estado de meio armamento com a seguinte lotação:
+
+Oficiais
+
+Capitão-tenente, encarregado do comando e
+
+Primeiro ou segundo tenente . +... ...
+
+Engenheiro maquinista, oficial subalterno. . o
+
+Brigada de marinheiros
+
+Primeiro sargento de manobra . ....
+
+Primeiro sargento enfermeiro. . +...
+
+Marinheiro sinaleiro. . +... ...
+
+Marinheiro de manobra .
+
+Grumetes de manobra. ..l. o... “a... .ã)J. a. pá fd fai fai pá fi tod O Despenseiro . . +... . .. o. o
+
+Primeiro cozinheiro . . ...
+
+Criado de câmara. , ....
+
+Brigada de artilheiros
+
+Primeiro sargento artilheiro . .....:
+
+Marinheiros artilheiros. . . . «cc. 0...
+
+Brigada de mecânicos
+
+Sargento ajudante condutor de máquinas. . .
+
+Primeiro ou segundo sargento artífice torpedeiro electricista ou sargento torpedeiro electricista +... cc...
+
+Marinheiros fogueiros . . . .
+
+Marinheiros torpedeiros . .. .a o .. ente Marinheiro telegrafista e. “a
+
+Grumetes fogueiros . . 17
+
+Total... (rec... 33 Paços do Govêrno da República, 28 de Março de 1981. —0 Ministro da Marinha, Luis António de Magalhães Correia. ,
+
+O nao emo A]

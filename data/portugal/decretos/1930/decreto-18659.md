@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18659-1930-224437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18659-1930-224437
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/17000/14611462.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2dad3b1045397256410d7f1e04fc333b12851686b2fd046ec6882c6569b861b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:12Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18659
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17000/14611462.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17000/14611462.pdf)
+
+Considerando que os povos que habitam entre a linha dos postos fiscais e a raia são em geral pobres e quando necessitam de géneros mais essenciais à sua alimentação são obrigados a percorrer por maus caminhos as distâncias, por vezes grandes, que os separam dos postos fiscais, a fim de se munirem de guias de circulação, que ainda mais oneram as suas subsistências com o preço do impresso e o respectivo sêlo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro das Finanças :
+
+Hei por bem decretar o seguinte:
+
+Artigo .1.º Na zona compreendida entre a linha dos postos fiscais e a da raia é abolida a guia de circulação para os géneros e até as quantidades abaixo designadas:
+
+Pão cozido, 5 quilogramas;
+
+Legumes, 5 quilogramas ;
+
+- Carnes frescas ou salgadas, 3 quilogramas ; ;
+
+Farinha, d quilogramas ;
+
+Arroz, 2 quilogramas ;
+
+Massa, 2 quilogramas ;
+
+Bacalhau, 2 quilogramas;
+
+Açúcar, 2 quilogramas ;
+
+Azeite, 3 litros;
+
+Queijo, 1 quilograma;
+
+Azeitonas, 3 quilogramas.
+
+Art. 2.º Fica revogada a legislação em contrário, O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Julho de 1930. — AntóxiOo Oscar DE Fragoso CaR-MONA — António de Oliveira Salazar.

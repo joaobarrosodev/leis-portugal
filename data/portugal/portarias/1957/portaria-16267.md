@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16267-1957-650924
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16267-1957-650924
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/09300/04530453.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:04:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d8ecd5bd0d375a8edb619e14a8fdb4f084e74defe6c98946516fcc792db07351
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:04:22Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16267
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09300/04530453.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09300/04530453.pdf)
+
+No intuito de fomentar e desenvolver a pesquisa de minérios radioactivos e afins nas províncias ultramarinas:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do Decreto de 20 de Setembro de 1906, que regula a pesquisa e lavra de minas no ultramar, e em harmonia com o disposto na base x1 da Lei Orgânica do Ultramar Português, que à pesquisa e a exploração dos minérios radioactivos a que se refere a Portaria n.º 13 337, de 23 de Outubro de 1950, e dos minérios nomeados afins por despachos de 4 de Junho de 1954 e 28 de Maio de 1956 de S. Ex.º o Presidente do Conselho, publicados no Diário do Governo n.º 123, de 1954, e 120, de 1956, respectivamente, sejam consideradas objecto de concessão especial outorgada ao abrigo do artigo 19.º do referido Decreto de 20 de Setembro de 1906 ou sob contrato precedido de diploma e obedecendo aos seguintes princípios:
+
+1.º A prioridade, em igualdade de condições, pertence aos contraentes actuais de concessões especiais que envolvam mais de um minério. 2.º Os planos de trabalho e a fiscalização ficam sujeitos às instruções da Junta de Emergia Nuclear.
+
+3.º À completa pesquisa das áreas concedidas deve ser feita em prazo determinado.
+
+4.º À exportação fica limitada às quantidades bastantes para pagamento das despesas de pesquisa, amortização do capital e garantia de juro a fixar.
+
+5.º À prioridade de compra pertence sempre ao Estado.
+
+Ministério do Ultramar, 238 de Abril de 1957. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura...
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas. — R. Ventura.

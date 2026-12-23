@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42219-1959-585656
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42219-1959-585656
+  content_url: https://files.diariodarepublica.pt/1s/1959/04/08700/04190420.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 530b20ef152dfb35e29012eee1e69ae6bd6668ba865613f09fb5cb6d7bebdb3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:02Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42219
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08700/04190420.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08700/04190420.pdf)
+
+Havendo necessidade urgente de adquirir o imóvel contíguo ao da Embaixada de Portugal em Paris, a fim de nele se instalarem alguns serviços da mesma Embaixada; :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério dos Negócios Estrangeiros, um crédito especial da quantia de 5:400.000$$, devendo a mesma Importância constituir a alínea a) «Embaixada em Paris» do n.º 3) «Imóveis» do artigo 27.º « Aquisições de utilização permanente», divisão «Serviços externos da Direcção-Geral», do capítulo 3.º «Direcção-Geral dos Negócios Políticos e da Administração Interna».
+
+Art. 2.º Como compensação do crédito designado no artigo anterior são efectuadas as seguintes alterações ao Orçamento Geral do Estado em execução, representativas de redução em verbas de despesa:
+
+Ministério das Finanças
+
+Capítulo 1.º, artigo 8.º, n.º DD . 1.1.1.1... ” 2:600.000$00
+
+Ministério dos Negócios
+
+Estrangeiros
+
+Capítulo 2.º, artigo 11.º, n.º 4) 10... 12 120. o. 2:800.000$00
+
+. 2 35 :400.000$00 Art. 3.º São aplicáveis às despesas resultantes desta aquisição as disposições do Decreto-Lei n.º 32 281, de - 21 de Setembro de 1942.
+
+Art. 4.º Este diploma entra imediatamente em vigor. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Abril de 1959. — AmérICO Deus RopriIGUES THOMAZ — Ántónio de Oliveira Salazar — Pedro Thevtónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — IHenrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

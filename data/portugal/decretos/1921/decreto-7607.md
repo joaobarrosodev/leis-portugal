@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7607-1921-511833
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7607-1921-511833
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/14800/09830984.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:53:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09071201a8abdf67d22ff2943f05163cc7745ee51377cc4e4d4449428f01e8b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:53:56Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7607
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14800/09830984.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14800/09830984.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no ne 3.º do artigo 34.º da 3.º das cartas de lei de 9 de Setembro de 1908 e de harmonia com o & único do artigo 4.º da lei de 29 de Abril de 1913:
+
+Hei por bem, tendo ouvido ó Conselho de Ministros, decretar o seguinte: '
+
+- FÉ aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 9:466.886$20 a fim de reforçar nos quantitativos de 191.808$46 e 9:275.077$14 as verbas de 142.997$43 e 4:599.975$ inscritas no capitulo 1.º, artigo 4.º da proposta orçamental dêste Ministório para o ano. económico de 1920-1921 sob as rubricas: «Importância correspondente a 100 por cento dos encargos do empréstimo de 44/» por cento-realizado por contrato de 30 de Agosto de 1912 para construção do Caminho de Ferro do Vale do Sado, em execução das leis de 27 de Ontubro de 1909 e 11 de Julho de 1912», e «Importância correspondente a 100 por cento dos encargos da dívida externa 1.º, 2.º 6 3.º séries, conversão de 1902».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças é os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 22 de Julho de 1921. — António José DE AL-MEIDA — Tomé José de Barros Queiroz — Abel Hipólito — José do Vale de Matos Cid — Alberto Carlos da Silveira — Ricardo Pais Gomes — Jodo Carlos de Melo Barveto — António Joaquim Granjo — Celestino Germano Pais de Almeida — António Ginestal Machado — Júlio Ernesto de Lima Duque — Manuel de Sousa da Câmara.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Instituto Superior Técnico
+
+Por ter saido com inexactidões, novamente se publica o se-

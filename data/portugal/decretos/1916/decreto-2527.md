@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2527-1916-270592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2527-1916-270592
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/14700/07290729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f6ea12b79e6c05fa4eb955441ce2e6312ed1a2c0abb03db49878d232da422f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:34Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2527
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14700/07290729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14700/07290729.pdf)
+
+Tendo em vista o disposto no artigo 2.º da lei n.º 545, de 20 de Maio do ano corrente; e
+
+Usando das faculdades conferidas ao Poder Executivo pela lei n.º 491, de 12 de Março do mesmo ano:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, e sob proposta do Ministro do Trabalho e Previdência Social, decretar o seguinte:
+
+Artigo 1.º Aos membros das Comissões de Censura da Correspondência Postal, que não sejam funcionários públicos, será abonada uma gratificação mensal de 608.
+
+Art. 2.º Os fancionários públicos que pertençam a alguma das comissões a que se refere êste decreto perceberão, alêm dos vencimentos de categoria e de exercício ou soldos e gratificações de exercício que lhes pertencam, pelos seus cargos, a gratificação mensal de 304.
+
+Art. 3.º As gratificações especiais fixadas neste decreto são isentas de qualquer dedução ou encargo.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+Os Ministros das Finanças, da Guerra, dos Estrangeiros o do Trabalho e Previdência Social assim o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Julho de 1916. — BeRNARDINO MA-CHADO — Antônio José de Almeida — José Mendes Ribeiro Norton de Matos — António Maria dà Silva.
+
+. «eo 0 e —

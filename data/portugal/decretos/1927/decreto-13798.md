@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13798-1927-689072
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13798-1927-689072
+  content_url: https://files.diariodarepublica.pt/1s/1927/06/12800/10271027.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:35:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0e9936ded141f1eea147c9b4e0de4e9bdcdaf0692402268f984f7f92ea43f92b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:35:02Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13798
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/12800/10271027.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/12800/10271027.pdf)
+
+Convindo dar à obra de assistência pública, que ao Govêrno tem merecido desvelado interêsse e especial “cuidado, toda a protecção, desenvolvimento e expansão indispensáveis para que possa atingir o máximo dos fins eminentemente altruistas a humanitários a que é destinada;
+
+Atendendo ao pedido da comissão municipal de assistência do concelho de Sintra, instantemeute secundado pela respectiva Câmara Municipal, comissão de turismo e associações de beneficência locais;
+
+Tendo a pretensão sido examinada pelo conselho de administração do Instituto de Seguros Sociais Obrigatória e de Previdência Geral, que foi favorável ao seu deferimento ;
+
+Usando da faculdade que me confere q n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 19:26, sob proposta do Ministro das Finanças :
+
+Hei por bem decretar o seguinte :
+
+Artigo 1.º São cedidos à comissão municipal de assistência do concelho de Sintra, para instalação de serviços de assistência e designadamente de um semi internato para escola de trabalhadores agricolas e jardineiros, um asilo para inválidos velhos e outro para infância desvalida, a quinta de D. Denis, situada em S. Pedro de Penaferrim, com todas as suas dependências e « casa de habitação e respectivo recheio, exceptuando dêste a parte «que fôr separada pela Direcção Geral da Fazenda Pública para outro e conveniente destino.
+
+Art. 2.º Esta cedência é a titulo precário e não podem os bens cedidos ter aplicação diferente daquela.
+
+§ único. À inobservância deste preceito importa o regresso imediato dos bens à Fuzenda Nacional, regresso que também terá lugar se no prazo de dois anos a comissão de assistência não der cumprimento ao disposto neste decreto.
+
+Art. 8.º Éste decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Goyêrno da República, 21 de Junho de 1927. — AntÓxIO Óscar DE FRAGOSO (CARMONA — João José Sinel de Cordes.
+
+rt Dprememrans

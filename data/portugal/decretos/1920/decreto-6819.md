@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6819-1920-346915
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6819-1920-346915
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/15200/09590959.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ad09cd149a4a515b6c92eddeb84237faadd00707cefd14a4899795166a770bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:51Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15200/09590959.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15200/09590959.pdf)
+
+Atendendo ao .que. representou: a Companhia de Mocambique, e tendo ouvido o Conselho Colonial;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º. 891, de 22. de Setembro de 1919:
+
+Hei por bem, nos térmos do § 4.º do artigo 6.º do decreto: com fôrça de lei de 17 de Maio de 1897. decretarro seguinte ;
+
+Artigo 1.º É. pôsto: em vigor na Circunscrição de Sofala, da Companhia de Moçambique, o regulamento da. guarda: civil: da Beira, aprovado. por decreto: de: 30" db Novembro: de 1905, com as alterações: constuntês; dos: decretos: de28 dê! Outubro. de,1910, de 26 de Novembro de 1914-e de 15 de Junho de 1915.
+
+Art. 2.º As atribuições que pelo regulamento acima referido são conferidas ao comissário-chefe, entender-se hão como pertencendo ao chefe de Circunscrição.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias o faça publicar. Paços do Govêrno da República, 9 de Agosto de 1920. — AnTÓNIO José DE ALMEIDA — Manuel Ferreira da Rocha.
+
+CDGDGDIECLTCS GDS CO

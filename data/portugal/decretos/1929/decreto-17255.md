@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17255-1929-293299
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17255-1929-293299
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19200/18801880.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9334f6819a2a793bf107eba93c554a055a5202eb3657871551464b105f704d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:12Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19200/18801880.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19200/18801880.pdf)
+
+“Usando da faculdade que me confere o n,º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928: hei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo de 1896, aprovar o quadro do pessoal “da Santa Casa da Misericórda de Caminha e bem assim os respectivos vencimentos anuais, o “qual fica constituído da maneira seguinte:
+
+I médico ...cccctccnesro 600500 1 enfermeira. +. cc... Rr 960500 1 contínuo, ajudante do enfermeiro . 1,2005800
+
+. Assalariados
+
+1 barbeiro. ...ccccc... 36500 1 cozinheiro. :.cccsrccc.. 540500 1 servente. cics. 180500 O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Agosto de 1929. — AnTÓxIO Óscar DE FRAGoso CARMONA — Artur Ivens Ferraz,

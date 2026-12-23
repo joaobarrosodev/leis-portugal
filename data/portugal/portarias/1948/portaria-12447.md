@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12447-1948-386391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12447-1948-386391
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/14000/05220522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a218b98ee3204a2509d8d7ce01516063c6b9963b1573f4e178d01d471a8d8bbc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:46Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12447
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14000/05220522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14000/05220522.pdf)
+
+Sendo de manifesta conveniência generalizar aos automóveis pesados de passageiros empregados em carreiras de serviço público algumas disposições de segurança já em vigor para os automóveis ligeiros de aluguer para passageiros: manda o Governo da República Portuguesa, pelo Ministro das Comunicações, o seguinte:
+
+É obrigatória a utilização de vidros inquebráveis ou inestilhaçáveis em todos os automóveis pesados de passageiros a incorporar em carreiras de serviço público, quer inicialmente, quer por transferência de propriedade.
+
+Ministério das Comunicações, 18 de Junho de 1948. — O Ministro das Comunicações, Manuel Comes de Araújo.

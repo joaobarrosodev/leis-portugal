@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11107-1925-214008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11107-1925-214008
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/20900/12431244.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 28e5a0271758c99ecaa09888ddb78f31522ad0d20ce6d359a84e3a14752b7a6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:59Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/20900/12431244.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/20900/12431244.pdf)
+
+Com fundamento no & 4.º do artigo 59.º do decreto n.º: 7:027, de 15 de Outubro de 1920, que preceitua sôbre a colocação do pessoal do extinto Ministério dos Abastecimentos e Transportes ; .
+
+Sob proposta dos Ministros das Finanças e da Instrução Pública: ' ,
+
+Hei por bem decretar, tendo ouvido o Conselho de Ministros, sejam transferidas dos capítulos 8.º e 22.º e artigos 31.0 o 94.º da proposta orçamental do Ministério das Finanças, em vigor no actual ano económico, respectivamente as quantias de 1.100$ e 6.006$, correspondentos ao vencimento de um terceiro oficial que pertencou ao quadro especial do referido Ministério, que, por virtudo do decreto de 10 de Julho de 1925, foi transforido para o Ministério da Instrução Pública, devendo aquelas importâncias ser deséritas no orçamento da despesa dêste Ministério proposto para o ano econômico de 1935-1926 nos termos seguintes:
+
+Despesa órdinária
+
+CAPÍTULO 5.º
+
+Instrução Universitária
+
+Artigo 36.º
+
+Pessoal em disponibilidade e em serviço:
+
+Instituto Central de Higiene:
+
+Um terceiro oficial:
+
+Vencimento a 6008 (onze meses) +. . cc.» ++ 550800 Complemento do vencimento a 6008 (onze meses) 550600 ,
+
+Despesa extraordinária
+
+CAPÍTULO 10.º
+
+- Artigo T7.º
+
+Melhorias de vencimentos ao pessoal do Ministério e suas dependências:
+
+Um terceiro oficial a 5465 (onze meses) . « e» «++ 6006500
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da Repúe blica, 29 de Setembro de 1925. MAanuEL TEIXEIRA Go-. MES — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — António Alberto Torres Garcia — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Sima — Vasco Borges Nuno Simões — João José da Conceição Camoesas — Francisco Alberto da Costa Cabral -— Manuel Gaspar de Lemos.

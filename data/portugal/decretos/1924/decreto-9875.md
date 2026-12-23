@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9875-1924-543361
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9875-1924-543361
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14300/09070907.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d60d4d5cfe11557fa6dddd6fa06006725b23b93821a48c37833cd4601bf7ad73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:14Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9875
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14300/09070907.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14300/09070907.pdf)
+
+Regulando o artigo 10.º da lei n.º 1:581 apenas pelo que diz respeito à polícia de Lisboa a distribuição dos emolumentos policiais a que se refere-.o n.º 9.º da mesma lei, e sendo necessário, de harmonia com o disposto no § único do referido artigo 10.º, regular à sua distribuição quanto às polícias do Pôrto e dos restantes distritos do país; =
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, nos termos do referido § único do artigo 10.º da lei n.º 1:581,de 11 de Abril último, deeretar o seguinte:
+
+Artigo 1.º Os emolumentos policiais a que se refere o artigo 9.º da mencionada lei n.º 1:581, fora de Lisboa e Pôrto, serão assim divididos: 80 por cento para o Estado, pagos por meio de estampilha fiscal, e os restantes 20 por cento, pagos em moeda corrente, revertendo para os respectivos funcionários policiais na seguinte proporção :
+
+a) Comissários, inspectores ou subinspectores . +... cc... 50 por cento b) Chefes de secretaria . . . ... 15 por cento c) À dividir pelos restantes funcionários, agentes ou praças da secretaria, em partes iguais. .. 35 por cento Art. 2.º Os emolumentos da polícia do Pôrto serão divididos pelos funcionários das respectivas polícias nas mesmas proporções estabelecidas para a polícia de Lisboa no artigo 10.º da dita lei n.º 1:581.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Junho de 1924. — ManvEL TeixEIRA GoMEs — Alfredo Ernesto de Sá Cardoso. —

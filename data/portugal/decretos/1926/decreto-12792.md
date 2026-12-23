@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12792-1926-143159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12792-1926-143159
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/27500/21552155.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38cfb29b71218e9794eb9ce9c81f6597deee125f5009e582705d7486a736d335
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:11Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27500/21552155.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/27500/21552155.pdf)
+
+* A carestia da mão de obra tanto europeia como indfgena na colónia de Moçambique ao sul do Save, que de há muito vem impedindo o desenvolvimento agricola daquela parte da colónia, começa já à& ameaçar o que em matéria de agricultura ali se deve às iniciativas partienlares.
+
+Na impossibilidade de modificar de momento êsse estado de cousas, que só a alteração das condições económicas com o decorrer do tempo pode vir a resolver, o Govêrno reconhece a obrigação de, pelos meios ao seu alcance, acudir à agricultura.
+
+Ésses meios devem ser estudados na própria colónia. Um há, porém, o da redução e até abolição, em certos casos, de taxas do imposto da contribuição predial, cnja resolução o governador da colónia de Moçambique transferiu para o Govêrno da metrópole.
+
+Urgo pô-lo em execução; e assim:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Nos territórios da colónia de Moçambique directamente administrados pelo Estado são isentas de contribuição predial as áreas cobertas por constrvções de alvenaria que façam parte de explorações agrícolas oú industriais situadas fora das povoações e dos seus subúrbios.
+
+Art. 2.º São também nos mesmos territórios reduzidas à têrça parte as taxas de contribuição predial estabelecidas na tabela B do regulamento da contribuição predial, de 14 de Agosto de 1895, para os terrenos de 2.º classe que nos termos da legislação que fôr vigente se devem considerar aproveitados e cujas culturas ou plantações permanentes cubram pelo menos 20 por cento da sua área.
+
+§ 1.º As áreas mantidas em cultura intensiva, regularmente irrigada, serão consideradas como aumento do quíntuplo para o efeito dêste artigo.
+
+§ 2.º No caso de a parte aproveitada do terreno ser inferior à proporção estabelecida neste artigo, será isenta da contribuição predial a área que segundo a mesma proporção corresponder à parte agriculturada, se não tôr inferior a 10 por cento da área total.
+
+Art. 3.º O benefício concedido aos proprietários pelo presente decreto é extensivo às contribuições a cobrar no ano económico corrente.,
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem. o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+' Para ser publicado no «Boletim Oficialv da colónia de Moçambique.
+
+Dado nos Paços do Govêrno da República, em 9 de Dezembro de 1926.— ANTONIO ÓscaR DE FraGOSO CAR-MONA — José Ribeiro Custanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teieira — João Belo— José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

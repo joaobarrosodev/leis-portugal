@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/790-1916-258762
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/790-1916-258762
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15a8bc7fed9ea47eb815eaf231d191af71f10e8b07b778b98788c3e4cd76e695
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:56Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 790
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf)
+
+Atendendo ao que apresentaram as irmandades do Santíssimo Sacramento, S. Tiago e Senhora do Rosário, todas da freguesia de Eiras, concelho de Coimbra, pedindo autorização para levantar dos seus capitais 5003 a primeira, 508 a segunda e 1003 a terceira, a fim de com o total procederem a obras de reparação & conservação na igreja paroquial da freguesia;
+
+Vistas as informações oficiais e o voto favorável das respectivas assembleas gerais dos irmãos:
+
+Manda o Govêrno da República Portuguesa, pelo Mi-Distro do Interior, que seja concedida a autorização solicitada, para os fins designados, devendo as referidas corporações repor em caixa, pelo têrço das suas receitas consignadas ao culto, as ditas importâncias, respeetivamente, a primeira em trinta e cinco anos, a segunda em vinte é a terceira em vinte e cinco.
+
+Paços do Gorêrno da República, 3 de Outubro de 1916. —O Ministro do Interior, Brás Mousinho de Albuquerque. so

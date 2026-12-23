@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1197-1918-240397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1197-1918-240397
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f015e75fd4d40ae9e4a0b4a12970fc088215f60e4c556b6cd7b7329b8136c38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:20Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1197
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf)
+
+Convindo esclarecer dúvidas que se têm suscitado ná interpretação do disposto no § 5.º do artigo 8.º do decreto de 24 de Dezembro de 1902, sôbre o pagamento do imposto de mercês ultramarinas, devido pelos oficiais militares em exercício de cargos civis nas colónias, de modo a tornar equitativa a tributação dêste imposto :
+
+manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, declarar que os oficiais, quer do serviço activo quer reformados, de qualquer graduação e proveniência, que desempenhem nas colónias cargos civis, ficam sujeitos ao pagamento do imposto de mercês ultramarinas, nos termos seguintes:
+
+1.º Quando aufiram o vencimento de exereício ou gratificações do cargo civil cumulativamente com todos os vencimentos militares (sôldo, gratificação, subvenção e respectivas percentagens), o imposto de mercês ultramarinas recairá sôbre a totalidade dos referidos proventos do cargo civil;
+
+2.º Quando haja acumulação sómente do sôldo da patente ou pensão de reforma com o vencimento de exercício ou gratificações do cargo eivil o imposto incidirá sôbro a diferença, se a houver, entre os proventos do cargo civil e o sôldo da patente ou pensão de reforma, e não haverá lugar ao pagamento “o imposto se a remuneração do cargo civil fôr inferior ao vencimento militar;
+
+3.º Quando, porêm, os mesmos oficiais desempenhem
+
+ETA DID DS E TRL DU IAS PPS A Ar ira cargos civis sem acumulação dos respectivos vencimentos e percebam sômente as do cargo civil, recalrá o imposto sôbre a diferença entre o sôldo correspondente às suas patentes e o vencimento de categoria do emprêgo civil ou vencimento de exercício e gratificações.
+
+Paços do Govêrno da República, 3 de Janeiro de 1918. — O Ministro das Colónias, João Tamagnini de Sousa Barbosa,

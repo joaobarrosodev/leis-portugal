@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29224-1938-349952
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29224-1938-349952
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28300/15841585.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:01:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d49ac901a0290771524f5ace7ffc27c1d694a1edb76aea5a7d898f0680e23a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,62 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:01:39Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28300/15841585.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28300/15841585.pdf)
+
+A grande obra de restabelecimento, ampliação e manutenção da rêde de estradas nacional, que tem sido realizada com à continuídade indispensável ao equilíbrio e desenvolvimento de economia que serve, é completada agora com o melhoramento dos percursos turísticos que maior interêsse ofereçam sob o ponto de vista paísagístico, histórico, artístico ou climático.
+
+Dota o Govêrno com 15:000 contos a execução dos respectivos trabalhos, os quais compreendem, de uma parte, a construção de novos troços e a reparação e adaptação de outros, pertencentes às estradas nacionais, e, de outra parte, a classificação como estradas nacionais de algumas estradas municipais, assumindo assim o Estado o encargo do sou melhoramento e conservação futura. |
+
+A Junta Autônoma de Estradas é confiado o estudo e execução dêstes importantes trabalhos, por forma a estarem concluídos em 1940.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Grovêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida à Junta Autónoma de Estradas uma dotação extraordinária de 15:000 contos, sendo 5:000 contos destinados a intensificação do trabalho de arranjo, embelezamento e beneficiação das estradas que constituem os percursos de turismo constantes do mapa que em complemento do presente decreto-lei será publicado no Diúrio do Govêrno, assinado pelo Ministro das Obras Públicas e Comunicações, e os restantes 10:000 contos para a construção e adaptação das estradas de turismo incluídas na relação a publicar de igual modo, as quais passam a ser consideradas nacionais, com a classificação na mesma indicada.
+
+Art. 2.º Para os efeitos do artigo anterior é aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial de 5:000 contos, a inscrever no actual orçamento do segundo dos referidos Ministérios, com a seguinte classificação:
+
+CAPÍTULO 20º
+
+Junta Autónoma de Estradas
+
+Artigo 173.º — Construção, reparação e conservação de estradas:
+
+Para intensificação dos serviços de conservação de peroursos de turismo e para construção e reparação de estradas de turismo. . . 8:000.000$00
+
+To ENO a a a aa a ———
+
+Art. 3.º É inscrita no capítulo 9.º, artigo 241.º-A, do orçamento das receitas para o actual ano económico, sob a rubrica «Parte do saldo de contas de anos económicos findos a aplicar à dotação extraordinária concedida à Junta Autónoma de Estradas para intensificação dos serviços de conservação de percursos de turismo e para construção e reparação de estradas de turismo», a quantia de 5:000.000$.
+
+Art. 4.º No ano económico de 1939 e nas correspondentes rubricas dos orçamentos da despesa do Ministério das Obras Públicas e Comunicações e da receita do Estado serio inscritos os restantes 10:000.000$.
+
+Art. 5.º As câmaras municipais entregarão à Junta Autónoma de Estradas os troços das estradas municipais já construídas que tenham de ser integrados nas estradas de turismo a que se refere o artigo 1.º
+
+Art. 6.º À Junta Autónoma de Estradas é permitido adoptar na construção e adaptação das estradas à que se refere o artigo 1.º as características que julgue mais convenientes à sua função.
+
+Art. 7.º O Ministro das Obras Públicas e Comunicações poderá dispensar quaisquer formalidades legais ou regulamentares, a fim de se cumprir a indispensável celeridade na construção das referidas estradas.
+
+Art. 8.º Os trabalhos à que se refere o presente decreto devem estar completados em 1940,
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Dezembro de 1938. — AnTóxNIO Óscar DE FraGOSO CARMONA — ÁAntónio de Oliveira Salazar — Mário País de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+— DCE
+
+Administração Gera! dos Correios, Telégrafos e Telefones

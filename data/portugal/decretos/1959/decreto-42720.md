@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42720-1959-442545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42720-1959-442545
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/28400/19261926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4fa48f0715a120ff7a6906502eca288bd796a30a2fc57f1b8d95a02cf6198bc7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:05Z'
+  checked_at: '2026-12-23T14:49:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42720
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28400/19261926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28400/19261926.pdf)
+
+Convindo facilitar a importação no Estado da Índia de acumuladores e pilhas eléctricas de origem nacional; ' Reconhecendo-se a conveniência de dar às indústrias, designadamente às dos adubos azotados, que utilizam combustíveis sólidos ou líquidos conjuntamente como matéria-prima e como combustível para produção de energia condições que lhes permitam produzir aos preços da concorrência internacional;
+
+Tornando-se necessário introduzir algumas alterações nos textos das pautas de importação em vigor nas províncias de Angola e de Moçambique;
+
+* Quvido o Conselho Ultramarino ;.
+
+Usando da faculdade conferida pelo n.º 3.º do ar. tigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É isenta de direitos e de outras imposições a cobrar no despacho aduaneiro, com excepção do imposto do selo, a importação, no Estado da Índia, de acumuladores eléctricos e de pilhas eléctricas de origem nacional.
+
+Art. 2.º Pode o Ministro do Ultramar, ouvido o governador e mediante parecer do Conselho Ultramarino, conceder isenção de direitos e mais imposições a cobrar no despacho aduaneiro, com excepção do imposto do selo, na importação de combustíveis sólidos ou líquidos por empresas que os consumam em instalações industriais, como matéria-prima ou como combustível, sempre que o seu consumo específico seja tão elevado que influa fundamentalmente no custo dos produtos fabri-cados, mas apenas nos casos em que tais combustíveis não possam ser obtidos na província nas quantidades necessárias ou em boas condições de preço e qualidade.
+
+§ 1.º A isenção referida no corpo do artigo será concedida para a importação a realizar dentro do prazo fixado no respectivo despacho ministerial, no qual deverão ser determinadas as quantidades dos combustíveis abrangidos pela isenção.
+
+§ 2.º Ficam afitorizadas as empresas produtoras de combustíveis sólidos ou líquidos a fornecer directamente às empresas industriais a que tenha sido concedido o benefício previsto no corpo do artigo os produtos similares provenientes das suas explorações ou refinarias, ficando revogada, para estes casos, a exclusão imposta no artigo 2.º do Decreto n.º 41 295, de 25 de Setembro de 1957.
+
+Art. 3.º É inserida nos textos das pautas de importação em vigor nas províncias de Angola e de Moçambique a seguinte nota (b) ao artigo 798, passando a actual nota (b) ao artigo 804 a ser a nota (c):
+
+(b) Não inclui as lâmpadas.
+
+Art. 4.º No texto da pauta de importação vigente na província de Angola é inserida a nota (b) ao artigo 817, com a redacção seguinte:
+
+(b) Quando importados por industriais de pesca são cativos dos direitos fixados no artigo 842 para a pauta preferencial, quando de origem metropolitana, sendo-lhes extensivas, na parte aplicável, as disposições dos artigos 15.º a 20.º do Decreto n.º 41 024, de 28 de Fevereiro de 1957. .
+
+§ único. A disposição do corpo do artigo é aplicável aos bilhetes de despacho que se encontrem pendentes de liquidação e pagamento.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Dezembro de 1959. — Américo Deus Roprigues THomaz — Antómio de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas, excepto Macau. — Vasco Lopes Alves.

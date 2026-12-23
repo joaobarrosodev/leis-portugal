@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4945-1927-691613
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4945-1927-691613
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/15100/13801381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75a4241743e9633444fd8071269419bc869a71a176fc4e54c6f4317e83f0cf06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:47Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15100/13801381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15100/13801381.pdf)
+
+À corporação encarregada de promover e sustentar o culto católico na freguesia de Alcochete, concelho do mesmo nome, pedin nos termos e para os fins dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, a entrega em uso e administração de vários bens destinados a êsse culto.
+
+Ouvida sôbre o pedido a Comissão Jurisdicional dos Bens Cultuais foi esta de parecer favorável quanto a parte do pedido.
+
+Assim:
+
+4 Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida corporação sejam cedidos em nso e administração, nos termos, para os fins e efoitos dos artigos 10.º e 11.º do decroto n.º 11:887, os bons segnintos:
+
+A igreja paroquial da freguesia de Alcochete, suas alfaias e paramentos, que constam arrolados oficialmente ; a capela de Nossa Senhora da Conceição de Matos, terrenos anexos o bem assim os paramentos e alfaias nela existentes, e quo também estão oficialmente arrolados.
+
+A ocntrega dêsses bens será feita pela junta de fregresia com a assistência do administrador do concelho e um delegado da Comissão Administrativa dos Bens Cultuais, observando-se rigorosamente o disposto na portaria n.º 1:244, do 4 do Março de 1918, devendo a cessionária tomar 0 encargo das dospesas de reparação, consorvação e seguro dos bens cedidos.
+
+Esta cedência cadacará desde que se dêem quaisquer das hipóteses do § 2.º do artigo 11.º e do artigo 13.º do citado decreto n.º 11:887.
+
+Paços do Gorêrno da República, 11 de Julho de 1927. — O Ministro da Jastiça o dos Cultos, Manuel Rodriques Júnior.

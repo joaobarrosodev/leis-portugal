@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23698-1934-672648
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23698-1934-672648
+  content_url: https://files.diariodarepublica.pt/1s/1934/03/06900/03760376.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:13:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b061ac19a261c6bd19edb65d7393018a8ec33228c6645108f2da53ca95a73c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:13:30Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06900/03760376.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06900/03760376.pdf)
+
+Em execução do determinado no artigo 3.º do decretolei n.º 23:454, de 12 de Janeiro de 1934, o de harmonia com o estabelecido no & único do artigo 19.º do decreto lei n.º 18:527, de 28 de Junho de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É fixado em 212 o número. de oficiais do quadro da Direcção Geral da Contabilidade Pública, assim dividido por categorias:
+
+48 primeiros oficiais;
+
+72 segundos oficiais;
+
+92 terceiros oficiais.
+
+Art. 2.º No artigo 165.º do orçamento do Ministério das Finanças em vigor no ano económico de 1933-1934, «Remunerações certas ao pessoal em exercício da Direcção Geral da Contabilidade Pública», é transferida a quantia de 36.472$50, do n.º 3) «Pessoal contratado», para o n.º 1) «Pessoal dos quadros aprovados por lei».
+
+Publique-se e cumpra-se como néle se contém.
+
+Paços do Govêrno da República, 24 de Março de 1934. — AxtTóxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar.
+
+mm sets a mo e ce
+
+GOO CX CEE OCT DTD VET TESTES

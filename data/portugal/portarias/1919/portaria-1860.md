@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1860-1919-367016
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1860-1919-367016
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/12400/16691670.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dba571651446544fee9cf7bd7a930cabf8461bb73f69c3c0cd7ef9810f928d22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:46Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12400/16691670.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12400/16691670.pdf)
+
+Tendo a Companhia da Roça Sandade, sociedade anónima de responsabilidade limitada, com sede em Lisboa, pedido autorização para emitir 3:700 obrigações no valor nominal de 1008 cada uma, e do juro de 6 por cento, pagos semestralmente em 2 de Janeiro e 1 de Julho de cada ano e amortizáveis ao par em trinta anos por sorteios semestrais realizados nos mesmos meses é dias, com faculdade de antecipar, parcial ou totalmente, o resgate da emissão ; . .
+
+Tendo sido apresentados pela requerente os documentos exigidos pelo § 1.º do artigo 7.º do regulamento da | lei do 3 de Abril de 1896, aprovado por decreto de 21 de Agosto do mesmo ano, é justificada a forma porque foi dado cumprimento à alínea c) do mesmo parágrato ;
+
+Vistas as disposições da mesma lei é do mesmo regulamento :
+
+Concede o Govêrno da República Portuguesa à Com-
+
+110 0 panhia da Roça Saúdade, sociedade anónima de responsabilidado limitada, com sede em Lisboa, autorização para emitir 3:700 obrigações de valor nominal de 1004, do juro" anual de G por cento, pago semestralmente em 2 de Janeiro e 1 de Julho de cada ano e amortizáveis ao par em trinta anos, por sorteios semestrais realizados nos mesmos meses e dias, com faculdade do anteeipar, parcial ou totalmento, o resgate da emissão.
+
+Esta autorização é dada nas seguintes condições: 1.º Que da emissão nenhuma responsabilidade, de qualquer naturoza ou ospécie, resultará para o Estado.
+
+- 2.º Que a emissão só poderá realizar-se depois de dar entrada na Repartição do Comércio o documento comrovativo de ter sido feito o competente registo no Tribumal do Comércio, como dispõe o n.º 6.º do artigo 49.º do Código Comêrcial.
+
+3.º Que, nos tormos da lei de 29 de Julho de 1889, a sociedado ficará obrigada ao pagamento do impesto do rendimento de todas as obrigações que criar o emitir, pagamonto a que não poderá, por motivo algum, eximir-se.
+
+Paços do Govêrno da Ropública, 27 de Junho de 1919. O Ministro do Coômércio e Comunicações, Júlio do Patrocínio Martins.
+
+me e TT
+
+Exploração do Pôrto de Lisboa

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7720-1933-325302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7720-1933-325302
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/26900/20452046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2844e75c7f8648945b546633d9123b3cc1266ee0bc9ed0faf767e29111fe7a3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:38Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7720
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26900/20452046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/26900/20452046.pdf)
+
+Atendendo a que na reiúnião de 10 de Outubro de 1932 do Committee on the International Code of Signals da International Radiotelegraph Conference, Madrid, 1932 foi considerado essencial no esquema do novo Código de Sinais que os sinais visuais sejam iguais aos sinais radiotelegráficos ;
+
+Atendendo ainda à comunicação que sôbre o assunto foi feita pelo Govêrno Inglês aos países que tomaram parte naquela conferência ;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha: “ a) Que os novos sinais visuais dos navios de comércio sejam iguais aos radiotelegráficos e que no caso de não haver telegrafia sem fios seja o sinal visual tirado da mesma forma da série rádio;
+
+b) Que a partir de 1 de Janeiro de 1934 os actuais navios de comércio providos de telegrafia sem fios usem como sinal visual o sinal radiotelegráfico respectivo;
+
+c) Que as capitanias dos portos alterem gratuitamente os papéis de bordo dos navios referidos na alinea d), riscando o sinal visual primitivo e inserindo outro, igual ao radiotelegráfico, seguido destas palavras:
+
+“Sinal visual e radiotelegráfico a partir de 1 de Janeiro de 1934;
+
+d) Que nos barcos sem telegrafia sem fios presentemente em serviço se faça modificação do actual sinal visual inserto nos papéis de bordo para o sinal tirado da série rádio, a fornecer à Direcção da Marinha Mer. cante pela Direcção dos Serviços de Electricidade e Comunicações ;
+
+e) Que esta última modificação seja também feita gratuitamente pelas capitanias dos portos.
+
+Ministério da Marinha, 24 de Novembro de 1933.— O Ministro da Marinha, Aníbal de Mesquita Guimardis.

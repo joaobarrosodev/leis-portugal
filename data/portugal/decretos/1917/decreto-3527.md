@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3527-1917-495906
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3527-1917-495906
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/19300/11041104.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87cf76dc542f4336e44b5d67b68366a0fea8d9f3c650d7341d5b98abcc1724e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:40Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3527
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19300/11041104.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19300/11041104.pdf)
+
+Sendo antiquada a actual legislação sôbre contribuição predial na província de Angola, e convindo adoptar para o lançamento e cobrança de contribuição predial rústica um sistema que, assegurando & sua. rápida pereépção, seja ao mesmo tempo cômodo para o contribuinte e produtivo para o erário da colónia:
+
+Tendo onvido o Conselho de Ministros ; e
+
+Usando da faculdade conferida ao Govérno pelo, artigo 87.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º A contribulção predial criada pelos decretos de 29 de Dezembro de 1852 e 20 de Outubro de 1880 será cobrada, na província de Angola: a urbana por avaliação e lançamento directo, e a rústica indirectamente, nas alfândegas, por meio dum imposto sôbre a exportação.
+
+Art. 2.º A contribuição predial urbana será de 10 por cento sôbre o rendimento líquido dos prédios urbanos em todo o território da colónia, salvo o disposto no arsigo 6.º
+
+Art. 3.º O imposto sobre a exportação, a que se refere o artigo 1.º, será de 3 por cento ad valor em, incidindo sôbre “todos os artigos, com excepção do peixe seco, Ro salgado e do azeite de peixe.
+
+Art. 4.º As cubatas dos indígenas continuam sob o regime do imposto estabelecido:pelos decretos de: 13 de Setembro de 1906 e 14 de. Julho de 1909, com o adicional criado pela portaria provincial n,º 67, “de 13 de Abril de 1917.
+
+Art.. õ. º Continua. em vigor, relativamente aos terrenos concedidos ou a conceder, nos termos do regulamento provisório. de congessio de terrenos do Estado, aprovado por decreto de 11 de Novembro de 1911, o que q artigo 68.º dêsse regulamento determina.
+
+Art. 6.º Subsiste para“o distrito do Congo o regime tributário actualmente em vigor.
+
+Art. 7.º E proibido aos municípios lançar adicionais sôbre o imposto de que trata O artigo 3.º
+
+Art. 8.º O governador geral, ouvido o Conselho do Govêrno, adoptará os regulamentos que julgar necessários à execução dêste decreto.
+
+Art..9.º Fica revogada a portaria: do comissário régio de 11 de Novembro de 1896 e a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça exceutar. Paços do Govêrno da República, 7 de Novembro de 1917. — — BERNARDINO MacHADO — Ernesto Jardim de Vilhena.

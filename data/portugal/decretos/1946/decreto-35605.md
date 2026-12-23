@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35605-1946-340776
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35605-1946-340776
+  content_url: https://files.diariodarepublica.pt/1s/1946/04/08400/02720272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:43:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f5cfc22a2c56784b7ac3b6f84d4d654a2764a6a0da21234cd880ae90816228e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:43:00Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35605
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/08400/02720272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/04/08400/02720272.pdf)
+
+Torna-se necessário, e é justo, que as taxas correspondentes à utilização geral dos portos sejam suportadas não só pelas mercadorias que utilizam os respectivos cais, como também por aquelas que são movimentadas fora deles. Basta lembrar que umas e outras beneficiam das condições criadas pelas obras portuárias e pelas instalações gerais dos portos.
+
+Verifica-se, porém, que as disposições legais ém vigor para o porto do Funchal abrangem apenas as mercadorias carregadas ou descarregadas nos próprios cais, ou, pelo menos, o seu texto permite essa interpretação.
+
+Sendo assim :
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. As disposições do decreto n.º 14:272, publicado em 13 de Setembro de 1927, e a tabela de tarifas anexa ao decreto n.º 14:761, publicado em 21 de Dezembro do mesmo ano, são extensivas a todas as mercadorias movimentadas no porto do Funchal, nos cais ou fora deles, com excepção das do tráfego costeiro e de carvão de pedra em regime de dranbaque.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Abril de 1946. — Anrónxio Óscar DE Fraçoso CARMONA — Amtório de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Nevas Alves Gaetano — Clotário Luiz Supreo Ribeiro Pinto. « 299999 $45SS5S:S:SS:S$SS:SS59S55G:55S:S:5:5:5:SS:SSSSSSS4

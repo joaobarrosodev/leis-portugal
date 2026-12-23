@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10226-1942-339616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10226-1942-339616
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/24100/12541254.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa96dd08a0117d40f05292aa24776ad874d2957ee4f2c1855978d8810acfdec6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:12Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10226
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24100/12541254.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24100/12541254.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que no orcamento do Comissariado do Desemprêgo actualmente em vigor seja reforçada com a quantia de 17.000$ a dotação inscrita no n.º 3) do artigo 22.º, capítulo 3.º, e destinada à satisfação de encargos com transportes da Secção de Melhoramentos Urbanos.
+
+Nos mesmos orçamento e capítulo será. eliminada a quantia de 5.850$ na dotação de 27.000$ correspondente ao vencimento de um arquitecto de 2.º classe, 1.160$ na dotação de 10.800$ correspondente ao venci-. mento de um desenhador de 2.º classe, 1.900$ na dotação de 25.200$ correspondente ao vencimento de três desenhadores de 3.º classe, 2.180$16 na dotação de 43.200$ correspondente ao vencimento de seis escriturários de 2.º classe, 2.767$75 na dotação de 50.400$ correspondente ao vencimonto de sete dactilógrafos e 3.141$49 na dotação de 19.200$ correspondente a quatro serventes, inscritos no artigo 15.º «Remunerações certas ao pessoal em exercício».
+
+Ministério das Obras Públicas o Comunicações, 17 de Outubro de 1942. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+FOOGOGOOCO0 CH0G0G9900000O€00G0000000000000M70 00000

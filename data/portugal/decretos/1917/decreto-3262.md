@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3262-1917-497207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3262-1917-497207
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12300/05610562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59393ccc75cc62928b56d1f8c73b1a911e314fb1ec30c37ccc61534f71184af0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -164,18 +167,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:31Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3262
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610562.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610562.pdf)
+
+Tendo a Câmara Municipal de Mira deliberado, na sua sossão de 10 de Março último, submeter ao regime florestal parcial, nos termos do n.º 1.º do artigo 219.º do decreto de 24 de Dezembro de 1903, que aprovou o regulamento para a execução do regime florestal, todos os "seus terrenos de areias actualmente incultos, e outrossim, nos termos do n.º 2.º do mesmo artigo, os pinhais do Fojo da Videira e das Castinhas, que possui dentro do perimotro das suas areias móveis, conservando aos povos os gozos de todas as regolias que ató-hoje tem disfrutado:
+
+Considerando que o Conselho Superior Técnico o as estaçõos competentes reconheceram n conveniância e utilidade pública de se fixar aquelas areias móveis, que ocupam uma superfície de 6:560h,40, e de se claborar o plano a seguir para & exploração dos pinhais acima referidos, a fim de prover a sua conveniente conservação;
+
+Atendendo ao preceituado nos artigos 188.º e 189.º das disposições do (Código Administrativo postas em execução por virtude da lei de 7 do Agosto do 1913; e
+
+" “Sob proposta do Ministro do Fomento:
+
+Hei por bem ordenar a inclusão, por utilidade pública, no regime florestal parcial dos areais móveis pertencentes à Câmara Municipal de Mira, bem como dos pinhais do Fojo da Videira e das Castinhas, elaborando-se em seguida os convenientes planos de arborização e de exploração, e procedendo-se ao inquérito local, nos termos do artigo 14.º do decreto de 24 do Dezembro de 1903, que regulamentou a execução do regime florestal, à fim de se decretar, consoante as disposições do capítulo xv, titulo vm, do referido regulamento, a submissão ao regimo florestal parcial dos reféridos areais o pinhais.
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Govêrno da República, 27 de Julha de 1917 -— BERNARDINXO MACHADO — Herculano Jorge (7a-

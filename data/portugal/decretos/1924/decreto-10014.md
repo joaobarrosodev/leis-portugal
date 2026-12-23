@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10014-1924-548028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10014-1924-548028
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/18300/11001100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:39:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fbc23ba2ed6d95c6a63524ac05620aba4abcd1e30c91169aee5fe832648e16a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:39:45Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10014
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18300/11001100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18300/11001100.pdf)
+
+Com fundamento nas autorizações concedidas ao Govêrno pelos artigos 43.º e 9.º, respectivamente, das leis n.º 1:555 e 1:356, de 15 de Setembro de 1922, e pelo artigo 26.º da lei n.º 1:452, de 20 de Julho de 1923;
+
+Usando da faculdade que me conferê o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta dos Ministros das Colônias e das Finanças, deeretar que, nos termos do citado aro tigo 26.º 6 seu & 2.º da lei n.º 1:452, sejam elevadas ao triplo as verbas devidamente orçamentadas de harmonia com a tabela anexa ao decreto n.º 7:029, de 16 de Outubro de 1920, e destinadas ao abono do gratificações especiais aos funcionários referidos na portaria ministerial de 1 de Novembro de 1920, publicada no Diário do Gorêrno n.º 266, 2.º série, de 27 do mesmo mês e ano.
+
+Fica revogada a legislação em contrário.
+
+- Os Ministros das Colônias e das Finanças assim o tenham entendido o façam executar. Paços do Govêrno da República, 14 da Agosto de 1924. MANUEL TEIXEIRA Gomes — Daniel José Rodrigues— Álvaro António de Bulhão Pato. .

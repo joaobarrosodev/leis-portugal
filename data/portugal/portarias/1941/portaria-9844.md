@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9844-1941-358081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9844-1941-358081
+  content_url: https://files.diariodarepublica.pt/1s/1941/07/17100/06550656.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9730efcf8b72cf871ff687b5283c155e209dc33063b05dc53a26434d2ab017b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:12Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9844
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06550656.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06550656.pdf)
+
+Convindo esclarecer a dúvida de saber se, em virtude dos termos em que estão redigidos os artigos 1.º e 2.º do decreto n.º 9:956, de 1 de Agosto de 1924, e 14.º do decreto n.º 17:900, de 27 de Janeiro de 1930, podem os: pescadores, embora munidos da competente licença, fazer-se acompanhar, no exercício da pesca, por ajudantes ou auxiliares que daquela licença não estejam munidos ;
+
+Convindo inda, nos casos -em que os indivíduos encontrados na prática de actos de pesca aleguem que pro-" cedem' em cumprimento de ordens recebidas de seus: amos ou mandantes, adoptar, tanto em relação à apreensão dos objectos como ao levantamento dos' autos, determinadas medidas, em virtude dos problemas que aquela situação pode suscitar em relação à responsabilidade criminal pela transgressão :
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e das Obras Públicas e Comunicações:
+
+1.º Esclarecer que a lei não permite aos pesca-"dores, embora munidos da competente licença, fazer-se acompanhar, no exercício da pesca, por aju-' dantes ou auxiliares que não estejam munidos da licença de pesca;
+
+2.º Nos casos em que os indivíduos encontrados na prática de actos de pesca, como o lançamento de rêdes ou o emprêgo de aparelhos de pesca, aleguem que são criados ou mandatários do pescador e -que, na prática de tais actos, embora os designem DD ———————————— 1 de auxiliares, procedem em cumprimento de ordens . recebidas de seus amos ou mandantes, devem os agentes fiscalizadores apreender as rêdes ou os aparelhos de pesca e levantar o auto respectivo não só contra os indivídaos encontrados na prática dos referidos actos como também contra os amos ou mandantes daqueles. . Ministórios da Justiça o das Obras Públicas e Comunicações, 25 de Julho de 1941.— O Ministro da Justiça, Adriano Pais da Silva Vaz Serra. —O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+IOOCOC000000G0000000000000GO000000000000MM

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10036-1942-168410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10036-1942-168410
+  content_url: https://files.diariodarepublica.pt/1s/1942/03/05100/02080208.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d49a3da777847bd6ea6da67b4486ec76079df2fb44b3466ebdaf57818876cfc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:11Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10036
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05100/02080208.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05100/02080208.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, que as despesas a realizar no cor-: rente ano económico de 1942 em execução do disposto no decreto-lei n.º 26:888, de 14 de Agosto de 1936, é nos termos do decreto-lei n.º 28:815, com a Missão Hidrográfica de Angola, em conta da dotação consignada Do MBDINTLS Riunio a no orçamento do Ministério das Colónias do mesmo ano económico a despesas da referida Missão, sejam fixadas pela seguinte forma:
+
+Despesas com o pessoal :
+
+Gratificações ao pessoal europeu ..... 300.000$00 Despesas com o material : .
+
+Diversos, incluindo gasolina . ...... 30.000$00 Pagamento de serviços:
+
+“Pransportes, passagens, fretes, etc. .. . . 30.000$00
+
+| 860.000$00 A realização de quaisquer despesas não previstas neste orçamento importa autorização ministerial próvia, sob proposta do chefo da Missão, aprovada pelo presidente da Junta das Missões Geográficas e de Investi- ' gações Coloniais.
+
+Ministério das Colônias, 4 de Marco de 1942. — O Ministro das Colônias, Francisco José Vieira Machado.
+
+" ImpreENSA NACIONAL DE LISBOA

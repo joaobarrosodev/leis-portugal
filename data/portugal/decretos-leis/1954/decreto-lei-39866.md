@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39866-1954-677980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39866-1954-677980
+  content_url: https://files.diariodarepublica.pt/1s/1954/10/23700/12241224.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae5fed6f884633bffc68728ddbd8a31e7dd6b643b8098810f7efe3f7ea18ad3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:47Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39866
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/23700/12241224.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/23700/12241224.pdf)
+
+Sobre a interpretação do artigo 4.º e seu § único do Decreto-Lei n.º 39 557, de 9 de Março de 1954, tem-se levantado a seguinte dúvida: o limite máximo de pensões a que esta disposição se refere é o calculado em função dos vencimentos ou é o fixado independentemente da consideração dos vencimentos?
+
+Tanto pelo que se escreve no relatório daquele decreto-lei como pelo facto de a mencionada disposição legal ficar sem conteúdo, se se. referisse ao limite calculado em função dos vencimentos, a dúvida suscitada pelo texto não pode deixar de resolver-se no sentido de que o limite máximo em causa é independente dos vencimentos. |
+
+Na verdade, limite calculado com base nos vencimentos existe em todos os regulamentos referidos no artigo 1.º do aludido decreto-lei, e, se fosse este limite o previsto no artigo 4.º, isso significaria que tal artigo ficava, inexplicávelmente, sem campo de aplicação.
+
+Não obstante, a dúvida tem sido posta.
+
+Ora uma matéria em que se pretendeu uniformizar não deve ficar sujeita a interpretações diferentes, por parte de quem tem de aplicar os regulamentos que estabelecem os quantitativos de reforma do pessoal ferroviário.
+
+Pelo exposto: |
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O artigo 4.º e § único do Decreto-Lei n.º 39 557, de 9 de Março de 1954, deverá interpretar-se nos seguintes termos:
+
+Art. 4.º Independentemente dos critérios estabelecidos nos regulamentos enumerados no artigo 1.º para cálculo das pensões de reforma e dos limites neles fixados, haverá um limite máximo destas, que será fixado por despacho do Ministro das Corporações e Previdência Social, ouvida a direcção das insfituições.
+
+§ único. Considera-se fixado o montante das pensões já atribuídas à data da publicação deste diploma sobre as quais não haja reclamação pendente, competindo ao Ministro das Corporações e Previdência Social decidir as que estiverem pendentes, de harmonia com o disposto no corpo deste artigo. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Outubro de 1954. — Francisco HrGINo CraveEIRO LoPES-— António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Aguedo de Oliveira — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha— Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — U lusses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

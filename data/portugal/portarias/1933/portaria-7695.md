@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7695-1933-328058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7695-1933-328058
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/23400/17471748.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ee69633a798a4bbee6caea7fe4003afb41efe9c67293464944ff964b1b3eea66
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:53Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7695
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23400/17471748.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23400/17471748.pdf)
+
+Havendo os decretos-leis n.ºº 22:779 e 22:780 alterado o regime de arrecadação e distribuição das receitas dos Cofres dos magistrados e dos oficiais de justiça: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, que, a partir de Julho de 1983, as relações de emolumentos a que se refere o artigo 168.º do último dos mencionados decretos sejam organizadas de harmo-
+
+Semestro O preço Jos anúncios (pagamento adiantado)
+
+DO 488 é de 2650 a linha, acroscido do rospectivo im. DO cr. 435 posto do sêlo. Os anúncios a quo so reforem os Pora 438 $$ 1.º e 2.º do artigo 9.º do decreto n.º 10:118, Avulso: Número de duas páginas 830;
+
+de mais de duas púginas $30 por cada duas páginas do 24-1x-1924, tôm 40 por conto do abntimento, nia com o modêlo que a seguir se publica e que fica fazendo parte integrante desta portaria.
+
+Ministério da Justiça, 14 de Outubro de 1933. — O Ministro da Justiça, Manuel Rodrigues Júnior.
+
+(Rosto) Comarca de ...
+
++ Vara
+
+Ano económico de 198...-193... Mês de ...
+
+Relação de emolumentos a que se refere o artigo 168.º da tabela dos emolumentos judiciais
+
+Nota — Esta relação deve ser organizada na medida de 25><30 para cada face e será adaptada às modalidades próprias dos tribunais superiores.
+
+"DDD" DD DEE =2D———=—
+
+(Capa) Nome dos funcionários
+
+Juiz ..
+
+Delegado ...
+
+Chefe da Secretaria ...
+
+Chefe da 1.º Secção ... ' ' Chefe da 2.º Secção ...
+
+Chefe da 3.º Secção ...
+
+Chefe da 4.º: Secção ...
+
+Chefe da 5.º Secção ...
+
+Oficiais de diligências:
+
+1.º Secção ...
+
+2.2 Secção ..
+
+3.º Secção ...
+
+4.º Secção ...
+
+&º Secção ...
+
+(08424) 9p eviemon “-. 9p 89H “-- saxo) . (p) envjosoog - (5) sutomaroy op soprajsidum soq BUDUBSLIP 9P SIVIHO gongo -PAJsSsaO ejuatuga E 5 sojuou E a 9 2 = z = o o Q o o “a o o “a s 4 e a 5 'o o & E, E = ea Ea [o ma co no tá e e s . Há pru o. a na o * es EM RS) ã mn Ea ER S S - ala & $ w a > n » o g S N EB:

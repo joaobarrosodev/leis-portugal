@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39543-1954-215100
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39543-1954-215100
+  content_url: https://files.diariodarepublica.pt/1s/1954/02/03900/01290129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a89241453ea42fe380575d2a9c51083ed445c86d3726b1bbfefc354b284084d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:24Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39543
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/03900/01290129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/02/03900/01290129.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. São autorizadas as repartições da Direcção-Geral da Contabilidade Pública junto dos Ministórios abaixo designados a mandar satisfazer, em conta da verba de «Despesas de anos económicos findos», inscrita nos respectivos orçamentos do actual ano económico, as quantias seguintes :
+
+Ministério das Finanças
+
+Abonos, referentes ao mês de Dezembro de 1953, a pessoal contratado, nos termos do Decreto-Lei n.º 88 265, de 25 de Maio de 1951 49.939$90
+
+Participação do pessoal da Alfândega de Lisboa nas taxas do tráfego cobradas em Dezembro de
+
+1953 ll 150.513$20 200.453$10
+
+Ministério da Educação Nacional
+
+Salários a abonar aos peritos que no ano de 1953 vistoriaram a casa à arrendar para instalação do Arquivo dos Registos Paroquiais. . 1.090$00
+
+Vencimentos, referentes ao ano de
+
+1953, de pessoal contratado não pertencente aos quadros do Teatro Nacional de 8. Carlos. ... 498870
+
+Encargos dos anos de 1951, 1952 e
+
+1953 resultantes do aumento da renda do edifício onde se encontram instaladas as oficinas e salas de desenho da Escola Industrial e
+
+Comercial de Setúbal. . .... 3.2003800
+
+Impressos e artigos de expediente adquiridos no ano de 1949 pela
+
+Direcção do Distrito Escolar de
+
+Faro cc 5.000$00 9.783$70
+
+210.236$70 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Fevereiro de 1954. — Francisco Hrgrno (Craveiro Lopes — An. tónio de Oliveira Salazar-—João Pinto da Costa Leite— Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Aguedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Virtssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

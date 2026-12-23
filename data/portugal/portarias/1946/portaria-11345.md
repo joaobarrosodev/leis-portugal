@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11345-1946-157850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11345-1946-157850
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/10500/03670367.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0f12b8bbbc5fc0620d7b5cba610162189b1a2c769bafeaf8d065820812e1d87f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:24Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11345
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10500/03670367.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10500/03670367.pdf)
+
+Tendo o decreto n.º 35:609, de 22 de Abril de 1946, criado o serviço de clínica médica no Hospital da Marinha: manda o Governo da República Portuguesa, pelo Ministro da Marinha, que as normas NI é Iv da portaria n.º 9:619, de 30 de Julho de 1940, sejam acrescidas do seguinte: :
+
+Norma III
+
+Para o serviço especial de clínica médica haverá, além da prova escrita, uma prova oral; a primeira será igual para todos os candidatos, feita simultaneamente, de duração não superior a três horas e versando um ponto de patologia médica, tirado à sorte, pelo candidato mais moderno, de entre vinte elaborados pelo júri; a segunda, de duração não sobre um ponto de terapêutica, tirado à sorte, por cada um dos candidatos, de entre dez elaborados pelo júri; os pontos para estas provas deverão também ser superiormente aprovados e estar patentes na secretaria do Hospital nos vinte dias que antecedem o da realização das provas.
+
+Norma IV f) Para o serviço especial de clinica médica. — Do exame de dois doentes do foro médico, com elaboração dos relatórios respectivos, durante o prazo máximo de três horas.
+
+Ministério da Marinha, 15 de Maio de 1946. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

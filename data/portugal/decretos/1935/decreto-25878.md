@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25878-1935-536010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25878-1935-536010
+  content_url: https://files.diariodarepublica.pt/1s/1935/09/22600/14001400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:27:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18a945d9ea5d8c98922bdbeb78afbf7089f634a81174ddb7b361c04a29505273
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:27:33Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25878
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/22600/14001400.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/22600/14001400.pdf)
+
+Atendendo ao exposto pelo govêrno geral da colónia de Moçambique sôbre a necessidade de, durante o actual ano económico, ocorrer ao pagamento dos vencimentos de um aspirante do extinto quadro dos negócios indígenas da referida colônia na situação de adido fora do serviço, na importância anual de 15.000$, cujo pagamento só pode ser autorizado, nos termos do n.º 4.º do
+
+1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, com as disponibilidades oferecidas pelo mesmo govêrmo geral; -
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial,
+
+Usando da faculdade conferida pelo artigo 10.º da reforida Carta Orgânica, por motivo de urgência, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. É o governador geral da colónia de Mocambique autorizado, observadas as formalidades legais, a abrir um crédito especial da importância de 15.000$, destinada ao pagamento, durante o ano económico corrente, dos vencimentos do supracitado funcionário, tendo como contrapartida igual importância, que sairá do capíwlo 4.º, artigo 55.º, n.º 1), alínea a), do orçamento da despesa ordinária de Moçambique relativo ao mesmo ano.
+
+Publique-se o cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do Govêrno da República, 28 de Setembro de 1935. — AntTÓNIO ÓSCAR DE FRAGgosO CARMONA — António de Oliveira Salazar — José Silvestre Ferreira Bossa.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5329-1919-204845
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5329-1919-204845
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06400/05250526.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf738ff44b6cdcfa31332b893e719549acdeae8c28ca4a4923f621405738031d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:38Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5329
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06400/05250526.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06400/05250526.pdf)
+
+Tendo a Comissão de Finanças, pelo parecer n.º 229 da Câmara dos Deputados, datado de 16 de Janeiro de 1916, considerado justa a petição, feita pelos funcionários que para as Direcções Gerais da Fazenda Páblica e da Contabilidade Pública e para a Secretaria do Conselho Superior da Administração Financeira do Estado transitaram da extinta Repartição da Fiscalizacão das Sociedades .Anónimas, para que lhes fôsse contado para efeito da fixação da sua antiguidade na escala dos respectivos quadros todo .o serviço que têm prestado ao Estado desde a sua nomeação para aquela Repartição, pelo que apresentou uma proposta de lei constante do mesmo parecer; vor :
+
+Considerando que aos funcionários nas mesmas condições quê prestam serviço na Direcção Geral da Fazenda Pública lhes foi já concedida essa regalia;
+
+Corisiderando ser de justiça que se proceda da mesma forma com os funcionários que prestam serviço na Direeção Geral da Contabilidade Pública e na Secretaria do Conselho Superior da Administração Financeira do Estado:
+
+Em nome da Nação, o CGovêrno da Repúbliea Portu-N ms : mem E e een gm am a ça A o guesa decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos terceiros oficiais que ingressaram nos quadros da Direcção Geral da Contabilidade Pública e da Secretaria do Conselho Superior da Administração Financeira do Estado .é contado, para o efeito da fixação de antiguidade na escala dos respectivos quadros, o servigo prestado na extinta Repartição da Fiscalização das Sociedades Anônimas.
+
+Art. 2.º Os mesmos funcionários devem ocupar, quando promovidos, 0 lugar a que lhes der direito a sua antiguidade no serviço. '
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades, a quem o conhecimento do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, em 25 de Março de 1919. — João po CAxTO E CASTRO SíLvA ANTUNES — José Relvas —Francisco Manuel Couceiro da Costa—António de Paiva (Gomes — Antônio Maria de Freitas Soares—Tito Augusto de Morais —Júlio do Patrocinio Martins —Domingos Leite Pereira--Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

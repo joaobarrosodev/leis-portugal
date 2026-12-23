@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5007-1918-182583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5007-1918-182583
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/25900/20392039.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a29bc60951e9597eae319d36887e37bb08c9aa715c4af849a2425f0dc957e60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:43Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5007
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20392039.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20392039.pdf)
+
+Sendo necessário adoptar medidas rigorosas para O saneamento dos bairros pobres da cidade do Funchal, para melhorar as condições de isolamento da mesma cidade e para realizar as urgentes desinfecções pedidas pela respectiva Junta Distrital de Higiene;
+
+Usando das faculdades concedidas ao Govêrno pelas autorizações parlamentares contidas nas leis n.º 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É a Câmara Municipal do concelho do Funchal autorizada a despender, da verba que possui para obras de saneamento, até a quantia de 50.000, destinada às necessárias desinfecções e outras medidas higiénicas que lhe sejam indicadas pela Junta Distrital de Higiene e pelas autoridades sanitárias.
+
+Art. 2.º Fica revogada a legislação em contrário. Os Secretários de Estado de todas as Repartições assim o entendam e façam executar. Paços do Govêrno da República, 31 de Outubro de 1918. — Simóxio Pais — António Bernardino Ferreira — Jorge Couceiro da Costa — Jodo Tamagnini de Sousa Barbosa — Alvaro César de Mendonça — Jodo do Canto e Castro Silva Antunes — António Caetano de Abreu Freire Egas Moniz — Jodo Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José João Pinto da Cruz Azevedo.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12917-1926-143536
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12917-1926-143536
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29000/23782380.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a66510d59cfc11220d70d6cbebe078c897a7fddae8b48859ccf46bb8755aea88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:31Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12917
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29000/23782380.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29000/23782380.pdf)
+
+Com fundamento no disposto nos artigos 10.º do decreto com fôrça de lei n.º 12:434, de 2 de Setembro de 1926, 5.º do decreto n.º 12:811, de 80 de Novembro do "mesmo ano, 10.º do decreto n.º 12:824, de igual data, o
+
+1.º do decreto n.º 12:868, de 22 de Dezembro imediato, o Govêrno da República Portuguesa decreta o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do dos Negócios Estrangeiros, para refôrço do orcamento dêsto Ministério para o ano económico de 1926-1927, um crédito da importância de 63.488$, distribuído conforme o mapa anexo ao presente decreto e que dêle faz parte.
+
+Art. 2.º São suprimidas as verbas do 1.250$ e de 4008 respectivamente nos artigos 14.º o 15.º do capitulo 2.º do referido orçamento, correspondentes às dotações, de um semestre, de despesas de residência e de material e expediente do Consulado de Portugal em Oslo (Cristiânia), suprimido em virtude do artigo 4.º do decreto com fórça de lei n.º 12:809, de 30 de Novembro de 1926.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e dos Negócios Estrangeiros assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Dezembro de 1926. — AnTÓNIO Óscar DE FRAGOsO CARMONA — Manuel Rodrigues Júnior — António Maria de Bettencourt Rodrigues.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32712-1943-593757
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32712-1943-593757
+  content_url: https://files.diariodarepublica.pt/1s/1943/03/05600/01830184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:43:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a2b235f0058d50fbdcd15a1b0dd4c2cdfdd9102c9e12fafc85bc6f0428ffaaf2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:43:27Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/05600/01830184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/05600/01830184.pdf)
+
+É necessário proceder a profunda remodelação da divisão administrativa da colónia de Angola, o que demanda estudos relativamente morosos. Emquanto, porém, se não publica providência legislativa de ordem geral sôbre o assunto, e atendendo à grande urgência manifestada pelo govemador geral de Angola no que respeita às medidas constantes do presente decreto, e tendo em vista o disposto no artigo 28.º do Acto Colonial e no artigo 5.º da Reforma Administrativa Tltramarina;
+
+Usando da faculdade conferida pelo n.º 1.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e por motivo de urgência, nos termos do £ 2.º do mesmo artigo, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os postos administrativos de Ochinjau e - Chitado, da circunscrição civil dos Gambos, do distrito da Huíla são desanexados dêste distrito e encorporados na circunscrição civil do Coroca, «do distrito de Mossãmedes.
+
+Art. 2.º O pôsto administrativo do Cainde, que actualmente pertence ao concelho e distrito de Mossãmedes, passa a fazer parte do concelho da Chibia, do distrito da Huíla. '
+
+Art. 3.º O limite leste da província da Huíla, a partir do rápido do Cubango, a 80 quilómetros a noroeste do Caiundo, é definido por uma linha que termina no marco 41 da fromteira sul da colónia.
+
+Publique-se e cumpra-se como nêle se contém,
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 19 de Murço de 1943. — Axtóxio Óscar DE Fragoso Carmona — António de Oliveira Salazar — Francisco José Vieira Machado.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (5 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8759-1937-428414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8759-1937-428414
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/16800/07030707.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fec7fb364c27f9d7b01b79e6f8310e76768124731f75ce17e8940606dc20c626
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:31Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8759
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16800/07030707.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16800/07030707.pdf)
+
+Tornando-se necessário dar cumprimento ao que dispõe o artigo 479.º do Código Administrativo de 31 de Dezembro de 1936: manda o (Govêrno da República Portuguesa, pelo Ministro do Interior :
+
+1.º Que todos os funcionários pertencentes ao quadro geral administrativo dos serviços externos do Ministério do Interior e os dos quadros privativos e do pessoal menor das secretarias dos governos civis, administra-* ções de bairro, câmaras municipais e juntas de provincia forneçam, até 15 de Agosto do corrente ano, às secretarias onde prestam serviço, todos os documentos e elementos necessários à organização do processo individual de cada um e respeitantes à sua carreira no serviço público e ainda todos os demais indispensáveis à sua identificação, conforme os modelos 1 e II anexos a esta portaria ;
+
+2.º Que os secretários dos governos civis, das administrações de bairro e os chefes das secretarias das cãmaras municipais e das Juntas de província remetam à Direcção Geral de Administração Política e Civil, por intermédio dos governos civis respectivos, até 31 de Agosto do corrente ano, os documentos e elementos referidos no número anterior relativos aos funcionários do quadro geral dos serviços externos do Ministério do Interior;
+
+3.º Que a Direcção Geral de Administração Política e Civil e os secretários dos governos civis, administrações de bairro, câmaras municipais e juntas de província, uma vez organizado o processo individual dos funcionários, preencham, em relação a cada um, uma ficha segundo o modêlo aplicável;
+
+4.º Que de todas as fichas respeitantes a funcionários do quadro geral administrativo dos serviços externos do Ministério do Interior seja pela Direcção Geral de Administração Política e Civil fornecido um duplicado às secretarias onde os mesmos prestam serviço;
+
+5.º Que de todas as fichas respeitantes a funcionários dos quadros privativos seja fornecido um duplicado pelas secretarias a cujos quadros os mesmos pertençam à Direcção Geral de Administração Política e Civil, o qual ' deverá ser remetido por intermédio dos respectivos governos civis.
+
+Ministério do Interior, 21 de Julho de 1937.—. O Ministro do Interior, Mário Pais de Sousa,

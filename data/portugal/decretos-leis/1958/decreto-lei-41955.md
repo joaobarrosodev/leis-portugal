@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41955-1958-339981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41955-1958-339981
+  content_url: https://files.diariodarepublica.pt/1s/1958/11/24400/11781178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c13d47d3ab1488c299fb25d14e9173392f04b4cce557917480d5be744edba68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:02Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41955
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/24400/11781178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/24400/11781178.pdf)
+
+São conhecidas as preocupações que existem em Angola acerca da produção e do comércio do feijão, o que afecta um grande número de agricultores e tem repercussão na economia do planalto de Benguela.
+
+Por outro lado, constitui opinião dos técnicos que, tratando-se de uma cultura intercalar do milho, só haveria conveniência em que o fomento e a comercialização do feijão se efectuassem sob a mesma orientação e dentro de regras semelhantes.
+
+São de frisar os inúmeros pedidos formulados para que a Junta de Exportação dos Cereais € o Grémio do Milho do Ultramar alarguem a sua actividade a este ramo de produção agrícola.
+
+Usando da faculdade conferida pela 1.º parte do n:º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Junta de Exportação dos Cereais, nas regiões onde actualmente desenvolve a sua actividade, e aos serviços de agricultura da província, nas restantes regiões, pertencem o fomento da cultura do feijão, pela distribuição e selecção de sementes, e a assistência aos produtores que a ela se dediquem.
+
+Art. 2.º O feijão destinado à exportação será exclusiva e obrigatôriamente comerciado pelo Grémio do Milho do Ultramar, seguindo-se, no que forem aplicáveis, as mesmas regras da disciplina comercial que presentemente regem a exportação do milho.
+
+Art. 3.º A Junta de Exportação dos Cereais promoverá a clássificação do produto na ocasião da sua entrega ao Grémio e no momento do embarque.
+
+Art. 4.º À exportação do feijão carecerá, para o despacho aduaneiro, de um certificado de origem e qualidade, passado pela Junta de Exportação dos Cereais, nos portos onde tiver serviços montados, e pela Junta de Comércio Externo, nos restantes portos.
+
+Art. 5.º À Junta de Exportação dos Cereais e o Grémio do Milho do Ultramar organizarão os serviços de maneira a poderem desempenhar as funções que por este decreto-lei lhes são atribuídas.
+
+§ único. Até à completa organização dos serviços, o Governo-Geral de Angola determinará as normas que durante esse período transitório deverão disciplinar o fomento, a fiscalização e a comercialização do feijão.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Novembro de 1958. — AMÉRICO Deus RoprIGUES THOMAZ— António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — José Pires “Cardoso — João de Matos Antunes Varela — António Manuel Pinto Barbosa— A fonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Suiva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser publicado no Boletim Oficial de Angola. — Oliveira Salazar.

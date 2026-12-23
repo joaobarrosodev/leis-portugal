@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5721-1919-274975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5721-1919-274975
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6572c056125a498dc297f2fc203b7397e76227695d7f30a72c0bceaea2376b64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:28Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+
+Estabelecendo o artigo 1.º do decreto n.º 4:211, de 4 de Maio de 1918, que seja concedido a todos os oficiais europeus um acréscimo de reforma correspondente ao número de períodos de 30 dias de serviço prestado nas colónias; O
+
+Considerando que os alferes do corpo de administracão de saúde das colónias e do exército colonial, reformados nos termos do decreto de 19 de Dezembro de 1907, não gozam desse beneficio, sendo por isso de justica que estes oficiais sejam tambêm compensados pelo serviço que prestaram nas colónias, iguaimente sujeitos às mesmas inclemências do clima tropical;
+
+Atendendo a que, pela aplicação exacta do & 1.º do artigo 1.º do citado diploma, a melhoria a conceder aos referidos alferes reformados seria diminuta em compensação dos serviços que prestaram; '
+
+Ouvido o Conselho de Ministros e usando da autorização concedida ao- Gorêrno pelo artigo 87.º da Constituição Política da República Portuguesa: hei .por bem, sob proposta do Ministro das Colónias, decretar o seinte:
+
+Artigo 1.º São tornadas extensivas aos actuais alferes do corpo de administração de saúde das colónias e do exército colonial, reformados nos termos do decreto de 19 de Dezembro de 1907, as disposições contidas no:
+
+igo 1.º e seu & 1.º do decreto n.º 4:211, de 4 de Maiode 1918, devendo, porêm, ser clevado de 25 a 50 por cento o máximo do acréscimo de reforma a conceder, sendo a sua liquidação feita sobre a pensão de 880 diá-rios, com que foram reformados aqueles oficiais.
+
+Art. 2.º Pica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrna da Repúblicã, 10 de Maio de 1919. — João po Canto E CAsTRO SILVA ÁNtusEs — João Lopes Soares.

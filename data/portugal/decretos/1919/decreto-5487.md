@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5487-1919-203815
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5487-1919-203815
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09100/07270727.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fd225b04516e0767c6b578709ee4ab3b3b9523a1aebc12b132655143e2cbf2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:26Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5487
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09100/07270727.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09100/07270727.pdf)
+
+Tendo em atenção o que foi determinado pelos decretos n.º 2:866, de 30 de Novembro, e 2:911, de 28 de Dezembro de 1916, sobre equiparações de fancionáriós civis prestando -no exército serviços próprios dos - seus cargos;
+
+Considerando que os funcionários civis a que se refere o decreto n.º 5:213, de 17 de Março do corrente ano, prestando serviço nas diversas repartições da Secretaria da Guerra, pela natureza dos serviços que lhe são confiados têm de concorrer com indívíduos de categoria militar desempenhando o mesmo serviço;
+
+Considerando ainda que aos mesmos funcionários é de toda a justiça dar-lhes a equiparação militar equivalente às suas categorias, visto no referido decreto não se ter atendido às relações dos mesmos funcionários com outros de categoria militar :
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os oficiais civis da Secretaria da Guerra tenão as seguintes equiparações :
+
+1.º oficial, capitão.
+
+2.º oficial, tenente.
+
+3.º oficial, alferes.
+
+Art. 2.º Os terceiros oficiais serão promovidos a segundos oficiais logo que completem oito anos de serviço, contados desde a data da sua nomeação para amanuense do secretariado militar, quando, por falta de vacatara, não tenham obtido antes esta categoria.
+
+- Artigo 3.º Os vencimentos dos oficiais civis da Secretaria da Querra serão os fixados pelo decreto n.º 5:213, de 17 de Março do corrente ano.
+
+Art. 4.º Esto decreto entra imediatamente em execução e revoga toda a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir 6 guardar tam inteiramente como nêle se contêm.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 26 de Abril de 1919. — JoÃo Do Canto E CastRO SILVA ANTUNES — António Joaquim Granjo — Amitcar da Silva Ramada Curto— António Maria Baptista — Vitor José de Deus Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — João Lopes Soares — Leonardo José Coimbra — Augusto Dias da Silva —Jorge ve Vasconcelos Nunes — Luis Brito Guimardes.

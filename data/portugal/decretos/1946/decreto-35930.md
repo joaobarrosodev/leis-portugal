@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35930-1946-149859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35930-1946-149859
+  content_url: https://files.diariodarepublica.pt/1s/1946/11/24900/10431044.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71ceb954ffced5b79a32edca61ed266f3a727cb978de766b1ac11906d48bd681
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:11Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/24900/10431044.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/24900/10431044.pdf)
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o governador geral de Angola, nos termos do n.º 3.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Portaguês, a pabli-— amarre eee re e reg me ea car diploma legislativo regulando a concessão do direito a habitação ou de subsídio para renda de casa aos funcionários da colónia a partir de 1 de Janeiro de 1947.
+
+Art. 2.º É elevado para 13:000.000$ o quantitativo fixado para a colónia de Angola pelo 8 1.º do artigo 14.º do decreto n.º 32:8J0, de 24 de Maio de 1943.
+
+Art. 3.º Fica o governador geral de Angola autorigado a abrir, observadas as formalidades legais aplicáveis, um crédito especial da quantia de 1:750.000$, com contrapartida nos saldos das contas de exercícios findos, para reforço da verba inscrita no capítolo 10.º, artigo 972.º, da tabela de despesa ordinária do orçamento geral daquela colônia para o corrente ano.
+
+Publique-se e cumpra-se como nele se contém.
+
+“Para ser publicado no «Boletim Oficial» da colómia de Angola.
+
+Paços do Governo da República, 2 de Novembro de 1946. — AnTÓNIO ÚsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Marcello José das Neves Alves Caetano.

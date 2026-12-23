@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21707-1932-598521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21707-1932-598521
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/23400/19992000.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35414c988a4d92a9f83efd7639dce041e57d051a9d5b5aa111f4023094e28a38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:50Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21707
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/23400/19992000.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/23400/19992000.pdf)
+
+Atendendo ao que mo representou a comissão administrativa da Câmara Municipal da Figueira da Foz;
+
+Considerando as disposições contidas no artigo 160.º do Estatuto do Jinsino Secundário, aprovado pelo docreto com fórça do loi n.º 20:741, de 18 de Dezembro do ano findo;
+
+Tendo om vista o disposto no artigo 1.º do decreto com fórça de lei n.º 21:706, de 17 de Setembro último;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por força. do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública:
+
+Hei por bem decretar o seguinte : |
+
+Artigo 1.º É criado na cidade dá Figueira da Foz um liceu municipal, que se denominará Liceu Municipal do Dr. Bissaia Barreto, devendo o seu funcionamento reger-se, para todos os efoitos, pelas disposições contidas no Estatuto do Ensino Secundário, aprovado pelo decreto A teme ee com fórça de lei n.º 20:741, de 18 de. Dezembro do ano findo, e decretos com fôrça de lei n.º* 21:660 e 21:706, respectivamente de 3 e 17 de Setembro último.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim -o tenha entendido e faça executar; Paços do Govêrno da República 6 de Outubro de 1932. — ANTÔNIO ÓSCAR DE FRAGOSO CarmoNA — Gustavo Cordeiro Ramos.

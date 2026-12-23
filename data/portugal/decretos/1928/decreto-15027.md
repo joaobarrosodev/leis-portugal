@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15027-1928-651342
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15027-1928-651342
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/03600/03170317.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:50:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed3da65a44cdad704508f1ac32cc2b35855753207099ec3d3a0717470cf6b67a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:50:15Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03600/03170317.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03600/03170317.pdf)
+
+Considerando que o decreto n.º 6:893, de 6 de Setembro de 1920, tev6 por fim promover o fomento da cultura mecânica como meio de obtemperar à crescente carestia da mão de obra agrícola e escassez de gados de traba-
+
+0;
+
+Considerando que há casos em que os subvencionados pelo aludido: decreto n.º 6:893 não têm podido cumprir, quanto ao pagamento das prestações que constituem a metade da subvenção concedida, as prescrições dêste deereto eo as do seu regulamento de 12 de Fevereiro de 1921. .
+
+Considerando que é de toda a justiça que o Estado | não inntilize os benefícios que quis ter em vista quando publicou aquele referido decreto ;
+
+Considerando, por fim, que o presente decreto em nada prejudica os intérêsses do Estado; .
+
+Usando da faculdade que me confere o & 2.º do awtigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, e tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Os subvencionados pelo decreto n.º 6:893, de 6 de Setembro de 1920, que estejam em dívida à Caixa Geral de Crédito Agrícola dalguma das anuidades da subvenção recebida poderão realizar o pagamento das anuidades em dívida no prazo de trinta dias, a contar da data da publicação dêste decreto.
+
+8 1.º Ficam suspensos pelo mesmo período de tempo quaisquer processos de execução pelas anuidades referidas neste artigo.
+
+§ 2.º O disposto neste artigo aplicar-se há a todos os casos pendentes de cobrança coerciva que não tenham sido resolvidos definitivamente, correndo por conta do subvencionado, ou do seu fiador, o pagamento dos emolumentes, selos, custas o outros encargos legalmente devidos às entidades a quem compita a efectivação de tais cobranças.
+
+Art. 2.º Fista" decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam comprir 6 . guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Covêrno da República, em 8 de Fevereiro do 1928. — Axtóxio Ôscar DE Fragoso CarmoNA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — AIfredo Augusto de Oliveira Machado e Costa— Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Fetisberto Alves Pedrosa.
+
+Impnansa NACIONAL DB LISBOA

@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:671602:por'
     detail: Revogada pelo(a) Portaria n.º 14082 - Diário do Governo n.º 201/1952, Série I de 1952-09-10
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14048-1952-668739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14048-1952-668739
+  content_url: https://files.diariodarepublica.pt/1s/1952/08/18000/08270828.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e6cc568983202be62f8bdbc5665fba1866fc9045001a9203e971d10fe43f31d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:35Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14048
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18000/08270828.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18000/08270828.pdf)
+
+Não tendo ainda sido fixadas as insígnias militares do Ministro da Defesa Nacional e do Presidente do Conselho de Ministros e Presidente do Conselho Superior da Defesa Nacional;
+
+'onsiderando que a bandeira das quinas, de cor azul com cinco besantes brancos, ampliação de um dos cinco escudetes das armas nacionais no século XvI, representou durante o periodo áureo dos descobrimentos a actividade militar da Nação :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional:
+
+1.º O Presidente do Conselho de Ministros e Presidente do Conselho Superior da Defesa Nacional terá como insígnia um estandarte de fundo àzul com cineo -besantes de prata dispostos em aspa. O estandarte terá bordadura azul filetada de prata, carregada de louros de ouro frutados de prata, e será contornado, sobre fundo branco, com os cinco escudetes das armas nacionais. O estandarte será usado suspenso de lança e haste de ouro com cordões e borlas de azul e prata.
+
+2.º A insígnia militar do Ministro da Defesa Nacional será constituída por um guião de fundo azul com cinco besantes de prata colocados em aspa. A bordadura do guião ou estandarte será igualmente azul, filetada de prata, carregada de louros de ouro frutados de prata, mas contornada de dragões de ouro afrontados. A lança e haste do guião serão de ouro com cordões e borlas de azul e prata, tudo como no modelo que acompanha a presente portaria.
+
+3.º Os galhardetes ou distintivos pessoais representativos do Presidente do Conselho e do Ministro da Defesa Nacional são constituídos com miniaturas dos estandartes ou guides cuja descrição heráldica é objecto da presente portaria, com as dimensões correntes do Regulamento de Continências e Honras: Militares.
+
+Presidência do Coriselho, 16 de Agosto de 1952. — O Ministro da Defesa Nacional, Fernando dos Santos Costa.

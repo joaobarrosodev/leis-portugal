@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11109-1925-215093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11109-1925-215093
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/21000/12451245.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c2338905c9c48072411d3b1cfee0428fa388cef3906935ef90be9d65c59c98b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:24Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/21000/12451245.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/21000/12451245.pdf)
+
+Considerando que o decreto n.º 7:899, de 12 de Dezembro de 1921, que reorganizou o Ministério dos Ne-. gócios Estrangeiros, não está revogado, mas tam sômento suspenso por virtudo da nocessidade, que se reconheceu, de se verificar se as despesas resultantes da sua execução não excediam as receitas nôle previstas, e bem assim com o fim do se proceder à sua revisão em termos de evitar-se à duplicação de serviços difíceis de suprimir noutros Ministérios;
+
+Considerando que o artigo 8.º do referido decreto determina que o lugar do secretário geral será desempenhado por um Embaixador ;
+
+Considerando que as funções do lugar de secretário geral, constantes do decreto n.º 7:899, são equivalontes às do lugar do director geral do Gabineto do Ministro dêste Ministério;
+
+Considerando que, ao conferir a categoria de Embaixador a ôste funcionário, o autor do referido deercto. sem dúvida teve em vista a conveniência do categorizar devidamente o funcionário do Ministério dos Negócios Estrangeiros que, peia natureza das suas funções, estã em maior contacto com os diplomatas acreditados junto do Govêrno da República;
+
+Considerando que esta conveniência mais se acentuou depois que junto do Govêrno da República estão acreditados Embaixadores, pois evidentomente convém que o funcionário do Ministério dos Negócios Estrangeiros que com êles mais de perto trata não lhes seja inferior em categoria; .
+
+*Considerando qne a atribuição da categoria de Embaixador ao director geral do Gabinete do Ministro do Ministério dos Negócios Estrangeiros não implica aumento de despesa, visto lhe serem mantidos os seus actuais vencimentos;
+
+2
+
+Usando da faculdade que me confere o n.º 4.º do ar tigo 1.º da lei constituinte n.º 891, que alterou a Cons tituição Política da República Portuguesa:
+
+Ilei por bem, sob proposta do Ministro dos Negócios Estrangeiros, deerctar 0 8 guinte:
+
+Artigo 1.º O director geral do Gabinete do Ministro dos Negócios Estrangeiros, actualmente com a categoria do Ministro de 1.º classo, passa a ter a categoria q honras de Embaixador. o
+
+Art. 2.º Os seus vencimentos continuam a ser os que actualmento percebe. 2
+
+Art. 3.º Fica revogada a legisinção cm contrário.
+
+O Ministro dos Negócios Estrangeiros assim o tenha entendido e faça exceutar. Paços do Govirno da República, 30 de Setombro de 1925. — MasveL TEIXEIRA Goues — Vasco Borges. ,
+
+EDCDLSDSDEDTDSHDCAT DSO

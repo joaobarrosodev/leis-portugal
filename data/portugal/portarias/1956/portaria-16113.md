@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16113-1956-293367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16113-1956-293367
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/28300/20652066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 205ab39b9d2a70319052779a2d3398980eb3693103dab2f457e1b95c6bbdf54f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:56Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28300/20652066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28300/20652066.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar no mês de Dezembro de 1956 aos Consulados de Portugal abaixo designados, pela verba do n.º 2) do artigo 43.º, capítulo 4.º, do orçamento em vigor, além das quantias constantes das Portarias n.º 15 642 e 15924, respectivamente de 14 de Dezembro de 1955 e 4 de Agosto de 1956, as seguintes importâncias, destinadas a ocorrer a despesas com material e expediente:
+
+Consulados-gerais: Escudos Hamburgo 2.900$00 Londres . 6.000$00 Salisbúria . 7.500$00 e e e e A e O rm mea amam
+
+Consulados de 1.º classe:
+
+Antuérpia +... ..... 4.500$00 Roterdão . 2.000$00 S. Francisco . 25.000$00
+
+Consulados de 2.º classe:
+
+Baia cc... 6.000$00 Barcelona . 1.000$00 Bordéus . Cr 2.900$00 Cabo da Boa Esperança . . 5.250$00 Manila Ce 2.900$00 Montreal 7.500$00 Pernambuco . 3.500$00 Santos 4.900$00
+
+Consulados de 3.º classe:
+
+Singapura... 1.000$00 Toronto . 7.500$00 Ministério dos Negócios Estrangeiros, 29 de Dezem-" bro de 1956. — O Ministro, interino, dos Negócios Estrangeiros, Marcello Caetano.
+
+(Não carece de visto ou anotação do Tribunal de

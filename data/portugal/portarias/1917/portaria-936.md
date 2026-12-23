@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/936-1917-270645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/936-1917-270645
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/06200/03030303.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6366a2112bbad0816f32566bd00cb897ac1f69898a636de7a33f96176cfd414f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:46Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 936
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06200/03030303.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06200/03030303.pdf)
+
+Tendo surgido dúvidas na aplicação do § 7.º do artigo 13.º do decreto n.º 2:355, de 23 de Abril de 1916, relativamente à remoção de depositários-administradores, quando requerida pelo Ministério Público ; e
+
+Considerando que os deposftários-administradores exercem as suas funções sob à fiscalização do Ministério das Finanças, por intermédio da Intendência dos Bens dos Inimigos, à qual compete a superintendência imediata na respectiva administração, artigo 2.º n.º 1.º 6 3.º,6 artigo 8.º do decreto n.º 2:366, de 4 de Maio de 1916;
+
+Considerando que, consequentemente, tem de reconhecer-se a êste Ministério, por intermédio da Intendência, a mais ampla liberdade de apreciação sôbre à conveniência de remover ou não qualquer depositário-administrador, e por isso mesmo se determinou no citado § 7.º do artigo 13.º do decreto de 23 de Abril que a remoção seria judicialmente feita por simples «indicação do Ministério das Finanças»;
+
+Considerando que dêste modo se encontra inteiramente excluída do texto legal a necessidade de alegar e provar em juízo os motivos ou razões do pedido de remoção, os quais por vezes nem mesmo poderiam ser divulgados sem damno para o Estado;
+
+Considerando que outra significação não tem o preceito do referido § 7.º, na parte em que permite a remoção «sem formalidades especiais»:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e das Finanças, e nos termos do artigo 17.º do mencionado decreto n.º 2:355, declarar que promover a remoção de depositários-administradores de bens de inimigos, quando o façam em obediência a instruções da Intendência ou por indicação do Ministério das Finanças, deverão abster-se de alegar quaisquer razões ou factos justificativos, sempre que assim lhes seja recomendado superiormente.
+
+Paços do Govêrno da República, 20 de Abril de 1917. — O Ministro da Justiça, Luis de Mesquita Carvalho. —O Ministro interino das Finanças, Antônio José de Almeida.

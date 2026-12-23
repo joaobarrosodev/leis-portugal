@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37156-1948-368458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37156-1948-368458
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/26400/12691269.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:34:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9405a5abf90d7467a2b3b92f3d6626222a2428cfd3891de6beefecd2f3aab80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:34:46Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37156
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26400/12691269.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/26400/12691269.pdf)
+
+Tornando-se necessário continuar o reconhecimento e pesquisas, por meio de sondagens, para a avaliação das reservas carboníferas da concessão do Moinho da Ordem, trabalhos esses que têm sido executados pela firma belga Société Anonyme Belge d'Entreprise de Forage & de Fonçage (Foraky);
+
+Repartindo-se o encargo por mais de um ano económico ;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º Fica autorizada a Direcção-Geral de Minas e Serviços Geológicos, nos termos do § único do artigo 4.º do Decreto-Lei n.º 27:563, de 13 de Março de 1937, a celebrar contrato com a firma belga Société Anonyme Belge d"Entreprise de Forage & de Fonçage (Foraky) para continuação dos trabalhos de reconhecimento e pesquisas, por meio de sondagens, para a avaliação das reservas carboniferas da concessão. do Moinho da Ordem, com a faculdade de o respectivo encargo poder ser repartido pelos anos de 1948 e 1949,
+
+Art. 2.º As correspondentes verbas para ocorrer a este encargo, no total de 2:528.500$, serão utilizadas em cada um dos anos económicos de 1948 e 1949 na seguinte proporção :
+
+1948 1:019.500$00
+
+1949 1:509.000$00 ou o que se apurar como saldo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Novembro de 1948. — AxTÓNIO OSCAR DE FRAGosO CARMONA — Antónto de Oliveira Salazar — João Pinto da Costa Leite — Antônio Júlio de Castro Fernandes. ,

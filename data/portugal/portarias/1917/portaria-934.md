@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/934-1917-270395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/934-1917-270395
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05800/02500250.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d37a68cd775a3e656bc9573d8a8e49a7fc7cdb084459386717314fc752214076
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:15Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 934
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05800/02500250.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05800/02500250.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo-Ministro do Trabalho e Previdência Social, conceder aos sócios, alunos, da Associação Académica da Escola Prática dos Correios e Telégrafos bilhetes de identidade dos caminhos de ferro do Estado, cuja apresentação nas bilheteiras dos mesmos caminhos de ferro lhes dê direito. à redução de 50 por cento sôbre os preços de 2.º classe das tarifas gerais, sob as seguintes condições:
+
+1.º Os bilhetes de identidade serão anuais, eonterão o nome, a naturalidade do portador, à designação do seu número de matrícula naquela associação, e serão autenticados com o retrato e assinatura do indivíduo a quem é concedido.
+
+2,2 Estes bilhetes terão um número de ordem, a assinatura do presidente da associação e um sélo tanto da secretaria daquela Escola como da associação que autentique aquelas assinaturas.
+
+3.º Os portadores dêstes bilhetes são obrigados a comprovar a sua frequência na referida Escola com atestados trimestrais passados pela mesma Escola.
+
+Paços do Govêrno da República, 14 de Abril de 1917. — O Ministro do Trabalho e Previdência Social, António Maria da Silva. '

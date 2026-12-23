@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5850-1919-363352
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5850-1919-363352
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/10700/14471447.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a4d0d6d18d6779d07a85fe5a1441d290286f17023416e82a21b0f3171bd1346
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:25Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/10700/14471447.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/10700/14471447.pdf)
+
+Considerando que na data em que foram elaborados e aprovados os estatutos do Montepio Oficial a apresentacão do relatório e contas da gerência era um documento de fácil elaboração pela simplicidade quesrevestia ;
+
+Considerando que tal não sucede agora, pois que presentemente exige um maior desenvolvimento, como certificam os últimos é as respectivas contas ;
+
+Considerando, por ontro lado, que os cargos de secretários, tanto o civil como o militar, são bastante trabalhosos e demandam muita assiduidade;
+
+Considerando que a falta de assistência diária por parte dos secretários acarreta irregularidades na administração e na escrituração do Montepio, e que portanto não podem estas funções ser desempenhadas cumulativamente com as dos seus cargos;
+
+Usando da faculdade que me confere o n.º 3.º de artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+- Artigo 1.º Os artigos 37.º, 43.º'e 44.º dos estatutos do Montepio Oficial correspondentes da sua lei orgânica de 2 de Julho de 1867 terão a seguinte redacção:
+
+Art. 87.º As duas sessões ordinárias serão: à primeiro dentro dos dois primeiros meses imediatos ao fim do ano económico, para ser apresentado o relatório e contas; e a segunda trinta dias depois, para se discutir e aprovar o parecer da comissão revisora.
+
+Art. 43.º Um dos secretários será tirado entre os fancionários da Secretaria Geral ou de qualquer das Direcções Gerais do Ministério das Finanças e 0 outro da classe militar, nomeados pelos respectivos Ministros na qualidade do fiscais delegados dos Ministérios das Finanças e da Gmuerra, continuando a ser abonados dos seus vencimentos pelos quadros a que pertencerem. .
+
+Art. 44.º Todos os anos devem ser reconduzidos, pelo menos, dois dos membros da direcção anterior, mas nenhum dêles poderá ser obrigado a servir por mais de três anos consecutivos.
+
+& único. Se, findo êste prazo, se reconhecer a conveniência para o Montepio da recondução de qualquer dos membros da direcção, esta, e se ele estiver de acôrdo, apresentará para isso proposta fandamentada à assemblea geral ou ao Govêrno, conforme o cargo tôr de eleição ou de nomeação.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e o da CGtuerra assim O tenham entendido e façam executar. Paços do Govêrno da República, 5 do Junho de 1919. — João Do Canto E CasrRo SiLvA ANTUNES — Amilcar da Silva Ramada Curto — António Maria Baptista.
+
+eae E Nmamameeemas

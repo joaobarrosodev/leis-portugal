@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13199-1927-459951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13199-1927-459951
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/04200/02750275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:04:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0d6f2933fa7f56e642fdb7334e46655d5e2aabc9b9f1bbc5adfbfe1d59d3781
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:04:03Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13199
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/04200/02750275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/04200/02750275.pdf)
+
+Tendo o governador civil do distrito de Lisboa proposto a conveniência de ser extinto por desnecessário o lugar de cartorário do quadro da respectiva secretaria; '
+
+Considerando que no artigo 1.º da lei n.º 1:844, de 26 de Agosto de 1922, está consignada a circunstância de poder o Guvêrno reduzir os quadros do funcionalismo decretando a situação daqueles que excederem os novos quadros, mas com respeito sempre dos direitos adquiridos ;
+
+Considerando que, pelo que a prática tem demonstrado, o reduzido movimento do cartório não justifica a manutenção de um funcionário apenas afecto a esse serviço;
+
+Considerando que a razão da economia em que se baseia aquela autoridade administrativa também não pode ser posta de parto no caso sujeito, pois que assim se justifica a moralização nos serviços de administração púica:
+
+Usando da faculdade-que me confere o n.º 2.º do artigo 2.º do" decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Interior:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º E extinto o lugar de cartorário do Govêrno Civil de Lisboa. .
+
+Art. 2.º Os serviços inerentes ao cartório ficam a cargo da 2.º Repartição do Govêrno Civil.
+
+Art. 3.º Em virtude da extinção do lugar, o actual cartorário que desempenhava as respectivas funções fica adido prestando serviço no quadro da secretaria do Govêrno Civil.
+
+O Ministro do Interior assim o tenha entendido e faça executar. — Paços do Govêrno. da República, 25 de Fevereiro de 1927. — ANTÓNIO ÓSCAR DE. FRAGOSO CAR-MONA — Ádriano da Costa Macedo.
+
+“DEDO IDOSA DOSSCSSDS

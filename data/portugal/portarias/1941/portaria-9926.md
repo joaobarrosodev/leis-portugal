@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9926-1941-368807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9926-1941-368807
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/26100/09800980.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ad02a3c2ba4f2a56141b4d4bd2bc156bd4ac3c2e274f6779b01741b49b4fbcc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:55Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9926
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26100/09800980.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26100/09800980.pdf)
+
+Ao abrigo do disposto no n.º 1.º do artigo 1.º e seu § único do decreto-lei n.º 31:564, de 10 de Outubro de 1941: manda o Govôrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º As administrações dos' portos e as alfândegas do continente deverão mandar proceder ao despacho de importação, para consumo interno, no prazo de quinze dias, das seguintes mercadorias originárias das colónias portuguesas e que prosentemente se encontrem nos locais sujeitos à sua jurisdição :
+
+a) Coconote, copra e óleo de palma;
+
+b) Sisal: apenas até metade de cada partida ou lote. 2.º O disposto no n.º 1.º não se aplica às mercadorias que se encontrem especialmente reservadas para reexportação.
+
+& único. O Conselho Técnico Corporativo do Comércio e da Indústria indicará às administrações dos portos e às alfândegas do continente quais as mercadorias quo se encontram nos termos referidos no corpo do presente número.
+
+3.º a Comissão Reguladora das Oleaginosas e Óleos Vegetais o à Comissão Reguladora do Comércio de Algodão em Rama compete, através do licenciamento da importação das mercadorias respectivamento mencionadas nas alíneas a) o b) do n.º 1.º, providenciar para que as mesmas venham de facto a ser destinadas ao consumo interno.
+
+4.º Os detentores das mercadorias deverão acatar as determinações emanadas das administrações dos portos e das alfândegas do continente para o efeito do disposto na presente portaria.
+
+§ único. Às infracções ao disposto no corpo do presente númoro serão punidas nos termos previstos no artigo 4.º do decreto-lei n.º 31:564, de 10 de Outubro de 1941.
+
+5.º Esta portaria entra imediatamente em vigor.
+
+Ministério da Economia, 8 de Novembro de 1941. — O Ministro da Economia, Rafael da Silva Neves Duque.

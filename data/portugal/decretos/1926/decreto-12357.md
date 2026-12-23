@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12357-1926-158657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12357-1926-158657
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/21100/13711371.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9bb1146ddc96e8f2ce02ce65f09468fd23b991f57b2d22e0890a260f4d3b0af6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:58Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12357
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21100/13711371.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21100/13711371.pdf)
+
+Atendendo ao que foi representado pela Companhia Nacional de Navegação no que respeita ao cumprimento literal do que foi previsto na alínea e) do n.º 5.º do artigo 1.º da lei n.º 1:577, pela qual se exige o seguro dos barcos quo foram comprados ao Estado, para garantia do seu crédito;
+
+E considerando que essa mesma garantia pode ser dada por forma diferente som que os compradores sejam obrigados a pagar geralmente no estrangeiro os prémios de seguro;
+
+Considerando também que as dívidas vão sendo amortizadas pelos pagamentos sucessivos:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Os compradores de navios que foram dos Transportes Maritimos do Estado e que ficaram obrigados a apresentar um oxemplar das apólices dos seguros dos mesmos barcos, nos termos da alínea e) do n.º 5.º do artigo 10.º da lei n.º 1:577, de 10 de Abril de 1924, poderão substituir as apólices de seguro pelas declarações de responsabilidade acompanhadas de garantia bancária prestada pelo Banco do Portugal, em que se obriguem a pagar as prestações em dívida ao Estado no caso de perda do respectivo barco.
+
+- Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presento decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Setembro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Jaime Afreixo — Abilio Augusto Valdês de Passos e Sousa— João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

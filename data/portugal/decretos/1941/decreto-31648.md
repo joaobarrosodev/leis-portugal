@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31648-1941-368991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31648-1941-368991
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/26900/10011001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:35:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 405da78f232d0ed4eed9a18c982391aba156cdf774b4868a538d05d1666bfa34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:35:52Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31648
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26900/10011001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26900/10011001.pdf)
+
+Convindo estabelecer por meio de uma estrada nacional a ligação das diferentes estradas nacionais que convergem em Evora, de modo a evitar a travessia da cidade, o que se torna possível desde que se utilize a já existento estrada de circunvalação desta cidade ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É integrada na rêde das estradas nacionais, em prolongamento da estrada nacional n.º 16, de 1.º classe, a actual estrada de circunvalação da cidade de vora, com a extensão aproximada de 4:000 metros. . Art. 2.º Deixam de fazer parte da rêdo das estradas nacionais, passando para a posse da Câmara Múnicipal de Evora, os troços compreendidos dentro da actual estrada de circunvalação pertencentes às estradas nacionais, com o comprimento total aproximado de 3:400 metros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Novembro de 1941. — Antônio Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Duarte Pacheco.

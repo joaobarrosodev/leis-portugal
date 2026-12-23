@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27473-1937-520621
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27473-1937-520621
+  content_url: https://files.diariodarepublica.pt/1s/1937/01/00400/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4b493bf987c7537805b0692606e7328bb7ce6be2ca91b8c9e589cd93e36266b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:59Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27473
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/00400/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/00400/00130013.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 109.º da Constituição, o Govêrno décreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Asso- . ciação dos Albergues Nocturnos do Pôrto, da freguesia de Cedofeita, da mesma cidade, e bem assim os respeetivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 inspector o fiel (a). . .. - - 1.200$00 l criada... c.clcccc. o 2.400$00 1 guarda. cc cc 0. 180800 (a) Esto empregado, além do vencimento que lhe é atribuido, tem direito a casa, água é luz.
+
+Poblique-se e cumpra-se como nêle so contém.
+
+Paços do Govêrno da República, 6 de Janeiro do 1937. — AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais: de Sousa.

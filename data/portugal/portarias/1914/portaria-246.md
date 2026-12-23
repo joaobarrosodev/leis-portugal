@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/246-1914-488374
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/246-1914-488374
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18100/09150915.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71e958f3903fc1a12245e37ba1064ba779765a22022609130027cd434c2acbee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:52Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 246
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18100/09150915.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18100/09150915.pdf)
+
+Determinando'o artigo 30.º do decreto n.º 766 de 18 do Agosto último que, a cada armazêm geral e industrial competem dois guardás, cantóneiros aposentados ; é
+
+Considerando 'que estas dificuldades tem feitô demorar a apresentação dêsses funcionários, ao serviço dos referidos armazêns ; e
+
+Aténdendo a que não se pode demorar ou interromper o.funcionamento destas instituições, nem privar à indústria dos bêneficios que elas foram chamadas a prestar, pela simples falta dum pessoal de facílimo reerutamento provisório : .
+
+Mandg o Governo da Kepública Portuguesa, pelo Ministro. do Fomento, que o serviço de guarda dos arma-«êns gerais industriais possa ser desempenhado por pessoak- jornaloiro adventício requisitado pelos chefes dos respectivos armazêns, em virtude das atribuições que lhe são conferidas pelo artigo 14.º do decreto n.º 783 de 21 de Agosto de 1914, emquanto se não apresentarem os guardas cantoneiros aposentados, devendo pagar-se-lhe segundo os preços correntes da localidade, e, bem assim, que seja pâgo nesta conformidade todo o pessoal que até hoje foi requisitado nos termos mencionados,. para desempenhar o serviço de' guarda dos armezêns gérais industriais.
+
+Dada nos-Paços do Governo da República,.e publicada em 6 de Outubro de 1914.==0 Ministro do. Fomentó, João Muwria de Almeida Limma..

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15167-1954-675579
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15167-1954-675579
+  content_url: https://files.diariodarepublica.pt/1s/1954/12/28100/15221523.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:24:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ecc89742e2437c8bfaf83c85341e14e0da9e8eb055445f592ac04a69d4f0e82b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:24:42Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/28100/15221523.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/28100/15221523.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 12.º do De-TO NDT TD] >| | ———TT—— mm mm ereto n.º 37 050, de 8 de Setembro de 1948, que sejam retirados da circulação e recolhidos, até ao dia 28 de Fevereiro de 1955, os selos postais das emissões mandadas pôr em circulação na província de Moçambique pelo Decreto n.º.28 675, de 19 de Maio de 1938, e pela Portaria n.º 10 761, de 26 de Outubro de 1944, os quais deixarão de ter validade a partir de 1 de Março do mesmo ano.
+
+- Ministério -do Ultramar, 17 de Dezembro de 1954. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar. |
+
+Para ser publicada no Boletim Oficial de Moçambique. — R. Ventura.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8235-1922-174136
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8235-1922-174136
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/13600/06780678.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a074ca2e443fb36bf79179f9408bab2a4e5b0d8140120f5e0af48d59855b6bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:30Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8235
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06780678.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06780678.pdf)
+
+Com fundamento nas disposições do artigo 1.º do decreto n.º 5:452, de 28 de Abril de 1919, nos termos da lei n.º 1:187, do 27 de Agosto de 1971, e com observância das prescrições da lei de 27 de Junho de 1918: hei por bem, sob proposta do Ministro das Finanças e tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º A Junta do Crédito Páblico procederá à criação da importância nominal de 8:800 contos em títulos de divida pública amortizável com o juro de 7 por cento ao ano, correspondentes ao empréstimo feito ao Govêrno pela Caixa Geral de Depósitos e destinado aos Caminhos de Ferro do Estado. :
+
+Art. 2.º Os títalos emitidos serão entregues à Caixa Geral de Depósitos para o efeito do os mobilizar, vendendo-os directamente ou por intermédio do entidades competentes, como é quando fôr julgado oportuno pelo seu Conselho de Administração.
+
+Art. 3.º Todas as despesas de impressão e emissão dos . reforidos títulos ficam" a cargo da Caixa Geral de Dopósitos.
+
+Art. 4.º O número dos títulos a emitir, o valor nomi-. nal de cada um deles, a forma do pagamento do respéc-
+
+— tivo juro e amortização são os que constam das condi-"ções estabelecidas no respectivo contrato.
+
+Art. 5.º Ficam revogadas as disposições em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repiblica, 7 de Julho de 1922. AntTÓNIO JOSÉ DE ALMEI-DA — Antonio Maria da Silca — João Catanho de Meneses— Albano Augusto de Portugal Durão — António Xavier Correia Barreto — Vitor Ilugo de Azevedo Coutinho— José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar— Augusto Pereira Nobre— Vasco Borges — Ernesto Júlo Navarro.

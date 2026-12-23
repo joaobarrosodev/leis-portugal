@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16933-1958-339445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16933-1958-339445
+  content_url: https://files.diariodarepublica.pt/1s/1958/11/25300/12081208.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 82d041c14175070dc05b78caec65b9e6899954b9a1101e9d953b96469a2cb543
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:02Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/25300/12081208.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/25300/12081208.pdf)
+
+A Comissão Venatória Regional do Centro, atendendo à escassez de espécies cinegéticas indígenas verificada nos concelhos da área respectiva, consequência em parte da epizootia designada por «Mixomatose», propõe, de acordo com as comissões venatórias concelhias, que a caça àquelas espécies termine antes da data normal do encerramento da caça, por não ser viável qualquer repovoamento cinegético durante ou depois do período venatório e ser assim indispensável o repovoamento natural,
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Secretário de Estado da Agricultura, que na presente época venatória seja encerrada a caça às espécies cinegéticas indígenas no dia 31 de Dezembro próximo em todos os concelhos da área da Comissão Venatória Regional do Centro.
+
+Ministério da Economia, 21 de Novembro de 1958. — O Secretário de Estado da Agricultura, Luis Quartin Graça.

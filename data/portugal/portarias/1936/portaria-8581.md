@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8581-1936-331826
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8581-1936-331826
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30000/16821682.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:02:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2da628edc93704602fc0d27fe6b37f6a111be1ac5de7b68f40b789b49981b548
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:02:40Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8581
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16821682.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30000/16821682.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do decreto n.º 15:832, de 10 de Agosto de 1928, e da lei n.º 1:902$, de 14 de Junho de 1935, que seja estabelecido o serviço de emissão de vales do correio nas seguintes estações teléfono-postais :
+
+Armação de Pêra, concelho de Silves, distrito de Faro; Cabeção, concelho de Mora, distrito de Evora; Freamunde, concelho de Paços de Ferreira, distrito do Pôrto; Ginetes, concelho e distrito de Ponta Delgada; e Rochoso, concelho e distrito da Cruarda.
+
+Ministério das Obras Públicas e Comunicações, 23 de Dezembro de 1936.— O Ministro das Obras Públicas e Comunicações, Joaquim José de Andrade e Silva Abranches.
+
+Administração Geral do Pôrto de Lisboa Por despacho do conselho de administração do Pôrto de Lisboa de 18 de Dezembro de 1936 e em harmonia com o disposto no & 2.º do artigo 31.º do decreto-lei n.º 24:208, de 23 de Julho de 1934, foi autorizado o refôrco da verba do n.º 4) «Assistência, viúvas, pensões e acidentes no trabalho», do artigo 13.º «Encargos administrativos», da classe «Diversos encargos», do orçamento da Administração Geral do Pôrto de Lisboa para o ano económico de 1936, com à importância de 1.500,
+
+7 SERIE — NÚMERO 200 a sair da verba da alínea a) «Nos termos do 8.1.º do artigo 36.º do decreto-lei n.º 24:208,. de 23 .de Julho de 1934», do n.º 2) «Participações em receitas», do mesmo artigo e classe. : eco
+
+Administração Geral do Pórto de Lisboá, 21 de De zembro de 1936.— O Administrador Geral, Satvador de Sá Nogueira. o DES
+
+EUDES
+
+Direcção Geral dos Serviços de Viação

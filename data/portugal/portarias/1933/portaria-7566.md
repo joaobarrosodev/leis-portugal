@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7566-1933-255617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7566-1933-255617
+  content_url: https://files.diariodarepublica.pt/1s/1933/04/09200/06870687.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b9b0e31c38b54d6be81c4be88df360402ea2be7bef00e1c62134523eacc7bd0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:18Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7566
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/04/09200/06870687.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/04/09200/06870687.pdf)
+
+Considerando que alguns dos portos, pela sua pouca importância ou pela deminuta receita, não justificam ou não podem suportar os encargos resultantes de um engenheiro director privativo;
+
+Atendendo a que, em certas circunstâncias, o agrupamento de portos sob uma mesma direcção técnica tem vantagens;
+
+Tendo em vista o que propõe a Administração Geral dos Serviços Hidráulicos e Eléctricos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, em virtude da autorização concedida pelo artigo 11.º do decreto n.º 22:302, de 14 de Março último, que se façam os seguintes agrupamentos de juntas autónomas de portos, para efeito de direcção técnica:
+
+1.º Juntas Autónomas: das obras do pôrto e barra de Viana do Castelo e do Rio Lima; do pôrto de pesca da Póvoa de Varzim e das obras do pôrto e barra de Vila do Conde e do Rio Ave. Sede da direcção em Viana do Castelo;
+
+2.º Juntas Autónomas: do pôrto comercial de Lagos e do pôrto de Portimão. Sede da direcção em Portimão ;
+
+3.º Juntas Autónomas: do pôrto comum de Faro-Olhão, do pôrto e barra de Tavira e do pôrto comercial de Vila Real de Santo António. Sede da direcção em Faro. .
+
+Ministério das Obras Públicas e Comunicações, 19 de Abril de 1933. —0 Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

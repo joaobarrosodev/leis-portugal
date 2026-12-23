@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19706-1931-526435
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19706-1931-526435
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/10600/08230824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:09:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98c70d60ea3a9dee80d39eda2d5ca1b3fdc233b6186d8a92fef0af4a93c34927
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -119,18 +122,82 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:09:18Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19706
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10600/08230824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10600/08230824.pdf)
+
+De longa data se têm esforçado os governos por evitar a improdutividade e por impor princípios seguros o únicos na arrecadação e guarda dos dinheiros públicos. Criou-se para êste efeito a Caixa Geral de Depósitos e em vários diplomas impós-se a obrigatoriedade, sob severas sanções, do depósito naquela instituição do Estado. - Com o presente decreto não se cria matéria nova, mas modifica-se.a legislação vigente em ordem a manter integros os princípios que fundamentaram a criação é actual organização da Caixa Geral de Depósitos, Crédito e Previdência, permitindo-se-lhe a livre usufruição dos dinheiros nela depositados e modificando-se as con-: dições da sua conta corrente com a Caixa Geral de Aposentações. Não fazia com efeito sentido que à Caixa Geral apenas pertencessem encargos e responsabilidades pela arrecadação, guarda o restituição do depósito páblico. Do mesmo modo não se justificaria a manutenção do: regime estatuído para a sua conta corrente com a: Caixa Geral de Aposentações pelo decreto n.º 16:667, depois da publicação do decreto n.º 17:163) de 29 de Julho de 1929, que à Caixa Geral confiou o pesado encargo das suas disponibilidades em cofre.
+
+Adapta-se por outro lado a legislação actual às necessidades imperiosas da simplificação dos serviços. E, sob este ponto de vista, digna de especial referência é a deminuição de trabalho que com o presente diploma se obterá. Para a dedução imposta na conta de juros devidos pelo Estado à Caixa pela conta corrente que mantém com. esta instituição tornava-se necessário o conhecimento diário dos saldos de todas as contas abrangidas pelo decreto n.º 14:908 em todos os seus cofres. Apuramento difícil o trabalhoso, ficará de futuro limitado a um
+
+824.
+
+único apuramento anual na contagem de juros para 0 efeito da sya entrega ao Tesouro.
+
+Revêem-se e corrigem-se finalmente as sanções anteriormente impostas aos responsáveis pelas transgressões. Suavizam-se as penalidades a aplicar pela primeira transgressão. Na prática assegura-se porém melhor e mais segura eficiência ao conseguimento dos fins superiores que as determinaram.
+
+” Nestes termos, tendo em vista o que foi exposto ao Govêrno pelo conselho de administração da Caixa Geral de Depósitos, Crédito e Previdência; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto: no artigo 1.º do decreto n.º 15: 381, de 9 de Abril de 1928, sob proposta dos Mi. nistros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+“Artigo 1.º Os serviços. públicos, repartições ou estabelecimentos 'do Estado, quer gozem ou não de autonomia administrativa ou financeira, os. corpos e corporações administrativas, as. entidades criadas pelo Estado ou dêle dependentes e bem assim as instituições de piedade, assistência e beneficência que por qualquer título do Estado recebam subsídio ou auxílio depositarão obrigatóriamente na Caixa Geral de Depósitos, Crédito e Previdência todos os seus fundos que não tenham imediata aplicação. ,
+
+- § 1.º “A mesma obrigação é extensiva às emprêsas, sociedades ou entidades particulares, quanto aos fundos criados por disposição legal e destinados a quaisquer fins de beneficência ou utilidade pública,, quando a lei outra cousa não determinar.
+
+S§ 2.º O disposto neste artigo não prejudica a a entrega no Tesouro das importâncias “cobradas pelas repartições ou serviços do Estado a título de emolumento, taxa ou qualquer outro e que, nos termos da legislação em vigor, continuarão a ser escriturados em receita para oportunamente terem a aplicação que lhes fôr determinada.
+
+Art 2.º Os juros calculados aos depósitos a que se refere o artigo anterior constituem receita do Estado.
+
+§ único. Exceptuam-se os juros calculados aos depósitos das emprêsas, sociedades ou entidades particulares, dos corpos e corporações administrativas, Caixa Geral de Aposentações e demais instituições. de previdência, instituições de piedade, assistência e beneficência, e ainda os juros que não devem ser entregues no Tesouro por expressa disposição de lei ou despacho. do Ministro das Finanças.
+
+Art. 3.º À liquidação dos juros dos depósitos será feita dia a dia e em relação a cada ano económico, devendo a Caixa Geral promover que a sua entrega no Banco de, Portugal, como caixa geral do Tesouro, se . faça a partir de 1 de Julho, mas o mais "tardar até 14 de Agosto.
+
+§ 1.º As taxas de juros j a aplicar aos depósitos e aos saldos credores da conta corrente a que se refere o artigo 15.º do decreto n.º 16:667, de 27 de Março de 1929, serão as da Caixa Económica Portuguesa,
+
+§ 2.º Quando aos depósitos da Caixa Económica Portuguesa deixe de ser abonado juro a partir de certo-limite; não podorá esta restrição ser extensiva aos depósãos. regulamentados. pelo presente decreto.
+
+83º Os juros. que se liquidarem às contas abrangi-“das pelo § único do artigo anterior serão capitalizados em referência a 1 ide Julho de cada ano, não podendo os depositantes sacar antes daquela data por fórga dos que se acharem. vencidos, ainda que E provisão em ca-pital se mostre extinta.
+
+Art. 4.º Os responsáveis pela. transgressão; do. dis-. posto no artigo l. º e seu § 1.º, não constituindo o de-
+
+4 pósito ou fazendo-o por forma diversa da que esto-decreto determina, incorrem, pela primeira vez, na pena de multa não superior a 1. 0008 nem inferior a 2508.
+
+§ único. No caso de reincidência incorrerão na pena. “de desobediência qualificada, acrescendo sempre à respectiva penalidade multa que não “poderá ser inferior a 5004.
+
+Art. 5.º O depósito em qualquer ostabelecimento público ou particular, e em nome individual, de fundos compreendidos na disposição do artigo 1.º e seu § 1.º dêste decreto será punido nos mesmos termos do crime de abuso de confiança, quando outra pena mais grave por lei lhe não couber.
+
+Art. 6.º Incumbe especialmente á Caixa Geral de Depósitos, Crédito e Previdência velar pela exacta observância do disposto neste decreto com fórça de lei, podendo, para êste efeito, solicitar directamente de todas as entidades, serviços e órganismos os informes e pro: vidências que julgar convenientes, o competindo-lhe participar ao Ministério Público as infracções de que tenha conhecimento. *
+
+8 1.º A recusa ou não satisfação dos pedidos feitos sujeitará og responsáveis, quando funcionários do Estado, a procedimento disciplinar, para o que a administração da Caixa Geral participará o facto à autoridade - competente.
+
+§ 2.º Quando os responsáveis não sejam funcionários “do Estado, a não satisfação dos. pedidos feitos ou-a recusa na prestação dêstes equivalerá à falta de constituição do depósito e será punida nas mesmas condições.
+
+Art. 7.º Todas as autoridades, entidades e repartições públicas de qualquer natureza que verificarem nos serviços sujeitos à sua jurisdição, exame ou inspecção, infracção do- disposto no artigo 1.º e seu 8 1.º participá-“lo hão imediatamente à administração da Caixa Geral de Depósitos, Crédito e Previdência, sob pena de se considerarem solidárias com os transgressores.
+
+Art. 8.º Os agentes do Ministério Público, sempre que tenham conhecimento de qualquer infracção do disposto no artigo 1.º e.seu § 1.º, promoverão imediato procedimento judicial contra os transgressores.
+
+§ único. Os autos levantados pelas autoridades e fun- cionários a que se refere o artigo anterior, e bem assim pelos funcionários da Caixa Geral de Depósitos, Crédito e Previdência, no exercício: das suas funções, farão fé em, juizo até prova em contrário.
+
+Art. 9.º Os depósitos a que se refere o presente decreto figurarão, sempre que possível, na escrita da Caixa . Geral de Depósitos, Crédito e Previdência, em rubrica ou rubricas especiais.
+
+§ único. A administração da Caixa fornecerá os mo: delos impressos necessários à sua movimentação .e publicará as ordens de serviço indispensáveis à sua cónveniento regulamentação interna.
+
+Art. 10.º A Caixa Geral procederá no corrente ano económico em conformidade com o disposto nos artigos 2.º 6 3.º. “a “Art. 11.º Fica revogada a legislação em contrário. é Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente deereto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do. Goyêrno: da República, ÍNIO ÓSCAR -“DE FRAGÓSO Camoxa — Domingos: "Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de. Oliveira Salazar — Júlio “Alberto de Sousa Schiappa de Azevedo =: Fernando Au* gusto Branco — João Antunes Guimarães — Arimindô-Ros. drigues' Monteiro — Gustavo. Cordeiro amos -— Henrique Linhares de Lima. ,

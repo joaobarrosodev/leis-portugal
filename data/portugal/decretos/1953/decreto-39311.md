@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39311-1953-639684
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39311-1953-639684
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/17400/10891089.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:34:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 734323b18fe637345aae106149f4e5d5a4d624d11040069d5f2817777da64078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:34:30Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39311
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17400/10891089.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17400/10891089.pdf)
+
+Tendo-se reconhecido a necessidade de estabelecer em certas lotas, e designadamente na de Matosinhos, um cabaz-padrão para a venda da sardinha;
+
+Sendo possível conseguir noutros centros de pesca, e pelo entendimento a estabelecer entre os vários interesses em causa, que a sardinha e outras espécies miúdas só sejam vendidas em caixas, cabazes ou cestos . de determinados tipos e dimensões;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º Sempre que seja considerado conveniente, poderá o Ministro da Marinha determinar que a sardinha, o carapau ou qualquer outra espécie miúda só possam ser apresentados para venda nas lotas quando devidamente acondicionados em caixas, cabazes ou cestos com os tipos e dimensões fixados em conformidade com o estabelecido no artigo seguinte.
+
+Art. 2.º A determinação a que se refere o artigo anterior e a fixação dos tipos e dimensões das caixas, cabazes ou cestos serão feitas por despacho do Ministro da Marinha para cada porto, mediante proposta elaborada por uma comissão presidida pelo capitão do porto e de que façam parte representantes da Direcção-Creral das Alfândegas, do Grémio dos Armadores da Pesca da Sardinha, do Instituto Português de Conservas de Peixe e da Junta Central das Casas dos Pescadores, proposta sobre que deverá ser ouvida a Comissão Central de Pescarias. *
+
+Publique-se e cumpra-se como nele se contém,
+
+Paços do (Governo da República, 12 de Agosto de 1953. — Fraxcisco Higixo CRAvEIRO LOPES — António de Oliveira Salazar — Artur Aguedo de Oliveira — Américo Deus Rodrigues Thomaz — Ulisses Cruz de Aguiar Cortês — José Soares da Fonseca.

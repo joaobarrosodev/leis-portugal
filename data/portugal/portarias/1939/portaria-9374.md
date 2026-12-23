@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9374-1939-193016
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9374-1939-193016
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/27300/12351236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c501433a39c14782cc42d0828734262bfcd341615145d20a2f83754920f36086
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:26Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27300/12351236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/27300/12351236.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 211.º do decreto n.º 26:180, de 7 de Janeiro de 1986, que nos concursos para o provimento dos cargos de segundos oficiais do quadro administrativo do Ministério das Colónias se observe o seguinte:
+
+1 — Aos concursos para o provimento das vagas de segundos oficiais do quadro administrativo do Ministério das Colónias serão admitidos sômente:
+
+a) Os terceiros oficiais que tenham pelo menos cinco anos de exercício dêsse cargo com boas informações; .
+
+b) Os funcionários formados em direito que nas colónias tenham prestado serviço em cargos administrativos ou na magistratura do Ministério Público durante pelo menos quatro anos com boas mfcrmações.
+
+§ único. Os candidatos indicados na alínea b) devem comprovar documentalmente a qualidade em que concorrem.
+
+11 — OQ concurso será aberto pelo prazo de trinta dias contados do imediato ao da publicação do respectivo anúncio no Diário do Govêrno.
+
+III — Um júri constituído pelo divector geral de Administração Política e Civil, que será o presidente, e pelos chefes da Repartição do Pessoal Civil Colonial e da Repartição de Justiça, Instrução e Missões, como vogais, apreciará, findo o prazo fixado no n.º 11, os documentos apresentados pelos candidatos, publicando-se a seguir no Diário do Govêrno, 2.º série, uma lista nominal dos candidatos admitidos ao concurso.
+
+§ único. Na falta e nos impedimentos de qualquer dos membros do júri funcionará o seu substituto legal, e, se êste também estiver impedido cu vago o seu lugar, o Ministro das Colónias designará outros funcionários da mesma Direcção (Xeral para fazerem parte do'júri.
+
+IV — Se o número de concorrentes ou candidatos fôr tal que a prestação das suas provas não possa fazer-se por uma só vez no mesmo dia, organizar-se-ão as turmas que forem necessárias, com o Dláximo de vinte candidatos cada uma, devendo publicar-se com a antecipação de oito dias aviso do dia e hora fixados para a prestação de provas de cada uma das turmas no Diário do Govêrno, 2.º série.
+
+V — Às provas consistirão:
+
+a) De parte escrita;
+
+b) De parte oral.
+
+§ 1.º À parte escrita versará um assunto regulado na Carta Orgânica do Império Colonial, na Reforma Administrativa Ultramarina ou na Reforma do Ministério das Colónias.
+
+Os candidatos terão o tempo máximo de uma hora para a prestação desta prova.
+
+§ 2.º A parte oral constará de um interrogatório, pelo tempo de trinta minutos (dez para cada membro do júri), sôbre matérias contidas, quer nos diplomas mencionados no parágrafo precedente, quer mos respeitantes a liberdade de imprensa, abonos, passagens, aposentações e licenças, e ainda sôbre história, geografia, topografia elementar, organização judiciária das colónias e serviços notariais. .
+
+§ 3.º Para a prestação da prova escrita serão elaborados dez pontos por cada turma de vinte candidatos e mais tantos pontos suplementares quantos os grupos de vinte candidatos que excedam aquele número (podendo o último grupo ter número inferior), de modo que os pontos que se forem sorteando não possam repetir-se nas turmas seguintes.
+
+Cada ponto será rubricado pelo júri e encerrado em enveloppe lacrado, tendo exteriormente averbado o número do ponto que contém; no dia das provas será tirado à sorte, por qualquer candidato, um ponto para cada turma.
+
+8 £.º Sômente são públicas as provas orais.
+
+VI— À cada uma das provas será atribuída pela júri valorização de 1 a 20.
+
+§ único. O presidente e vogais do júri aporão as suas rubricas em cada uma das provas escritas, em seguida à valorização de que trata o n.º vi.
+
+A classificação das provas orais será feita em acta lavrada em cada dia da sua prestação e assinada por todos os membros do júri.
+
+VII — À valorização final dos candidatos obter-«se-á tirando a média aritmética das valorizações atribuídas às provas, sendo eliminados aqueles cuja valorização final seja inferior a 10.
+
+§ único. Em igualdade de valorização final o júri graduará os respectivos candidatos pela seguinte ordem de preferências: , , a) Os que tenham o curso geral da Escola Colonial; b) Os que tenham um curso superior.
+
+VIII — Concluídas todas as provas, graduará o júri os candidatos pela ordem decrescente da valovização final, tendo em atenção o disposto no § único do n.º vir, devendo em seguida ser publicada no Diário do Govêrno, pela Direcção Gerai de Administração Política e Civil, a lista da graduação.
+
+Ministério das Colónias, 2% de Novembro de 1939. -— O Ministro das Colónias, Francisco José Vieira Machado.

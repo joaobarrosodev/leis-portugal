@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4681-1926-163053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4681-1926-163053
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17000/09400940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb887aa9f95ed681e569d929ff1358a5c424291e3205f2a898b0460a567e2979
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:25Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4681
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17000/09400940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17000/09400940.pdf)
+
+Sendo absolutamente indispensável tomar certas providências que assegurem o regular andamento do processo pendente no 5.º juízo criminal e relativo à fabricacão de notas do Banco de Portugal, chapa Vasco da Gama, o qual pelo seu volume, complexidade e especial gravidade reclama também espeziais cuidados de “guarda o vigilância, e sendo também preciso que q cartório pelo qual vão decorrer os respectivos serviços tenha o espaço preciso para que os numerosos advogados que nêle hão-de intervir possam compulsar os autos quando precisem fazê-lo: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que o cartório pelo qual hão-de decorrer os serviços possa instalar-se e funcionar no local onde tem corrido a instrução preparatória do processo, e que o escrivão do segundo ofício do 1.º distrito criminal de Lisboa, hoje 1.º juízo criminal, nomeado para acompanhar o processo até definitivo julgamento em 1.º instância pela lei n.º 1:871, de 9 de Maio de 1926, fique exclusivamente encarregado dos serviços relativos ao referido processo c da sua guaida, devendo os outros serviços do seu cartório ser feitos pelo seu ajudante emquanto durar o serviço extraordinário de que está encarregado. .
+
+Pagos do Govêrno da República, 4 de Agosto de 1926. O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.
+
+—a po à.? Repartição

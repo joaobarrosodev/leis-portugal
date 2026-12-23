@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20167-1931-529381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20167-1931-529381
+  content_url: https://files.diariodarepublica.pt/1s/1931/08/18100/18231824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:13:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0087b10441f69a7f24f089ccf74cddaec353e05ab40a1a9b5d1c6f8c2c4d228
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:13:06Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/18100/18231824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/18100/18231824.pdf)
+
+Sendo insuficientes os recolhimentos dependentes da Direeção Geral de Assistência destinados a, abrigar senhoras da chamada pobreza envergonhada;
+
+Considerando que com um mínimo dispêndio se pode transformar num novo recolhimento, embora pequeno, a casa que servia de habitação ao director do Asilo dos Velhos, em Campolide, casa que não está incluída na cedência feita à Assistência Nacional aos Tuberculosos do edifício onde estava instalado o aludido Asilo;
+
+Tendo em vista o disposto nos artigos 9.º e 10.º do decreto n.º 19:410, de 5 de Março de 1981;
+
+- Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro do Interior : Vo
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º No edifício que servia de habitação ao director do Ásilo dos Velhos, em Campolide, na parte não -cedida à Assistência Nacional aos Tuberculosos, é criado um recolhimento destinado a abrigar até doze senhoras que o requeiram e estejam nas condições estabelecidas nos respectivos regulamentos.
+
+S único. Êste recolhimento denominar-se-á Recolhimento de Campolide.
+
+Art. 2.º O recolhimento referido no ártigo anterior ficará subordihada-à direcção dos recolhimentos da ca-1824.
+
+memmmeçesar pital, e as senhoras - que nêle ingressarem irão sendo transferidas, por ordem de antiguidade, para qualquer dos outros recolhimentos e à medida que nestes forem ocorrendo vagas.
+
+Art. 3.º O Recolhimento de Campolide terá uma regente, escolhida entre as senhoras que nêle habitam, e uma criada-porteira, aquela com a gratificação mensal de 2505 e esta com o salário diário de 6965.
+
+Art. 4.º No orçamento privativo dos recolhimentos da capital será inscrita a verba necessária para ocorrer à manutenção do novo recolhimento.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça “executar. Paços do Goyêrno da República, 6 de Agosto de 1931. — Axtróxio Oscar DE FRaAGosO (CARMONA — António Lopes Mateus.

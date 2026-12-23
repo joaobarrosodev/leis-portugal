@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21683-1932-598149
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21683-1932-598149
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/22400/19371937.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a3343e31691900f6497f364b9040caddf48b422cd7cbdecf31627eeb93e22fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:15Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21683
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/22400/19371937.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/22400/19371937.pdf)
+
+Sendo de urgente necessidade elaborar um plano de conjunto para a conveniento instalação da Universidado do Lisboa o, dentro das possibilidades do Tesouro, iniciar a sua execução pela construção do edifício destinado a reitoria o serviços centrais, Faculdades de Lotras o do Direito;
+
+Merecendo ao Govêrno toda a solicitude a necessidade do assegurar favoráveis condições de vida à população académica, como garantia da sua formação moral
+
+€ fisica em acção convergento com a própria missão das
+
+Universidades;
+
+Usando da faculdade quo me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril'do 1928, sob proposta do Ministro da Instrução Pública :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º 1 instituída no Ministério da Instrução Pública uma junta com o fim especial de estudar e propor no mais curto prazo de tempo um plano de conjunto para a conveniente instalação de todos os serviços da
+
+Universidade de Lisboa.
+
+S único. Nesse plano será incluída a instalação anoxa da residência dos estudantes, provida de campos de jo-
+
+&0s e de todos olementos integrantes das mais modernas instituições similares.
+
+nara agem
+
+Impressa NacronxaL DE LisBoA
+
+Art. 2.º A junta será constituída pelos reitor e vice-reitor da Universidade, um médico, um engenheiro a um arquitecto, servindo de presidento o primeiro.
+
+S único. O expediente da junta ficará a cargo do secretário geral da Universidade, que às reiúnides assistirá sem voto.
+
+O Ministro da Instrução Pública assim o tenha ontendido o faça executar. Paços do Govêrno da República, 23 de Setembro do 1932. — AxtóxiO ÓSCAR DE Fragoso Carmona — Gustavo Cordeiro Ramos.

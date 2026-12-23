@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-1914-663101
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-1914-663101
+  content_url: https://files.diariodarepublica.pt/1s/1914/01/01400/00710071.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:16:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2277a6823e27b4a682c4f7d4db75d3c2dc6c615a80605da339207cae5cb2ef7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:16:49Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 92
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01400/00710071.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01400/00710071.pdf)
+
+Tendo o artigo 17.º do decreto n.º 269, de 10 do corrente, determinado que o Boletim da Propriedade Jndustrial passe a constituir um apêndice ao Diário do Govêrno, e tornando-se portanto uma desnecessidade e uma despesa perfeitamente supérflua que continuem na 3.º série do mesmo Diário as publicações a que se refere o artigo 1.º do decreto n.º 137, de 17 de. Setembro último: manda o Govêrno da República Portuguesa, pelo Minis- tro do Interior, que tais publicações se façam únicamente em apêndice, e outrossim ordena que à Imprensa Nacional remeta gratuitamente o Boletim da Propriedade Industrial a todos aqueles que já fizeram assinaturas da 3.2 série do Diário do Govêrno e até findarem essas assinaturas, cessando porêm a remessa para os assinantes futuros.
+
+Dada nos Paços do Govêrno da República, e publicada em 27 de Janeiro de 1914.==0 Ministro do Interior, odrigo José Ieodriques. e

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/851-1914-490460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/851-1914-490460
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16400/08240824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d58f92725204ea87b144e24a775d04aef70c44672943cb9c14d42257a2da7d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:35Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 851
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08240824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08240824.pdf)
+
+Não tondo sido prevista na lei do 10 do Julho do 1912 a situação dos navios da marinha do guerra, om serviço do soberania nas colónias portuguesas, sendo nocossário precisar quais os Ministórios que dovem satixfazor 08 encargos correspondentes, não podendo, porêm, as guarnições dôsscs navios ficarem em condições diversas dos da marinha colonial, porquanto prestam sorvicos análogos, o usando das faculdades conferidas ao Poder Excentivo” pela Jet n.º 275 do Congrosso da República: hoi por bem, tondo ouvido o Conselho de Ministros, sob proposta dos Ministros da Marinha e das Colônias, determinar quo as dosposas com soldos, gratiticações, subsídios de embarque, prés, rações, auxílios para rancho c material, sejam satisfeitas pelas verbas inscritas respectivamente no orçamento do Ministório da Marinha, abonando-se tambêm às guarnições dos referidos navios porcentagens idênticas às que são ostabelecidas nos artigos 16," e 17.º da lei do 10 de Julho de 1912, quo sorão encargo do Ministério das Colônias.
+
+Os Ministros de todas as Ropartições assim o tenham ontondido o façam exceutar. Dado nos Paços do Govêrno da República, o publicado em 10 de Sotombro de 191t.= Manuel de Arriaga == Bernardino Machado == Eduardo “lugusto de Sousa Monteiro == António dos Santos Lucas == Intónio Júlio da Costa Pereira de Eça == Augusto Jduardo Neuparth ==. Freire de «Indrade==João Mariu de Almeida Lima== Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid.

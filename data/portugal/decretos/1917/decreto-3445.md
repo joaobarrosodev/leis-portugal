@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3445-1917-495160
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3445-1917-495160
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17500/10001000.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:36:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b71f1430896e57dca13ec0114f1955018b069ff754d9e31c5aa1c19de9ddb4a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:36:09Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17500/10001000.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17500/10001000.pdf)
+
+As organizações dous serviços do Ministério do Fomento - Gstabelecem o abono de $03(5) por quilómetro para transportes de funcionários em estrada ordinária.
+
+“ste abono, fixado há muitos anos, era já insuficiente, mas nas actuais circunstâncias, om que 0 preço dos trans-“portes aumentou extraordináriamente, é por tal forma reduzido que, ou os serviços terão de deixar de ser efectuados ou serão realizados com bastante prejuízo dos funcionários.
+
+Sendo, pois, urgente providenciar de modo que o pagamento dos serviços prestados ao Estado se faça por forma tanto quanto possível justa e equitativa: havemos por bem, sob proposta do Ministro do Fomento, e usando da faculdade que nos confere o § 3.º do artigo 38.º da Constituição Política da República Portuguesa e as leis n.º 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916, decretar o seguinte:
+
+Artigo 1.º E elevado a 308 por quilómetro o abono concedido aos funcionários dos diferentes serviços do Ministério do Fomento para despesas de transporte em estrada ordinária.
+
+Art. 2.º O Ministério do Fomento transferirá das disponibilidades das verbas destinadas ao pessoal as quantias quo forem necessárias para ocorrerem ao aumento de despesa resultante da execução do artigo anterior.
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+Os Ministros do Fomento e interino das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 11 de Outubro de 1917. — José Mendes Ribeiro Norton de Matos — Artur R. de Almeida ' Ribeiro — Alexandre Braga — José António Arantes Pedroso — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

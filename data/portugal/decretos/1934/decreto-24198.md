@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o nome do diploma que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24198-1934-466633
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24198-1934-466633
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/16900/13491350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a8731ecb34c35c6199aa44b027ec45ba54bbf9f979cebb1743493248e98bc1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:40Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24198
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/16900/13491350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/16900/13491350.pdf)
+
+Usando da facaldade conforida pela 2.º parte do n.º:2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministório das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 10.600$, da qual 6.500$ se destinam ao pagamento de despesas com a aquisição de móveis e vão constituir a nova alínea c) «Outros móveis e adornos, tapêtes, olcados, cortinas, estores e candeeiros, etc.», do n.º 1) «Aquisição de móveis», do artigo 115.º «Aquisições de utilização permanente», da classe «Despesas com o material», do capítulo 10.º «Secretaria Geral», do orçamento do referido Ministério decretado para o ano económico do 1933-1934, devendo a restante quantia de 3.500$, que se destina ao pagamento de despesas de conservação e aproveitamento de material, reforçar a verba do 1.0005Zinscrita/na alínea 5) «Mobiliário», do n.º 2) «De móveis», do artigo 116.º «Despesas de conservação e aproveitamento! do material» da citada classe e capítulo do aludido orçamento. j
+
+Art. 2.º É anulada igual importância de 10.000$ na verba de,30:000.000$ inscrita no n.º 5) do artigo 6.º do capítulo 1.º do mesmo orçamento.
+
+Art. 3.º Fica a 2.º Repartição da Direcção Geral da Contabilidade Pública autorizada a mandar satisfazer, independentemente de quaisquer formalidades, em conta das verbas a que se refere o artigo 1.º dêste decreto, as despesas a que as mesmas se destinam.
+
+Art. 4.º fiste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle so contém.
+
+Paços do CGovêrno da República, 20 de Julho de 1934. — AntTÓNIO ÓsCAR DE FRrAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Anibal de Mesquita Guimaráis — José Caeiro da Mata — Duarte Pacheto — Armindo Rodrigues Monteiro — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.
+
+CIDADES CDC

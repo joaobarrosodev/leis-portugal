@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3011-1921-580610
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3011-1921-580610
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/26100/15941594.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3258294c391d46fa65cfabba03890c93118a181b76ace9597ec5905e74403f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:01Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3011
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/26100/15941594.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/26100/15941594.pdf)
+
+Pela portaria n.º 2:433, de 13 de Setembro de 1920, foi encarregada a Inspecção Geral de Sanidade Escolar de promover a instalação e o funcionamento, na cidade de Lisboa, de uma ou mais escolas ao ar livre para crianças recrutadas pelos médicos escolares entre as que' frequentam as escolas primárias de ensino geral;
+
+Sendo necessário dar execução rápida a esta determinação:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que seja nomeada uma comissão constituída pelo Director Geral do Ensino Primário e Normal, pelo Director dos Serviços da 10.º Repartição de Contabilidade e pelo Inspector Geral de Sanidade Escolar, encarregada de administrar as dotações destinadas às escolas ao ar livre e de aplicar as receitas que, nos termos do decreto n.º 7:662, de 9 de Agosto último, forem arrecadadas, assim como quaisquer quantias que, com o mesmo fim, forem enviadas a êste Ministério. * .
+
+Paços do Govêrno da República, 23 de Dezembro de 1921.— 0 Ministro: da Instrnção Pública, Alberto da Cunha Rocha Saraiva,

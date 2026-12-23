@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33498-1944-271848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33498-1944-271848
+  content_url: https://files.diariodarepublica.pt/1s/1944/01/01200/00380038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 60135d70e98e692b59618b3295c10574b9f3758429b0e3104c3e5dd2256a24ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:37Z'
+  checked_at: '2026-12-23T14:48:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33498
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/01/01200/00380038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/01/01200/00380038.pdf)
+
+Atendendo ao que foi proposto pelo presidente da Relação de Nova Goa;
+
+Ouvidos os Conselhos Superiores Judiciários da metrópole e das colónias;
+
+Reconhecida a impossibilidade de constituir em Macau e em Timor um tribunal colectivo de recurso;
+
+Tendo em vista o artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo artigo 10.º, § 1.º, n.º 9.º, da Carta Orgânica do Império Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Emquanto se mantiverem interrompidas as comunicações entre Macau e Timor e o Estado da Índia observar-se-á em matéria de recursos para o Tribunal du Relação o disposto nos artigos seguintes.
+
+Art. 2.º Competirá aos juízes de direito das comarcas de Macau e Timor fixar, em seu prudênte arbítrio, o efeito suspensivo vu meramente devolutivo dos recursos de apelação que das suas decisões forem interpostos, tendo em vista o justo equilíbrio dos interêsses dos apelantes e dos apelados,
+
+§ 1.º O efeito devolutivo só poderá ser declarado a requerimento do apelado, com observância do artigo 693.º do Código de Processo Civil.
+
+g 2.º Nas acções sôbre o estado e capacidade das pessoas à declaração do efeito devolutivo não poderá ter lugar sem assentimento expresso do Ministério Público, desde que não seja o apelante, e observado o mesmo artigo 693.º
+
+Art. 3.º Os agravos interpostos de decisões interlocutórias subirão sômente com o recurso da decisão final.
+
+§ 1.º Aos que forem interpostos de despachos que ponham têrmo ao processo aplicar-se-á o preceituado no artigo anterior.
+
+§ 2.º É permitido aos juízes indicados no artigo 2.º declarar o efeito suspensivo do agravo quando entenderem que a execução imediata do despacho pode causar prejuízo irreparável ou de difícil reparação.
+
+Art. 4.º Os recursos em matéria penal terão sempre efeito meramente devolutivo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 19 de Janeiro de 1944. —. ANTÓNIO ÓSCAR DE FrAGoso CARMONA — Ántónio de Oliveira Salazar — Francisco José Vieira Machado.

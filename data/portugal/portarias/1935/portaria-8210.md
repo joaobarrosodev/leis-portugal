@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8210-1935-581051
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8210-1935-581051
+  content_url: https://files.diariodarepublica.pt/1s/1935/08/19900/12591260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4230091678dc40fa9679bdd237dce761d65e1cce7f03097aa1ad9363d2a83985
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:31Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8210
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19900/12591260.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19900/12591260.pdf)
+
+Determina o 2.º do artigo 3.º do decreto-loi n.º 25:447, de 1 de Junho de 1935, que as comissões encarregadas de exame de livros para o ensiro secundário deverão apresentar os pareceres no prazo de sessenta dias; mas sucede que foram dltimamente apresentados para exame numerosos livros, o que torna inexeqiuível aquele preceito, tanto mais que já começaram as férias escolares e alguns professores se encontram ausentes.
+
+Por isso, e porque a referida disposição não indica taxativamente qual a data em que deve começar a ser contado o prazo: manda o Govêrno da República Portaguesa, pelo Ministro da Instrução Pública, que o prazo de sessenta dias, estabelecido pelo § 2.º do artigo 3.º do decreto-lei n.º 25:447, de 1 de Junho de 1985, só comece a contar-se a partir do próximo dia 1 de Outabro, para os livros já apresentados ou que 0 sejam até essa data, e que, não podendo haver livros aprovados para o próximo ano, os conselhos escolares escolham livremente, para êsse ano, os livros de texto que lhes parecerem preferíveis, podendo os alunos utilizar-se dos restantes livros, segando as indicações dos professores.
+
+Ministério da Instrução Pública, 28 de Agosto de 1935. — O Ministro da Instrução Pública, Busébio Tamagnini de Matos Encarnação.

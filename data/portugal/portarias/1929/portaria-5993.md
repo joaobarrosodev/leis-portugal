@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5993-1929-358712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5993-1929-358712
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05400/06190620.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:30:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7ae7db9ae36147dc8e4a4f79a272ac179d453cfbfbf8f6636295590a9caa9a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,108 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:22Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05400/06190620.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05400/06190620.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mihistro da Marinha, anular as várias portarias referentes navio passe a ter, no estado de completo armamento, a seguinte lotação:
+
+Estado maior
+
+Capitão de mar e guerra, comandante . . ..
+
+Capitão de fragata, imediato . +... ....
+
+Primeiro tenente . .......cc...
+
+Primeiros ou segundos tenentes. . .....
+
+Segundos tenentes ......cccc..
+
+Primeiro tenente médico. . ........ gihgh pa pd pato ps Capitão-tenente ou primeiro tenente engenheiro maquinista. . ..ccccccc cr
+
+Primeiro ou segundo tenente engenheiro maquinista. . ..ccclcrcccc.
+
+Segundos tenentes engenheiros maguinistas oa segundos tenentes maquinistas condutores, ou guardas-marinhas engenheiros maquinistas ou guardas-marinhas maquinistas condatores . .crcclllcc cc.
+
+Primeiro tenente da administração naval. ..
+
+Guarda-marinha da administração naval . ..
+
+16 Brigada de marinheiros
+
+Sargento ajudante de manobra . .. ....
+
+Primeiro sargento de manobra . ......
+
+Primeiro sargento enfermeiro. . .:. ....
+
+Segundos sargentos de manobra. . ......
+
+Sargento artífice carpinteiro +... ....
+
+Cabos de manobra .......c.cc(..
+
+Cabo sinaleiro . .....ccccccoc..
+
+Marinheiros de manobra. . ...,....
+
+Marinheiros sinaleiros . +... ....0. pod Jud joel IND ps Gy fed OO fm OO HA DO GTS ti LO TO Grumetes de manobra. . ......... do
+
+Clarins ...ccccccrccl cl.
+
+Despenseiros de 1.º ou 2.º classe +...
+
+Despenseiro de 3.º classe . ........
+
+Primeiros cozinheiros . . ......
+
+Segundos cozinheiros . ... cc...
+
+Criados de câmara +... ....c.c...
+
+Padeiro, ....clclll. cc.
+
+98 Brigada de artilheiros
+
+Primeiros sargentos artilheiros . . .....
+
+Segundos sargentos artilheiros . +...
+
+Sargento artífice artilheiro . . . .... O op IDG Cabos artilheiros . .,.......
+
+Marinheiros artilheiros. . . ...... a
+
+Brigada de mecânicos
+
+Sargento ajudante condutor de máquinas. . . 1 Primeiros sargentos condutores de máquinas.
+
+Segundos sargentos condutores de máquinas.
+
+Sargento artífice torpedeiro ........ 1 620.
+
+1 aaa Sargento artífice serralheiro . +... ... i Sargento telegrafista +. cc... co. . 1 Sargento torpedeiro. . . «cc cuco. 1 Cabos fogueiros +... cccccrs. 6 Cabo torpodeiro. . cc sicrcrsaso 1 Marinheiros fogueiros . +. . «cc cc. 32 Marinheiros torpedeiros . . . «cc... 4 Marinheiros telegrafistas . . . cc... 0. 8 Grumetes fogueiros . . cc cccccra. 2t 9a
+
+Total. . cce. 264 Nota:
+
+a) 1 sargento 6 um cabo ou marinheiro deverão ter o curso do instrutores gerais.
+
+b) Quando haja rancho de guardas-marinhas ou aspirantes será aumentada a lotação de 1 despenseiro, 1 cozinheiro e 1 criado.
+
+Paços do Govêrno da República, 7 de Março de 1929,— O Ministro da Marinha, Aníbal de Mesquita Quimardes.
+
+ESG SDS SO DOCA

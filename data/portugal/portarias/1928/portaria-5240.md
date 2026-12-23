@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5240-1928-646676
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5240-1928-646676
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05600/04930493.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:55:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 865d31019e6dbdf1f69ca5f8cf752015c68781f6387787532976c92ab9177ebc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:55:46Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5240
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05600/04930493.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05600/04930493.pdf)
+
+Tornando-se necessário esclarecer algumas dúvidas apresentadas acêrea da realização dos exames de ensino primário elementar no corrente ano escolar :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Instrução Pública, que, para conveniente execução do decreto n.º 14:899, de 16 de Janeiro do correntê ano, seja observado o seguinte:
+
+1.º As relações à que se refere o artigo 2.º do deereto n.º 14:899 contorão sempre os nomes dos professores proponentes e serão acompanhadas tnicamente pelas certidões de idade dos candidatos nelas mencionados ;
+
+2.º Nos exames a realizar no corrente ano escolar não será classificada à prova de composição a que se refere a alínea c) do artigo 12.º, do citado decreto, o será facultativa a execução da prova de desenho geométrico designada na alínea c) do artigo 19.º do mesmo decreto;
+
+8.º Antes de se iniciar a prova oral de qualquer candidato, o presidente do júri intorrogará o seu propopenta, ou, na falta dêste, o próprio examinando sôbre so na sua preparação foram seguidos os programas actualmente em vigor ou os aprovados pelo decreto n.º 7:811, de 15 de Fevereiro de 1921, sendo os respectivos interrogatórios orientados conformemente às indicações prestadas ;
+
+4.º As provas práticas feitas segundo as indicações dos proponentes consistirão, sempre que tal seja possivel, na repetição de trabalhos executados pelos alunos durante a sua frequência ;
+
+5.º A Direcção Geral do Ensino Primário e Normal, independentemente da publicação determinada pelo § 4.º do artigo 10.º do decreto n.º 14:899, fará publicar, no mais breve prazo, modelos de pontos para as provas escritas.
+
+Paços do Govêrno da República, 8 de Março de 1928.-.-0 Ministro da Instrução Pública, José Alfredo Mendes de Magalhães.

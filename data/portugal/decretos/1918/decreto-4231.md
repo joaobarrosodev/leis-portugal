@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4231-1918-168036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4231-1918-168036
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10000/06800680.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:12:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 402da4a3bd81fc562acf756608d74c625756697660e0615f2e6a1005d7809966
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:12:23Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4231
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10000/06800680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10000/06800680.pdf)
+
+Atendendo ao que foi representado ao Governo pelo segundo sargento n.º 9, do Depósito Militar Colonial, Albano, acêrea dos serviços prestados à causa republicana, os quais devidamente comprovou mostrando a sua acção como propagandista e como combatente para a preparação o realização dos movimentos de 31 de Janeiro de 1891 o de 5 de Outubro de 1910;
+
+Considerando que, por diversos decretos do Govêrno Provisório o leis do Congresso da República, foram realizadas promoções 6 concedidas outras vantagens a muitos militares por serviços prestados nas mesmas ocúsiões;
+
+Considerando quo alguns militares que prestaram serviços idênticos aos do sargento Albano c tinham a mesma gradúação possuem actualmente o pôsto do capitão;
+
+Em nomé da Nação, o Govêrno da República Portuguesa decreta, e ou promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Como recompensa dos serviços de propaganda republicana é dos que prestou por ocasião do movimento do 31 de Janeiro de 1891 e da implantação da República, é considerado primeiro sargento desde 31 de Juneiro de 1891 o segundo sargento Albano, n.º 9, do Depósito Militar Colonial, devendo ser promovido na arma de infantaria ao pôsto que lhe competir em virtudo do disposto neste artigo o passado à situação de reforma com o vencimento a que tiver direito, em harmonia com a legislação em vigor.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com iórça de lei pertencer, o cumpram 6 façam cumprir € guardar tam inteiramente como nele se contêm.
+
+- O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 8 de Maio de 1918. — Sipóxio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — Jodo Tamagnini de Sousa Barbpsa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Muria de Azevedo achado Santos.
+
+ECT NCOTO =. a.
+
+DEE TUTELA OT

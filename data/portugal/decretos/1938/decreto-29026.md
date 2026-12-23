@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29026-1938-351323
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29026-1938-351323
+  content_url: https://files.diariodarepublica.pt/1s/1938/09/22600/13501351.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cfea2f75bd3699761e22e2afe717cdebeb330902e3942632f22070629c34ce34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:51Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29026
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/22600/13501351.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/22600/13501351.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:607$, de 27 de Março de 1929, e no TDT STD —— mn ANN eee artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930; :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. São autorizadas no orçamento do Ministério da Agricultura em vigor no ano económico corrente as seguintes transferências de verbas:
+
+CAPÍTULO 3.º ,
+
+Direcção Geral dos Serviços Agrícolas
+
+Despesas com o pessoal:
+
+Do artigo 18.º — Remunerações acidentais:
+
+1) Remunerações aos tirocinantes . . Je. 25.500$00 Para o artigo 17.º — Remunerações certas ao pessoal em exercicio:
+
+8) Pessoal assalariado e... ..... e». 25.500$00
+
+Despesas com o material: j
+
+Do artigo 20.º — Aquisições de utilização permanente :
+
+1) De semoventes:
+
+q) Animais . cc... ++ 20.000$00 db) Viaturas com motor. .... + 13.500$00 2) Aquisição de móveis:
+
+q) Máquinas, aparelhos, instrumentos e utensílios. ...cccclccccc lc. 17.000$00 Artigo 21,º — Despesas de conservação e aproveitamento do material :
+
+3) De móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensilos. +. .ccccllcc o. 11.000$00
+
+61.500$00 Para o artigo 21.º — Despesas de conservação e aproveitamento do material :
+
+1) De imóveis:
+
+a) Prédios rústicos. « «cc cce. 4.500$00 2) De semoventes:
+
+q) Animais +... .cceccc sa 10.000$00 b) Viaturas com motor . +... . cc... 7.000$00 3) De móveis:
+
+6) Mobiliário . ....cccccccc. 15.000$00 c) Outros móveis. . . .... 0.0... 2.000$00 Artigo 22.º — Material de consumo corrente :
+
+3) Diversos não especificados ......... 20.000$00 5) Gasolina e óleos para motores . ...... 3.000$00
+
+61.5003800 Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se comu nôle se contém. '
+
+Paços do Govêrno da República, 28 de Setembro de 1938. — Axrónio Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar— Rafael da Silva Neves Duque.

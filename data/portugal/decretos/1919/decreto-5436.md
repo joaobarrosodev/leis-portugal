@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5436-1919-204258
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5436-1919-204258
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08500/06800681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 102b465418b1d11a6abf44347a039a519b6e80a80ef25dd900c5ede86969d9df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:22Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5436
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08500/06800681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08500/06800681.pdf)
+
+Sendo necessário introduzir algumas alterações no quadro e vencimentos do pessoal aduaneiro da província da Guiné, a fim de melhorar os serviços das respectivas casas fiscais;
+
+Considerando que, por ser insuficiente o vencimento de categoria atribuido ao administrador do círeulo aduaneiro pela organização decretada em 17 de Setembro do 1913, se torna difícil obter funcionário tom a precisa competência para o desempenho dêste cargo;
+
+Considerando que nada justifica que ao tesouteiro da Alfândega de Bolama seja atribuído vencimento superior àquele que está fixado para o tesoureiro da Alfândega de Bissau;
+
+Considerando ainda que se torna indispensável aumentar o quadro do pessoal aduaneiro com mais um primeiro oficial, para prestar serviço em Bolama e substituir o administrador do círeulo, nas suas faltas, ausências ou impedimentos, reduzindo-se o número dos terceiros oficiais ;
+
+Usando da faculdade concedida ao Govérno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar, sob proposta do Ministro das Colónias, o seguinte:
+
+Artigo 1.º O vencimento de categoria do administrador do círculo aduaneiro da província da Guiné é fi xado em 1.000$ anuais.
+
+§ único. É eliminada a nota constante da tabela n.º1. anexa à organização de 17 de Setembro de 1913,
+
+Art. 2.º O tesoureiro da Alfandega de Bolama terá a categoria de terceiro oficial. .
+
+Axt. 8.º É aumentado com um lugar de primeiro oficial o quadro aduaneiro da província da Guiné e eliminado no mesmo quadro um lugar de terceiro oficial.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Abril de 1919.— João po Canto E CASTRO SILVA ANTU-“NESs— João Lopes Soares.

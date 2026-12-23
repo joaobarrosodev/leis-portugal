@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17327-1959-432013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17327-1959-432013
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/19700/10041004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:24:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96c633a2c3ef4d24ef99149c3213092f136d86ef19d343855502fbec34f4d266
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:24:07Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17327
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19700/10041004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19700/10041004.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos dos artigos 11.º, alínea h), 13.º e 16.º do Decreto n.º 35 770, de 29 de Julho de 1946; conjugados com o artigo 1.º do Decreto n.º 40 712, de 1 de Agosto de 1956, que o Governo: de Timor, tomando como contrapartida disponibilidades do subsídio reembolsável da metrópole autorizado pelo Decreto-Lei n.º 40 379, de 15 de Novembro de 1955, abra os seguintes créditos especiais:
+
+1.º Um de 4:173.694$46, destinado a reforçar, com as quantias que se indicam, as seguintes verbas da tabela de despesa extraordinária do orçamento geral em vigor: Capítulo 12.º, artigo 257.º «Plano de Fomento — Programa de execução da 2.º fase, 1959»:
+
+II «Comunicações e transportes» :
+
+1) «Execução do plano rodoviário» . . ..« 1:000.000$00 2) «Conclusão e apetrechamento do porto de
+
+Dili) ..cccclcc.c cs. o. 2:673.694$46 4) «Aeroportos e material seronáutico» . . 500,000800
+
+4:173.694$46

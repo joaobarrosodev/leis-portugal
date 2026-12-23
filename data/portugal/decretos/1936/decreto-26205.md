@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26205-1936-687814
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26205-1936-687814
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/01100/00630064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:31:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6c35e61aef69a846c515b100fdc46c788e1c0f60ceb421e4f070d24704be578
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:31:33Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26205
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01100/00630064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/01100/00630064.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alinea e) do decreto n.º 18:381, de 24 de Maio de 1930, depois do ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do ar- . tigo 109.º da Constituição, o Govêrno decreta e eu promulge o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Interior, um erédito especial da quantia de 125.000$. destinado a despesas com os serviços de fiscalização dos gêneros alimentícios, devendo a mesma importância. ser adicionada à dotação suplementar do n.º 1) do artigo 79.º, capítulo 4.º, do orçamento do Ministério do Interior para o ano económico de 1934-1935, fixada pela alínea a) do artigo 2.º do decreto-lei n.º 25:299, de 6 de Maio de 1935.
+
+Art. 2.º É adicionada a importância de 125.000$ aos 5O por cento, a que se refere o decreto-lei n.º 25:299, da verba inscrita no capítulo 4.º, artigo 71.º, e rubrica «Taxas — Rendimentos de diversos serviços — Multas», do orçamento das receitas para o ano econômico de 1934--1935.
+
+Êsteo crédito foi registado na Direcção Geral da Contabilidade Páblica e a minnta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930. '
+
+Publique-se e cumpra-so como nêle se contém.
+
+Paços do Govêrno da República, 14 de Janeiro de 1936. — Axtóxio Oscar DE Fragoso CARMONA — Ántório de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Anibal de Mesquita (uimarâis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silrestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastito Garcia Ramires — Rafael da Silva Neves Duque.

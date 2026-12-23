@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5064-1918-183799
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5064-1918-183799
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/27500/21852186.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af2028c3ac52d61babec923494b2e1e67d25851e6ae5ca282fb0e86fde916120
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:04Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/27500/21852186.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/27500/21852186.pdf)
+
+Considerando que, por efeito do exposto no artigo 10.º da lei n.º 667, do 2 de Abril de 1917, ingressaram no quadro base, provisto no decreto-lei de 24 do Maio de 1911, os funcionários habilitados com os cursos das antigas escolas práticas elementares de tolegrafia quo so achavam no quadro dos tolégrafos ;
+
+Considerando que de tal ingresso resulta a concorrôncia, na promoção a terceiros oficiais, dos funcionários referidos e daqueles que já em 1911 so achavam no quadro dos serviços dos corrcios por cfeito do concurso;
+
+Considerando que, pelas razões indicadas. é de absoluta necessidado e justiça o adoptar uma medida que, quanto possível, respeito os direitos de uns e outros:
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, o cu promulgo, para valor como lei, o seguinto:
+
+Artigo 1.º Os aspirantes quo ingressaram no quadro dos correios por efeito do concurso serão promovidos a terceiros oficiais do quadro dos serviços dos corroios, independentemento do vaga.
+
+Art. 2.º Os aspirantes do quadro comum mais antigos do que os aspirantes a quo so refero o artigo anterior serão promovidos a terceiros oficiais do quadro dos serviços dos correios, independentemente do vaga.
+
+Art. 3.º Os aspirantes do quadro dos telógrafos mais antigos do que os aspirantes a que so reforem os artigos antorioros serão promovidos a torceiros oficiais do quadro dos serviços telegráficos o telefónicos, independentemento de vaga.
+
+Art. 4.º Os terceiros oficiais resultantos das promoções a quo se referem os artigos antoriores serão considerados adidos nos respectivos quadros emquanto neles não tiverem ingresso, deixando do preenchor-se, no quadro do aspirantes, um número igual ao do oficiais adidos.
+
+Art. 5.º Fica revogada a legislação em contrário. 1 mm
+
+Determina-so portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórea de lei pertencer, o cumpram e façam cumprir | c guardar tam inteiramente como nele se contêm.
+
+Paços do Govêrno da República, 1 de Dezembro de 1918. — Simóxio Pais — João Alberto Pereira de Azevedo Neves.
+
+LOGS SOSSEGADO TO SECRETARIA DE ESTADO DA INSTRUÇÃO PÚBLICA

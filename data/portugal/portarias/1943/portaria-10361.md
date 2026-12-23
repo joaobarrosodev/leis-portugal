@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10361-1943-592895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10361-1943-592895
+  content_url: https://files.diariodarepublica.pt/1s/1943/04/06400/02000200.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:09:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1561def0da73ea0e28f56c1d789fce70916d87a4dcc439f9267aecd7037327f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:09:09Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10361
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/06400/02000200.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/04/06400/02000200.pdf)
+
+Sendo necessário promover a colocação no mercado interno das alfarrobas existentes no Algarve :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no n.º 2.º do artigo 1.º do decreto-lei n.º 31:564, de 10 de Outubro de 1941, o seguinte :
+
+1.º Consideram-se requisitadas pela Junta Nacional das Frutas as quantidades de alfarroba em poder dos comerciantes e que constam das declarações prestadas ao Grémio dos Exportadores de Frutas e Produtos Horticolas do Algarve.
+
+2.º A alfarroba triturada será distribuída com destino à alimentação de gado e ao fabrico de alcool, segundo plano a estabelecer pela Junta Nacional das Frutas, e liquidada aos preços superiormente fixados.
+
+3.º Os pagamentos serão efectuados. por intermédio do Grémio, conforme as regras a estabelecer pela Junta Nacional das Frotas.
+
+4.º As infracções ao disposto nesta portaria serão punidas nos termos do artigo 4.º do deereto-loi n.º 31:56t, de 10 de Outubro de 1941.
+
+5.º A presente portaria entra imediatamente em vigor. Ministério da Economia, 1 de Abril de 1943. — O Ministro da Economia, Jafuel da Silva Neves Duque.

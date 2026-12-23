@@ -33,7 +33,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:165433:por#art-5'
     detail: É revogado o [Decreto n.º 42507], de 15 de Setembro de 1959.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -52,13 +55,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42507-1959-429473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42507-1959-429473
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/21200/10551055.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b47aebec241eed91925d66a916757781074c407a1eefd3a2c69a752a17ae00f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:57Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42507
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21200/10551055.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21200/10551055.pdf)
+
+Visto o n.º 8.º do artigo 4.º eo 8 único do artigo 8.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 81 665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a importação, sob regime de draubaque, de tecidos para o fabrico de vestuário destinado a ser exportado.
+
+Art. 2.º Os diveitos a restituir serão os correspondentes às quantidades de matérias-primas importadas que foram necessárias para o fabrico dos artefactos exportados, deduzidos os direitos correspondentes aos desperdícios de fabrico considerados como importados no estado em que se encontrem.
+
+Art. 3.º As percentagens de restituição a considerar para efeito do disposto no artigo antecedente e as restantes condições de aplicação e execução serão reguladas em cada caso por despacho ministerial.
+
+Art. 4,º É permitido aos importadores, sem dependência de prévio despacho ministerial, usar da faculdade de garantir os direitos nos termos do artigo 443-A do Regulamento das Alfândegas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Setembro de 1959. — Américo Deus Roprigues THomaz — António de Oliveira Salazar — António Manuel Pinto Barbosa.

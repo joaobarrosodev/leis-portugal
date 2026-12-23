@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27582-1937-418393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27582-1937-418393
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/06300/02530253.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:18:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e46b3ea387aa5fe55422403d0520bfddce22a20b6beb45b35c8ba9c0015e7c7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:18:02Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27582
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06300/02530253.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06300/02530253.pdf)
+
+Várias medidas legislativas se têm promulgado com o objectivo de coibir abusos e impedir a satisfação de interôsses ilegítimos, que por vezes se dissimulavam na falta à inspecção da Junta de Saúde, a que os funcionários coloniais estão sujeitos por lei, ou na falta ao embarque para a colónia no primeiro transporte.
+
+Uma dessas medidas é a consignada na alínea b) do artigo 136.º do decreto n.º 12:209, de 27 de Agosto de 1926, por fôrça da qual os funcionários faltosos são considerados na situação de licença ilimitada se não tiverem direito à aposentação. . '
+
+Sucede, porém, não se ter prevenido a hipótese especial de o funcionário não ter, ao tempo da infracção, o período mínimo de funções públicas necessário para passar à situação de licença ilimitada, ou sejam quatro anos de serviço efectivo, como exige o 8 2.º do artigo 25.º da lei do 14 de Junho de 1913.
+
+Em tal caso, e segundo a letra da citada alínea 5), o infractor é considerado como estando de licença ilimitada, o que, além de estar em oposição:com o espírito da lei de 1913, tem, entre outros, o inconveniente — a que é indispensável pôr têrmo — de um funcionário poder utilizar a falta do cumprimento de um dever como meio de alcançar uma situação à que normalmente não tinha direito.
+
+Assim, e
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição e pelo artigo 28.º do Acto Colonial, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo único. Serão demitidos os funcionários e os empregados, civis ou militares, que, tendo incorrido na sanção da alínea b) do artigo 136.º do decreto n.º 12:209, de 27 de Agosto de 1926, não satisfaçam aos requisitos legais para passarem à situação de licença ilimitada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas ag colónias.
+
+Paços do Govêrno da República, 17 de Março de 1937. — António Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.

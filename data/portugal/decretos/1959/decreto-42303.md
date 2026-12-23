@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42303-1959-432631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42303-1959-432631
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/12700/06530654.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:31:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46767b910d7c553861c1cc5ce25c5b2e4e5611cbe14813af74b224214503945a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:31:18Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42303
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12700/06530654.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12700/06530654.pdf)
+
+Havendo conveniência em providenciar para o caso de se não apresentarem ao 'concurso para 0 provimento de lugares de regentes de internato da Escola Dr. Francisco Machado, em Angola, candidatos com todas as habilitações actualmente exigidas;
+
+Sendo de justiça atribuir uma gratificação mensal aos professores da mesma Escola, dadas as condições em que esta fica situada;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do ar-. tigo 150.º. da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo. 1.º Na falta de concorrentes com as habili | tações exigidas pela alínea b) do artigo 88.º do Decreto: n.º 38 026, de 2 de Novembro de 1950, com a redacção dada pela Portaria n.º 16 008, de 15 de Outubro de -1956, para a admissão aos concursos para-os lugares de regentes de internato da Escola Dr. Francisco Machado poderão ser admitidos os candidatos que se apresentem simplesmente com o diploma de regenté agrí-“cola.
+
+Art. 2.º Os professores do 1.º ao 9.º grupos e o subdirector da Escola Dr. Francisco Machado (de regentes agrícolas) terão direito à gratificação especial de 2.000$ mensais e o professor de Educação Física da mesma Escola à de 1.500$ mensais. .
+
+§ único. A gratificação não será abonada quando deixar de se verificar o exercício da função.
+
+Art. 3.º Fica o governador-geral de Angola autorizado a abrir, observadas as disposições legais aplicá-“veis, o crédito especial necessário para satisfação dos encargos resultantes do presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.,
+
+Publique-se e cumpra-se como nele-se contém.
+
+Paços do Governo da República, 4 de Junho de 1959. — Américo Deus Ronpricues Tmomaz — Antómio de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de An-“ gola. — Vasco Lopes Alves.

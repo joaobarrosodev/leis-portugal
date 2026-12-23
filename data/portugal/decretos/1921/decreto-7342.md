@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7342-1921-361678
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7342-1921-361678
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03600/01490149.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 854348f50f115e3ed47c5dbda0a01453a7280cb00d0b3ead8f0a02239989f085
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:13Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7342
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01490149.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03600/01490149.pdf)
+
+Considerando que, pelo decreto n.º 7:045, publicado no Diário do Govêrno u.º 212, 1.º sóris, de 29 de Outubro do corrente ano, foi cedida à Camara Municipal de Penedono, distrito de Viseu, una casa, e seu quintal, sita na Rua do Forno, da referida vila, que aquela coorporação destinava à instalação de um pôsto da guarda republicana ;
+
+Considerando que o referido corpo administrativo veio reclamar contra a exclusão da cedência, de um palhal que é anexo da casa cedida; | .
+
+Considerando ainda que a entidade cessianária prevê a circunstância de a guarda republicana deixar de permanecer naquele concelho, e a possibilidade de destinar o prédio à outro serviço público ;
+
+Sob proposta do Ministro da Justiça e dos Cultos: hei or bem decretar que, na cedência feita pelo deereto n.º 7:045, de 16 de Outubro de 1920, seja incluído o palhal anexo à casê cedida e que, no caso de a guarda republicana: deixar de ocupar o prédio, êste possa ser aproveitado para instalação -de uma. escola ou qualquer outro serviço público.
+
+Paços do Govêrno da República, 10 de Fevereiro de 1921.-— AntÓxIO JOSÉ DE ALMEIDA — Artur Alberto Camacho Lopes Cardoso.

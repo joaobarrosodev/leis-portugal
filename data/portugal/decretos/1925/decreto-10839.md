@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10839-1925-213473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10839-1925-213473
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12700/06640664.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69df7369202c0d270cf6958171cbd6ba5b0027b7fb6636809d868806e48db56b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:33Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10839
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12700/06640664.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12700/06640664.pdf)
+
+Sob proposta do Ministro dos Negócios Estrangeiros, tendo ouvido o Conselho de Ministros e com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setem-.
+
+Impressa NacIOsAL DE LISBOA bro de 1908: hei por bem decretar que, dentro do capítulo 2.º da proposta orçamental do Ministério dos Negócios Estrangeiros mandada vigorar para o ano económico de 1924-1925, seja transferida a quantia de 12.000$ da terceira das verbas do artigo 5.º «Despesas de ca: rácter reservado, de propaganda, publicidade, ete.» para o artigo 20.º «Despesas do instalação o de viagem».
+
+Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos do referido n.º 5.º do artigo 25.º da carta de lei do 9 do Setembro de 1908.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entondido e façam executar. Paços do Govêrno da Repáblica, 9 do Junho de 1925. —MAnvEL TEIXEIRA Gomes — Viorino Máximo de Carvalho Guimarães — Vitorino IHenriques Godinho — Adolfo Augusto de Oliveira Coutinho—-António Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva — Joaquim Pedro Martins — Frederico Antônio Ferreira de Simas — Henrique Monteiro Correia da Silva— Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Fran cisco Coelho do Ainaral Reis.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4937-1927-688388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4937-1927-688388
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14500/13341335.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e8ab57aab8c9eda22671a82ecb6f110a2590e387207405a4ced09c567d14a89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:35Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4937
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14500/13341335.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14500/13341335.pdf)
+
+Tendo-se suscitado dúvidas relativas à estância que tem de emitir parecer sôbre os projectos para construção de casas económicas; '
+
+"Tendo em vista que as comissões de salubridade, referidas nos decretos n.º 4:437 e 4:440, nunca chegaram a constituir-se;
+
+E considerando que pelo artigo 19.º do decreto com fórça de lei n.º 13:477, de 12 de Outnhro de 1926, às juntas de higiene compete tado quanto importa à salubridade das áreas concelhias, incluindo a: sanidade: das habitações: '
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, esclarecer que o exame e aprovação das. projoctos para: construção. de casas: económicas. é, em cada concelho,. da: competência da: junta de higiene, que agora desempenha as funções das comissões de satt DE JULHO DE 1987 lubridade referidas no artigo 13.º do decreto n.º 4137 e nos artigos 14.º e 16.º do decreto n.º 4:440,
+
+Paços do Govêrmo da República, 2 de Julho de 1927. — OQ Ministro do Interior, Adriano da Costa Hacedo.

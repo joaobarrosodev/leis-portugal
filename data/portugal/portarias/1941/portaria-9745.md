@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9745-1941-416203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9745-1941-416203
+  content_url: https://files.diariodarepublica.pt/1s/1941/02/04600/02190219.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc9cc33934176220800af9d7e4a7203abd241a787a3dbc74dedb7012e0e51654
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:52Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/04600/02190219.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/04600/02190219.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, de harmonia com o disposto no artigo 5.º do decreto n.º 28:326, de 27 de Dezembro de 1937, abrir um crédito especial da importância de 567523, a adicionar ao orçamento do Depósito Militar Colonial para 0 corrente ano económico, aprovado pela portaria n.º 9:699, de 7 de Dezembro de 1940, sob a seguinte rubrica:
+
+Artigo 10.º — Despesas de anos económicos findos:
+
+N.º 1) Para pagamento de despesas desta natureza ...cc.ccccl ll. 567823 tendo como contrapartida as disponibilidades existentes na verba do n.º 1), artigo 1.º, capítulo único, do mesmo orçamento.
+
+Ministério das Colónias, 26 de Fevereiro do 1941. — O Ministro das Colônias, Francisco José Vieira Machado.

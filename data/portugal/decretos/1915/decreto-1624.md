@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1624-1915-409739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1624-1915-409739
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/10800/05110512.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 44c9b08d07132acfe8e844ebf32a781c8739560d0429e44450ddf21e5650e7b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:27Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10800/05110512.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10800/05110512.pdf)
+
+Tornando-se indispensável reforçar as verbas consignadas em diferentes artigos do desenvolvimento da despesa do Ministério do Instrução Pública autorizada pela lei de 30 de Junho de 1914, para o ano económico de 1914-1915, e verificando-se a existência de disponibilidades em ou-“tros artigos dentro dos mesmos capítulos:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta «Jo Ministro de Instrução Pública, c nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que sejam transferidas as verbas constantes do mapa junto a êste decreto e que dele faz parte.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as repartições assim o tenham entendido e façam executar. Dado nos Paços do Governo da República, e publicado em 8 de Junho de 1915. — Joaquim Teófilo Braga — José de Castro — Puulo José Falção — Tomé José de Barros Queiroz — Francisco José Fermandes Costa— Francisco Teixeira de Queiroz — Manuel Joaquim Rodriques Monteiro — José Jorge Pereira — Sebastião de Magalhães Lima. +
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14690-1954-413832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14690-1954-413832
+  content_url: https://files.diariodarepublica.pt/1s/1954/01/00100/00020002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:08:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d05cde3deb5bba30871d711157ee3b9eaf884e32e07945760a30df5df3663c28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:08:55Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14690
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00100/00020002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00100/00020002.pdf)
+
+Manda 9 Governo da República Portuguesa, pelo Ministro do Exército, o seguinte:
+
+1.º Deixa de funcionar em Tavira o centro de instrução de sargentos milicianos de infantaria, cuja sede foi fixada em Lagos e provisbriamente naquela cidade pela Portaria n.º 12 302, de 9 de Março de. 1948, passando o curso de sargentos milicianos de infantaria a ter lugar no regimento de infanturia n.º 5, com sede nas Caldas da Rainha.
+
+2.º Enquanto a sede do batalhão de caçadores n.º 4 se mantiver om Lagos a título prorisório, nos termos da referida Portaria n.º 12 302, os aquartelamentos de Tavira são integrados no regimento de infantaria n.º 4, com sede em Faro, sob a designação de «Destacamento do regimento de infantaria n.º 4».
+
+3.º A área de recrutamento e mobilização do batalhão de caçadores n.º 4, enquanto a sua sede provisória se conservar em Lagos, passa a compreender especialmente os concelhos de Algezur, Lagoa, Lagos, Monchique, Portimão e Vila do Bispo, em vez dos concelhos que lhe são atribuídos pela citada Portaria n.º 12 3092.
+
+Ministério do Exército, 2 de Janeiro de 1954. O Ministró do Exército, Adolfo do Amaral. Abranches Pinto.

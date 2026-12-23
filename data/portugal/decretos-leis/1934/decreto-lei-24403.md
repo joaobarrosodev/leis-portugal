@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24403-1934-457995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24403-1934-457995
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/19900/16211622.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41263e683103a7c633d71d3b9d193085d18404567f7a6c9c1fdab153e63bd0b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,64 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:42Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24403
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19900/16211622.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19900/16211622.pdf)
+
+Fiscalização do horário de trabalho
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: :
+
+Artigo 1.º À fiscalização do cumprimento das disposições legais sôbre o horário de trabalho continua a cargo das autoridades administrativas e compete, por forma especial, ao Instituto Nacional do Trabalho e Previdência.
+
+Art. 2.º Para efeito do disposto no artigo 1.º, o Instítuto Nacional do Trabalho e Previdência organizará um serviço denominado «Fiscalização do horário de trabalho» (F. H. T.), composto por pessoal requisitado ao Comissariado do Desemprêgo, à excepção do chefe, que será de livre escolha do Presidente do Conselho.
+
+§ único. Este pessoal será escolhido pelo secretário geral do Instituto Nacional do Trabalho e Previdência de entre os indivíduos inscritos no Comissariado do Desemprêgo até à data da publicação dêste decreto, podendo de futuro proceder-se à substituição de qualquer dos requisitados, também por escolha de entre os mesmos indivíduos.
+
+Art. 3.º Os indivíduos requisitados nos termos do artigo anterior e o chefe do serviço de F. H. T. prestam serviço permanente e recebem os seus vencimentos do Comissariado do Desemprêgo.
+
+§ único. O número de indivíduos a requisitar ao Comissariado do Desemprêgo não poderá exceder noventa, com referência a todo o País.
+
+Art. 4.º O pessoal do serviço de F. H. T. do Instituto Nacional do Trabalho e Previdência terá as seguintes categorias: chefe, sub-chefes e agentes.
+
+Haverá um único chefe e a cada sub-chefe corresponderão dois agentes.
+
+§ único. Os vencimentos, ajudas de custo e de deslocação, superiormente ordenada, do pessoal do serviço de F, H. T. serão fixados pelo Presidente do Conselho e serão pagos pelo Fundo de Desemprêgo.
+
+Art. 5.º O secretário geral do Instituto Nacional do Trabalho e Previdência submeterá à aprovação do Sub-Secretário de Estado das Corporações e Previdência Social o regulamento do serviço de F. H. T.
+
+Art. 6.º Ao secretário geral do Instituto Nacional do Trabalho e Previdência compete a distribuíção do pessoal da F. H. 'T. por todo o País, competindo-lhe também dirigir superiormente a sua acção.
+
+Art. 7.º O pessoal da F. H. T. prestando serviço na área dos distritos do continente recebe instruções directas do respectivo delegado do Instituto Nacional do Trabalho e Previdência.
+
+Art. 8.º Os indivíduos prestando serviço na F. H. T. podem ser dispensados em qualquer altura, sem direito a indemnização.
+
+Art. 9.º O pessoal da F. H. T. fica para todos os efeitos equiparado, em matéria disciplinar, aos agentes de autoridade. -
+
+Art. 10.º Os indivíduos prestando serviço na F. H. T. estarão munidos de cartão de identidade com a assinatura do secretário geral e o sêlo branco do Instituto Nacional do Trabalho e Previdência, que lhes facultará a entrada em todos os locais onde e quando tiverem de exercer a sua missão.
+
+Art. 11.º O pessoal da F. H. T. fiscalizará também a cobrança do imposto para o Fundo de Desemprêgo.
+
+Art. 12.º O produto das multas aplicadas pelo pessoal da F. H, T. reverte exclusivamente para receita do Estado, à excepção das multas. impostas por efeito da fiscalização prevista no artigo anterior, que revertem a favor do Fundo de Desemprêgo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno. da República, 24 de Agosto de 1934. — AntTÓNIO ÔsCAR DE FRAGOSO CARMONA — ÁAmntóno de Oliveira Salazar — Antonino Raúl da Mato Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro— Sebastião Garcia Ramires— Leoviguildo Queimado Franco de Sousa.
+
+Ma ia ts tara tirar Jr E a
+
+* EXTED 4 O CEITHD + O CEINCD + + QEIT) + € EITIID 4 + CULTO + é «IIUTD + + GEREM 4 + GIITÊS + € EIERITD o a qa a oe o SAR AAA Erratas nt— aufir rata ——

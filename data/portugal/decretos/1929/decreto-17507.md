@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17507-1929-289821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17507-1929-289821
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/24400/22352236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:52:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f2c2526c900b49ca149223a5957bb9455f754a31e1e9837a82c5246496d2b5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:39Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17507
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24400/22352236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/24400/22352236.pdf)
+
+Tendo a experiência demonstrado a inconveniência da aplicação do princípio consignado nos decretos n.º 15:561 e 15:562, de 9 de Junho de 1928, relativamente à gra-duação das notas de aulas e classificação do exames é concurso;
+
+Atendendo à proposta do conselho escolar do Conservatório Nacional de Música e à representação da Câmara Municipal do Pôrto para se regressar ao regime de classificação por valores, instituído no regulamento de 25 de Setembro de 1912:
+
+O Governo da República Portnguesa, nos termos do artigo 3.º do decreto n.º 17:460, de 14-de Outubro cor-. rente; ,
+
+Usando da faculdade conferida no n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública:
+
+Decreta o seguinte:
+
+Artigo 1.º O mérito das lições e exercícios escolares dos alunos do Conservatório Nacional de Música é do Conservatório. de Música do' Pôrto. será qualificado em harmonia com a seguinte escala, de valores:
+
+Oia des. Mau.. ro na Que: Medíocre.
+
+lda 13, +... Suficiente.
+
+Ia It... Bom.
+
+18 a 20... Muito bom.
+
+Art. 2.º “A votação das provas de exame e de conpo : Na voa ES curso será feita por valores, em harmonia com, a Se guinte tabela: rc “0a 9... Adiado. | i0 a 15. Aprovado. = a 16 a 19... Aprovado com distinção...
+
+20... Aprovado com distinção e louvor.
+
+Art. 3.º No caso especial do concurso a prémios, aos seguintes valores corresponderão as seguintes qualifica ções: : : e ' e
+
+102 137.7.) 3º prémio.
+
+late... 2.º prémio.
+
+18'a' 20 . v0.0 1.º prémio:
+
+Art. 4.º Fica revogada a legislação em contrário... O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 24'de Outubro. de 1929. — Luis Maria Lopes «da Fonseca— António de Oliveira Salazar — Hamilcar Bareinio Pinto — Luts António de Magalhães Correia — João Antunes Gumardes — Eduardo Augusto Marques — Eduardo da Costa Ferreira Henrique Linhares de Lima.

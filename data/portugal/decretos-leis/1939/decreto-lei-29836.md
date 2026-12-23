@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29836-1939-200599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29836-1939-200599
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/19200/08910892.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b798728ea156bf5ce0ffe31e180ac01afdaf34e37548a49dc53ec10bf3a1c81
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,58 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:00Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29836
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19200/08910892.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19200/08910892.pdf)
+
+Verificando-se, com muita frequência, que são levadas a efeito construções confinantes com as estradas nacionais sem obedecerem aos mais rudimentares princípios de estética e higiene; | |
+
+Verificando-se também que muitos prédios e vedações já existentes à margem dessas vias de comunicação apresentam um péssimo aspecto devido ao seu mau estado de conservação;
+
+Reconhecendo-se ainda o grande inconveniente que, em certos troços de estrada, representam as altas vedações existentes, por cortarem a vista de interessantes panoramas que, se não fôssem êsses obstáculos, poder1am ser disfrutados pelos usuários das estradas; e
+
+Reconhecendo-se, por último, que importa valorizar sob o ponto de vista do turismo as estradas nacionais;
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º À Junta Autónoma de Estradas pode recusar as licenças que forem requeridas nos termos legais para construção de prédios ou vedações confinantes com as estradas nacionais, ou situadas na zona definida no artigo 2.º do decreto n.º 10:176, de 10 de Outubro de 1924, quando, pelos respectivos projectos, se reconheça «que não virão a apresentar um aspecto aceitável, por não obedecerem aos mais singelos princípios de estética.
+
+Art. 2.º À Junta Autónoma de Estradas pode notificar os proprietários dos prédios e vedações confinantes com as estradas nacionais, ou situados na zona definida no artigo 2.º do decreto n.º 10:176, de 10 de Outubro de 1924, que se apresentem com mau aspecto de conserração a que façam, no prazo que lhes fôr fixado de harmonia com a natureza da obra a executar, as necessárias beneficiações, reparações, pinturas, caiações e limpezas. '
+
+§ 1.º Quando se trate de prédios cujo rendimento colectável seja inferior a 150% são os engenheiros directores de estradas autorizados a fornecer, por intermédio do seu pessoal, a mão de obra necessária para tais beneficiações, ficando os proprietários apenas obrigados, mediante notificação, ao fornecimento dos materiais a empregar. SJ :
+
+§ 2.º Quando a notificação, feita nos termos do corpo dêste artigo é do parágrafo anterior, não fôr cumprida no prazo fixado, os trabalhos serão executados à custa do proprietário, sob a orientação dos funcionários da Junta Autónoma de (Estradas, cobrando-se as respectivas despesas nos termos do disposto no artigo: 5.º e seus parágrafos do decreto n.º 17:780, de 7 de Dezembro de 1929. '
+
+Art. 3.º Os proprietários dos terrenos confinantes com as estradas nacionais, quando devidamente notificados, não podem opor-se a que a Junta Autónoma de Estradas, por intermédio das Direcções de Estradas, promova a redução da altura dos muros das suas vedações para a fixada no artigo 3.º e seu § único do decreto n.º 27:679, de 4 de Maio de 1937, no caso de tais vedações prejudicarem a vista de panoramas interessantes ou determinarem graves inconvenientes para a manutenção do pavimento da estrada e também para as condições de visibilidade do trânsito.
+
+§ 1.º Quando os terrenos confinantes estejam a um nivel superior a 1,20 em relação à berma ou ao passeio da via pública, a Junta Autónoma de Estradas poderá, mediante prévia notificação ao proprietário, mandar proceder ao rebaixamento dos muros para a referida altura e, a partir desta, dar-se-á aos terrenos o conveniente talude, que será ajardinado pela Junta Autónoma de Estradas.
+
+Pela faixa de terreno compreendida entre o muro c a crista do talude a Junta Autónoma de Estradas pagará a justa indemnização aos respectivos proprietá-7108.
+
+§ 2.º O disposto neste artigo não é aplicável aos muros que constituam vedações de jardins ou logradouros de habitações, salvo quando o exijam circunstâncias especiais e o novo arranjo dos muros continue a assegurar o necessário isolamento dos jardins e logradouros.
+
+Art. 4.º Nas estradas de acentuado interêsse turístico a Junta Autónoma de Estradas poderá intimar a demolição de construções em estado de ruína e abandono situadas em zonas de grande visibilidade, desde que os donos não procedam às necessárias obras de reconstrução ou beneficiação nos prazos que forem fixados pela Junta, -em harmonia com a importância das obras a realizar.
+
+§ único. Se os donos declararem desinteressar-se das construções ou não cumprirem as notificações feitas serão as demolições efectuadas pelos serviços da Junta, cobrando-se as respectivas despesas nos termos referidos no § 2.º do artigo 2.º se os proprietários desejarem que os materiais de demolição lhes fiquem pertencendo.
+
+Art. 5.º Das notificações feitas pela Junta Autónoma de Estradas cabe sempre recurso para o Ministro, . o qual poderá ser interposto no prazo de trinta dias.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Agosto de 1939. — ANTÓNIO DE OLIVEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

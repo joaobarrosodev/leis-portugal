@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11234-1925-202594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11234-1925-202594
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24500/14311432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2bab33614ea1a4ec2b3bb49c1260fe00b3bf975cc221d97d72b74768ff088206
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:59Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11234
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24500/14311432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24500/14311432.pdf)
+
+Preceituou o artigo 11.º do decreto n.º 8:439, de 21 de Outubro de 1922, o prazo dentro do qual é obrigado o exportador a fixar câmbio para as cambiais a vender ao Estado, por intermédia do Banco de Portugal, representativas das mercadorias exportadas ou reexportadas.
+
+Permitiu o artigo 12.º do citado decreto a entrega das referidas cambiais dentro de determinados prazos, de harmonia com a natureza da venda da mercadoria no estrangeiro e o país destinatário. ,
+
+Mas nenhuma referência se fez no citado diploma à duração da validade do câmbio fixado para a entrega de cambiais por conta de faturas exportações ou reexportações de mercadorias. :
+
+E por outro lado, como o artigo 20.º do mesmo diploma facultou a antecipação da entrega ao Estado da parte que lhe foi reservada, tem esta doutrina sido largamente aplicada a operações de notificação e fisação de câmbios, sem que, no todo ou em parte, a operação de exportação correspondente tenha sido realizada.
+
+E como tam justificável é assegurar fixações de câmbio, para regularidade do comércio exportador, como inf432 ” a e O et ma un metes e ser remar rp ter erra justificável seria permitir que êsso benefício fôsse extensivo a operações apenas do mercado de câmbios, sem representação de nenhuma operação comercial de exportação;
+
+Atendendo à faculdade que ficon consignada no artigo
+
+34.º do decreto n.º 8:439, de 21 de Outubro de 1922, e nos termos do § 3.º do artigo B7.º da Constituição Política da República Portuguesa :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Não poderão ser feitas fixações de câmbio, notificadas ao Banco de Portugal pelos bancos e banqueiros, nos termos do artigo 9.º do decreto n.º 8:439, de 21 de Outubro de 1922, sôbre mercadorias a exporta? ou a reexportar, com mais de cento e vinte dias do antecedência da exportação correspondente, caducando
+
+8 validado da operação para a parte da exportação ou recxportação que não tenha sido realizada dentro do prazo fixado neste artfgo, .
+
+- Art. 2.º No caso de os bancos ou banqueiros, nos termos do artigo 20.º do decreto n.º 8:439, de 21 de Outubro de 1922, haverem entregue, por antecipação, cambiais relativas a mercadorias a exportar ou a reexportar, sem que as respectivas operações de exportação ou de reexportação se hajam realizado dentro do prazo fixado nos termos do artigo anterior, o Estado reserva-se o direito de anular a operação cambial! efectuada, restituindo, pelos câmbios fixados prôviamente, o montante dos valores ouro entregues por antecipação sem coutrapartida do mercadorias enviadas para o estrangeiro, ou a exigir a correspondente diferença cambial.
+
+Art. 3.º Não são abrangidas pelas disposições dêste decreto as operações respeitantes a casas com sede no estrangeiro, exportadoras de cortiça e vinhos licorosos, que continuam ao abrigo do regime estabelecido em 26 de Setembro de 1922. º
+
+Art. 4.º (Transitório). As operações de fixação de eâmbio notificadas ao Banco de Portugal, quer esteja ou não liquidada, à data do presente decreto, a parto destinada ao Estado, e cujas exportações ou reexportações não sejam realizadas até 31 de Dezembro de 1925, serão anuladas nos termos do artigo 2.º desde que tenham já decorrido cento e vinte dias a partir da data da respectiva notificação.
+
+Art. 5.º O presente decreto entra imediamente em vigor e fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de
+
+Novembro de 1925. ManvEL TEIXEIRA GOMES — Antómo Alberto Tórres Garcia.

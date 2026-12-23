@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2383-1916-620131
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2383-1916-620131
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/09100/04250425.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:16:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64e74746416bf76fd48283f9fc8e38739a091b43e732899d292f4498bc8d3d14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:16:03Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09100/04250425.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09100/04250425.pdf)
+
+Verificando-se a insuficiência da verba consignada no capitulo 4.º, artigo 28.º, do orçamento da despesa do Ministério de Instrução Pública, aprovado pela lei de 31 de Agosto de 1915, para o ano económico de 1915-1916, destinada ao pagamento das despesas com o serviço extraordinário da regência de turmas ou cursos paralelos em que se dividem as classes liceais, e reconhecendo-se a existência de sobras no artigo 25.º do mesmo capítulo: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro de Instrução Pública, e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que do mencionado artigo 25.º seja transferida para o artigo 28.º do referido orçamento a quantia de 51.000$.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 11 de Maio de 1916. — Bernardino Machado — António José de Almeida — António Pereira Reis— Luis de Mesquita Carvalho— Afonso Costa— José Mendes Ribeiro Norton de Matos — Vítor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.

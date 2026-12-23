@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5449-1928-590133
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5449-1928-590133
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14800/14361437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8348bb1e785b33f69c344060562d7d67e3e45ee9ed56add28d2d869c4c4f16f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:22Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5449
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14800/14361437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14800/14361437.pdf)
+
+Manda o Govêrno da República Portuguesa, pelos Ministros das Finanças o da Agricultura, de harmonia com o disposto nos artigos 2.º do decreto n.º 9:812, de 17 do
+
+Junho de 1924, o 1.º do decreto n.º 10:805, de 20 de
+
+Maio do 1925, que no próximo trimestre, o até resolução om enntrário, continuem abolidas as sobretaxas de ex- : portação a que estavam sujeitos os géneros designados na tabela aprovada por portaria n.º 4:279, do 19 de Novembro de 1924;
+
+Manda ainda o Govêrno da República Portuguesa quo no mesmo período, tendo em vista as necessidades do consumo, continuo proibida a exportação das seguintes mercadorias: aves comestíveis toxcepto pombos) c ovos.
+
+Ji permitida a exportação do lã preta fina e lã churra.
+
+E permitida a exportação de azeite sem limite de acidez, mantendo-se para o Brasil e colónias portuguesas o estabelecido na portaria n.º 5:322, de 14 de Abril próximo passado.
+
+E proibida a reexportação de milho colonial.
+
+É permitida a exportação de azeitona, bagaço de azeitona, sêmeas e legumes secos.
+
+É permitida a exportação de cebola.
+
+É permitida a exportação de batata, não podendo po- rém nenhuma exportação ser feita sem a competente autorização da Bôlsa Agricola, que providenciará de modo a não afectar o abastecimento do País.
+
+É permitida a exportação de carvão vegetal.
+
+, Se no decorrer do referido trimestre se notar a alta dos preços ou escassez no mercado de qualquer dos géneros supracitados, poderá o Conselho do Comércio Agrícola propor o que julgar conveniente a fim de regular a respectiva exportação de harmonia com a situacão económica do País.
+
+Paços do CGovêrno da República, 26 de Junho de 1928. — O Ministro dês Finanças, António de Oliveira Salazar — O Ministro da Agricultura, Joaquim Nunes Mexia.

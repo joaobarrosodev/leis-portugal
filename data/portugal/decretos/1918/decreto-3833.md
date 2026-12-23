@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3833-1918-404945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3833-1918-404945
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02800/00930094.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d86b0af9c157de10b5dedf1dd3a3d9bbf1a3cba7f9069c7471a3ab1a882c47e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:01Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3833
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02800/00930094.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02800/00930094.pdf)
+
+Por decreto de 24 de Maio de 1913 (Diário do Govêrno n.º 120, de 27) foi cedido, a titulo de arrendamento, à Câmara Municipal do concelho do Seixal, distrito de Lisboa, o primeiro andar do edifício, casa do despacho, anexo à igreja paroquial da freguesia do Seixal, para instalação duma biblioteca, pela renda anual de 128; e tendo últimamente a mesma corporação administrativa solicitado a cedência, tambêm por arrendamento, duma pequena casa ou compartimento existente nos baixos daquele edifício, apenas com uma porta, cuja utilização se torna conveniente, e isto pars ser aproveitada para serviço municipal:
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos (Ormos do artigo 104.º da lei de 20 de Abril de
+
+Hei por bem determinar que à dita Camara Municipal seja cedida, a título de arrendamento, a pequena casa ou compartimento de que se trata, ficando a mesma Camara Municipal obrigada ao pagamento da renda anual de 189, pelo primeiro andar e. pelo mencionado compartimento, e devendo essa importância ser paga à Comissão Central de execução da citada lei, por intermédio da sua delegada no concelho do Seixai, na certeza de que a referida Câmara Municipal fica tambêm obrigada a fazer à sua custa as obras de adaptação, conservação e respectivo seguro. '
+
+Paços do Govêrno da República, 9 de Fevereiro de 1918. — Sidónio Pais — Alberto de Moura Pinto.
+
+LES COGDSDODTDGDEDSSD SCCO

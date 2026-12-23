@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9993-1942-138991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9993-1942-138991
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/00400/00110012.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3d430f3144ae69e8515570725ee42ade76c4336eb6e4239d65d636db3589d4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:17Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/00400/00110012.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/00400/00110012.pdf)
+
+Considerando que, em virtude do condicionamento estabelecido para o comércio de figo e com o fim de se obter um preço-limite para o alcool industrial, se determinou à Junta Nacional do Vinho o fornecimento de . aguardente vínica à indústria do alcool, que era normalmente abastecida pela aguardente de figo;
+
+Considerande ainda que as actuais condições do mercado livre poderão conduzir ao desvio da sua normal aplicação certas quantidades daquele produto, o que se torna necessário evitar, dado que por aquele condicionamento se garantiu ao figo um preço remunerador e que as entregas de aguardente pela Junta são meramente complementares:
+
+Manda o Govêrno da República Portuguesa, pelo Mi- nistro da Economia, ao abrigo do disposto no n.º 2.º do artigo 1.º do decreto-lei n.º 31:564, de 10 de Outubro de 1941, o seguinte:
+
+1.º Consideram-se reservadas para o fabrico de alcool industrial todas as quantidades de figo e aguardente actualmente existentes nos concelhos de Tôrres Novas, Tomar, Alcanena e Barquinha, com excepção da aguardente necessária ao consumo regional e do figo destinado ao consumo público.
+
+2.º Todos os detentores de figo nos concelhos mencionados no número anterior ficam obrigados a manifestar as suas existências nas rospectivas administrações do concelho dentro do prazo de oito dias, a contar da data da publicação da presente portaria.
+
+3.º E proibido o trânsito de aguardente e de figo para fora da área dos mencionados concelhos, salvo das quantidades dêste último produto que se destinem ao consumo público, nos termos da parte final do n.º 1.º, e que serão fixadas pela Junta Nacional do Vinho de acôrdo com a Junta Nacional das Frutas.
+
+4.º O trânsito de aguardente dentro da referida área e do figo para fora dela só será permitido por meio de guias passadas, respectivamente, pela Junta Nacional do Vinho e pela Junta Nacional das Frutas, é quando siga o ilnerário indicado nas mencionadas guias.
+
+º As quantidades de figo e aguardente que, por autorização ministerial, venham a ser requisitadas pela Junta Nacional do Vinho serão entregues directamente às fábricas de alcool que forem designadas, mediante a apresentação das requisições passadas por aquele organismo de coordenação económica, e pagas pelas referidas fábricas ao preço resultante do preço-base fixado para a venda de alcool industrial.
+
+6.º A Junta Nacional do Vinho fiscalizará a execução do disposto nesta portaria, podendo os funcionários daaa as quele organismo de coordenação económica encarregados dêsse serviço usar das prerrogativas dos artigos 20.º a 22.º do decreto n.º 27:977, de 19 de Agosto do 1937.
+
+7.º A falta de comprimento do disposto nos números anteriores será punida nos termos do § 1.º do artigo 4.º “do decreto-lei n.º 31:564, de 10 de Outubro dôste ano.
+
+8.º O disposto na presente portaria é igualmente aplicável nas zonas produtoras do Algarve em relação ao figo e aguardente dêle resultante “destinados a fins industriais.
+
+Ministério da Economia, 6 de Janeiro de 1942. — O Ministro da Economia, Rafael da Silva Neves Duque. Imprensa NAcrONAL DE LisBO4

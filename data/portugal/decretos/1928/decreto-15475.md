@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15475-1928-589129
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15475-1928-589129
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/11100/11551155.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:33:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0e0a4008b9a38736c4c55633581453ddd8f973a09e046f88da122b8f41ae71b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:33:00Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15475
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/11100/11551155.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/11100/11551155.pdf)
+
+'- Atendendo ao que representou a comissão administrativa da Câmara Municipal de Pedrógão Grande para aplicando os respectivos produtos em obras de utilidade pública ; .
+
+Considerando que entre outros melhoramentos que a comissão administrativa pretende introduzir sobressai aquele que pela sua natureza mais se impõe—o abastecimento de águas à população da mesma vila;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740; de 26 de Novembro de - 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º 1 autorizada a comissão administrativa da Câmara Municipal do concelho de Pedrógio Grande a vender em hasta pública, e independentemente das leis de desamortização, uns pequenos baldios que possui, apli-. cando o seu produto em obras de utilidade pública, especialmente às que respeitam ao abastecimento de água à população da mesma vila. ' ]
+
+Art. 2.º Fica revogada a legislação em contrário,
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o compram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 12 de Maio de 1928. — ANTÓNIO ÓSCAR DE FRAGOSO Carmona — José Vicente de Freitas — José da Silva Monteiro — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Aníbal de Mesquita Guimarães — António Maria de Bettencourt Rodrigues — José Bacelar Bebiano — Duarte Pacheco — Joaguim Nunes Mexia.
+
+* Decreto n.º 15:476
+
+Em 6 de Fevereiro último deliberou a comissão administrativa da Junta de Freguesia de Almedina, da cidade de Coimbra, pedir autorização superior para vender um prédio que possui na Couraça da Estrêla, sob o n.º 1, da mesma cidade, para com o seu produto reforçar a verba de assistência; .
+
+Considerando que, conforme o que dispõe a lei n.º 506, de 11 de Abril de 1916, às juntas 'de freguesia se tornou extensivo o n.º 5.º do artigo 94.º da lei n.º 88, de 7 do Agosto de 1913, que dá atribuições às câmaras municipais para poderem subsidiar estabelecimentos de assistôncia; ,
+
+Considerando que, como esti expresso no artigo 193.º da citada lei n.º 88, ao qual faz referência o artigo 23.º da lei n.º 621, de 23 do Junho do 1916, os contratos de

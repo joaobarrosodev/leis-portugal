@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3107-1917-270636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3107-1917-270636
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/06500/03150315.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2311a385ec2f742577136036dd27d1f868df463972e382d27c3870da19331bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:45Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06500/03150315.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/06500/03150315.pdf)
+
+Atendendo ao disposto nos artigos 63.º e 136.º da lei n.º 26, de 9 de Julho de 1913;
+
+Tendo em vista o preccituado na organização dos postos agrários, aprovada por decreto n.º 977, de 26 do Outubro de 1914; '
+
+Havendo sido tomado em consideração o parócer da Direcção dos Serviços Agricolas do Sul, sôbre a conveniência de so proceder na 27.º Secção Agrícola a ensaios sôbre culturas cerealiferas e praticultura ;
+
+Considerando que o Estado tomou já de arrendamento um campo de terra lavradia no sitio de Santo António, freguesia matriz da cidade da Horta, apropriado à instalacão de um pôsto agrário;
+
+Tendo em vista qué, no desenvolvimento do orçamento da despesa do Ministério do Fomento para o corrente exercício está inscrita a verba de 17.500$ para pagamento de salários, material e outras despesas de postos agrários móveis; e
+
+" Sob proposta do. Ministro do Fomento:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º E criado um pôsto agrário na 27.º Secção Agrícola, no terreno tomado do arrendamento para êsse fim no sítio de Santo Antônio, freguesia matriz da cidade da Horta, Ilha do Faial.
+
+Art. 2.º O pôsto agrário a que se refere o artigo anterior denominar-se há Pôsto Agrário da Horta, e será destinado a culturas cerealíferas o praticultura.
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Governo da República, 25 do Abril de 1917. — BeRxARDINO MAacHaDO — Francisco José Fernandes Costa. :
+
+! Q preço dos apúncios é de 910 a linha, acresdem silly +... 2850 tido de 501 de sêlo por cada um, devendo vir
+
+; trees s850 acompanhados das respectivas importâncias. As publisações literárias do que se recebam 2 exem-DO 2550 : :
+
+plures anunciam-se gratuitamente.

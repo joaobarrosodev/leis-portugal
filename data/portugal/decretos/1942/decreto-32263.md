@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32263-1942-340863
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32263-1942-340863
+  content_url: https://files.diariodarepublica.pt/1s/1942/09/21700/11841184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:43:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61219db334f2f460e115464829151897541c98ff9225b32d6454852e2d15caed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:43:25Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32263
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/09/21700/11841184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/09/21700/11841184.pdf)
+
+Atendendo a que, por motivo das circunstâncias oxcepcionais da época presente, o governador geral do Estado da Índia autorizou temporâriamente a livre importação de arroz até 4 quilogramas trazido pelos habitantes das populações raianas; .
+
+Atendendo a que é do prever quo seja necessário tornar exténsivo ôste regime a outros géneros alimentícios ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e nos termos do artigo 171.º da Carta Orgãnica do Império Colonial Português ;
+
+Usando da faculdado conferida pelo n.º 4.º do & 1.º do artigo 10.º da referida Carta Orgânica e por motivo de urgência, nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. Fica o governador geral-do Estado da ndia autorizado a, emquanto as circunstâncias excopcionais derivadas do conflito mundial o justifiquem, conceder isenção de direitos de importação e dispensa das formalidades de despacho para os géneros alimentícios trazidos dos territórios limítrofes pelos habitantes das regiões raianas.
+
+& único. Em portarias a publicar pelo governo geral do Estado da Índia serão designados os géneros o respectivas quantidades que podem ser abrangidos pela isenção consignada no corpo dêste artigo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» do Estado da Índia.
+
+Paços do Gevêrno da República, 16 de Setembro do 1942. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Francisco José Caeiro.

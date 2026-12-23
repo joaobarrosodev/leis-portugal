@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11883-1947-184233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11883-1947-184233
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/13200/05220522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e37d2122cf606df5217aee2b156b7be64098f5d64fe4ee2403cbc6fd120f9440
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:38Z'
+  checked_at: '2026-12-23T14:49:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11883
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13200/05220522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13200/05220522.pdf)
+
+Tendo cessado as condições que determinaram o estabelecimento do regime da guias de trânsito para o gado suíno, estabelecido pelas portarias n.º 10:538, de 24 de "* Dezembro do 1943, e 11:601, de 30 de Novembro de
+
+1946:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia:
+
+1.º É autorizada a livre circulação de gado suíno em todo o País e por qualquer via.
+
+2.º São revogadas as portarias n.º 10:559, de 24 de Dezembro: de 1943, e 11:601, de 30 de Novembro de 1946.
+
+Ministério da Economia, 11 de Junho de 1947. — Pelo Ministro da Economia, José Augusto Correia de Barros, Subsecretário de Estado do Comércio e Indústria.
+
+Despacho
+
+Tendo terminado as condições que motivaram o condicionamento da venda do toucinho e sendo ainda necessário manter o contrôle doutros produtos da engorda industrial de suínos é da indústria de salsicharia, até que seja possível libertá-los sem inconveniente para o abastecimento público, determino :
+
+1.º Termina o condicionamento de toucinho, que passa a ser vendido livremente pelos industriais.
+
+2.º Mantém se o condicionamento da banha fundida, até se assegurar a normalização do abastecimento. |
+
+3.º As engordas industriais e a laboração da indústria de salsicharia continuam sujeitas às instruções da Junta Nacional dos Produtos Pecuários, que fixará os respectivos preços.
+
+Ministério da Economia, 11 de Junho de 1947. — O Subsecretário de Estado do Comércio e Indústria, José Augusto Correia de Barros. .

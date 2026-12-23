@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7263-1921-362531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7263-1921-362531
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12c9848ebcd257d24957941838fa6dca190622b22bce9cdd33303017227fb97d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:41Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7263
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf)
+
+Nos termos do artigo 18.º da carta de lei do 9 de Setembro de 1908, a 4.º Direcção Geral da Marinha, pelos Depósitos de Marinha, entregou no Banco de Portugal a quantia de 30.728$64, proveniente de artigos de material cedidos a diversas estações oficiais.
+
+Sendo esta import&deia indispensável para aquisição de material que substitua o que foi cedido, em conformidade com a alínea g) do n.º 10.º do artigo 34.º da eitada carta de lei, cumpridas as formalidades da alinea a) do n.º 2.º do artigo 10.º do decreto com fórça de lei n.º 5:525, de 8 do Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, o sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, devidamente registado na Direcção Geral da Contabilidade Pública, a favor do Ministério da Marinha, um crédito especisl de 30,728864, a fim de reforçar o capítulo 2.º, artigo 9.º, da proposta orçamental da «Despesa Ordinária» dôste último Ministério, apresentada ao Congresso Nacional para o ano económico de 1920-1921.
+
+O Conselho Superior de Finanças julgou êste crédito nos termos de ser decretado. .
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham enténdido e façam executar. Paços do Govêrno da República, 27 de Janeiro de 1921. — ANTÓNIO JOSÉ DE ALMEIDA — Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Cardoso — Eramcisco Pinto da Cunha Leal — Álvaro Xavier de Castro — Júlio do Patrocínio Martins — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca Antônio de Paiva Gomes — Augusto Pereira Nobre — José Domingues des Santos — João Gonçalves.
+
+Guias
+
+N.º3Bl. ..... 2.485$29
+
+Nº42......(.. 9.715$49
+
+NºBl..cc.c.l((.. 2.486$08
+
+N.º 63 ....0..... 15.041$18

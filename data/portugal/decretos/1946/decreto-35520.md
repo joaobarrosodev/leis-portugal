@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35520-1946-338608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35520-1946-338608
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/04700/01390140.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:39:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3624fcfdeb3c80e5a513038f412e6a33d91aa3c6a4b192148801f4ff7ce4e3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:15Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35520
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/04700/01390140.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/04700/01390140.pdf)
+
+Considerando que foram adjudicadas a Neiva, Limitada, as obras de remodelação e ampliação do edifício da filial da Caixa Geral de Depósitos de Viana do Castelo; .
+
+Considerando que para execução de tais obras, como se verifica do respectivo caderno de encargos. está fixado o prazo de quinhentos e quarenta dias, que abrange parte do ano econômico de 1946 e do de 1947;
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizada a Direcção Geral dos Edificios e Monumentos Nacionais a celebrar contrato com Neiva, Limitada, pela quantia de 897.000$, para execução das obras de remodelação e ampliação do edifício da filial da Caixa Geral de Depósitos de Viana do Castelo.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 500.000$ no corrente ano e de 397.000$, ou o que se apurar como saldo, no ano de 1947.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, + de Março de 1946. — AntTÓNIO Óscar DE FrRAGosO CARMONA — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cuncella de Abreu.

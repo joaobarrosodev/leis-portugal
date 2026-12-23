@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7300-1921-362881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7300-1921-362881
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b06b91936894647c5264d356f815e8e743d9aba6e3c625f2c81fd9a082ab9d5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:21Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7300
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf)
+
+Tendo em consideração o que dispõe o artigo 43.º do decreto com força de lei n.º 7:042, de 18 de Outubro de 1920, que anulou o diploma da criação da Escola Profissional de Agricultura de Joaquim Filipe Fernandes, em Beja, e mandou promover a anulação do decreto n.º 5:787-68, de 10 de Maio de 1919, pelo qual foi autorizada a expropriação por utilidade pública da Herdade dos Estudos e da Quinta dos Estudos, prédios conjuntos, sitos no concelho de Beja, para neles ser instalada a referida Escola;
+
+Sob proposta do Ministro da Agricultura e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem decretar que fique anulado para todos os efeitos o referido decreto n.º 5:187-65S, de 10 de Maio de 1919,
+
+O Ministro da Agricultura assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de F'evereiro de 1921. — Axvóxio José DE ALMEIDA —- -Jodo Gonçalves.

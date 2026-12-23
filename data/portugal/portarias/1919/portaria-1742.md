@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1742-1919-204624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1742-1919-204624
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/07700/06380638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be8e4235643811d5d3021a0de2cac588d7a2aa24fdb822a73d43d069358abb34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:48Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1742
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07700/06380638.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07700/06380638.pdf)
+
+Tortiindo-se necessário regular a execução do § 1.º do: artigo 1f.º“do” decreto n.º 3:856, sôbre o inquérito judicial" sumário que deve préceder a aplicação das penas disciplinares: estabelecidas na: Lei: da Separação do Estado das Igrejas, quanto ao prazo dentro do qual os ari guidos devem apresentar as suas' defesas; - “o
+
+Usando da faculdade que lhe confere o artigo 191.º da citada lei: et
+
+O Govêrno dy República Portuguesa determina, pelo Ministério da Justiça e dos Cultos, que o juiz que tiver procedido ao inquérito sumário aludido no § 1.º do artigo 11.º do deereto n.º 3:856, de 22 de Fevereiro de 1918, ouça logo em seguida o arguido sôbre a matéria da acusação e recolha a defesa que ela produzir em prazo .não superior a dez dias. Se o arguido se tiver ausentado, "O juiz participará imediatamente o facto à Direcção Geral da Justiça e dos Cultos, propondo um prazo, nunca superior àquele, dentro do qual o arguido será convidado, por aviso por esta publicado no Diário do (ovêrno, a examinar o processo e produzir a sua defesa perante o . Tespectivo juiz, sob pena de, não ofazendo em tempo, por si ou por procurador bastante, se prosseguir, nos termos ulteriores, à sua revelia. Produzida a defesa ou findo o prazo marcado, Será o processo remetido à 4.º Repartição da Direcção Geral da Justiça e dos Cultos, para ser submetido a despacho ministerial, com prévio parecer da Comissão Central de Execução da Lei da Separação.
+
+Paços do Govêrno da República, 11 de Abril de 1919. — O Ministro da Justiça e dos Cultos, Antônio-Joaquim Granjo.

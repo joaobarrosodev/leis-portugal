@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10532-1943-223408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10532-1943-223408
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/24701/07560756.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54cfd1bb4745b835576c949341778fb828230a31c6989cd4939c09d17993cb56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:40Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10532
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/24701/07560756.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/24701/07560756.pdf)
+
+Manda o Govêmo da República Portuguesa, pelo Ministro da [Eocnomia, ao abrigo do disposto nos decretos-leis n.º 29:904, de 7 de Setembro de 1939, 31:564, de 10 de Outubro de 1941, e 31:867, de 24 de Janeiro ide 1942, o seguinte:
+
+1.º Os comerciantes e armazenistas de penisco são obrigados a fazer, perante a Direcção Geral dos Serviços Florestais e Agúícolas, até 30 de Novembro do ana corrente, o manifesto das suas existências.
+
+2.º Dos manifestos deverá constar:
+
+«) Nome e residência do declarante;
+
+b) Local onde se encontra o penisco;
+
+c) Quantidades, com a discriminação da parte com asa e sem asa; o.
+
+d) Ano em que foi colhido e a indicação se fo ou não sêco com emprêgo de lume,
+
+3.º O preço do penisco não poderá exceder 3850 o quilograma.
+
+“4.º As infracções ao disposto nesta portaria serão incriminadas, conforme os casos, de harmonia com os decretos-leis n.º 29:964, de 10 de Outubro de 1939, 31:328, de 21 de Junho de 1941, 31:564, de 10 de Outubro de 1941, e 31:867, de 24 de Janeiro de 1942, e punidas com as penas nêles previstas, com as alterações havidus posteriormente.
+
+5.º As dúvidas e casos omissos serão resolvidos por despacho do Ministro da Economia.
+
+Ministério da Economia, 13 de Novembro de 1943, — O Ministro da Economia, Rafael da Silva Neves Duque.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16893-1929-296394
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16893-1929-296394
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/11900/12411241.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:05:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd699656f5116715be9294bedaf0d01924e7e96e82d50623408b8b8cd0210037
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:05:11Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11900/12411241.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11900/12411241.pdf)
+
+Considerando que o Recolhimento de Santos-o-Novo, anteriormente denominado Mosteiro das Comendadeiras de Santos-o-Novo, encorporado na Assistência Pública pelo decreto n.º 12:911, de 15 de Dezembro de 1926, da Encarnação, a cargo da Chancelaria das Ordens Portuguesas ;
+
+Considerando que por assim &e ter verificado, já no orçamento de 1928-1929 não foi incluída qualquer verba para a sua manutenção, pela respectiva comissão orçamental;
+
+Considerando que o referido organismo não deve continuar a viver sem que qualquer entidade superior o oriente q fiscalize;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Presidente do Ministério o Ministro do Interior:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Transita da Direcção Geral de Assistência para a superintendência e fiscalização da Chancelaria das Ordens Portuguesas o antigo Mosteiro das Comendadeiras de Santos-o-Novo, hoje denominado Recolhimento de Santos-o-Novo.
+
+Art. 2.º À Ordem Militar de Sant'lago da Espada, por intermédio da qual o Recolhimento de Santos-o-Novo fica funcionando, manterá sempro o número de recolhidas existente à data da sua encorporação na Assistência Pública o dentro da parto do edifício onde se encontra instalado à data da publicação do presente decroto.
+
+§ único. As vagas que de futuro se derem serão preenchidas em senhoras de família dos membros falecidos daquela Ordem quo, pela sua pobreza, mostrem carecer dêsse benefício.
+
+Art. 3.º À Chancelaria das Ordens Portuguesas competo publicar as instruções regulamentares necessárias para a execução dêste decreto o funcionamento do Recolbimento.
+
+Art. 4.º Íisto decroto entra imediatamonte em vigor e revoga a legislação em contrário.
+
+O Presidonto do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Maio de 1929. — AxrTóxIO
+
+SCAR DE FRAGoSO CARMONA — .José Vicente de Freitas.

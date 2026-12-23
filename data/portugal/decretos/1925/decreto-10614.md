@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10614-1925-437264
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10614-1925-437264
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05500/02890289.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0527cddfde6c26886218e53d4ed1aab39e03287dd84c7dfd5e0a98f13839d38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:12Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10614
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02890289.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02890289.pdf)
+
+Tondo-se suscitado dúvidas sôbre o cumprimento do preceituado no artigo 9.º do regulamento da pesca de lagostas e lavagantes, aprovado por decreto de 10 de Maio de 1897;
+
+Sendo da máxima conveniência para regularidade do serviço esclarecer a doutrina do mesmo artigo, de forma a haver uniformidade de procedimento por parte dos departamentos marítimos e suas capitanias e delegações:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º O artigo 9.º é seu § único do regulamento da pesca da lagosta e lavagantes, aprovado por decreto de 10 de Maio de 1897, são substituídos pelo seguinte :
+
+Art. 9.º À renovação anual de concessão para a laboração de depósitos fixos ou flutuantes de lagostas q lavagantes será feita mediante requerimento dirigido ao chefe da departamento, que só o poderá deferir nas condições dos tormos do concessão ou da última alteração autorizada pelo Govêrno.
+
+§ 1.º À entrega dêstes requerimentos terá lugar no mês de Novembro de cada ano nas capitanias dos portos ou suas delegações, devendo sor remetidos aos chefes dos departamentos, acompanhados da informação do capitão do porto, da qual deverá constar se nesse ano a exploração satisfez a todas as disposições regulamentares, especificar 0 tempo da sua laboração durante o ano, o se foi feita à respectiva inspecção, em comprimento do determinado no artigo 11.º dêste regulamento,
+
+§ 2.º Os termos de renovação serão lavrados por todo o mês de Dezombro nas capitanias dos portos.
+
+§ 3.º Os requerimentos pedindo renovação de concessão devem ser feitos separadamente para cada depósito fixo ou Autuante.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 12 de Março de 1925.— ManveL Teixeira GoMEs — Fernando Augusto Pereira da Silva.
+
+DEGDDDCDSDDIDI DO

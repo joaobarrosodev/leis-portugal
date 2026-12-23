@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35556-1946-339463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35556-1946-339463
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06500/01890189.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 342f31875e82a2d6377c57b6cddc2738b24c3cc7a954fdcd73ccb94dd1436cfd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:07Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35556
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06500/01890189.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06500/01890189.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e en promulgo, para valer como lei, o seguinte:
+
+Artigo único. O artigo 5.º do decreto-lei n.º 32:086, de 15 de Junho de 1942. passa a ter a seguinte redacção:
+
+Art. 5.º Fica o Governo autorizado, pelo Ministério da Economia, nas condições que vierem a ser determinadas, a instituir o regime de guias de trânsito para a circulação ou transporte de quaisquer produtos ou mercadorias.
+
+§ 1.º As empresas transportadoras, nos casos sujeitos ao regime previsto neste artigo, não poderão efectuar o transporte sem que lhes seja apresentada pelo expedidor a respectiva guia de trânsito.
+
+§ 2.º As infracções ao disposto neste artigo serão punidas pela forma estabelecida no decreto-lei n.º 81:328, de 21 de Junho de 1941, para os delitos contra a economia nacional, com as alterações constantes do artigo 1.º do presente diploma.
+
+compete aos tribunais ordinários, nos termos da lei geral.
+
+§ 4.º As medidas previstus no corpo deste artigo podem ser tomadas por despacho ou portaria, publicados no Diário do Governo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Março de 1946. — AnTóNIO ÓscAaR DE FRraGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Álves Caetano — José Caeiro da Matta — Clotário Luiz Sumico Ribeiro Pinto.
+
+SSSSSSSSSSSSHSSSSSSSSSSSSSSSSSSSSSSHSHSSSESSS: MINISTÉRIOS DAS FINANÇAS E DA MARINHA =

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17052-1959-590160
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17052-1959-590160
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/04900/02420242.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6daa491000717cf7492a29314aa22ae85939432e991d890bb8a8daf4b57d798
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:30Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17052
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/04900/02420242.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/04900/02420242.pdf)
+
+A introdução do sistema métrico decimal em Portugal, a partir de 1852, levou à tradução de livros franceses sobre a matéria e à inclusão nos livros de aritmética portugueses das normas francesas da numeração falada.
+
+Em França a designação das unidades de diferentes ordens a partir de um milhão mudava sempre que a unidade se multiplicava por mil. Assim, a palavra «bilião» correspondia a mil milhões, a palavra atrilião» a mil biliões, etc.
+
+Esta numeração falada foi adoptada nos Estados Unidos, na Itália e na Bélgica.
+
+No nosso sistema tradicional, análogo ao britânico, espanhol, holandês e alemão, as designações só mudavam quando era necessário introduzir uma palavra nova, isto é, de milhão em milhão. Assim, em Portugal a palavra «bilião» designava um milhão de milhões (conto de conto); um trilião, um milhão de biliões, etc.
+
+Há cerca de um século que existem em Portugal as duas formas de dizer: a clássica, que é a racional, e a norma francesa.
+
+Como não era corrente o emprego de grandes números, a divergência aparecia no campo puramente académico. Porém, a desvalorização de certas moedas, os números alcançados pela produção económica, as distâncias interplanetárias ou estelares trouxeram uma confusão, patente todos os dias na imprensa e até em publicações oficiais.
+
+As divergências sobre a nomenclatura dos grandes números existentes entre diversos países impuseram a adopção de uma regra internacional.
+
+O assunto foi debatido em organismos científicos e submetido à 9.º Conferência Internacional de Pesos e' Medidas, que adoptou por unanimidade a chamada regra N, segundo a qua] a potência 6N de 10 é designada por Nhão. Adoptou-se assim internacionalmente a nomenclatura tradicional portuguesa.
+
+A resolução internacional constitui a norma portuguesa definitiva NP-18, aprovada pela Portaria n.º 14 608, do Ministério da Economia, publicada no Diário do Governo, 1.º série, de 11 de Novembro de 1958.
+
+Nestas condições:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Educação Nacional, que no ensino da numeração falada e nos livros didácticos se adopte a nomenclatura internacional da regra N, idêntica à nomenclatura tradicional portuguesa, segundo a qual um milhão é 10º, um bilião é um milhão de milhões, ou seja 1022, um trilião é 1018, um quatrilião é 10º4, e assim sucessivamente.
+
+Ministério da Educação Nacional, 4 de Março de 1959. — O Ministro da Educação Nacional, Francisco de Paula Leite Pinto.

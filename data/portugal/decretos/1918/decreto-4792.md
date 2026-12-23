@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4792-1918-169451
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4792-1918-169451
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/19600/16341634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 44f7c2bd3b4a79abd398d43ecc6887aa95f791f95102c5be2af810c04ca1e8b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:18Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19600/16341634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19600/16341634.pdf)
+
+Considerando que tendo sido aumentado de vinte guardas-marinhas o quadro dos oficiais do secretariado naval, por decreto com fôrça de lei n.º 4:625, de 12 de Julho de 1918, com o fim de preencher imediatamente. as vacáturas existentes nos'serviços das Repartições da: Secretaria de Estado da Marinha;
+
+“Considerando que continua a subsistir a necessidade dó serviço por que os sargentos a promover, para preenchimento dessas vacaturas, são obrigados a satisfazer a um tirocínio de três meses na Secretaria do Departamento Marítimo do Centro;
+
+Considerando que, para os sargentos artilheiros c do sérviço géral, nãó há necessidade de tirocinar no serviço de Secretaria, para o que todos se acham habilitailos, em consequência dêsse serviço ser função ordinária da sua classe: )
+
+Usando das faculdades conferidas ao Govêrno pela lei n.º 491, de 12 de Março de 1916: hei por bem, sob proposta do Secretário de Estado, interino, da Marinha, decretar que, emquanto durar o estado de guerra, seja dispensado aos sargentos artilheiros e do serviço geral da armada o tirocínio a que se refere a alínea a) do artigo 8.º do decreto com tórça de lei n.º 2:423, de 2 de Junho de 1916, para a promoção a guarda-marinha do secretariado naval.
+
+Ficam revogadas as disposições em contrário.
+
+O Secretário de Estado, interino, da Marinha o faça publicar. Paços do Governo da República, 7 de Setembro de 1918. — Srpóxio Pais — José Alfredo Mendes de Magalhães.

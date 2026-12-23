@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/358-1915-287379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/358-1915-287379
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/09200/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fde7aee3e24793f087880d9407f858b1c1bebe804324873aa5e27a5c6a5e2bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:44Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 358
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09200/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09200/04310432.pdf)
+
+Pelo § 2.º do artigo 20.º do regulamento para -a execução do decreto de 21 de Julho de 1899 é exigido aos mestros de máquinas do corpo de marinheiros ' como " habilitações para a promoção ao pôsto imediato, O tirocínio de noventa dias de navegação a vapor em navios cuja máquina tenha potência superior a 1:000 cavalos indicados. Visa esta condição a habilitar êste pessoal a praticar com os modernos maquinismos.
+
+O estado é a cxiguidado do nosso actual material nãxa), é à natureza das comissões que nas anormais circunstâncias da actualidade podem ser desempenhadas pelos nossos havios, dificultam sobremaneira a efectivação dêstes tirocínios que quási oxclusivamento terão de sér feitos em barcos como, o aviso Cincô de Outubro, & rebocador Bérrio.
+
+Possuem estes navios máquinas ' de relativa simplicidade que não justifica a exigência duma prática de navegação durante noventa dias.
+
+Sondo pois conveniente reduzir por algum tempo êsto período: manda o Govêrno da República Portuguesa pelo
+
+Ministro do Marinha que:
+
+Durante o período dum ano à contar da data da publicaçio do presente diploma, seja reduzido a sessenta dias de navegação a vapor, em navios cujas máquinas sejam de potência não inferior. a 1:000 cavalos indicados o tirocínio para a promoção exigido aos mestres de máquinas pelo § 2.º do artigo 20.º do regulamento para à" execução da carta de Jei de 21 do Julho de 1899 que reorganizou o corpo de maquinistas navais c as diver-
+
+ELLA DL SID DLL SA SDS LLILDLDILDSL SS o sas classes de condutores de máquinas, aprovad
+
+: R PA « as, 4) U Doo de 16 de Novembro do mesmo ano. po ada nós Páços do Govêrno dá República e publ;
+
+C da blica e publicad em 11 de Maio de 1915.— O Ministro da Marinha José Joaquim Xavier de Brito. ,

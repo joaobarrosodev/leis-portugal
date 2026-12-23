@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1493-1915-286290
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1493-1915-286290
+  content_url: https://files.diariodarepublica.pt/1s/1915/04/07100/03610361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d8b99c3458626caa31ad9290f3fbe707d5898210cb202cdb46c4ea2e0445e625
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:22Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1493
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07100/03610361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07100/03610361.pdf)
+
+Tendo o comandante geral da guarda nacional republicana ponderadu a dificuldade de, com o actual subsidio de 812 para os sargentos e de 508 para os cabos e soldados, prover convenientemente à alimentação das pracas arranchadas nas sedes das companhias retnidas o das não arranchadas dos postos; isto por virtude do extraordinário aumento do preço de todos os géneros alimentícios : hei por bem, tendo sido ouvido o Conselho de Ministros, e no uso da faculdade que me conforo à loi n.º 276 de 8 de Agosto de 1914, decretar o seguinte:
+
+1.º E elevado em 904 diários o subsídio actual para alimentação dos sargentos, cabos e soldados da roferida guarda.
+
+2.º A importância resultante de tal elevação deverá ser liquidada em conta do saldo quo se presume existir durante o actual ano económico, no capítulo 3.º, artigo 7.º do orçamento do Ministério do Interior, destinado a vencimentos, e no qual está compreendido o primitivo subsídio ;
+
+3.º O aludido aumento de subsídio, que é concedido a partir da data da publicação do presente decreto, durará sómente emquanto existirem as actuais circunstâncias anormais de agravamento de proços dos refvridos góneros alimentícios.
+
+Os Ministros do Interior e das Finanças assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 12 de Abril de 1915. — Manuel de Arriaga — Pedro Gomes Teixeira — José Jerónimo Rodrigues Monteiro.
+
+da Contabilidade Pública ,

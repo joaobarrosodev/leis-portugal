@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11968-1926-163255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11968-1926-163255
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/16200/08660867.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:04:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5ea708dcb13476ac62fa0f01b096362e32be50e58d128d911dd695d46b64345
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:04:11Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11968
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16200/08660867.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16200/08660867.pdf)
+
+Considerando que na tabela de percentagens do decreto n.º 9:240, de 14 de Novembro de 1923, se fixaram para os coronéis e tenentes-coronéis percentagens menores do que as atribuídas aos postos inferiores, do que resulta que sôbre certos vencimentos de quantitativos iguais incidem melhorias desiguais;
+
+Considerando que na tabela de percentagens do decreto n.º 10:355, de 21 de Novembro de 1924; semelhante anomalia se observa em relação aos vencimentos dos oficiais do quadro do reserva e reformados, pois que coronéis, tenentes-coronéis e majores com igual pensão de reforma têm melhorias diferentes, sendo maiores as dos postos inferiores;
+
+Convindo fazer cessar tais discordâncias injustas e anti-disciplinares; :
+
+Em harmonia com: o disposto no artigo 9.º da lei n.º 1:356. de 15 de Setembro de 1922, é artigo 16.º da lei n.º 1:668, de 9 de Setembro 124, o Govêrno da República Portuguesa, sob proposta do Ministro da Guerra, decreta o seguinte:
+
+Artigo 1.º As percentagens do decreto n.º 9:240, de 14 de Novembro de 1923, serão desde o dia 1 do mês eta a re e E en ta ma rm rc Ara reter mami et ementa rm eae rena ma rr qm ma de Maio do corrente ano alteradas para os seguintes postos: . e
+
+Coronel e capitão de mar e guerra . . . 62 Tenente-coronel e capitão de fragata. . . 61,5 Art. 2.º As percentagens da tabela do decreto n.º 10:355, de 21 de Novembro de 1924, serão desde o dia 1 do mês de Maio do corrente ano, alteradas para os seguintes postos: e
+
+Coronel . Vero. 44
+
+.. . as
+
+Tenente-coronel . ... o... na. 43,7... Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 20 de Julho de 1926. — António Uscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abílio Augusto Valdês de Passos e Sousa — Jodo Belo — Artur Ricardo Jorge -- Felisberto Alves Pedrosa.

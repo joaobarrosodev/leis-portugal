@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14410-1927-676987
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14410-1927-676987
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/22400/19601960.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:16:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83dbc60e2f62df39948f444406944b82e708738d58c4552d7f0513309df794f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:16:42Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14410
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/22400/19601960.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/22400/19601960.pdf)
+
+Considerando que pelo decreto n.º 11:282, de 11 de-Outubro de 1925, foram oxtensivas aos oficiais da armada as regalias concedidas aos oficiais do exército noartigo 3.º do decreto n.º.11:214, de 30 do referido mês;
+
+Considerando que pelo decreto n.º 12:484, de 11 de Novembro de 1925, foi revogado o artigo 3.º do decreto n.º 11:214, sem prejuízo de efeitos já produzidos, com relação aos oficiais do exército; .
+
+Considerando que o Conselho Superior de Finanças negou o visto, com o fundamento de que o decreton.º 11:232 não alterou as disposições do decreto com fôrça de lei n.º 5:571, de 10 de Maio de 1919, em alguns processos respeitantes a oficiais da armada a quem tinham sido aplicadas as condições do citado Vecretc. n.º 11:232, e que já tinham contribuído com a cota mensal correspondente ao seu pôsto;
+
+E sendo justo que, não podendo os oficiais da armada gozar das vantagens concedidas pelo decreto n.º 11:232,. o Estado os reembolse das importâncias que recebeu;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de: 1926, sob propostas dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Fica revogado o decreto n.º 11:232, de 11 de Novembro de 1925.
+
+Art. 2.º É entregue aos oficiais da armada abrangidos pelo decreto n.º 11:232 a importância total com que: contribuiram para compensação de reformas.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem. o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente: como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Outubro de 1927. — AnTÓxIO ÓsCAR DE Fragoso CarMoNA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdes de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Jvens Ferraz — João Belo — José Alfredo Mendes. de Magalhães — Felisberto Alves Pedrosa.

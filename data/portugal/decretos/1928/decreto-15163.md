@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15163-1928-646532
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15163-1928-646532
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05700/05000500.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:40:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 333d9061fe2b081f0db91a1a4d709f64db503ff8af5e030b8eaec7c0a5d2477f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:40:32Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15163
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05700/05000500.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05700/05000500.pdf)
+
+- Considerando que pelo artigo 5.º do decreto n.º 12:329, de 16 de Setembro do 1926, foi passado à situação do chefe de repartição, adido, o chefo da extinta 1.º Repartição da Direcção Geral da Secretaria do Congresso da República, servindo de director geral interino;
+
+Considerando que pelo § único do mesmo artigo são garantidos ao referido funcionário todos os seus venei- ' mentos como chefe de repartição;
+
+Considorando que no orçamento do Ministério das Finanças decretado para o ano económico de 1927-1928. não foi descrita verba para pagamento dos vencimentos do funcionário de que se trata;
+
+Considerando que ostes vencimentos têm sido satisfeitos em conta das sobras da verba destinada a vencimentos do pessoal do quadro da Direcção Geral da Secretaria do Congresso da República pelo motivo exposto no anterior considerando, urgindo portanto providenciar ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros do todas as Repartigões:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério. das Finanças e a seu favor um crédito especial da quantia de 18.090$, destinado a reforçar a verba de 27.765$96, inscrita no capitulo 23.º «Pessoal em disponibilidado, fora do serviço, adido e de quadros especiais», artigo 101.º «Secro-, taria do Congresso da República», do orçamento do mesmo Mitistório decretado para o ano económico do 1927-1928, anulando-se igual quantia na verba do 1:703.754$, inscrita no capítulo 3.º, artigo 21.º, de idêntico orçamento. o
+
+Art. 2.º Para regnlaridade da escrita serão foitos pela 2º Repartição da Direcção Geral da Contabilidade Páblica os necessários avorbamentos nos respectivos livros e documentos.
+
+Art, 3.º Esto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Detormiua-se portanto a todas as autoridades a quem o conhecimento e exceução do presento decreto com fórea de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, om 10 de Março de 1928, — AntóxiO Óscar DE Fragoso Caryonxa — José Virente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Pussos e Sousa — Agnelo Portela — António Muria de Bettencourt Iodrigues — Alfredo Augusto de Oliveira Machado e Costa-— José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. . .
+
+mem fm mara
+
+Direcção Geral das Contribuições e Impostos.

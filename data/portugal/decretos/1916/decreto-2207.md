@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2207-1916-614092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2207-1916-614092
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/02000/00530053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:12:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9114bf8cd56b7905eb8e658fca481860a4bcb5cfb97c2696c4b7001364b7862
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:12:06Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2207
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02000/00530053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02000/00530053.pdf)
+
+Atendendo ao que representou a Companhia do Dombe Grande, pedindo para convocar uma assemblea geral, com o fim de eleger novos corpos gerentes, por a maioria dos actuais se achar impossibilitada de funcionar por várias causas;
+
+Considerando que o principal facto que determinou a promulgação do decreto n.º 910, de 30 de Setembro de 1914, que adiou até ulterior resolução do Govêrno a convocação e reúnião das assembleas gerais de companhias coloniais, foi a impossibilidade de facultar aos accionistas estrangeiros os meios de depositarem as acções ao purtador para a sua representação em assembloa geral, circunstância esta que não se dá com a Companhia do Dombe Ctrande, pois que as suas acções se encontram na posse de entidades portuguesas residentes em Portugal, c que assim nenhum inconveniente poderá haver para o regular funcionamento da assemblea geral da mesma Companhia:
+
+Hei por bem, sob proposta do Ministro das Colónias, determinar que a disposição contida no artigo 1.º do decreto n.º 910, de 30 de Setembro de 1914, seja desde já considerada nula e sem efeito quanto à Companhia do Dombe Grande.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Fevereiro de 1916. — Bernardino Machado — Alfredo Rodrigues Gaspar.
+
+Cdr rasadarsrrrarprnprarpra din rr. bd

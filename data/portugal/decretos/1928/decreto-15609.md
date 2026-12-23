@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15609-1928-589898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15609-1928-589898
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14100/13951395.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:34:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4e746ba52aba5d27b1d546ecc8f03709f01ec808139c59d418793dfcda6f78e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:34:45Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15609
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14100/13951395.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14100/13951395.pdf)
+
+Tornando-se necessário diferençar os bilhetes de identidade dos oficiais da armada do activo na situação de licença ilimitada do dos oficiais do activo em efectivo serviço, visto que os decretos n.ºº 11:527 e 14:739, de 15 de Março e 13 de Dezembro de 1927, que regulamentaram o uso do mesmo bilhete, são fazem referência aos oficiais no gôzo daquela licença, para evitar confusões que dão origem a reclamações das companhias de caminhos de ferro; e
+
+Tendo o exército adoptado para os oficiais no gôzo da referida licença os bilhetes de identidade dos oficiais da reserva;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril do ano corrente, sob proposta do Ministro da Marinha:
+
+Hei por bem decretar o seguinte: .
+
+Artigo 1.º Os bilhetes de identidade dos oficiais da armada na situação de licença ilimitada são iguais aos dos oficiais na sitaação de reserva.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tonha entendido o faça executar. Paços do Govêrno da República, 21 de Junho de 1928. —- AntóNxIO ÓscAR DE FRAGOSO CARMONA — Ant. bal de Mesquita Guimarães.

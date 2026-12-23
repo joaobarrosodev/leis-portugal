@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19514-1931-212254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19514-1931-212254
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/07000/05050505.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04aaa0c3630e41c7dc2f56f528cb046267f1a546f4aebf7ea3f7203327fb198f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:51Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19514
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07000/05050505.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07000/05050505.pdf)
+
+Não obstante a produção nacional de trigo da última colheita corresponder, segundo a estatística oficial, ao consumo de dez meses, ou seja até o fim do próximo mês de Abril, verifica-se que, por falta de silos que permitam regular o abastecimento normal em todo o País, e de exactidão dos manifestos por parte dos produtores, as cidades de Lisboa e Pôrto não têm o seu fornecimento assegurado para o próximo mês de Abril, ainda que em
+
+Imynanga NACIONAL DH LISBOA diferentes localidades 8sse fornecimento deva estar garantido até o fim do corrento ano cerealifero ;
+
+Não havendo assim também que defender a produção nacional, visto que na mão do produtor não existe já trigo algum, em face das respostas às chamadas feitas, e sendo necessário que o tovêrno disponha das reservas necessárias para evitar perturbações possíveis no abastecimento daquelas cidades ;
+
+Atendendo a que êsse objectivo so pode conseguir com uma reduzida importação, equivalente a oito dias de consumo normal em todo o continente da República;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Mi-“nistros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam autorizadas desde já as fábricas de moagem matriculadas, de Lisboa e Pôrto, a importarem respectivamente 7:000 toneladas e 3:000 toneladas de trigo exótico, destinado ao abastecimento de farinhas naquelas cidades durante o próximo mês de Abril.
+
+Art. 2.º A quantidade de trigo importado nos termos do artigo anterior será adicionada, para efeito de rateio por todas as fábricas do País, àquela cuja importação foi autorizada pelo decreto n.º 19:272, de 22 de Janeiro de 1981,
+
+Art. 3.º A importância dos direitos a pagar nas alfáândegas será a que foi estabelecida no decreto n.º 19:272, observando-se, quanto ao seu pagamento e tolerância de pôso final, o que no mesmo decreto ficou preceituado.
+
+Art. 4.º Este decreto entra imediatamente em vigor e revoga a logislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Grovêrno da República, em 25 de Março de 1981. — António Óscar DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luis António de Magalhães Correia — Fernando Augusto Branco — Jodo Antunes Guimardes — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de

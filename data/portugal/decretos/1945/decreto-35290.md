@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35290-1945-463244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35290-1945-463244
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28100/11401140.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:07:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90405f35061cfbac11f382e360f29cf239863306f128dd46ebc3f6841dd56cec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:07:52Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35290
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28100/11401140.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28100/11401140.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea d) do decreto n.º 18:381, de 24 de Maio de 1930, e nas do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro do 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, do 11 de Abril do 1933, e do citado artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o. (Govêrno decreta o eu promulgo o seguinte:
+
+Artigo 1.º 1: aberto no Ministório das Finanças, a favor do Ministério do Interior, um crédito especial da quantia de 11.200$, destinado a reforçar com as importâncias adiante indicadas as seguintes dotações do capitulo 2.º do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios :
+
+Artigo 12º, n.º 1) ..... Corra 6.2003800 Artigo 14.9, n.º 1) cc cs cc cc 5.000$00
+
+11.200$00 Art. 2.º São anuladas no mesmo orçamento as importâncias qne a seguir so descrevem:
+
+Artigo 9.º, n.º 1) 10.000$00 Artigo 41.9, nº ]) cc cs 1.200$00
+
+11.200$00 ste crédito foi registado na Dirceção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como proceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Dezembro de 1945. — AnTÓNIO Óscar DE Fragoso CARMONA — Aantónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Cactano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9006-1938-367068
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9006-1938-367068
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/11900/08860887.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7895a92acffaf0cc6f265c7001e2a68d57981651b16d154fd3485ad5e535242a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:53Z'
+  checked_at: '2026-12-23T14:49:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9006
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11900/08860887.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11900/08860887.pdf)
+
+Manda o GGovêrno da República Portuguesa, pelos Ministros da Guerra e da Marinha, dar à comizsão central administrativa da Liga dos Combatentes da Grande Guerra os poderes e direitos constantes dos Ss 3.º do artigo 1.º, 1.º e 2º do artigo 11.º é artigo 18." dos es. ! 881 Cttthttl DN —————————————TT tatutos da mesma Liga, emquanto se não proceder à revisão dos mesmos estatutos.
+
+Ministérios da Guerra e da Marinha, 25 de Maio de 1938. — O Ministro da Guerra, António de Oliveira Salazar.— O Ministro da Marinha, Manuel Ortins de Bettencourt. ,
+
+SEOOSE LS SDL LOL ICI CEO CONTOS

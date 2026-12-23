@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7722-1933-324507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7722-1933-324507
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fee9272893ac4be7f54dec7efa6cc9fb17ed97d876c48c92b4ed6165562bd4db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:28Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7722
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/27200/20562056.pdf)
+
+Pela legislação anterior à publicação do decreto n.º 17:378, de 27 de Setembro de 1929, os sargentos ajudantes músicos podiam ser promovidos a alferes chefes de banda de música até aos quarenta e cinco anos, tendo sido mais tarde modificado o limite de idade para os trinta e cinco anos. !
+
+Considerando que o limite de idade dos sargentos ajudantes músicos para a promoção a oficial foi sempre o mesmo que era fixado para os sargentos ajudantes das armas e serviços;
+
+Considerando que com a criação do quadro dos ser-
+
+. viços auxiliares do exército foi modificado novamente o limite de idade para a promoção a oficial dos sargentos ajudantes das armas e servicos, tendo sido fixado até aos quarenta e oito anos, conforme o exposto no § único do artigo 6.º do decreto n.º 22:039, do 28 de Dezembro
+
+'de 1932, sem que tivesse sido modificado o limite de idade dos sargentos ajudantes músicos para a promoção a oficial;
+
+Considerando que os sargentos ajudantes das armas e serviços, uma vez que atinjam a promoção a oficial, só podem ascender até ao pôsto de capitão, conforme o estabelecido no artigo 3.º do citado decreto, regalia que já usufruíam os sargentos ajudantes músicos;
+
+Considerando que seria justo que o limite de idade para a promoção a oficial dos sargentos ajudantes músicos fôsse fizado até aos quarenta e oito anos, como se encontra estabelecido para os sargentos ajudantes das can—— —w s——& 0 .— An armas e serviços, desaparecendo assim um tratamento de desigualdade de direitos que nada justifica :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra:
+
+1.º Que seja aumentado ao artigo 37.º do decreto n.º 17:378, de 27 de Setembro de 1929, um &§ único com a seguinte redacção :
+
+§ único. À promoção a alferes chefes de banda de música dos candidatos a oficial só poderá efectuar-se quando estes não tenham atingido os quarenta e oito anos de idade.
+
+2.º Que esta portaria entre imediatamente em vigor. Ministério da Guerra, 28 de Novembro de 1933.— O Ministro da Guerra, Luiz Alberto de Oliveira.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3772-1923-379514
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3772-1923-379514
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20800/11291129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a280ae8946dc6b1d37a30c74cd3aa9dda276a9dfa3f47fac6f845e74bce8fcb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:39Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3772
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11291129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11291129.pdf)
+
+Tendo a Companhia de Seguros À Nacional, sociedade anónima de responsabilidade limitada, com sede em Lisboa, solicitado autorização para substituir os valores que constituem os seus depósitos de garantia: manda O Go-
+
+MODÊLO N.º 3 (Decreto n.º 9:131, de 20 de Setembro de 1928, artigo 28.º, n.º 3.º) .
+
+Divisão das Estradas do distrito de ...
+
+«.., morador ..., tem de pagar, em virtude do ar tigo 2.º do decreto n.º 4:477, de 24 de Junho de 1918, a importância de ... (...$...), referente a metade da multa de (a) ...$..., que lhe foi imposta por ter transgredido o artigo ..., $ -.., do regulamento de conservação e polícia de estradas, aprovado por decreto do 19 de Setembro de 1900, tendo sido participante o .. em serviço ...
+
+Secretaria da Divisão, em ... de... de 192...
+
+O Engenheiro Chefe de Divisão,
+
+Recebi a quantia supra, para cumprimento do § único do artigo 3.º do decreto n.º 4:477.
+
+cc. do ... de 192...
+
+O Chefe da ... Secção de Conservação,
+
+(a) A importância pertencente ao Estado foi mandada cobrar pela guia n.º ...; de... de... de 192 vêrno da República Portuguesa, pelo Ministro do “Trabalho, de harmonia com o parecer favorável do Conselho de Seguros, autorizar a referida Companhia de Seguros A Nacional, sociedade anónima de responsabilidade limitada, com sede em Lisboa, a substituir 0s seus depósitos em Bilhetes do Tesouro e em obrigações de divida externa, actualmente feitos, por dois únicos depósitos, sendo um de um Bilhete do Tesouro no valor de 50.000$ para os efeitos do artigo 4.º do decreto de 21 de Outubro de 19U7, modificado pelo artigo 76.º-bis da lei de 9 de Setembro de 1908, e outro de hipoteca do prédio onde a Companhia tem a sua sede em Lisboa, em mais 928.810$68, ficando assim o total das duas hipotecas em 1:000.000$, para os efeitos do artigo 22.º do citado decreto, também modificado pelo n.º 4.º do artigo 76.º-bis da mesma lei, tudo isto em conformidade com os documentos que apresentou e ficam arquivados na Direcção dos Serviços de Seguros Industriais.
+
+Paços do Govêrno da República, 28 de Setembro de 1923. — O Ministro do Trabalho, Alberto da Cunha Kocha Saraiva.

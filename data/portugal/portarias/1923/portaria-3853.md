@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3853-1923-374821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3853-1923-374821
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/27100/14781479.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0994d1cbadb26bc86d32e5664e60294bd66a6a527a8ed3c6f537a96743324f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:03Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3853
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27100/14781479.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27100/14781479.pdf)
+
+Tendo as Companhias de Seguros Africana (em liqui dação) e Aliança Seguradora, sociedades anónimas de 20. DE. DEZEMBRO DE 1933 responsabilidade limitada, ambas com sede em Lisboa, solicitado autorização para transferir da primeira para a segunda as carteiras de todos os seus ramos de seguros e consequentemente os respectivos depósitos : manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer favorável do Conselho de Seguros, autorizar as referidas Companhias de Seguros Africana (em liquidação) e Aliança Seguradora, sociedades anónimas de responsabilidado limitada, ambas com sede em Lisboa, a transferir da primeira para a segunda as carteiras de todos os seus ramos de seguros é consequentemente os respectivos depósitos, desde que, publicados pela Direcção dos Serviços de Seguros Industriais éditos de sessenta dias citando quaisquer interessados a aduzir os seus créditos sôbre o depósito da Companhia de Seguros Africana, aquele prazo decorra sem reclamações, tudo em conformidade com os documentos que apresentou e ficam arquivados na mesma Direcção de Serviços.
+
+Paços do Govêrno da República, 18 de Dezembro de 1923. —0 Ministro do Trabalho, Pedro Góis Pita.
+
+Direcção dos Serviços da Tutela dos Organismos de Assistência Pública

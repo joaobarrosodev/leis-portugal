@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10098-1924-556380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10098-1924-556380
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/21000/13281328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:47:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 380ef6ed115f148ec007cc0f0c43da79dcf802d3934940fa13a1bf61e3a2093d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:47:48Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10098
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21000/13281328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21000/13281328.pdf)
+
+Considerando que a taxa dos empréstimos feitos pelo Montepio da Guarda Fiscal aos seus subscritores, estabelecida no artigo 2.º do regulamento aprovado por decreto n.º 9:558, de 31 de Março do corrente ano, pode, sem prejuízo dos interêsses gerais, ser modificada em ordem a conceder se maior benefício aos mesmos subscritores, modificando-se também a forma do desconto dos juros vencidos;
+
+Atendendo a que com esta modificação não se altera a desembaraçada situação financeira do Montepio, que é, como todas as instituições congéneres, uma caixa de bencficência; e
+
+Atendendo a que essa situação é das mais favoráveis que se podem desejar, por ter todo o seu capital empregado, em oposição à situação econômica dos subscritores, que é actualmente muito dificil:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar que o artigo 2.º do regulamento sôbre os adiantamentos a fazer aos sócios do Montepio da Guarda Fiscal, aprovado por decreto de 31 de Março de 1924, passe a ter a seguinte redacção:
+
+Artigo 2.º Aos sócios a quem seja feito adiantamento, será descontada mensalmente, com a rospectiva prestação, a importância do juro à taxa de 6 por cento ao ano correspondente ao débito que nesse mês tiver ao Montepio.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de Setembro de 1924. — ManueL TEixEIRA Gomes — Daniel José Rodrigues.
+
+DEEP HCIIDADAIDSOO

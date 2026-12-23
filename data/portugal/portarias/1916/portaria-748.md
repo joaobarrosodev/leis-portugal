@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/748-1916-268604
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/748-1916-268604
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/16100/07810781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:16:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ebae6d02c0eee5aec3d1b25463ec1df6372aeb6e2bc3291a73b117d8aa8939d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:16:19Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 748
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16100/07810781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16100/07810781.pdf)
+
+Tendo algumas repartições processadoras de vencimentos deixado de descontar direito de encarte aos professores de instrução primária com fundamento no § 2.º do artigo 105.º do decreto n.º 2:387, de 12 de Maio findo, o qual é sómente uma: compilação de todas as disposições vigentes sôbre o ensino de instrução primária”; e correspondendo o referido parágrafo do artigo 105.º, ao § 4.º do artigo 13.º da lei n.º 424, de 11 de Setembro de 1915, a que foi denegada execução pelo decreto n.º 1:996, de 2 de Outubro do mesmo ano e publicado em 29 do dito mês: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declarar que não terá execução o & 2.º do artigo 105.º do decreto n.º 2:381, de 12 de Maio findo, emquanto o Congresso, por outro voto, não autorizar a sua execução, como está determinado no artigo 5.º da lei de 15 de Março de 1913.
+
+Paços do Govêrno da República, i1 de Agosto de 1916. — O Ministro das Finanças, Afonso Costa.
+
+Comissão Liquidatária de Responsabilidades

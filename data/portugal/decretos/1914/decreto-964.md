@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/964-1914-489723
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/964-1914-489723
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/19400/10221022.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0dfb874466f721932ec7055a156e0f5445855a8c333dfdfd297d3cd5ca70c815
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:53Z'
+  checked_at: '2026-12-23T14:46:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19400/10221022.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19400/10221022.pdf)
+
+Atendendo ao que me apresentou o Governador Geral da provincia de Angola, sôbre a vantagem de ser concedida isenção de direitos para 550 barricas de cimento, 260 manilhas de grés de O",10 de diâmetro, 30 curvas, 10 sifões, 10 cotovelos e 10 forquilhas, que a comissão administrativa do Município de Benguela pretende importar, para a construção de fussas sépticas públicas, que se propõe realizar na mesma cidade;
+
+Considerando que, conquanto a pauta das alfândegas de Loanda, Benguela e Mossâmedes, estabeleça direitos para a importação das referidas mercadorias, é da maior conveniência, em presença dos diminutos recursos de que dispõe a mencionada comissão administrativa, facilitar-lhe a aquisição dos aludidos materiais de construção;
+
+Considerando igualmente que a concessão do solicitado benefício concorre para a realização dum melhoramento de 12rBo alcance para a higiene pública da referida ciade;
+
+Usando da faculdade concedida ao Govêrno, pelo artigzo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Colónias, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º São dispensados do pagamento de direitos fiscais : 550 barricas de cimento, 250 manilhas de grés de 0"”,10 de diâmetro, 30 curvas, 10 sifões, 10 cotovelos e 10 forquilhas, que a Comissão Administrativa do Município de Benguela importar para a construção de fossas sépticas públicas, na mesma cidade.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e públicado em 22' de Outubro de 1914. == Manuel de Arriaga= Alfredo Augusto Lisboa de Lima.
+
+- ae PEDE PDIPDDEDPOLEODEDEDEXSOOLIIFDITEIIA SEUL

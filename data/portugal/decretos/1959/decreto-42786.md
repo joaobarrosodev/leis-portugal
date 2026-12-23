@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42786-1959-442151
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42786-1959-442151
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29900/21032104.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:46:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23f14c21e43f9d26b96818b01c6276afbadf6f142dba5e3fcb63b9ab33c8089f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:46:32Z'
+  checked_at: '2026-12-23T14:49:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42786
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29900/21032104.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29900/21032104.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. São autorizadas as repartições da Direcção-Geral da Contabilidade Pública junto dos Ministérios abaixo designados a mandarem satisfazer, em conta da verba de despesas de anos económicos findos DOT 1111111] ——— inscrita nos respectivos orçamentos do actual ano económico, as quantias seguintes:
+
+Ministério do Exército
+
+Despesas com pessoal, material e pagamento de serviços e diversos encargos dos anos de 1954 a 1958, a liquidar por diversas unidades e estabelecimentos militares . . . cc cc cc. 8 :120.735$10
+
+Ministério da Marinha
+
+Encargos do ano de 1958 respeitantes a pensões de reserva, subsídios de embarque, alimentação, emolumentos pessoais, serviços clínicos e de hospitalização, transportes e telefones . . . 2:138.797$00
+
+Ministério dos Negócios
+
+- Estrangeiros
+
+Despesas de transportes do ano de 1958 com missões extraordinárias de serviço público no estrangeiro ..cciccrccc cr 30.325$00
+
+Ministério das Comunicações
+
+.Despesas do ano de 1958 referentes ao internamento e operação de um guarda da Polícia de
+
+Viação e Trânsito no Hospital da Santa Casa da
+
+Misericórdia de Lamego . ..... cc. 2.684$80
+
+10 :287.541$90 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 30 de Dezembro de 1959. — Américo Deus RopricguEs THoMaz — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunês Varela — António: Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

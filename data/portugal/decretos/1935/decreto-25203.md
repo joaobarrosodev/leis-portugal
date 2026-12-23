@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25203-1935-378122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25203-1935-378122
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/07400/04590460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f34a8520b014e04db69eec4787a117d197bc86120603d415e72afaa3ebc4c893
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:01Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07400/04590460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07400/04590460.pdf)
+
+Tendo .em vista o disposto nos artigos 96.º e 97.º da Carta Orgânica do Império Colonial Português;
+
+Atendendo ao que propôs o governador da colónia da Guiné e ouvido o Conselho Superior das Colónias;
+
+Nos termos do disposto no artigo 28.º do Acto Colonial; .
+
+Usando da faculdade conferida pelo artigo 10.º da mesma Carta Orgânica do Império, o.Ministro das Colónias decreta e eu promulgo o seguinte:
+
+- Artigo 1.º Os negócios da Administração Central da colónia da Guiné são tratados pelas seguintes repartições centrais e repartições técnicas de serviços:
+
+- q) Repartição Central dos Serviços de Administração Civil;
+
+b) Repartição Central dos Serviços de Fazenda;
+
+c) Repartição Central dos Serviços Aduaneiros;
+
+d) Repartição Téenica dos Serviços de Saúde;
+
+e) Repartição Técniea dos Serviços de Obras Públicas, Agrimensura e Cadastro;
+
+- f) Repartição Técnica dos Serviços dos Correios eelégrafos;
+
+9) Repartição: Técnica dos Serviços Agrícolas, Florestais é Pecuários;
+
+R) Repartição Militar ;
+
+?) Capitania dos Portos.
+
+Art. 2.º Os organismos mencionados no artigo antetior são dirigidos por chefos de serviços e têm a competência que a lei determina. Os seus quadros, constituição e funcionamento serão estabelecidos em diplomas especiais, dentro dos princípios gerais da Reforma Administrativa Ultramarina.
+
+Art. 3.º Pela Repartição Central dos: Serviços de Administração Civil serão tratados os serviços respeitantes:
+
+1.º À administração civil prôpriamente dita;
+
+2º A instrução ;
+
+3.º À Iniprensa N acional ;
+
+4.º Aos negócios indígenas ;
+
+5.º A estatística.
+
+§ 1.º Os negócios indígenas serão tratados por uma secção especial, com a competência que em diploma legislativo fôr determinada.
+
+§ 2.º Os serviços de estatística constituirão ama seecão com as atribuições referidas no artigo 296.º da Reforma Administrativa Ultramarina.
+
+Art. 4.º A Repartição Técnica dos Serviços Agricolas, Florestais o Pecuários terá as seguintes secções ;

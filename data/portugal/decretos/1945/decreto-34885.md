@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34885-1945-522034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34885-1945-522034
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/19800/07230723.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:58:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75352a17f0fcb0e087d3cc99e701205609de34a065d4bd669c6f13017a4600f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:58:10Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34885
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/19800/07230723.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/19800/07230723.pdf)
+
+Considerando que, nos termos do artigo 150.º do decreto n.º 12:209, de 27 de Agosto de 1926, para qualquer funcionário colonial poder obter a saa exoneração basta contar três ou mais anos de serviço efectivo nas colónias, devendo então pagar apenas as importâncias de que seja devedor ou responsável para com a Iazenda, nas quais se não compreendem as passagens legalmente abonadas, porque estas constituem um direito que se mantém e pode ser cfectivado ainda mesmo depois de concedida a exoneração, como resulta do artigo 1.º, alinoa d), n.º 2.º, do mencionado decreto n.º 12:209:
+
+-Considerando que, por muito menor tempo de serviço, igual direito é concedido aos funcionários contratados, quer pela actual quer pela anterior legislação ;
+
+Não fazendo sentido assim que a simples interrupção da efectividade do serviço por meio de licença ilimitada ou registada importe maior gravame para o funcionário, segundo a interpretação que tem sido dada ao artigo 91.º do mesmo decreto e em contradição com o artigo 90.º, que o precede;
+
+Atendendo a que os interêsses superiores da colonização e o princípio constitucional de protecção da família devem prevalecer sôbre os critérios de ordem meramente financeira o ocasional que ditaram os preceitos limitativos do artigo 75.º do decreto n.º 20.260, de 81 do Agosto de 1981, e do artigo 17.º do decreto n.º 31:314, de 12 de Junho de 1941;
+
+Sendo igualmente necessário tomar outras medidas de carácter legislativo;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu & 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promuigo o seguinte:
+
+Artigo 1.º O corpo do artigo 91.º do decreto n.º 12:209, de 27 de Agosto de 1926, passa a ter a seguinte redaccão:
+
+Aos funcionários ou empregados civis e militares, que tendo partido para as colónias, acompanhados de família, com passagens por conta do Estado, para reassumirem as suas funções, não poderão, em caso algum, ser concedidas licenças ilimitadas ou | registadas, superiores ao total de cento e vinte dias, senão depois de haverem completado dois anos consecutivos de serviço efectivo nas colónias, contados da data em que reassumiram as suas funções de serviço, na colónia, depois da sua última chegada ali, ou som que paguem, primeiramente e de pronto, a importância da última passagem de ida, para sie sua família, a de adiantamentos que devam, a de . ajudas de custo de embarque, que porventura tenham recebido, e ainda outras quantias de que sejam responsáveis para com o Estado, isto sem prejuízo de qualquer outra indemnização ou reposição a que estejam legalmente obrigados.
+
+Art. 2.º Ao actual técnico agrícola especializado (botânico), contratado, da colónia de Angola é concedido o direito a uma pensão vitalícia correspondente à que competir, com igual número do anos de serviço, a um engenheiro agrônomo chefe, se por motivo de doença grave e incurável fôr considerado incapaz para o exercício das suas funções.
+
+§ único. Para êste efeito será levado em conta todo o tempo de serviço prestado ao Estado, desde que satisfaça ao disposto no decreto n.º 33:586, de 25 de Março de 1944.
+
+Art. 3.º A gratificação diária do chefe de enfermagem do Hospital Colonial de Lisboa é fixada em 105 quando o lugar fôr desempenhado por funcionário civil.
+
+§ único. Ao actual chefe de enfermagem, funcionário civil, será abonada a gratificação desde a data da sua posse.
+
+Art. 4.º São revogados o artigo 75.º do decreto n.º 20:260, de 31 do Agosto de 1931, e o artigo 17.º do decreto n.º 31:314, de 12 de Junho de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 5 de Setembro de 1945. — AxtTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Solazar — Américo Deus Rodrigues Tomaz.

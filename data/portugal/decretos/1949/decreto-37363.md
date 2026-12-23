@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37363-1949-386667
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37363-1949-386667
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/06900/02210222.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88dec8ccd569c2620cd22d27e75b64d3befcb8560464a214ed7a8edf93565234
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:48Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37363
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/06900/02210222.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/06900/02210222.pdf)
+
+Verificando-se falta de moeda de prata na colónia de Moçambique, o que está ocasionando sérios embaraços ao comércio local, e atendendo ao proposto pelo Governo-Geral da mesma colónia ;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império Colonial Português 'e nos termos do seu § 2.º, por motivo de urgência ;
+
+Usando da faculdade conferida pelo artigo 23.º do Acto Colonial, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º É autorizada a emissão de moeda de prata do valor facial de 54, destinada à colónia de Moçambique, elevando-se para 10:000.000$ o montante indicado no & 1.º do Decreto n.º 30:701, de 28 de Agosto de 1940, cuja cunhagem foi mandada ficar sem efeito pelo artigo 1.º do Decreto n.º 36:014, de 6 de Dezembro de 1946.
+
+Art. 2.º As características desta moeda serão as fixadas no artigo 4.º do referido Decreto n.º 30:701.
+
+Art. 3.º Na Direcção dos Serviços de Fazenda da colónia será aberta uma conta de operações de tesouraria sob a epígrafe «Cunhagem de moeda de prata», na qual se debitará a colônia pelas quantias recebidas pelo Banco Nacional Ultramarino em troca das moedas fornecidas e se creditará pelo custo, fretes, seguro e despesas de amoedação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do Governo da República, £ de Abril de 1949. — Axtósio Oscar DE Fragoso CarMoRA — António de Oliveira Salazar — Teófilo Duarte.

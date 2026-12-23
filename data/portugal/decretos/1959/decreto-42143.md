@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42143-1959-590887
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42143-1959-590887
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/03200/01570157.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:37:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f5c66b8ba8212da0b8bca838d5bda63aec03a1f0038419d638ffe64cc527048
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:37:01Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42143
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03200/01570157.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03200/01570157.pdf)
+
+Visto o n.º 8.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31 665, de 22 de Novembro de 1941;
+
+| Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a importação, sob regime de draubaque, de folha-de-flandres, simples, destinada a ser utilizada no fabrico de taras para o acondicionamento na exportação de produtos lácteos e dietéticos.
+
+Art. 2.º As características das taras a exportar, bem como as percentagens de direitos a restituir, serão indicadas por despacho ministerial.
+
+. Art. 3.º É permitido aos importadores, sem dependência de prévio despacho ministerial, usar da faculdade de garantir os direitos nos termos do artigo 443.-A do Regulamento das Alfândegas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Fevereiro de 1959. — Américo Deus Ronriaues THomaz — Antónto de Oliveira Salazar — António Manuel Pinto Barosa.

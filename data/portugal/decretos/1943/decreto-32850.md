@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32850-1943-397088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32850-1943-397088
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/12300/03730374.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:55:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88f9154e635ac5f070d637c6dfe6f718993dadeebd8e19bf93629816cfd54ade
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:55:15Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12300/03730374.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12300/03730374.pdf)
+
+Com fundamento nas disposições do artigo 38.º e sua alínea a) do decreto n.º 18:381, de 24 de Maio de 1930, é do artigo 5.º do decreto n.º 32:769, de 30 de Abril de 1943, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1983;
+
+. Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Glovêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É aberto no Ministério das Finanças, à favor do mesmo Ministério, um crédito especial da quantia de 20:625.000$, destinado ao pagamento dos juros do empréstimo de 2 3/, 9/0 — 1943, devendo a mesma importância ser inscrita na alínea a) do n.º 1) do artigo 1.º do capítulo 1.º do orçamento do corrente ano do mencionado Ministério, sob a rubrica: «Consolidado de 2 3/, 9 — 1943».
+
+Art. 2.º E adicionada a importância de 4:905.000$ à verba do artigo 245.º do capítulo 8.º do orçamento das - receitas do corrente ano económico.
+
+Art. 3.º É anulada a importância de 15:720.000$ no orçamento do Ministério das Finanças do corrente ano econômico, sendo 4:720.000$ na verba de 26:227.905$ da alinea a) do n.º 1) do artigo 1.º e 11:000.000$ na verba de 15:000.000$ do n.º 2) dosartigo 7.º, ambas do capítulo 1.º
+
+Esto crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada é visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govérno da República, 15 de Junho de 1943. Axtóxio ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite. Direcção Geral das Contribuições e Impostos

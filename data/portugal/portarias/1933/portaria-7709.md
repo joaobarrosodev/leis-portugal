@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7709-1933-329055
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7709-1933-329055
+  content_url: https://files.diariodarepublica.pt/1s/1933/11/25700/18671868.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c73f388ffb674a734e3b9d94e4cee66260365b57cce06f67679d958e9de9f55f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:23Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7709
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/25700/18671868.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/11/25700/18671868.pdf)
+
+Tendo sido publicado no Boletim Oficial da colônia de Macau, n.º 22, de 3 de Junho último, o diploma legislativo n.º 300, de 29 de Maio do corrente ano, isentando do imposto de consumo o tabaco manipulado na metrópole e nas colónias portuguesas, sem observância do disposto na base 27.º das bases orgânicas da administracão colonial: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, dar a sua aprovação ao citado diploma legislativo. ' o
+
+Para ser publicado no «Boletim Oficial» da colónia de Macau.
+
+Ministério das Colônias, 10 do Novembro de 1933. — O Ministro das Colónias, Armindo Rodrigues Monteiro.

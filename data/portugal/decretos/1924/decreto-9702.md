@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9702-1924-543968
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9702-1924-543968
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11200/06830683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f60abb15f93491cf0621d305141883b6b26136c7e367e38876007dfa70e7318
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:44Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9702
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11200/06830683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11200/06830683.pdf)
+
+'Tornando-se necessário alterar o disposto no decreto n.º 4:590, de 10 de Julho de 1918, com relação à admissão na companhia de saúde naval: hei por bem, sob proposta do Ministro da Marinha, com prévia aprovação da comissão técnica de saúde naval, decretar o seguinte:
+
+Artigo 1.º A admissão na companhia de saúde naval faz-se pelo pôsto de cabo enfermeiro, sendo as vagas preenchidas por meio de concurso válido por dois anos, aberto perante o corpo de marinheiros da armada, mediante aviso publicado no Diário do Govêrno.
+
+Art. 2.º Ao concurso a que se refere 0 artigo anterior poderá concorrer qualquer praça da armada ou do exército que esteja nas condições seguintes :
+
+1.º Não ter mais de vinte o cinco anos de idade; 2.º Estar classificada há mais de seis meses na 1.º classe de comportamento.
+
+Art. 3.º No concurso a que se refere o artigo 1.º o candidato que não fôr do exéreito ou da armada deverá apresentar os documontos seguintes:
+
+1.º. Certificado de ser português ou como tal naturalizado ;
+
+2.º Certidão por onde prove não ter menos de dezóito nem mais de vinte e cinco anos de idade;
+
+3.º Documento de haver satisfeito ao disposto nas leis de recrutamento em vigor;
+
+4.º Certidão do registo criminal; . 5.º Atestado de bom comportamento, passado pelo delegado do Govêrno ou pelo comissário de polícia da área da respectiva residência,
+
+Art. 4.º Findo o prazo do concurso todos os candidatos serão inspeccionados pela Junta de Saúde Naval, . que julgará da sua aptidão física para o serviço de saúde.
+
+Art. 5.º Os candidatos apurados pela Junta de Saúde Naval serão sujeitos, perante o conselho de apuramento do corpo de marinheiros, a um exame sôbre leitura de letra manuscrita e de imprensa, escrita e contas, especialmente decimais.
+
+Art. 6.º A classificação das provas do exame será feita por valores de O a 20, sendo logo excluídos os candidatos que não lograrem a média de 10.
+
+Art. 7.º Os candidatos aprovados no exame prático são por fim o pelo mesmo júri do exame classificados em mérito relativo, tendo em vista, por sua ordem, os seguintes motivos de preferência :
+
+1.º A melhor classificação no exame;
+
+2.º À prática documentada do serviço de enfermeiro;
+
+3.º Qutras mais e melhores habilitações ;
+
+4.º Ter menos idade.
+
+Art. 8.º A classificação feita dos termos do artigo anterior serve para o preenchimento das vagas e fica reguando a antiguidade relativa dos cabos enfermeiros.
+
+Art. 9.º Fica revogada a legislação em contrário.
+
+Paços do Govêrno da República, 21 de Maio de 1924. — MaxvEL TerxEIRA Gomes — Fernando Augusto Pereira da Silva. o

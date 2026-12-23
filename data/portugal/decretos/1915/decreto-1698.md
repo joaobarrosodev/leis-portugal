@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1698-1915-410137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1698-1915-410137
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/12400/05860587.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c9d25bdf5e3b5682c2caecd8d77709b9ae188f8c364fe8250b376cd8b96f29a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:58Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12400/05860587.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12400/05860587.pdf)
+
+Atendendo ao disposto nos artigos 63.º e 136.” da lei n.º 26, de 9 de Julho de 1913;
+
+Tendo em vista o preccituado na organização dos postos agrários, aprovada por decreto n.º 976, de 26 de Outubro de 1914;
+
+Considerando que o arroz é um género alimentício de primeira necessidade e que a sua cultura, quando convenientemente dirigida, não prejudica, sob o ponto de vista higiénico, as populações que a ela se dedicam, contribuindo até, de certo modo, para melhorar as condições dos terrenos palustres ;
+
+Atendendo a que a avultada importação anual do arroz pesa esmagadoramente sôbre as condições econômicoagrícolas do país, quer sob o ponto dc vista alimentar, quer pela falta de trabalho agrícola c industrial, proveniente da pequena superficic cultivada de arroz, que muito se podc alargar;
+
+Considerando que esta cultura encontra no país excelentes condições climatóricas a ponto de se tornar aqui mais tempori do que em outros países superiormente agricolas ;
+
+Considerando que os ensaios realizados no ano findo, nos campos experimentais de T.eiria e Coruche, situados dentro da Circunscrição Agrícola do Centro, demonstram que a cultura do arroz é altamente remuncradora, quando convenientemente cuidada;
+
+Considerando que o Estado tomou já de arrendamento uma parcela de terreno no local denominado Horta de Baixo, na herdade da Monteira, concelho de Alcácer do Sal;
+
+Tendo em vista que, em observância do disposto na alínea c) do citado artigo 136.º da lei n.º 26, já se realizaram serviços no referido terreno;
+
+Tendo em conta que, no desenvolvimento do orçamento da despesa do Ministério do Fomento, para o corrente exercício, está inscrita a verba de 15.000$ para pagamento de salários, material e outras despesas de postos agrários móveis;
+
+Tomando em consideração o parecer da Direcção dos Serviços Agrícolas do Centro; e
+
+Sob proposta do Ministro do Fomento:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É criado um pôsto agrário no terreno da Herdade da Monteira, situado no local denominado Horta de Baixo, concelho de Alcácer do Sal.
+
+Art. 2.º O pôsto agrário, a que so refere o artigo antcrior, denominar-se há Pôsto Agrário de Alcácer do Sal e será destinado a ensaios da cultura do arroz.
+
+Art. 3.º As despesas já realizadas, em serviços c materiais, no terreno a que alude o artigo 1.º, serão liquidadas pela verba de 15.000$ inscrita no capítulo 3.º, artigo 41.º, do desenvolvimento do orçamento da despesa do Ministério do Fomento, para o corrente exercíciv, sob w rubrica «Postos Agrários Móveis» c atribuídas ao Pôsto Agrário de Alcácer do Sal.
+
+O Ministro do Fomento assim o tenha entendido e faça do -DE JUNHO DE 1915 executar. Dado nos Paços do Govê a República, e publicado em 30 de Junho de 191509
+
+Braga — Manuel Monteiro. oaguim Teófilo

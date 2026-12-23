@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9069-1923-318364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9069-1923-318364
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bc6c82e978057cb93532b522a8bdbd02961099a87f0de6db9d2392cb8722b42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:23Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18200/09410941.pdf)
+
+Considerando que os Tribunais de Arbitramento de Valores junto das alfândegas, criados pelo decreto n.º 5:918, de 28 de Junho de 1919, funcionam, nos termos das instruções preliminares das pautas em vigor e depois da publicação do decreto n.º 8:824, de 15 de Maio de 1923, “como tribunais de 1.º instância em relação ao Conselho do Serviço Técnico Aduaneiro, para o qual cabe recurso das suas resoluções; e convindo equiparar estes tribunais, no que diz respeito a despesas dos processos, à secção do referido Conselho que, do mesmo modo, funciona como 1.º instância na resolução dos processos do contestação ou divergência acêrca de classificação de mercadorias, taras, aplicação de taxas da pauta, etc. :
+
+Hei por hem, sob proposta do Ministro das Finanças e nos termos do artigo 2.º do decreto n.º 4:560, decretar o seguinte: .
+
+Artigo 1.º São devidas custas nos processos dos Tribunais de Arbitramento de Valores sempre que as contestações não sejam resolvidas em favor dos contestantes, é os emolumentos dos membros do tribnnal e funcionários serão contados pela tabela anexa ao decreto n.º 2 de n.º 8:227, de 4 de Julho de 1922, competindo ao presi-“dente destes tribunais a atribuição que o artigo 4.º dêste decreto confere aos auditores. ,
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha enténdido e faça executar. Paços do Govêrno da República, 12 de Agosto de 1923. — AnTÓNxIO JOSÉ DE ALMEIDA — Vitorino Máximo de Carvalho Guimardes.

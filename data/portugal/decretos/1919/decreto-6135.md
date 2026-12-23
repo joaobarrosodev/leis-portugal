@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6135-1919-359174
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6135-1919-359174
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/19700/20642064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0f07791adf5c879185186d49befbf8973e2a513fca57e7c25000de47c4c4a835
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:18Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6135
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19700/20642064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19700/20642064.pdf)
+
+Usando da autorização concedida pela lei n.º 491, de 12 de Março de 1916: hei por bem, sob proposta dos Ministros de todas aos Repartições, revogar os decretos n.ºº 3:062-C e 3:698, respectivamente de 30 Março e 19 de Dezembro de 1917, sôbre contrabando de guerra.
+
+— Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 27 de Setembro de 1919.— João DO CANTO E CASTRO SILVA ANTUNES — Alfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso — Francisco da Cunha Rêgo Chaves — Helder Armando dos Santos Ribeiro — Silvério Ribeiro da «Rocha e Cunha— João Carlos de Melo Barreto — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar — Joaquim José de Oliveira — José Domingues dos Santos — César Justino de Lima Alves.
+
+De ordem superior se faz público que, segundo comuhicação do Ministro dos Países Baixos em Lisboa, a Convenção do pio' de 23 de Janeiro de 1912 foi assinada =| pola Gran-Bretanha, para as Ilhas Bermudas, em 11 de Junho de 1914. : : :
+
+Direcção Geral dos Negócios Comerciais e Consulares, 24 de Setembro de 1919.— O Director Geral, Lambertint Pinto.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

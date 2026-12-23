@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25661-1935-581606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25661-1935-581606
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/16900/10841085.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:20:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 688d9f6db73b5136e7952feb0966107ee96ecfbc8ea4173b0411d4041ab0db2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:20:27Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25661
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16900/10841085.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16900/10841085.pdf)
+
+Tendo sido suprimida a comarca de Santo Antão, pelo artigo 37.º do decreto n.º 25:306, de 9 de Maio do ano corrente, e tornando-se necessário providenciar sôbre a execução dessa medida, estabelecendo em consequência dela a nova divisão judicial da colónia de Cabo Verde, como previu o § 1.º do citado artigo;
+
+Ouvido o Conselho Superior Judiciário das Colónias, nos termos da parte final do n.º 15.º do artigo 223.º da organização judiciária das colónias;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 9.º do & 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º do mesmo artigo:
+
+O Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º A colónia de Cabo Verde fica dividida em duas comarcas :
+
+A de Sotavento, com sede na cidade da Praia, compreendendo as ilhas de Santiago, Maio, Fogo e Brava, e os ilhéus Secos;
+
+A de Barlavento, com sede na cidade do Mindelo, compreendendo as ilhas de Santo Antão, S. Vicente, Santa Luzia, S.' Nicolau, Boa Vista e Sal, e os ilhéus Branco e Raso.
+
+§ único. Estas duas comarcas continuam pertencendo, para todos os efeitos de administração de justiça, ao distrito judicial de Lisboa.
+
+Art. 2.º Nos concelhos da Ribeira Grande e do Paúl funcionarão juízos instrutores, com as atribuições conferidas pela organização judiciária das colónias e Reforma Administrativa Uliramarina.
+
+Art. 3.º O intérprete da extinta comarca de Santo Antão passa à situação de adido fora do serviço e o ajudante de escrivão, lagar criado pelo decreto n.º 19:279, 24 DE JULHO DE 1935 ' ee ee ra e mA pm a nam de 22 de Janeiro de 1981, passa, com os actuais vencimentos e regalias, a desempenhar idênticas funções na comarca de Barlavento.
+
+Art. 4.º Os dois oficiais de diligências mais antigos da extinta comarca de Santo Antão passam a prestar serviço no juízo instrutor da Ribeira Grande e o mais moderno no juízo instrutor do Paúl, continuando a sua actual remuneração a ser encargo do orçamento da colónia.
+
+& único. Os três lugares de que trata ôste artigo consideram-se extintos quando vagarem.
+
+Art. 5.º A retribuição que o orçamento da colónia prevê para o escrivão do juízo popular de Maio é eliminada.
+
+Art. 6.º O juiz de direito da comarca de Barlavento providenciará sôbre a entrega dos livros e documentos notariais da extinta comarca de Santo Antão, bem como sôbre a passagem dos processos e arquivo para a comarca de Barlavento, procedendo de igual forma o delegado do Procurador da República da comarca de Barlavento no que respeita aos serviços da Conservatória e delegação da Procuradoria da República da extinta comarca de Santo Antão.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 24 de Julho de 1935. — Axtóxio Óscar DE Fracoso CARMONA — António de Oliveira Salazar — José Silvestre Ferreira Bossa,

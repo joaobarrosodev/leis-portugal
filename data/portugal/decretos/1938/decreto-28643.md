@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28643-1938-367989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28643-1938-367989
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/10700/07630763.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3277650d3b5e562507eb4c5f7f7d1904157b24513e2cb6dcb5dfd64608b04dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:55Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10700/07630763.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10700/07630763.pdf)
+
+Considerando que se torna necessário determinar quais os organismos ou indivíduos a quem, ao abrigo do decreto n.º 16:433, de 28 de Janeiro de 1929, é permitido organizar excursões em transportes colectivos, no contiorganizadores ;
+
+Considerando que não foram fixadas as entidades com competência para levantar autos por transgressão daquele diploma nem estabelecidas as penalidades a aplicar ;
+
+Considerando o que' dispõe o artigo 7.º do citado decreto ;
+
+Usando da faculdade conferida .pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Não são abrangidas pelo disposto no artigo 1.º do decreto n.º 16:433, de 28 de Janeiro de 1929, as excursões organizadas :
+
+«) Por grupos familiares, escolares, associativos, desportivos e artísticos, compostos exclusivamente pelos membros dos mesmos grupos, e sem intuito lucrativo, ou por iúdivíduos da mesma localidade que dividam entre si os encargos resultantes da excursão;
+
+b) Pelos proprietários de automóveis de aluguer para o transporte de passageiros, quando munidos de licença para transporte de excursionistas passada pela Direcção Geral dos Serviços de Viação e se trate de transporte em automóveis pesados ;
+
+c) Pelas emprêsas ferroviárias e de transportes fluviais.
+
+Art. 2.º Para os efeitos dêste decreto não são considerados excursões os- passeios de turistas conduzidos por guias-intérpretes, intérpretes ou guias diplomados, intra-muros das povoações ou localidades.
+
+Art. 3.º A organização de excursões no continente, - em transportes colectivos (ferroviários, fluviais e veículos automóveis), salvo o caso do preceituado no artigo 6.º do decreto n.º 16:433, de 28 de Janeiro de 1929, só é permitida às sociedades, emprêsas ou agências registadas no Tribunal do Comércio e que para tal fim tenham alvará de licença passado pelos respectivos governos civis, o qual só pode ser concedido mediante garantia bancária ou fiança de pessoa idónea, que caucionem quaisquer prejuízos ou danos que os excursionistas possam sofrer durante ou em resultado das excursões.
+
+§ único. No caso de os transportes, alojamentos ou refeições não corresponderem ao anunciado no programa das respectivas excursões, os excursionistas terão direito a indemnização.
+
+Art. 4.º Têm competência para levantar autos por transgressão às disposições dêste decreto e do decreto n.º 16:433 a guarda nacional republicana, a polícia de segurança pública e a polícia de viação e trânsito.
+
+Art. 5.º As transgressões às disposições dêste diploma e às do decreto n.º 16:433, de 28 de Janeiro de 1929, serio punidas com multa de 505 a 5005.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Maio de 1938. — Axtróxio Oscar DE Fragoso CarmoxA — António de Oliveira Salazar — Mário Pais de Sousa.

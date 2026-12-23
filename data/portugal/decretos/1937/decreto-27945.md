@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27945-1937-427660
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27945-1937-427660
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18600/08190820.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:26:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4eff48adb92eded5ddf61b5b958ab7b5ccd5d20854371d66366363f6cee89a8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:26:16Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18600/08190820.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18600/08190820.pdf)
+
+O decreto n.º 25:004, de 5 de Fevereiro de 1935, que criou o Grémio dos Industriais de Transportes em Áutomóveis, e a portaria n.º 8:297, de 30 de Novembro de 1935, não encerram qualquer disposição que regulamente de modo claro os fundos do mesmo Grémio.
+
+Apenas o artigo 31.º do primeiro diploma e o artigo 48.º do segundo prescrevem:
+
+Das receitas anuais sairá uma percentagem, a fixar pelo conselho geral, destinada a constituir o fundo de previdência social, e o saldo da gerência será aplicado para o refôrço do mesmo fundo.
+
+Atendendo a que é urgente que se criem os fundos necessários para que o Grémio exerça uma acção proficua, desenvolvendo a indústria e melhorando as condições de vida dos seus associados, e sendo certo também que a regulamentação dêsses fundos deverá ser feita em obediência ao decreto-lei n.º 26:806, de 18 de Julho de 1936, e à portaria n.º 8:518, de 29 de Agosto de 1986;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govôrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O Grémio dos Industriais de Transportes em Automóveis terá os dois fundos especiais seguintes :
+
+a) Corporativo;
+
+5) De previdência social.
+
+820.
+
+Art. 2.º O fundo corporativo constitue reserva para a delesa colectiva do ramo de indústria e para o bom desempenho da sua função, destinando-se normalmente à concessão de crédito aos industriais nas condições que venham a ser fixadas em regulamento especial e podendo ainda ser aplicado aos fins que expressamente lhe sejam atribuídos ou autorizados pelo Govêrno.
+
+§ único. Este fundo não poderá contudo exceder a verba de 5:000.000$ e será constituído pela percentagem de 70 por cento dos saldos da gerência.
+
+Art. 3.º O fundo de previdência social será constituído por uma percentagem, a fixar pelo conselho geral, sôbre as receitas anuais do Grémio, revertendo para o mesmo fundo os restantes 30 por cento dgs saldos da gerência.
+
+Art. 4.º As importâncias que foram depositadas pelo Grémio até à data da publicação dêste diploma, por força do disposto nos artigos 31.º do decreto n.º 25:004, de 5 de Fevereiro de 1935, e 48.º da portaria n.º 8:297, de 30 de Novembro do mesmo ano, terão as aplicações consignadas no presente decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Agosto de 1937. — Anróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Joaquim José de Andrade e Silva Abranches.

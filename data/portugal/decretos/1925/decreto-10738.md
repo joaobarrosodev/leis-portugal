@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10738-1925-437999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10738-1925-437999
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/09700/04730473.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 546226d00a0f3c31ef28650f34e1af41fe09507fa4ae98bd7c6858d32a2ff54b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:32Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10738
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/09700/04730473.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/09700/04730473.pdf)
+
+Sendo de justiça que, a exemplo do que se pratica com outros servidores do Estado, às praças da polícia de segurança pública se conte, para efeitos de reforma, O tempo que tenham servido nesta corporação anterior- . mente ao seu último alistamento, porquanto por vezes, por motivos ponderosos, alheios à sua vontade, são forcadas a deixar o serviço policial, que mais tarde voltam a exercer;
+
+Sendo de equidade regular as disposições do artigo 74.º do decreto n.º 8:435, de 21 de Outubro de 1922, por forma à atendor justas pretensões, sem que do facto Tesulte pesado gravame para o respectivo cofre de pensões ;
+
+Muito convindo promover a estabilidade dos guardas no corpo de polícia de segurança pública:
+
+Nei por bem decretar :
+
+A redacção do artigo 74.º do decreto n.º 8:435, de 21 de Outubro de 1922, é substituída pela seguinte:
+
+Artigo 74.º As praças do corpo de polícia de segurança que a seu pedido tenham sido exoneradas, e que voltem a ser alistadas na mesma corporação, será contado, para efeitos de reforma, decorridos que sejam cinco anos seguidos após o seu novo alistamento, o tempo de serviço policial que anterior-mente tiverem prestado. e
+
+8 1.º Para que zs praças tenham direito à regalia estabelecida neste artigo é forçoso que façam entrar no respectivo cofre de pensões a importância das cotas com que deviam ter contribuído durante o seu ou seus anteriores alistamentos, caso à tenham levantado ao ser-lhe concedida a exoneração.
+
+8 2.º As praças expulsas da corporação por efeito do processo disciplinar, as julgadas incapazes pela junta médica ou as não readmitidas ao fim do primeiro ano em caso algum podem ser readmitidas. O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da Repúvlica, 5 de Maio de 1925. — MAanuEL TeIxEIRA Gomes -— Vitorino Henriques Godinho.
+
+Por ter saído com inexactidões no Liário do Govêrno n.º 98, 1.º série, de 2) de, Abril próximo findo, novamente, e para 05 com» petentes efeitos, se publica a seguinte portarias

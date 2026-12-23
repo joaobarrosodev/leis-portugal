@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39708-1954-634156
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39708-1954-634156
+  content_url: https://files.diariodarepublica.pt/1s/1954/06/13600/06980698.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:30:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec2b17ccc6aac764d71ea1976451d5e85cba3b55c2b4d0be0325ff3515e08e17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:30:34Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/13600/06980698.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/13600/06980698.pdf)
+
+Verifica-se haver possibilidade de conseguir no próprio Estado da Índia meios financeiros destinados à realização dos empreendimentos compreendidos na 1.º fase do Plano de Fomento, pelo que respeita a este Estado.
+
+» designadamente, possível contrair na Caixa Económica de Goa um empréstimo no montante de 65:000.000$, com aquele destino. .
+
+Por isso, ouvido o Conselho Ultramarino ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do artigo 80.º, o seguinte:
+
+Artigo 1.º É autorizado o Governo-Geral do Estado da India a contratar com a Caixa Económica de Goa um empréstimo na importância máxima de 65:000.000$, destinado à execução de empreendimentos incluídos no Plano de Fomento..
+
+§ único. Este empréstimo será utilizado por fracções de valor igual à importância inscrita no programa anual aprovado pelo Conselho Económico para execução do mesmo Plano, sendo a do ano em curso fixada em 12:000.000$.
+
+Art. 2.º O empréstimo a que se refere o artigo anterior vencerá o juro de 3 por cento ao ano, contado sobre as importâncias sucessivamente levantadas, e será amortizado em vinte anuidades, ventendo-se a primeira no prazo de seis anos, a contar da data do contrato a celebrar entre o Governo-Geral da província e a Caixa Económica de Goa. .
+
+§ único. Fica ressalvado ao Governo-Geral da província o direito de realizar as amortizações antecipadas que julgar convenientes.
+
+Art. 3.º No orçamento geral da província será anualmente inscrita, como despesa preferencial, a verba necessária ao pagamento dos encargos a que se refere o artigo 2.º deste decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Junho de 1954. — António DE OLIVEIRA SALAZAR.
+
+Para ser publicado no Boletim Oficial do Estado da Índia. — Oliveira Salazar.

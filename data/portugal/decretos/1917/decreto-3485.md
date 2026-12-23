@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3485-1917-496304
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3485-1917-496304
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/18500/10431044.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:38:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b5bac1c7e7229f59bd778d5f889f75dbf6795547ee5d00cd36268918003e33a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:38:39Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3485
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18500/10431044.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18500/10431044.pdf)
+
+Tendo a prática demonstrado que o número de despenseiros do corpo de marinheiros da armada, tixado pela lei n.º 409, de 31 de Agosto de 1915, é insuficiente para guarmecer os navios, escolas, etc., da marinha de guerra, e'"gue o número de criados de câmara e de padeiros do mesmo corpo pode ser um pouco reduzido; | E
+
+Sob proposta do Ministro 'da Marinha, e nos termos do artigo & *, 8 8.º, da Constituição Política da República Portuguesa: havemos por bem decretar o seguinte:
+
+Artigo 1.º O quadro dos. despenseiros do corpo de marinheiros da armada passa a ser constituido por sessenta despenseiros, distribuídos por três classes.
+
+Art. 2.º A admissão a despenseiros de 3.º classe continua a fazer-se nas condições estabelecidas no regulamento orgânico do corpo de marinheiros da armada, de 30 de Junho de 1898, devendo ser preferidos os criados de câmara, cozinheiros e padeiros do corpo de marinheiros, de 1.º ou 2.º classe de comportamento, e só quando não haja serviçais destas classes, com as habilitações necessárias serão admitidos ao concurso indivíduos a ela estranhos.
+
+& 1.º Os despenseiros de 3.º classe, quando completem sete anos nesta classe, com, pelo menos, quinze anos de serviço e com classificação de 1.º ou de 2.º classe de comportamento, são promovidos a despenseiros de 2.º classe. , , ,
+
+8 2.º Os despenseiros de 2.º classe, com quinze anos de permanência nas 2.º e 3.º classe, e, pelo menos, vinte anos de serviço, e classificados na 1.º ou 2.º classe de comportamento, são promovidos a despenseiros do 1? classe.
+
+Art. 3.º O quadro dos criados de câmara do corpo de marinheiros da armada, passa a ser de setenta.
+
+Art. 4.º O quadro dos padeiros do corpo de marinheiros da armada passa a ser de catorze.
+
+Art. 5.º Os padeiros do corpo de marinheiros da armada são equiparados, para todos os efeitos de vencimentos e de graduação, a criados de câmara. ,
+
+Art. 6.º Fica revogada toda a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Outubro de 1917. — José Mendes Ribeiro Norton de Matos— Artur R. de Almeida Ribeiro — Alexandre Braga— José António Arantes Pedroso — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria pitena Barbosa de Magalhães — Eduardo Alberto Lima asto.

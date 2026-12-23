@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10988-1945-528451
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10988-1945-528451
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/12900/05080508.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:12:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 279d985141cc09d45b4d608bc93dc169fa5f494a4853c3117bda0f0bedf197f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:12:38Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10988
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12900/05080508.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12900/05080508.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, ao abrigo do artigo 91.º da Carta Orgânica do Império Colonial Português, que se publique nas colónias, para ter nelas cxecução, a lei n.º 2:000, de 16 de Maio de 1944, com as seguintes alterações :
+
+1) São eliminados:
+
+O preceito do n.º 1 da base Iv;
+
+O preceito do § 2.º da base Ix;
+
+E, no n.º 2 da base ví, a parte que se refere ao exercício de profissões.
+
+II) O tribunal de recurso a que se refere o n.º 2 da base 111 funcionará na sede da Relação, tendo jurisdição em toda a área do respectivo distrito judicial, exceptuadas as comarcas da Guiné e de Cabo Verde, que, para efeito dêste diploma, serão sujeitas a regime especial, a estabelecer oportunamente.
+
+IID) As disposições do n.º 1 da base vil e da base vIII devem ser entendidas sem prejuízo e de conformidade com o disposto no artigo 129.º da citada Carta Orgânica.
+
+IV) À base IX executar-se-á apenas no que se referê ao exercício do poder paternal ou da tutela.
+
+V) Na base x1v acrescentar-se-á, em seguida a «5.000$», a expressão «ou o equivalente em moeda local ao câmbio da data da condenação».
+
+Para ser publicada no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 12 de Junho de 1945. — O Ministro das Colónias, Marcelo José das Neves Alves Cae'ano.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16645-1958-305034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16645-1958-305034
+  content_url: https://files.diariodarepublica.pt/1s/1958/03/06400/01850186.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 180a2b4098fe32779a48526d83b89ed57c3a2cdd84d72bfdd0bc8138c8730cfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,104 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:16Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16645
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06400/01850186.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06400/01850186.pdf)
+
+Convindo dar cumprimento ao estabelecido na primeira parte do artigo 44.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, no respeitante a designações e localização:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que se observe o seguinte:
+
+As designações e a localização do centro de recrutamento da 1.º região aérea e das unidades referidas nos artigos 32.º, 33.º, 34.º, 35.º, 36.º, 37.º e 38.º do mesmo decreto-lei são as seguintes:
+
+Designação Finalidade Localização a) Na dependência do director do Serviço de Recrutamento e Instrução Centro de recruta- Para recrutamento de pes- | Lisboa.
+
+mento n.º 1. soal na 1.º região aérea.
+
+Base aérea nº 1. . Sintra.
+
+Para enquadramento normal de uma esquadra de instrução básica de pilotagem e para integração da escola militar geral e superior da Força Aérea.
+
+Base aérea n.º 3 . Tancos.
+
+« | Para enquadramento normal de uma esquadra de instrução complementar de pilotagem de aviões de caça e de uma esquadra de instrução complementar de pilotagem e navegação de aviões pesados e para integração da escola de técnicos de operações e especialistas operadores.
+
+Aeródromo-base | Para enquadramento nor- S. Jacinto.
+
+n.º 2. mal de uma esquadra de instrução elementar de pilotagem e para integração da escola de técnicos de manutenção e de abastecimento e de especialistas mecânicos e de abastecimento.
+
+b) Na dependência do director do Serviço de Material
+
+Para requisição, recepção,
+
+Depósito Geral de Alverca.
+
+Material da Força armazenagem, distribui-
+
+Aérea. ção e inventário de todo o
+
+* material da Força Aérea.
+
+Oficinas Gerais de Para a grande manutenção | Alverca,
+
+Material Aero- do material aeronáutico náutico. « da Força Aérea. !
+
+e) Na dependência do director do Serviço de Infra-Estruturas Parque de equipa- Para enquadramento do | Lisboa." mento de obras. equipamento laboratorial, oficina! e de estaleiro necessário à execução de obras e do respectivo pessoal operador e de manutenção.
+
+Designação Finalidade Localização d) Na dependência do comandante da 1.º região aérea
+
+Grupo de detecção, | Para a defesa aérea de Por- | Portugal contialerta e conduta tugal continental. nental.
+
+da intercepção n.º 1.
+
+Base aérea n.º 2. .| Para enquadramento nor- | Ota, mal de unidades de caça e de caças-bombardeiros.
+
+Base aérea n.º 5. . Para enquadramento nor- | Monte Real.
+
+mal de unidades de caça e de caças-bombardeiros.
+
+Base aérea n.º 6. .i Para enquadramento nor- | Montijo.
+
+mal de unidades anti-submarinas.
+
+Aeródromo-base | Para enquadramento nor- | Alverca.
+
+n.º 3. mal de unidades de transporte aéreo.
+
+Aeródromo-base | Para enquadramento nor- | Lisboa.
+
+n.º 1. mal de unidades de ligação e socorro, de um centro de inspecção e de uma banda.
+
+Aeródromo-base | Para apoio de aviões em | Ilha do Sal.
+
+n.º 4. trânsito.
+
+e) Na dependência do comandante da zona aérea dos Açores Grupo de detecção, | Para a defesa aérea dos | Açores.
+
+alerta e conduta | Açores.
+
+da intercepção n.º 2.
+
+Base aérea n.º 4. .| Para enquadramento nor- | Ilha “Terceira.
+
+mal de unidades de caça, de caças-bombardeiros, anti-submarinas e de busca e salvamento.
+
+Presidência do Conselho e Ministério do Ultramar, 27 de Março de 1958.— O Ministro da Defesa Nacional, Fernando dos Santos Costa.— O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Para ser publicada no Boletim Oficial de Cabo
+
+Verde. — R. Ventura.

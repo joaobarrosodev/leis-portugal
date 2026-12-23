@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5351-1919-204853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5351-1919-204853
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/06600/05450546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d45d9907b93ab24d7e98e7bf1772e6c2b4b5fd231c3585c1a774da5bcfd7c57b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:38Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5351
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06600/05450546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06600/05450546.pdf)
+
+Atendendo a que muitos funcionários não poderam re uerer, nos termos da lei n.º 718, de 30 de Junho d« forr, a contagem de tempo de serviço militar e civi para os efeitos da aposentação que por essa lei lhe fo facultada, e sendo da maior justica atender as reclama ções dos funcionários que se encontram em tais condi ções ; .
+
+u—"——"mí——"""""[—"———————o.€o.€ o mm mm
+
+Convindo melhorar tanto quanto possível a situação da Caixa de Aposentações:
+
+Em, nome da Nação, o Govêrno da República decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º prorrogado por mais sessenta dias O prazo determinado no artigo 2.º da lei n.º 718, de 30 de Junho de 1917. -
+
+Art. 2.º Os funcionários civis, quando forem aposentados, deverão declarar por escrito qual o concelho por onde desejam receber as suas pensões.
+
+§ único. Os funcionários civis aposentados que pedirem transferência de abono descontarão na sua pensão a importância dos emolumentos correspondentes aos do Tesouro, a qual constituirá receita da Caixa de Aposentações.
+
+Art. 3.º Fica revogada a legislação em contrário. - Os Ministros de todas as Repartições assim o tenham entendido c façam executar. Paços do Govêrno da Republica, 24 de Março de 1919. JoÃo po Canto E Oas-FRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — Antônio Maria de Freitas Soares -— Tito Augusto de Morais — Júlio do Patrocínio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes. Direcção Geral das Contribuições e Impostos

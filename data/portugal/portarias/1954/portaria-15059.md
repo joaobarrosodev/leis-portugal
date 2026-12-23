@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15059-1954-678471
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15059-1954-678471
+  content_url: https://files.diariodarepublica.pt/1s/1954/10/22100/11721172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76845ba1f2726d95c04c99b704d4ad0e57deda5ba2dc04c0760a977c362683ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:28Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15059
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22100/11721172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/22100/11721172.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do $& 1.º do artigo 4.º do Decreto-Lei n.º 28326, de 27 de Dezembro de 1937, reforçar com 63.000$ a verba do capítulo único, artigo 12.º «Diversos encargos — Deslocações do pessoal às províncias ultramarinas e ao estrangeiro e outras despesas com transportes e passagens dentro das províncias ultramarinas e no estrangeiro», da tabela de despesa do orçamento privativo em vigor do Gabinete de Urbanização do Ultramar, usando para contrapartida as seguintes disponibilidades da mesma tabela de despesa :
+
+CAPÍTULO UNICO
+
+Artigo 14.º «Diversos encargos — Para pagamento ao
+
+- pessoal auxiliar, europeu ou indigena, assalariado nas províncias ultramarinas durante a realização dos trabalhos de campo» . . ..c.cccc. 23.000$00 Artigo 16.º «Diversos encargos — Despesas com publicidade e propaganda» . . cc cc cc. 40.000$00
+
+63.000$00 Ministério do Ultramar, 4 de Outubro de 1954.— Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41718-1958-352372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41718-1958-352372
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/14500/05910592.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:05:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e48949b22c395d1b1f17f24a745fe3278848dc28dd0fdeb2d7e816ef9b102b6c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:05:02Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41718
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14500/05910592.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14500/05910592.pdf)
+
+Ouvido o Conselho Superior de Higiene e Assistência Social, conhece-se a conveniência de submeter ao regime legal de importação o comércio de estupefacientes o produto denominado d-difenil-2, 2-metil-3-morfolino-4 butiril pirrolidina, internacionalmente conhecido pelo nome de Dextromoramide, que é susceptível de provocar a toxicomania e que já se utiliza no País.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. A partir da publicação deste decreto, fica sujeita ao disposto no Decreto n.º 12 210, de 24 de Agosto de 1926, a importação, exportação e comércio do produto d-difenil-2, 2-metil-3-morfolino-4 butiril pirrolidina, cuja fórmula química é C,,7,,N,0,, bem com os seus sais e preparações, algumas das quais são conhecidas no comércio com os nomes de Palfium, R-875, Pyrrolamidol R-875 e Errvecalma.
+
+Publique-se e cumpra-se como nele se contém.
+
+- Paços do Governo da República, 7 de Julho de 1958. — Francisco Hrcrno Craveiro Lopes — Antónão de Oliveira Salazar — Joaguim Trigo de Negreiros.

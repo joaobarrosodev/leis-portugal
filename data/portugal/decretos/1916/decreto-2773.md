@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2773-1916-257849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2773-1916-257849
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22800/10271027.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 529dfeb5923e36f5452e409533d0164f05b260720a6bab84402707e9b5351ef3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:20Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22800/10271027.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22800/10271027.pdf)
+
+Tendo o decreto com fôrca de lei, de 3 de Setembro de 1913, estabelecido que as nomeações para os lugares de directores dos correios coloniais podem recair em fancionários postais estranhos às colónias em que ocorrerem as vacaturas ;
+
+Considerando que não é justo que o cargo de director dos correios do estado da Índia, quando provido em funcionário postal doutra colónia, tenha o vencimento de categoria actualmente estabeiecido de 8009, que pode na maioria dos casos ser mais baixo que o da categoria anterior ;
+
+Considerando ainda que aquele vencimento de categoria é exigido mesmo, que o nomeado pertença ao quadro postal do Estado da Índia, e pode ser melhorado sem agravamento da despesa total das retribuições que actualmente competem ao lugar;
+
+Ouvido o Conselho de Ministros e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinto:
+
+Artigo 1.º Os vencimentos anuais do lugar de director dos correios do Estado da Índia, provido nos termos do decreto com fórça de lei, de 3 de Setembro de 1913, são fixados em 6003 de categoria o 7253 de exercício.
+
+§ 1.º O vencimento de categoria não poderá, porêm, ser inferior ao que, na data da posse do lugar do direetor, estiver sendo abonado ao funcionário que tôr provido no referido cargo.
+
+8 2.º A qualquer diferença para mais de 6003 no vencimento de categoria por efeito da aplicação do disposto no parágrafo anterior corresponderá uma redução equivalente à mesma diferença no vencimento de exercicio.
+
+Art 2.º Cessa o abôno da gratificação anual de 3653, inscrita na respectiva tabela de despesa, para o director dos correios do Estado da Índia logo que os vencimentos do cargo sejam abona:los nos termos do presente decreto.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Novembro de 1916. —-BeRNARDINO MACHADO -- António José de Almeida.

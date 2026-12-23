@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36651-1947-637248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36651-1947-637248
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/28200/12391239.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:32:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07ef8e3cf61091e1d089edfe1aa55139a7ec576714e6780ffe836e3bbc4f6684
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:32:37Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36651
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28200/12391239.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28200/12391239.pdf)
+
+“Considerando que o deereto n.º 9:124, de 18 de Setembro de 1923, que regulamenta a indústria ostreícola, e o decreto n.º 19:242, de 5 de Janeiro de 1931, que regulamenta a salubridade da mesma indústria, necessitam de ser inteiramentê remodelados, o que exige estudo demorado ;
+
+Considerando que as autorizações já concedidas para novos estabelecimentos e os pedidos pendentes revelam um apreciável recrudescimento de interesse pela indústria ostreícola ;
+
+Considerando que convém promover o desenvolvimento desta indústria, sem contudo criar situações que possam dar origem a conflitos entre os concessionários ou destes com as autoridades marítimas ;
+
+Considerando que nem de todas as regiões existem cartas e planos, correctos e actualizados, na escala de 1/20:000, o que torna muito dificil localizar e demarcar convenientemente as concessões existentes ou a conceder ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. As plantas a que se referem as alíneas d) dos artigos 28.º e 34.º do decreto n.º 9:124, de 18 de Setembro de 1923, serão nas escalas de 1/5:000 a 1/30:000, podendo servir para a sua elaboração as cartas ou planos hidrográficos mais recentes da região publicados pelas estações oficiais.
+
+§ único. Os actuais concessionários e os pretendentes com processos em curso deverão substituir as plantas que apresentaram por outras elaboradas de harmonia com o disposto neste artigo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Pagos do Governo da República, 5 de Dezembro de 1947. — Axróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

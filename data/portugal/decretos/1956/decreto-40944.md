@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40944-1956-293528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40944-1956-293528
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 08b80cc97e1ad27064315224a83f5f006c7fadf70db6a89e5cc23bc0c23bf533
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:51Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40944
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf)
+
+Considerando que foi adjudicado a Duran, Garcia & €.?, sociedade comercial! em nome colectivo, o fornecimento e montagem de um grupo auto-síncrono, gerador de corrente contínua de 230 KW, e dos respectivos quadros de corrente alterna e contínua;
+
+Atendendo a que para a execução de tal fornecimento, como se verifica da proposta da referida sociedade, está fixado prazo que ultrapassa o presente ano económico, a contar da data da encomenda, resultando encargo a satisfazer no ano seguinte aquele em que o contrato é celebrado;
+
+Com fundamento no disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Imprensa Nacional de Lisbea a celebrar contrato no corrente ano económico com a sociedade comercial em nome colectivo Duran, Garcia & C.* para fornecimento e montagem de um grupo auto-síncrono, gerador de corrente contínua de 280 kW, e dos respectivos quadros de corrente alterna e continua, pela importância de 672.972$50.
+
+Art. 2.º O encargo total deste contrato, na quantia de 672.372$50, será pago da seguinte maneira: +00.000$ no corrente ano económico e 272.372$50 no ano económico de 1957.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Dezembro de 1956. — Fraxcrsco Hrcrso Craveiro Lopes — António de Oliveira Salazar — Joaguim Trigo de Negreiros — António Manuel Pinto Barbosa.

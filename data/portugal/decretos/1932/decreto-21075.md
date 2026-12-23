@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21075-1932-524197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21075-1932-524197
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/08400/05870587.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:03:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cab355aef42d37f85ad934dd4f662d4b4ad26dfc03906843528fab4b86f4da32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:03:54Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21075
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08400/05870587.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08400/05870587.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Ji inscrita na classe de despesas com o pessoal, capítulo 1.º, artigo 3.º, do orçamento do Ministério das Colónias para o corrente ano econômico de 1931-1932, «Gabinete do Ministro — Outras despesas com o pessoal», a verba de 480.000$, a qual, sob a rubrica «Abonos extraordinários e outras despesas do Ministro é pessoal que o acompanho na sua visita às colónias africanas, nos termos do decreto n.º 21:060, de 6 de Abril de 1932», constituirá o n.º 3) do mencionado artigo 3.º, anulando-se igual quantia na dotação do n.º 1) do artigo 65.º, capítulo 3.º, do orçamento acima mencionado.
+
+Art. 2.º Serão processados pela Repartição de Contabilidade das Colónias os abonos a fazer em execução do citado decreto n.º 21:060 e bem assim as requisições de fundos a enviar à 9.º Repartição da Direcção Geral da Contabilidade Pública, as quais por esta Repartição serão autorizadas sem dependência do disposto no n.º 6.º do artigo 25.º da lei de 9 de Setembro de 1908.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento & execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 9 de Abril do 1982. — AxtóxIO Oscar DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus Luiz António de Magalhãis Correia — Fernando Augusto Branco — Jodo Antunes G'uimarãis -— Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima, o
+
+EXDEE DEDICO

@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4673-1926-164031
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4673-1926-164031
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15800/08460846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7dba34963e3670be90e9ed8c4618fe7f77cc38e8c12b1c55f5150bb3a7c8f6ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:40Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4673
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15800/08460846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15800/08460846.pdf)
+
+Tendo a Real Companhia Vinícola do Norte de Portugal, sociedade anónima de responsabilidade limitada, com sede no Porto, Rna de Entreparedes, 48, pedido autorização para emitir 105:000 libras em obrigações de 5 libras esterlinas, ao juro anual de 10 por cento, ou 5 xelins, sendo o primeiro pagamento efectuado seis meses contados da data do último dia em que fôr encerrada a subscrição pública das obrigações, e que as amortizações sejam feitas semestralmente no prazo máximo de dezanove anos, reservando-se no emtanto à Companhia o direito de efectuar amortizações extraordinárias antes dos prazos, comprar as suas próprias obrigações no mercado, ou ainda por novos empréstimos;
+
+Tendo cumprido os preceitos legais exigidos no artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Visto o artigo 9.º dêste regulamento;
+
+Cumprido o disposto no decreto n.º 9:602, de 17 de Abril de 1924:
+
+Manda o Govêrno da República Portnguesa, pelo Ministro do Comércio e Comunicações, que seja autorizada a Real Companhia Vinícola do Norte de Portugal, sociedade anônima de responsabilidade limitada, com sede no Pôrto, Rua de Entreparedes, 48, a emitir 105:000 libras em obrigações de 5 libras esterlinas, ao juro anual de 10 por cento, ou 5 xelins, sendo o primeiro pagamento efectuado seis meses contados da data do último dia em que fôr encerrada a sabserição pública das obrigações, é que as amortizações sejam feitas semestralmente no prazo máximo de dezanorve anos, reservando-se no emtanto à Companhia o direito de efectuar amortizações extraordinárias antes dos prazos, comprar as suas próprias obrigações no mercado, ou ainda por novos empréstimos,
+
+Esta autorização é dada nas seguintes condições: 1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º Que a emissão só poderá ter lugar depois de dar entrada na Repartição do Comércio o documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como dispõe o artigo 49.º do Código Comercial;
+
+3.º Fica à responsabilidade da Companhia o pagamento dos impostos que competem aos portadores destas obrigações;
+
+4.2 O plano de amortização será publicado no Diário do Govêrno por conta da Companhia requerente.
+
+Paços do Govêrno da República, 16 de Julho de 1926. — O Ministro do Comércio é Comunicações, Abílio Augusto Valdês de Passos e Sousa. , comer O mereço

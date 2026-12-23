@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10119-1924-556444
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10119-1924-556444
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/21500/13521353.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:48:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13dff6b0d9ffb64777fa5e413a3b554df93b04ce0e0f4258908c81e82cf726f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:48:28Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10119
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21500/13521353.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21500/13521353.pdf)
+
+Tem procurado o Govêrno, dentro dos recursos que possui, desenvolver e difundir o ensino técnico industrial e comercial, elemento com que todos os países cultos contam como primordial para a.sua reorganização eco- nómica; constitui hoje uma prova de que êste ensino à " evidência se torna indispensável o interôsse que por êle manifestam as corporações locais e as classes interessadas.
+
+Procurou-se nesta ordem de ideas desenvolver êste ensino na cidade de Aveiro, onde êle ge encontrava modestamente representado por uma escola de cerãmica o uma aula comercial, convertendo-as pelo decreto n.º 9:882, de 19 de Junho do presente ano, numa Escola Industrial e Comercial.
+
+Bd DE SETEMBRO DE 1924
+
+Reconhece-se, porém, que sem largo dispêndio para o Estado, aproveitando os recursos que a cidade oferece, se pode dotar Aveiro com wma instituição de ensino técnico que atenda, na medida do possível, as necessidades urgentes desta cidade.
+
+Atendendo ao disposto nos artigos 162.º e 294.º do decreto com fórça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47,º da Constituição Política da República Portanesa :
+
+8 Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinto: o
+
+Artigo 1.º À Escola Industrial e Comercial de Fernando “Caldeira, de Aveiro, terá o seguinte pessoal dosente:

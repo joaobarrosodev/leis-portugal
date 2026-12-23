@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6210-1919-349569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6210-1919-349569
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/22900/23952396.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:58:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1211f44c0b74cb623bc6c6a3764255e6b6f1bf2db65c4fb602eb342b41cb3835
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:58:59Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6210
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/22900/23952396.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/22900/23952396.pdf)
+
+Sob proposta do Ministro do Trabalho, usando da faculdade concedida. no artigo 2.º do decreto n.º 5:782, de 10 de Maio último, que autoriza o Govêrno a abrir créditos especiais para atenuar a crise de trabalho e para as obras de reconstrução da parte do edifício da Praça do Comércio destruída pelo incêndio de 2 do aludido mês do Maio, com dispensa do disposto no artigo 4.º da 2896.
+
+lei do 29 de Abril de 1913: hei por bem decretar, tendo ouvido 'o Conselho de Ministros, que no Ministério das Finanças seja aberto, a favor do Ministério do Trabalho, um crédito especial do 400.000$, quantia que reforçará a verba do artigo 34.º, capítulo 17.º, do orçamento da despesa extraordinária do último dos referidos Ministórios, para 1919-1920, pela seguinte forma:
+
+Importância destinada a subsídios e despesas de pessoal, material e outras relativas à eriso do trabalho . . .... 100.000$00 Importância para pagamento do despesas de pessoal, material.e outras relativas à reconstrução do edificio da Praça do
+
+Comércio dêstruído polo incêndio de 2 do Maio do 1919 . .. 300.000$00
+
+Total...“ ... 400.000$00
+
+Ésto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º.2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alinea a) do n.º 2.º do artigo 10.º do decreto-lei n.º 5:525, de 8 de Maio próximo passado.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 10 de Novembro de 1919. — António José vE ALMEIDA — Alfredo Ernesto de Sá Cardoso— Artur Alberto Camacho Lopes Car- doso— Francisco da Cunha Rêgo Chaves — Ielder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar — Joaquim José de Oliveira — José Domingues dos Santos -- César Justino de Lima Alves. e

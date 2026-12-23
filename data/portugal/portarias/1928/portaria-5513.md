@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5513-1928-587798
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5513-1928-587798
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/17900/16511651.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d246f3d53da45adceb8b06cfade33dd45b87a02370e049a34b7b8b752657ef4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:57Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5513
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17900/16511651.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17900/16511651.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi- nistro da Justiça e dos Cultos, nos termos dos artigos
+
+10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada do culto católico na freguesia de Tamengos, concelho de Anadia, distrito de Aveiro, sejam entregues, em uso e administração, a igreja paroquial e as capelas de S. Lourenço, Senhora do Ô, Senhora da Conceição, S. José, Santa Isabel, Senhora da Piedade, Senhor dos Aflitos e 8. Josó, do lagar de Vila Franca, com suas dependências, móveis, paramentos, alfaias, vasos sagrados e imagens, e a residôncia paroquial e quintal anexo, com a sua água da quinta da Horta, dois dias por semana, bens estes oportunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita pelas entidades a quem está actualmente confiada a sua guarda ou administracão, com intervenção do administrador do concelho, observando-se o disposto na portaria n.º 1:244, de 4 de Março de 1918.
+
+À corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê alguma. das hipóteses previstas no § 2.º do artigo 11.º e no artigo 13.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação dêste diploma.
+
+Paços do Govêrno da República, 4 de Agosto de 1928. -0 Ministro da Justiça e dos Cultos, José da Silva Monteiro.
+
+Tupaunsa NactonaL DE LIgBoA

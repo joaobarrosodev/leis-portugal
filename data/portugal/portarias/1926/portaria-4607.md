@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4607-1926-207866
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4607-1926-207866
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25203d14620a30f0e40365404caff07d04b62ee064fb95c0cb16bf52f887922f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:51Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4607
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08100/04180418.pdf)
+
+Suseitando-se dúvidas sôbre o processo do justificação de faltas por motivo de doença: e: convindo fixar disposições que inteiramente abranjam os diferentes serviços dependentes do Ministério da Instrução Pública: manda o CGovêrno da República Portuguesa declarar, pelo referido Ministério, que as faltas por motivo de doença serão sempre justificadas por atestado médico, devidamente reconhecido e sob compromisso de honra, até ao dia 8 do mês seguinte àquele a que respeita, hão podendo ser aceites os que forem apresentados posteriormente.
+
+Outrossim so declara que cada atestado só poderá justificar as faltas seguidas e em caso nenhum as interpoladas, e de tal modo serão compreendidos no atestado médico todos os dias que decorreram durante o impedimento do funcionário, ainda aqueles em que êste não tenha de prestar serviço, por serem feriados ou não lhe ter sido distribuído serviço.
+
+Paços do Govêrno da República, 16 de Abril de 1926. — O Ministro da Instrução Pública, Eduardo Ferreira dos Santos Silva.
+
+ESOSSOLCOCUS POCOS IS SESC

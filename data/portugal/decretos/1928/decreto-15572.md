@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15572-1928-589725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15572-1928-589725
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/13400/13651365.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:34:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7beaed77a4c3a3b29bf24c679772dffcbc434dfed8a1b19715af394dda3d20e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:34:20Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15572
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/13400/13651365.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/13400/13651365.pdf)
+
+Considerando que das zonas de jôgo temporário, fixadas pelo § 2.º do artigo 3.º do decreto n.º 14:648, de 3 de Dezembro de 1927, algumas são abrangidas pelo disposto no artigo 14.º do citado decreto;
+
+Considerando que as zonas abrangidas pela citada disposição são as que não tiveram concorrentes para qualquer dos concursos abertos por avisos publicados em 2.º série do Diário do Govêrno n.º 294 e 85, de 29 de Dezembro de 1927 e 17 de Abril de 1928;
+
+Considerando que o disposto na última parte dos citados avisos determina a transferência das zonas que ficaram desertas para qualquer praia ou estância termal, entrando assim no número das estabelecidas no artigo 3.º, § 2.º, do decreto n.º 14:643, tomando o seu lugar;
+
+Usando da faculdade que me confêre o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro do Interior, hei por bem decretar:
+
+Artigo 1.º É transferida, pelo presente decreto, para a praia da Póvoa do Varzim uma das zonas de jôgo temporário a que se refere o decreto n.º 14:643, de 3 de Dezembro de 1927.
+
+Art. 2.º Dentro do prazo de quinze dias, contados da data do Diário do Govêrno em que fôr publicado êste decreto, devem dar entrada no Ministério do Interior as propostas para a adjndicação do exclusivo do jôgo de sortana on azar na Póvoa do Varzim, nos termos dos decretos n.º 14:643 e 14:722, respectivamente de 3 e 10 de Dezembro de 1927, regulando para êste efeito o aviso publicado no Diário do Govêrno n.º 85, 2.º série, de 17 de Abril do corrente ano.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Junho de 1928. — AnTÓNIO ÓsCAR DE Fragoso CARMONA — José Ficente de Freitas.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42471-1959-432023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42471-1959-432023
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/19400/09910991.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0f9994aacd6fb813c8c2b9bbba4dc86a01d7538b572d0da35f2f63d36f40112
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:06Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42471
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19400/09910991.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19400/09910991.pdf)
+
+Tornando-se necessário alterar algumas das normas do Estatuto do Oficial do Exército, promulgado pelo Decreto-Lei n.º 36 304, de 24 de Maio de 1947, alterado pelo Decreto-Lei n.º 38 916; de 18 de Setembro de 1952, e Decreto n.º 41 312, de 10 de Outubro de 1957, ou criar outras, em atenção a novas situações ou exigências de serviço; :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, parã valer como lei, o seguinte:
+
+Artigo 1.º Consideram-se adidos aos quadros a que pertencem os oficiais que exerçam funções de Ministro, Secretário de Estado e Subsecretário de Estado, bem como as de chefe da Repartição do Gabinete do Ministério do Exército. |
+
+Art. 2.º Considera-se serviço efectivo, para efeitos de promoção, o prestado em situação militar dependente do Departamento da Defesa Nacional, Ministério do Exército, Subsecretariado de Estado da Aeronáutica, na Guarda Nacional Republicana, Guarda Fiscal, Polícia de Segurança Pública e outros organismos militarizados de segurança pública, no exercício de funções de Poder Executivo, em comissões militares no ultramar e como governador-geral ou de província ultramarina. :
+
+Art. 3.º Considera-se serviço nas tropas, para efeitos de promoção, o prestado nas unidades, escolas práticas e técnicas ou centros de instrução do Exército ou adstritos à defesa nacional, bem como em unidades militares da Guarda Nacional Republicana e da Guarda Fiscal, no campo de tiro da serra da Carregueira, no comando e corpo de alunos da Academia Militar, na formação do Colégio Militar, nos serviços de educação física e instrução militar do Colégio Militar e Instituto Profissional dos Pupilos do Exército e, ainda, no Centro Militar de Educação Física, Equitação e Desportos.
+
+Art. 4.º São promovidos, por diuturnidade, ao posto de tenente os alferes do quadro dos serviços técnicos de manutenção do serviço de material e do quadro do serviço geral do Exército que, além das condições gerais de promoção, tenham permanecido dois anos no posto de alferes, em situação privativa do seu quadro. A promoção será feita na data em que completarem os dois anos de permanência no posto de alferes. '
+
+Art. 5.º No regime de promoção por antiguidade esta contar-se-á a partir da data em que se der a vacatura. Se o oficial, por motivo de impedimento legal alheio à sua vontade, não satisfizer a todas as condições de promoção quando esta lhe couber, irá beneficiar da antiguidade que lhe competia quando, tendo satisfeito todas as condições exigidas, for promovido. .
+
+Art. 6.º No regime de promoções por escolha ou distinção a antiguidade conta-se sempre a partir da data * da portaria ou instrumento legal de promoção, salvo o disposto no § 1.º do artigo 95.º do Estatuto do Oficial do Exército.
+
+: Art. 7.º Aos -coronéis dos serviços que tenham fre- quentado com aproveitamento e boas informações o estágio que funciona junto do curso de altos comandos, no Instituto de Altos Estudos Militares, é aplicável o
+
+991" determinado no artigo 136.º do Estatuto do Oficial do Exército.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Agosto de 1959. — Américo Deus RopriIGUES THOMAZ — Antómo de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Sehulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de. Paula Leite Pinto — José do Nascimento Ferreira Dias -Júmor — Carlos Gomes da Silva Ri beiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40451-1955-246324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40451-1955-246324
+  content_url: https://files.diariodarepublica.pt/1s/1955/12/27900/12121214.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8a376580897b54671e4e49967d201bb2e557617acc9aa0b2d665cb39600544c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,92 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:24Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/27900/12121214.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/27900/12121214.pdf)
+
+Com fundamento no disposto no & 1.º do artigo 17.º do Decreto n.º '16 670, de 27 de Março de 1929, no artigo 37.º do Decreto n.º 18 381, de 24 de Maio de 1930, no artigo 2.º do Decreto-Lei n.º 33 538, de 21 de Fevereiro de 1944, nas alíneas b), c) e 9) do artigo 35.º do referido Decreto n.º 18 381, no artigo 2.º e seu § único do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, mediante propostas aprovadas pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do Decreto-Lei n.º 22 470, de 11 de Abril de 1933, e nos do mencionado artigo 2.º do Decreto-Lei n.º 24 914; :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São transferidas as quantias adiante indicadas dentro do orçamento do Ministério da Marinha: No capitulo 1.º:
+
+Do artigo 9.º, n.º 1) «Abono para despesas de representação dos adidos navais: Em
+
+Washington» ...... PPP — 18.000$00 Para o artigo 10.º,n.º1) «Ajudas de custo», alinea d) «Representantes do Ministério...» + 18.000$00 No capítulo 4.º: .
+
+Do artigo 23.º, n.º 1), alínea a) «Pessoal dos quadros e além dos quadros, ...» . ... — — 540.000$00 Para o artigo 24.º «Remunerações certas ao pessoal fora do serviço», n.º 1) «Oficiais de reserva ...: Pensões» ......c... + 290.000$00 Para o artigo 26.º, n.º 2) «Subsídio para alimentação...». .. cce cl. + 250.000$00 Artigo 32.º «Material de consumo corrente»:
+
+Do n.º 1) «Material da tabela de armamento e outro, ...» +. cc cs. — — 50.000$00 Do n.º 3) aDespesas miúdas de material...d ce cera — — 50.000$00 Para o artigo 32.º, n.º 2) «Combustíveis e lubrificantes...» ..cccccc ss. = 100.000$00 Do artigo 43.º, n.º 1), alinea a) «Pessoal dos quadros...» cc cccclcc so. — 1:700.000$00 Para o artigo 44.º:
+
+N.º 2), alinea a) «Rações, .. » . .. . + 1:000.000$00 N.º 3) «Subsídio para alimentação de sargentos ...» .. cics. + 7.00.000800 No capitulo 6.º:
+
+Do artigo 177.º, n.º 1) «Pessoal dos quadroB...D, cce — 185.000$00 Para o artigo 178.º, n.º 1) «Remunerações por horas extraordinárias, ...» . ..... + 185.000$00 Do artigo 199.º, n.º 2) «Móveis», alínea a)
+
+«Máquinas, ...». cc. — 2.000$00 Para o artigo 201.9, n.º 2) «Artigos de expediente...» cc cccclc + 2.000$00 No capítulo 13.º:
+
+Artigo 292.º «Prosseguimento dos planos da farolagem» :
+
+Do n.º 1) «Do continente» . ..... — 895.000$00 Para o n.º 2) «Das ilhas adjacentes». . + 895.000$00 Art. 2.º São abertos no Ministério das Winanças, a favor dos Ministérios a seguir designados, créditos especiais no montante de 12:193.108$80, destinados a reforcar verbas insuficientemente dotadas do Orçamento Geral do Estado em vigor :
+
+Ministério do Exército
+
+Capitulo 4.º «3.º Direcção-Geral — Missões e comissões de serviço e de estudo no estrangeiro» :
+
+Artigo 115.º, n.º 2) «Manutenção dos serviços dos adidos militares». . .........
+
+Capítulo 7.º «Corpo de generais, corpo do estado-
+
+“maior, armas 6 serviços técnicos e auxiliares» :
+
+Campo de Instrução Militar de Santa Margarida
+
+Artigo 229.º, n.º 2) aPessoal assalariado — Salários» ...cccclc a 5.936$00
+
+Escola Prática de Cavalaria
+
+Artigo 263.º, n.º 1) «Gratificações pelo desempenho de funções especiais ...D. . 1... 60.000$00 Artigo 268.º, n.º 1), alínea a) «Alimentação e alojamentos aos oficiais e sargentos, ...». 101.821$40 Capítulo 8.º aServiços de instrução militar — Escola do Exército (Lisboa)» :
+
+Artigo 311.º, n.º 1) «Alimentação». . .... 12.500$00 Capitulo 11.º «Forças eventualmente constituídas —
+
+Regimento de artilharia antiaérea fixa»:
+
+Artigo 396.º, n.º 2) «De material de defesa ...», alinea a) «Manutenção e conservação de Jinhas telefônicas, ...». cc. 50.000$00 Capitulo 15.º «Despesas de anos económicos findos»:
+
+Artigo 437.º «Despesas de anos económicos findos» ...cclcls 5:500.361$40
+
+5:738.038$80 Ministério da Marinha
+
+Capítulo 1.º «Gabinete do Ministro»:
+
+Ministro e Repartição do Gabinete
+
+Artigo 7.º, n.º 1) «Pagamento de serviços ...» 15.000$00 Missões e comissões de serviço e de estudo no estrangeiro
+
+Artigo 11.º, n.º 1), alínea a) «Passagens e outras despesas de transporte dos adidos navais, .. .» 50.000$00 Capítulo 4.º «Superintendência dós Serviços da Armada»:
+
+Oficiais da corporação da Armada
+
+Artigo 27.º, n.º 1), alínea a) «internato de oficiais do activo em hospitais que não o da : Marinha, ...». cc 20.000$00 Artigo 28.º, n.º 1) «Subsídios ou despesas de , funerais...» cc 20.000$00 Navios o material flutuante da Armada
+
+Artigo 29.º, n.º 1) «Subsídio de embarque ...»:
+
+Alínea a) «Oficiais, ...» +... cc... 100.000$00 Alina b) «Sargentos e praças»... .. 400.000$00 Artigo 32.º «Material de consumo corrente», n.º 2) «Combustíveis e lubrificantes ...» . . 1:500.000$00 Artigo 34.º, n.º 1) «Transportes», alinea a)
+
+«Encargos aduaneiros ...». cc. 30.000$00 Artigo 35.º, n.º 1) «Pagamento de serviços ...», alinea a) «Remunerações a indígenas ...» 120.000$00
+
+Secretaria da Superintendência

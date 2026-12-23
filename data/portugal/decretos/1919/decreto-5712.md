@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5712-1919-274988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5712-1919-274988
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11221122.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cdd15649e28398d3620756139c80c499c09d77634740bd753384092afd93f0de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:42Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11221122.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11221122.pdf)
+
+Sendo muito diminuta e em manifesta desproporção, com a latitude e a importância das funções que hoje competem aos vogais do Consclho Colonial, a remuneracão que lhes foi estabelecida no decreto com fôrca de lei de 27 de Maio de 1911, que reorganizou os serviços da Secretaria das Colónias:
+
+Sob proposta do Ministro das Colónias, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+"Artigo 1.º Os vogais efectivos e eleitos do Conselho Colonial ou os seus substitutos, quando em exercício, vencerão a gratificação de 6005 anuais, acumalável com qualquer outro vencimento, sem dedução de qualgner espécie. ,
+
+Art. 2.º O pagamento das despesas resultantes dos vencimentos estabelecidos no artigo anteriór será feita nos termos do disposto na alínea d) do n.º 2.º da base 13.º da lei n.º 278, de 15 de Agosto de 1914.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento é a execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir 6 guardar tam inteiramente como nele se contêm.
+
+O Ministro das Colónias o faça publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João DO Castro E Castro SiLva AxtUNES — João Lopes Soares.

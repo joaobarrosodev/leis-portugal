@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18179-1930-534230
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18179-1930-534230
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/08100/06470647.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:25:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a2f8c66922c109eb5ae24621f344924beb91aa015253bedaa843ca958abb419
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:25:57Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18179
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08100/06470647.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08100/06470647.pdf)
+
+Sendo da maior conveniência e necessidade, como princípio moralizador e elemento eficaz de fiscalização, que todas as autorizações para abonos individuais, a Jiquidar pelas diversas verbas dos orçamentos gerais das colónias, não discriminados expressamente nos mesmos orçamentos, sejam proviamente publicadas nos Boletins Oficiais, como, de resto, já se procede nalgumas colónias;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740. de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:831, do 9 de Abril do 1928, sob proposta do Ministro das Colónias, com o voto consultivo do Conselho Superior das Colónias:
+
+Hei por bem decretar, nos termos do disposto no “n.º 9.º da alínea b) da 8.º base orgânica da administração colonial, aprovada pelo decreto n.º 15:241, de 24 de Março de 1928, o seguinte:
+
+Artigo 1.º O pessoal permanente ou eventual de qualquer natureza e de quaisquer serviços, remunerado ou gratificado por verbas globais do orçamento geral de cada colónia, só podo ser admitido por despacho do govêrno da mesma colônia sob proposta individual, ou colectiva para casos iguais, do director ou chefe dos respectivos serviços.
+
+§ único. Exceptua-se das disposições dêste artigo o pessoal operário, serventuário ou jornaleiro,
+
+Art. 2.º A proposta a que so refero o artigo 1.º deve conter os seguintes requisitos:
+
+a) Nome, idade e naturalidade do admitido;
+
+b) Naturoza do serviço que vai desempenhar, nos termos do que disposição legal ou regulamentar, ou, trátando-se de serviço imprevisto, qual a necessidade deste;
+
+c), Duração certa ou provável da prestação do mesmo serviço ;
+
+d) Designação da verba por onde deve correr a respectiva despesa, tendo-se em atenção quo o limite fixado para o pessoal de fiscalização no § único do artigo 17.º do regulamento geral das obras públicas, de 11 de Novembro do 1911, deve ser aplicado, tanto quanto possivel, aos restantes serviços de cada colónia.
+
+Art. 3.º À proposta organizada nos termos do artigo antecedente e depois de despachada será submetida ao visto do Tribunal Administrativo, Fiscal e de Contas, nos tormos legais em vigor, sem o qual nenhum pagamento pode ser feito.
+
+Art. 4.º Os despachos a que se refere o artigo antecedente devem ser sempre publicados no Boletim Oficial, sem o que não podem ser feitos os respectivos pagamentos. .
+
+Art. 5.º (transitório). As disposições do presente diploma- são, no prazo do noventa dias, a contar da sua publicação no Boletim Oficial de cada colónia, aplicáveis a todos os casos actuais.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar.
+
+Para ser publicado no «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 8 de Abril de “1930. — AxTÓNIO Óscar DE Fragoso CarMoxA — António de Oliveira Salazar.
+
+InpRENBA NACIONAL DB LIBBOA

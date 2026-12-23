@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42230-1959-585799
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42230-1959-585799
+  content_url: https://files.diariodarepublica.pt/1s/1959/04/08900/04280428.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:24:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94f6f8af41d9bbd9f909b3a1e92c48cd740e586b7273a35977f986d37f504240
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:24:44Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42230
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08900/04280428.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08900/04280428.pdf)
+
+Convindo assegurar a homogeneidade de algumas das publicações permanentes dos CTT e o menor custo ' possível das respectivas edições;
+
+Sendo certo que tais objecti ivos se atingem por meio , de contrato a longo prazo a celebrar com uma só empresa tipográfica;
+
+Nestes termos:
+
+Tendo em vista o preceituado no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;-
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu prom ulgo o seguinte:
+
+Artigo 1.º Tendo sido adjudicada, mediante concurso, à Tipografia Severo, Freitas & Freitas (Filho), de Lisboa, a edição de certas publicações permanentes que interessam à Administração-Geral dos Correios, Telégrafos e Telefones, fica esta Administração- Geral autorizada a celebrar contrato, por quatro «nos, a contar do ano corrente, até à importância de 550.000$, com a referida Tipografia Severo, Freitas & Freitas (Filho).
+
+Art. 2.º À importância a despender em cada um dos anos da vigência do contrato será de 100.000$ em 1959 e de 150.000$ em cada um dos anos de 1960, 1961 e 1962, salvo o disposto no § único deste artigo.
+
+§ único. O saldo de cada ano transita para o ano seguinte, acrescendo à importância fixada no corpo deste artigo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Abril de 1959. — Américo Deus Roprietes THomaz — Antómio de Oliveira Salazar — António Manuel Pinto Barbosa — Carlos Gomes da Silva Ribeiro.

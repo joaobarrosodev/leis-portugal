@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11649-1926-206248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11649-1926-206248
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/09800/04830483.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07330db0225b0c52760d1f5861e1943fa3f81f9cb9e8388d0178122f49e3314b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:07Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11649
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09800/04830483.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09800/04830483.pdf)
+
+Tendo a prática demonstrado a conveniência de introduzir algumas modificações no decreto n.º 6:023, de 11 de Setembro de 1919, que alterou o regulamento da medalha militar, de 28 de Setembro de 1917;
+
+Considerando ser necessário distinguir quais as acções em que tomaram parte os militares agraciados com as medalhas de valor militar e bons serviços e a quem foi autorizado o uso da letra O nas respectivas medalhas:
+
+Hei por bem, sob proposta dos Ministros da Guerra, Merinha e Colônias, decretar o seguinto:
+
+Artigo 1.º Os n.º 3.º e 4.º do artigo 2.º do decreto n.º 6:093, de 11 de Setembro de 1919, que alterou o regulamento da medalha militar, passam a ter a seguinte redacção:
+
+3.º As medalhas militares concedidas por feitos das campanhas em Africa ou França ou pela prática de acção notável nas mesmas campanhas, de que resulte honra e lustre para o exército e armada, terão na fivela e ao centro uma palma dourada igual à estabelecida no § 1.º do artigo 6.º do decreto n.º 8:357, de 25 de Agosto de 1922, e as concedidas por ocasião de movimentos insurreccionais dentro do continente da República terão na fivela e ao centro dela a letra O.
+
+4.º Quando alguma das medalhas de cobre ou prata que derem direito respectivamente às medalhas de prata ou ouro tiver sido concedida nas condições do artigo 13.º do regulamento da medalha militar, de 28 de Setembro de 1917, sôbre a fivela “de ouro ou de prata usar-se há respectivamente a palma dourada ou a letra C em prata ou cobre. Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros da Guerra, Marinha e Colónias o façam publicar. Paços do Govêrno da República, 7 de Maio de 1926. — BeenaRDINO MACHADO — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Ernesto Maria Vieira da Rocha.
+
+cem DO mermo
+
+Direcção Geral dos Serviços Administrativos do Exército

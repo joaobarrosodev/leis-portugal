@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14966-1928-650726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14966-1928-650726
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/02300/02230224.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d2a014c942c8d54e933d44763c7dab41dd37f77edf80f9161a7b2fa03bd622d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:19Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14966
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02300/02230224.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02300/02230224.pdf)
+
+Considorando- que o Instituto do Seguros Sociais Obrigatórios o do Previdência Geral ó e único organismo do -Ministério das Finanças para quo ainda não foram tornadas extonsivas as disposições do artigo 1.º da lei n.º 1:031, de 23 de Agosto do 1920
+
+Considerando que. pelo decreto nº 9:385, do 19 do Janeiro do 1924, foram os quadros do roforido Instituto reduzidos ;.
+
+Considerando . que. para. eficiência dos serviços deste organismo so torna, necessário o urgente o preenchimento das vagas existentes,: o que não acarrota encargos para o Tosouro; -
+
+Usando da faculdado que me confere o n.º 2.º do artigo 2.º do decreto n.º 13:740, de 26 de Novembro de 1926, e sob proposta. dos Ministros do todas as Repartie - ções:
+
+Hei por bem decretar, para valer como loi, o seguinte: Artigo 1.º E extensiva às vacaturas do possoal dos quadros do Institnto de' Seguros Sociais Obrigatórios o de Previdência Geral a disposição do artigo 1. º da loi
+
+* 1:081, de 23 de Agosto de 1920.
+
+“art, 9.º Fica som vfeito à partir da publicação dêste decreto o artigo 1.º do decreto n.º 9:385, de 19 de Janeiro de 1924, sendo fixado em cinco o número de vogais do conselho de administração do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, além do administrador geral.
+
+8 único. Transitóriamente, o número dos vogais do conselho na efectividade, além do administrador geral, é o dos actualmente existontes, sendo porém eliminadas do quadro as duas primeiras vacaturas que. ocorrerem.
+
+Art. 3.º O provimento das vacaturas existentes nos quadros do Instituto far-se há colocando primeiro na efectividade os: funcionários adidos dos respectivos quadros, nas suas respectivas categorias, sendo a chamada à efectividade regulada pelas disposições dos artigos 18.º e 19.º da lei de 14 de Janho de 1913.
+
+§ único. Depois de colocados os adidos na efectividade, far-se hão as promoções necessárias ao preenchimento das vacaturas de diferentes categorias, regulando-se ôsso provimenijo pelas disposições em vigor do decreto n.º 5:040,-de 10 de Maio de 1919.
+
+Art. 4.º São considerados suprimidos os lugares do praticantos que ficarem vagos depois do provimento a que so referem os artigos anteriores.
+
+Art. 5.º Fica revogada a legislação em. contrário e êsto decreto entra imediatamente em vigor.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento o exccução do presente decreto com tórça de lei pertencer 9 cumpram e façam cumprir e guardar tam inteiramente como nôle so contém.
+
+Os Ministros do todas as Repartições 6 façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 24 de Janeiro de 1928.— ANTÓNIO Óscar be Fragoso CARMONA — José Vicente de Freitas — Alanuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto. Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Tvens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

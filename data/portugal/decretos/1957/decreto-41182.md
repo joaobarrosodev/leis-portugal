@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41182-1957-278964
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41182-1957-278964
+  content_url: https://files.diariodarepublica.pt/1s/1957/07/15500/07080708.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c167d77fab9d4064c40a709c6abe6f24d23baefccc297fa0bf1fd11257672ec0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:13Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41182
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15500/07080708.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15500/07080708.pdf)
+
+No artigo 25.º do Estatuto da Ordem dos Médicos, aprovado pelo Decreto-Lei n.º 40 651, de 21 de Junho de 1956, fixou-se o quadro das especialidades médicas legalmente reconhecidas, prevendo-se no artigo 26.º a sua extensão consoante a evolução da medicina o exija.
+
+Ao abrigo do citado artigo 26.º, o conselho geral da Ordem dos Médicos propôs ao Governo a criação das especialidades de anatomia patológica e de neurocirurgia, por se tratar de ramos da medicina perfeitamente individualizados, formando conjuntos de conhecimentos bem sistematizados, munidos de técnicas próprias que exigem da parte dos médicos que as praticam cuidada preparação e exercício exclusivo.
+
+Considerando que a proposta mereceu parecer favorável da Junta Nacional da Educação, ouvidas as Faculdades de Medicina de Lishoa, Porto e Coimbra;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São criadas as especialidades de anatomia patológica e de neurocirurgia, as quais, para todos os efeitos, passam a considerar-se integradas no quadro das especialidades reconhecidas pelo artigo 25.º do Estatuto da Ordem dos Médicos, aprovado pelo Decreto-Lei n.º 40 651, de 21 de Junho de 1956.
+
+8 único. E permitido acumular o exercício das especialidades de anatomia patológica e análises clínicas, neurocirurgia e neurologia.
+
+Art. 2.º As inscrições nas especialidades previstas no artigo 1.º serão feitas em conformidade com o disposto na secção 11 do capítulo 1 do Estatuto da Ordem dos Médicos.
+
+§ único. Aos candidatos aos títulos de especialistas reconhecidos por este diploma é exigido:
+
+a) O estágio a que se refere o § 1.º do artigo 17.º do Tistatuto da Ordem do Médicos;
+
+b) Dois anos de estágio de especialização, incluindo a prática de autópsias, para a especialidade de anatomia patológica;
+
+c) Três anos de estágio de especialização para a especialidade de neurocirurgia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Julho de 1957. — Fraxcrsco Ilieiso Craveiro LOPES — António de Oliveira Salazar — Francisco de Paula Leite Pinto — Henrique Veiga de Macedo.

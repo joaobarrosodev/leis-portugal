@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35505-1946-338198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35505-1946-338198
+  content_url: https://files.diariodarepublica.pt/1s/1946/02/03400/01110111.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 281d9358be1242e4aa3df38c7d9935469ac42ba70d2faf9c42d450b9378ab2b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:21Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35505
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/02/03400/01110111.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/02/03400/01110111.pdf)
+
+Prevê-se que uma próxima revisão dos programas do ensino técnico médio conduza à formação de técnicos que correspodam melhor à necessária função de carácter prático que convém reservar-lhes, de preferência a sobrecarregá-los com uma preparação de nível científico que deva competir aos diplomados pelas escolas superiores de engenharia.
+
+Entretanto, e sem prejuízo também da actualização de ue carecem, nos seus vários aspectos, as disposições do próprio regulamento do betão armado, reconhece-se justo remediar a situação de desigualdade criada pela nove. redacção que o decreto n.º 33:021 de 2 de Setembro de 1943, veio dar ao § único do artigo 2.º do citado regulamento, aprovado pelo decreto n.º 25:948, de 16 de Outubro de 1935.
+
+Com efeito, esse decreto n.º 33:021 estendeu a faculdade de elaboração de determinados projectos de obras correntes de betão armado aos diplomados com o curso de construções civis e obras públicas que tenham direito ao título de engenheiro auxiliar ou de agente técnico de engenharia, faculdade que, por despacho ministerial de 8 de Outubro de 1943, foi esclarecido abranger os diplomados com os cursos similares anteriores à organização de 1918 do ensino técnico médio.
+
+Porém, o artigo 1.º da base rv, relativa ao ensino módio industrial, do decreto com força do lei n.º 20:328, de 21 de Setembro de 1931, declara expressamente que o curso de construções, obras públicas e minas, criado pela organização então decretada, é, para todos os efeitos legais, considerado equivalente aos cursos similares anteriores. E os organismos oficialmente competentes confirmam essa equivalência. .
+
+Sendo assim, é forçoso não negar aos diplomados pelos novos cursos as mesmas regalias atribuídas aos diplomados pelos cursos anteriores.
+
+Pelo que: . Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. À regalia atribuída pelo § único do artigo 2.º do regulamento do betão armado, com a redacção que lhe foi dada pelo deereto n.º 33:021, de 2 de Setembro de 1943, aos engenheiros industriais e aos diplomados com o curso de construções civis e obras públicas que tenham direito ao título de engenheiro auxiliar ou de agente técnico de engenharia é extensiva aos diplomados com os cursos similares equivalentes anteriores à organização de 1918 ou estabelecidos ao abrigo do decreto n.º 20:328, de 21 de Setembro de 1931.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Fevereiro de 1946. — AntÓNIO Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — José Caeiro da Mata.
+
+—— «Doca —
+
+Administração Geral dos Correios,, Telégrafos
+
+“e Telefones

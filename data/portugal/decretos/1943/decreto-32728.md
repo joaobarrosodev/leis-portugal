@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32728-1943-592888
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32728-1943-592888
+  content_url: https://files.diariodarepublica.pt/1s/1943/03/06300/01980198.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:40:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09c1515a993ba7edce85596608b41c152e23969ea83eb19b21535dd3fb4253ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:40:32Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32728
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/06300/01980198.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/06300/01980198.pdf)
+
+Convindo esclarecer dúvidas e resolver divergências que se têm suscitado acêrca da sabmissão à acção tutelar das deliberações dos corpos administrativos coloniais respeitantes a transferências de verbas nos seus orçamentos ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Ouvido o Conselho do Império Colonial;
+
+Usando da faculdade conferida pelo n.º 1.º do artigo 10.º-e n.º 19.º do & 1.º do artigo 11.º da Carta Orgânica do Império Colonial Pôrtuguês, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo único. As deliberações que os corpos administrativos das colónias tomem nos termos previstos no artigo 592.º e seus 88 1.º e 2.º da Reforma Administrativa Ultramarina consideram-se compreendidas nas deliberações condicionais a que se refere o artigo 503.º e por virtude do disposto no n.º 2.º do artigo 506.º da mesma Reforma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 81 de Março de 1943. — Anróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco Jusé Vieira Machado.
+
+Imerensa NaoronaL DE LISgOA

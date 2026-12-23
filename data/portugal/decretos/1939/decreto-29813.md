@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29813-1939-200027
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29813-1939-200027
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/18400/08580858.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0e9e63bd01c489d81e8aa02b047fbd5fadfdc6eda830b90b539a4379c02bdb69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:57Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18400/08580858.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18400/08580858.pdf)
+
+Considerando que há toda a vantagem para 0 serviço e economia para a colónia em se aumentar um tenente médico no pessoal em serviço no quartel general da colónia de Angola ;
+
+Considerando que tem aumentado o serviço de expediente do quartel general da Colónia, sendo insuficiente o número de adjuntos da 2.º Repartição e o de amanuenses ;
+
+Atendendo ao que propôs o governador geral de Angola, e depois de ouvido o Conselho do Império Colonial;
+
+Tendo em vista o disposto no artigo 28.0 do Acto Colonial ;
+
+Usando da faculdade conferida pelo n.º 7.º do § 1.º do artigo 10.º e nos termos do & 4.º do artigo 91.º da Carta Orgã ânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo, nos termos do 8 2.º do artigo 80.º da Constituição, o seguinte :
+
+Artigo único. O pessoal em serviço na secretaria do quartel general da colónia de Angola passa a ser aumentado de: '
+
+Um tenente médico.
+
+Um adjunto da 2.º Repartição.
+
+Cinco amanuenses.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 8 de Agosto de 1939. — Axróxio DE OLiveiRa SALAZAR — Manuel Rodrigues Júnior.

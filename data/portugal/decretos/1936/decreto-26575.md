@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26575-1936-362350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26575-1936-362350
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/10700/05010501.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 77e135ce86c6c4385bdcce3c83740c61bb2de790dae1036e10bffe0c7edd4183
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:06Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26575
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10700/05010501.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10700/05010501.pdf)
+
+Tendo-se reconhecido a necessidade de que ao presidente o vogais da Comissão Central de Pescarias fôssem alargadas as prerrogativas que, para efeito dos estudos que lhes competem, lhes eram dadas pelo decreto n.º 19:620, de 21 de Abril de 1931;
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promalgo o seguinte:
+
+Artigo 1.º Ao director geral da marinha, ao presidente, vogais e secretário da Comissão Central de Pescarias é garantido, para fins de estudo, o direito de livre entrada: nos portos de pesca, estações e cais de embarque, e bem assim nos navios, embarcações e instalações de pesca; nos frigoríficos e armazéns de arrecadação é venda do pescado e nas lotas e mercados de peixe, tanto municipais como das juntas autónomas e administrações dos portos, como em quaisquer outros.
+
+Art. 2.º Aos administradores dos portos de pesca, capitãis e mestres dos navios e embarcações, proprietários e dirigentes das salgas, estivas, secas, frigoríficos, armazéns, lotas e mercados incumbe o dever de facultar a entrada e de prestar às entidades mencionadas no artigo anterior todos os esclarecimentos de carácter técnico que lhes sejam pedidos.
+
+Art. 3.º As entidades mencionadas no artigo 1.º 6 garantido, também para fins de estado, o direito de livre entrada em todas as fábricas de rêdes ou de aparelhos de pesca e de conservas de peixe e de utilização dos produtos e sub-produtos da pesca, cabendo aos seus proprietários e dirigentes o dever de lhes facultar a entrada e de lhes prestar todos os esclarecimentos técnicos por elas pedidos.
+
+Art. 4.º Pela Direcção Geral da Marinha, e para os efeitos dêste decreto, serão fornecidos bilhetes de identidade às entidades indicadas no artigo 1.º, segundo o modêlo a seguir publicado.
+
+$& único. Estes bilhetes de identidade serão recolhidos pela Direcção Geral da Marinha quando os seus possuidores deixarem de exercer a função em virtude da qual os mesmos lhes foram concedidos.
+
+Art. 5.º Fica revogado o decreto n.º 19:620, de 21 de Abril de 1931.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Maio de 1936. — ANTÓNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel Ortins de Bettencourt — Joaquim «José de Andrade e Silva Abranches — Pedro Teotónio Pereira.
+
+MINISTÉRIO DA MARINHA

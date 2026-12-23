@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6644-1920-348137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6644-1920-348137
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10900/07330733.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c35497555c139cf155acfb857fcb23e20b1627114e9d8af85fad019be15b6c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:03Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6644
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10900/07330733.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10900/07330733.pdf)
+
+Atendendo ao que prepõe o Conselho de Arte o Arqueologia da 1.º Circunscrição ;
+
+Usando da faculdade que me confere o n.º 3.º do axtigo 1.º da lei n.º 891:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar, que, nos termos do artigo 43.º do deereto com fôrça de lei de 26 de Maio de 1911, publicado no Diário do Govêrno n.º 124, de 29 do mesmo mês, & . igreja de Almoster (distrito do Santarêm) e as ruínas do respeetivo claustro sejam classificados monumentos nacionais.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Governo da República, 27 do Maio de 1920. — AntóxiO José DE ALMEIDA — Vasco Borges.

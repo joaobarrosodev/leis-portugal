@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3570-1917-512198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3570-1917-512198
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20200/11391139.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8d149f75bc3cbf2a968135455a2358dfb01b9cafb7cbfca6b335156b791cf82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:38Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3570
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20200/11391139.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20200/11391139.pdf)
+
+O artigo 7.º da lei n.º 400, de 31 de Agosto de 1915, publicada em 9 de Setembro do mesmo ano, aumentou ao quadro dos oficiais que compõem a guarda nacional republicana, fixado pela lei de 1 de Julho de 1913, um arquivista, subalterno do quadro dos oficiais do Secretariado Militar, mas verifica-se agora a possibilidade de suprimir o lugar por ser desnecessário à boa execução dos serviços da mesma guarda.
+
+Pelo que, e no uso das atribuições concedidas pelas leis n.º 373, de 2 de Setembro de 1915 e n.º 491, de 12 . de Março de 1916, sob proposta do Ministro do Interior, com o voto do Conselho de Ministros: hei por bem decretar o seguinte:
+
+"Artigo 1.º É suprimido no quadro dos oficiais que compõem a guarda nacional republicana o Ingar de arquivista. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+“O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 19-de Novembro de 1917. — BERNARDINO MACHADO — Artur R. de Almeida Ribeiro, o
+
+O n.º 4.º do artigo 2.º da lei de 1 de Julho de 1913, dispondo que incumbe à guarda nacional republicana vigiar pela conservação da propriedade particular, não exelui a contribuição especial dos interressados para as despesas respectivas, quando as circunstâncias assim o justifiquem. Pelo que, usando das autorizações concedidas pelas leis n.º 373, de 2 de Setembro de 1915, en.º 491, de 12 de Março de 1916, sob proposta do Ministro. do Interior o com o voto do Conselho de Ministros : hei por bem decretar o seguinte: O
+
+Artigo 1.º Quando, na previsão de ataques a determinada propriedade ou exploração particular, fôrças da. guárda nacional republicana forem, a requisição dos in-. teressados, mandadas fazer serviço com alguma permanência em local.fora das povoações sedes dos respec- . tivos quartéis, poderá ser imposta aos mesmos interessa-. dos a obrigação do pagamento de todas as despesas daí resultantes, incluindo-se nelas o abono acrescido de 50 . por cento das ajudas de custo, bagageiras, vencimentos de marcha e vencimentos extraordinários a que os ofi-, ciais e praças têm. direito, segundo os regulamentos e leis em vigor. .
+
+§ único. À importância dessas despesas e a obrigação do pagamento serão definidos por despachos do Ministro do Interior.
+
+Art, 2.º Ficam revogadas as disposições em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Novembro de 1917. BBRNARDINO MACHADO -— Ártur R. de Almeida Ribeiro. DOT

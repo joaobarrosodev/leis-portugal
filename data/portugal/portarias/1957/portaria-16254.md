@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16254-1957-650479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16254-1957-650479
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/08500/04040404.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d301d3c8871f5164b985a7287501427f7f16a4645b8fae3b063386bb8a929ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:04Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16254
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/08500/04040404.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/08500/04040404.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, que, ao abrigo das disposições do n.º 2.º do artigo 31.º do Decreto com força de lei n.º 5786, de 10 de Maio de 1919, e nos termos do artigo 1.º do Decreto-Lei n.º 28 940, de 25 de Agosto de 1938, sejam alterados os bilhetes-postais simples postos em circulação pela Portaria n.º 15 866, da seguinte maneira:
+
+No rosto:
+
+Ao alto e ao centro, onde se vê o emblema dos CTT, constituído pelo desenho do postilhão e a legenda «Correio de Portugal», passará a ver-se também sobre a legenda a indicação da franquia de 550; Na zona esquerda resultante da divisão da superfície do rosto por uma linha vertical deixará de existir a designação «Preço 550», impressa a negro no canto esquerdo desta zona.
+
+Os modelos alterados por esta portaria continuam em circulação até seu completo esgotamento.
+
+Ministério das Comunicações, 13 de Abril de 1957.— O Ministro das Comunicações, Manuel Gomes de Araiújo.

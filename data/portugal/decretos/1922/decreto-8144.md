@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8144-1922-544463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8144-1922-544463
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/09500/04700471.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e014a44a5330d192a0dbac956fcd9537210b177774bd84a0196f60b6d02e3764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:25Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8144
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09500/04700471.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09500/04700471.pdf)
+
+Considerando que, por decreto de 16 de Agosto de 1913, publicado no “Diário do Gosêrno n.º 196, de 22 do mesmo mês, foi cedido a título de arrendamento, para instalação da escola primária oficial e residência do respectivo professor, o antigo presbitério da freguesia do Ataboeira, concelho de Castro Verdo, distrito de Beja, à Camara Municipal do mesmo concelho ;
+
+Considerando que a entidade cessionária nunca tomou posse do prédio cedido, por lhe não ter sido entregue em tempo competente e que agora veio desistir de tal cedência;
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 6.º da lei n.º 420, do 11 de Setembro de 1911:
+
+Hei por bem decretar que o decreto de 16 de Agosto de 1913, publicado no Diário do Guêrno n.º 196, de 22 do mesmo mês, pelo qual foi feita a cedência do presbitório de Ataboeirn à Câmara Municipal de Castro Verdo soja dado por nulo e sem ofeito, o que aquele edifício 16 DE MAIO DE 1922' seja definitivamente encorporado nos Próprios da Tazenda Nacional, para os efeitos do artigo 112.º da lei de 20 de Abril de 1911.
+
+Paços do Governo da República 16 de Maio de 1922. — ANTÓNIO José DE ALMEIDA — Jodo Catanho de Meneses.

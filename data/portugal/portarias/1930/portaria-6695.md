@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6695-1930-532646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6695-1930-532646
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/04500/03520352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bf0b0a5e1c455c1ad95b8c313831f35d81f9423b8fa5a874015b0378bd96e6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:59Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6695
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/04500/03520352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/04500/03520352.pdf)
+
+Sendo necessário fazer nova impressão de estampilhas das taxas de 805, 920 e 14, destinadas à cobrança de emolumentos nos consulados de 1.º classe, e existindo na Casa da Moeda e Valores Selados apreciável quantidade de selos da mesma natureza mas sem taxa, das côres vordo alemão e bistre: manda o Govêrno da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, que estes sejam utilizados para o efeito, apondo-se-lhes as taxas de 505 e 425 nos da primeira côr, e a de 16 nos da segunda.
+
+Paços do Govêrno da República, 17 de Fevereiro de 1930.— O Ministro dos Negócios Estrangeiros, Fernando Augusto Branco.

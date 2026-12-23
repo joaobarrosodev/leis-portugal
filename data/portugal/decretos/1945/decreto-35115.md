@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35115-1945-466233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35115-1945-466233
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/24900/09250926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:14:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2bde040deea1e5706af32bfca79ac09cd88fec8ae399ba600e7714e8388e7bb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:14:18Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24900/09250926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24900/09250926.pdf)
+
+As atribuições da Comissão Reguladora do Comércio de Metais foram definidas pelo decreto n.º 30:083, de 23 de Novembro de 1939. Verificou se posteriormente a necessidade de ampliar a' sua competência de modo a envolver o comércio e a produção de material eléctrico, dadas as circunstâncias do momento.
+
+E assim, pelo decreto n.º 31:535, de 27 de Setembro de 1941, foi a competência daquele organismo alargada com a criação da secção de produção e comércio do material eléctrico e com o respectivo conselho técnico, através dos quais se procurou que o abastecimento do País se fizesse com a possível regularidade.
+
+Visto terem cessado as circunstâncias excepcionais que justificaram aqueles serviços especializados da Comissão Reguladora do Comércio de Metais ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo -109.º da Constituição, o Govêrno decreta o eu promulgo o seguinte:
+
+Artigo 1.º É revogado o decreto n.º 31:595, de 27 de . Setembro de 1941.
+
+Art. 2.º O Ministro da Economia, ouvida a Comissão Reguladora do Comércio de Metais, determinará a aplicação a dar ao saldo do Fundo de compensação que vier a apurar-se.
+
+- Publique-se e cumpra-se como nêle se contém.
+
+Paços do Goyvêrno da República, 9 de Novembro de 1945. — AntÓniIO OsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Clotário Luiz Supico Ribeiro Pinto, li.* Repartição da Direcção Geral da Contabilidade Pública

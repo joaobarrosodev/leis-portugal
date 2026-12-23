@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29386-1939-504482
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29386-1939-504482
+  content_url: https://files.diariodarepublica.pt/1s/1939/01/00100/00020002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:45:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a0001e8086ba4d6d47414d7af704ebb2b556c426121c3aa2b2b43ca90e925ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,104 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:45:04Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29386
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/00100/00020002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/00100/00020002.pdf)
+
+Ouvido o Conselho de Serviço Técnico Aduaneiro, constituído em Comissão Revisora de Pautas, nos termos do artigo 1.º do decreto-lei n.º 24:920, de 10 de Janeiro de 1935; .
+
+| Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É eliminado do texto da pauta de importação o artigo 724, referente a tractores e locomóveis.
+
+Art. 2.º 15 alterada como segue a actual redacção dos artigos 163, 602 e 730 da pauta de importação:
+
+Artigo 163 — Ferro ou aço, batido on laminado: coberto de outros metais, por qualquer processo, não especificado. Artigo 662 — Armários frigoríficos com o respectivo aparelho produtor de frio, pesando até 150 quilogramas, cada um. Artigo 730 — Automóveis para serviço de incêndios, carroçados ou não, e não carroçados para o serviço de socorros a náufragos (c).
+
+Art. 3.º Sião inseridos no texto da pauta de importação os artigos 165-A e 764-B, com as seguintes redacções e taxas: “o
+
+Artigo 165-A — Ferro ou aço, batido ou laminado : fólha de
+
+Frandres, simples.
+
+Pauta máxima — Tonelada .. ... +...
+
+Pauta mínima — Tonelada . . cce so.
+
+Artigô 764-B —Tractores com ou sem dispositivos para accionar outras máquinas.
+
+Pauta máxima — Quilograma . . +. .... 805 Pauta mínima — Quilograma , .
+
+- Art. 4.º São eliminadas do fudice remissivo da pauta de importação as seguintes rubricas :
+
+Armários frigoríficos : .
+
+Com o respectivo aparelho eléctrico produtor de frio:
+
+Pesando até 150 quilogramas, cada um.
+
+“Pesando-mais de 150 quilogramas; cada um,
+
+Não contendo aparelho prolutor de frio.
+
+Ascensores mecânicos.
+
+Coberturas de locomóveis, quando as acompanhem.
+
+Locomóveis.
+
+Tractores.
+
+Art. 5.º A rubrica do índice remissivo da pauta de importação «Ferro ou aço, batido ou laminado, coberto de outros metais por qualquer processo» é aditada das palavras «não especificado».
+
+Art. 6.º São alteradas como segue as remissões das rubricas do índice remissivo da pauta de importação :
+
+“Automóveis de tracção — Artigo 764-B.
+
+Elevadores para casas — V. artigos que competirem a cada uma das partes componentes. ' Fôlha de Flandres, simples — Artigo 165-A.
+
+Fôlbas de ferro — Artigos 163, 165-A, 166 c 167.
+
+Art. 7.º São inseridas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Armários frigoríficos :
+
+Com o respectivo aparelho produtor de frio, separável ou não ::
+
+Pesando até 150 quilogramas, cada um — Artigo 662, Pesando mais de 150 quilogramas, cada un.
+
+V. aparelhos e máquinas, industriais, não especifiendos.
+
+Sem aparelho produtor de frio — V. obra da respectiva matéria,
+
+Ascensores —V, artigos que competirem a cada uma das partes componentes.
+
+Automóveis :
+
+Para o serviço de socorros a náufragos, não carroçados —
+
+Artigo 730.
+
+Caixas para ascensores (cabines) —V. obra da respectiva matéria.
+
+Tractores com ou sem dispositivos para accionar outras máquinas — Artigo 764-B.
+
+Art. 8.º As mercadorias classificadas pelos artigos 165-A e 764-B ficam sujeitas a despacho por declaração.
+
+Publique-se e cumpra-so como nêle se contém.
+
+Paços do Govêrno da República, 2 de Janeiro de 1939. — AxtoxIo Óscar DE Fragoso CaRMOXA — António de Oliveira Salazar.

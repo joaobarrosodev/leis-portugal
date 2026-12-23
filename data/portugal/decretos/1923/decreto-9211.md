@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9211-1923-373039
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9211-1923-373039
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23300/12751275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2936c405df6cd00537deadb3c4e6ff24ccd5c42c992a073319e3a7f94a91b373
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:43Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12751275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12751275.pdf)
+
+Tendo em atenção o que pelo Conselho de Administração do Pôrto de Lisboa foi exposto ao Govêrno sôbre a concessão de aumento da melhoria de salários ao pessoal operário e assalariado da mesma administração; e, usando das faculdades concedidas ao Govêrno pelos artigos 48.º da lei n.º 1:355 e 9.º da lei n.º 1:356, de 15 de Setembro de 1922: hoi por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte: -
+
+Artigo 1.º 'Transitoriamente, serão completados os salários e melhorias concedidas pelo deereto n.º 8:400, de 29 de Setembro de 1922, aos operários, ajudantes e trabalhadores, ocupados nos serviços actualmente a cargo da Administração Geral do Parto de Lisboa, por uma melhoria de 3475, e dos aprendizes e moços do serviço marítimo e de dragagens pela melhoria de 2822.
+
+Art. 2.º O aumento da melhoria de que trata o artigo anterior será feito a partir de 1 de Julho do corrente ano, levando-se em .conta nos respectivos abonos as importâncias semanalmente recebidas.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunicações e interino das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Novembro de 1923. — MANuEL Terxeira Gomes — João Teixeira de Queiroz Vaz Guedes.
+
+EDSDODSCSDSDSSOLIDIOKMIOOSAS CCO

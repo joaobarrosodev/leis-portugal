@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2617-1921-361761
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2617-1921-361761
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03300/01190119.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e56961f3f3e4741685e0efc6145822738a63164db864601e494d4090b051fefa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:11Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2617
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03300/01190119.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03300/01190119.pdf)
+
+Tendo-se suscitado dúvidas sôbre o entendimento do disposto no artigo 5.º do decreto n.º 7:236, de 18 de Janeiro de 1921: manda o Govêrno da República Por-'tuguesa, pelo Ministro das Finanças, esclarecer que os chefes de repartição cujos vencimentos, somados às subvenções diferenciais, devem perfazer a importância mensal de 3208 são os de todas as Direcções Superiores dos serviços do Ministério das Finanças, que, nas respectivas organizações, fixam àqueles chefes vencimentos equiparáveis aos das Direcções Gerais da Secretaria, própriamente dita, do mesmo Ministério, abrangendo todos os funcionários que no mapa n.º 3 anexo ao decreto n.º 7:088, de 4 de Novembro de 1920, vão designados no grupo a que foi fixada em 2955 mensais a soma de vencimento e subvenção diferencial.
+
+Paços do Govêrno da República, 16 de Fevereiro de 1921. — O Ministro das Finanças, Francisco Pinto da Cunha Leal. —— Doce —

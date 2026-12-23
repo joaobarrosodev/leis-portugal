@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14070-1927-690461
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14070-1927-690461
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17000/15941594.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0204d0b2ec14c354b38c17fae82869d568a52a5c8d7cad1b380e75f50ea6c593
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:43Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15941594.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15941594.pdf)
+
+Reconhecendo-se pelas comunicações da Direcção de Finanças do distrito de Lisboa à 4.º Repartição da Direeção Geral da Contabilidade Pública que a importância cobrada da receita proveniente da execução do artigo 8.º do decreto com fôrça de lei de 3 de Fevereiro de 1911 até 30 de Junho último foi de 1:530.200$, quando as despesas até agora autorizadas a satisfazer pelas aludidas receitas importam em 1:152.779$48, sob proposta do Ministro da Justiça e dos Cultos e tendo ouvido o Conselho de Ministros, com fundamento no § único do artigo 30.º do decreto n.º 5:519, de 8 de Maio de 1919: hei por bem decretar que no Ministério das Finanças seja aberto a favor do Ministério da Justiça e dos Cultos um crédito especial da quantia de 8377.4008, cuja importãncia deverá ser aplicada às obras de instalação do Refúgio da Tutoria Central da Infância de Coimbra, devendo para ôsse efeito a importância do aludido crédito ser adicionada à dotação do mesmo estabelecimento inscrita no capítulo 6.º, artigo 22.º, do orçamento do referido Ministério da Justiça e dos Cultos no ano económico de 1926-1927.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1927. — AxróxiIO Óscar DE Fragoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior—Joio José Sinel de Cordes— Abílio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César. de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+DDR DDD OTTO DT OO DS

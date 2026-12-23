@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28905-1938-348168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28905-1938-348168
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/18400/11751175.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 438218a00673588fff885bb6c50e775eb7b8e92104a24d2423b31f3179fb5685
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:13Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28905
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/18400/11751175.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/18400/11751175.pdf)
+
+Pelo diploma legislativo da Guiné n.º 1:033, de 30 de Novembro de 1937, foi criada em Bolama uma escola de artes e ofícios para indivíduos nascidos na colónia, ficando porém a execução do mesmo diploma legislativo dependente de sanção ministerial, visto conter disposições que sem ela não poderiam entrar em vigor.
+
+Havendo o 8r. governador da Guiné pedido a aprovação do referido diploma legislativo ;
+
+Considerando as vantagens resultantes da criação da escola de que se trata; e i
+
+Usando da faculdade conferida pelo artigo 10.º, § 1.º, n.º 2.º, 8.º, 4.º e 6.º, da Carta Orgânica do Império Colonial Português, e por motivo de urgência, hos termos do § 2.º do mesmo artigo, o Ministro das Colónias decreta e eu promulgo, nos termos do § 2.º do artigo 80.º da Constituição, o seguinte: . .
+
+Artigo único. É aprovado o diploma legislativo da colónia da Guiné n.º 1:033, de 30 de Novembro de 1937, publicado no suplemento n.º 29, da mesma data, do Boletim Oficial da referida colónia, devendo porém alterar-se o seu artigo 14.º nos seguintes termos:
+
+Para a manutenção do Internato no ano económico de 1938 será aberto, com as formalidades legais, um crédito especial da importância que fôr precisa, anulando-se para tal efeito no orçamento da colónia para o mesmo ano económico as importâncias necessárias das verbas dos seguintes artigos, dentro dos limites que vão indicados:
+
+Artigo 218.º, n.º 5.º, alínea b): até à totalidade da verba. ,
+
+Artigo 218.º, n.º 5.º, alínea a): até 5 por cento da verba. t
+
+Artigo 74.º, n.º 1.º: até 50 por cento da verba. Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia da Guiné.
+
+Paços do Govêrno da República, 10 de Agosto de 1938. — Axrónio DE OLIVEIRA SALAZAR — Manuel Rodrigues Júmor.

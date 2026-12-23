@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5463-1919-204408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5463-1919-204408
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08900/07090709.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a1df0c8f79272f52bd58282445da4c49e2b40189eadff1188ed1707cd753aa78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:32Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5463
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07090709.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07090709.pdf)
+
+Tendo-se reconhecido que há-manifesta oposição entro o disposto nos artigos 23.º e 25.º dó" deereto com força do lei n.º 4:653, de 14 de:Julho de 1918, que reorganizou as Escolas Superiores de Farmacia das três Universidades -da República; visto;que o artigo 23:º defermina, que, «depois de ter obtido aprovação no último exame académico, -o aluno pode:requerer o seu exame de Estado, o. qual lho. dá direito ao diploma de farmacêntico químico», e por .outro lado. o artigo 25.º dispõe que, «pira a admissão. aos exames de Estado, o candidato deve apresentar o diploma de farmacêutico químico»; '
+
+Considerando, portanto, que é indispensável modificar .a redacção dos citados artigos; .
+
+Atendendo a que, para a matricula nas Escolas Supe riores de Farmacia, é hoje indispensável o.curso com-Plementar. de sciências dos liceus,.e a que as disciplinas que constituem o quadro geral, do. ensino dê farmácia são-cursados no tempo mínimo de quatro .anós;
+
+Considerando ainda que o decreto n.º.4:653, de 14 de Julho de 1918, alargou considerávelmente q âmbito do ensino .de, farmáciã, equiparáândo-o ao das Escolas Supe-' riores de. Farmácia .do “estrangeiro, sendo, portanto, de justiça que no fim do cursó se-dê aos alunos um grau “que ,corresporníãa ao tempo e à intensidade dos seus estudos: no
+
+O Govêrrio da República Portuguesa decreta, e eu promulgo, para.valer como lei, o seguinte.:'
+
+-. Artigo 1.º. Os artigos. 23.º e 25.º:do decreto .com,fórça de lei n.º 4:653, de 14 de Julho de 1918, são substituídos pelos seguintes: ,
+
+'«Artigo.28.º À aprovação no. último exame académico está, inerente o grau. de licenciado. O aluno aprovado nesse exame pode depois requerer o seu exame-de Es-tado, o qual: lhe “dá direito ao diploma de farmacêutico químico.
+
+Artigo 25.º Para a admissão aos exames de: Estado “é obrigado o. candidato a demonstrar ter sido aprovado em: todos os exames académicos; devendo o último ano -“do - seu curso ser frequentado" na mesma - Escola: onde requerer o exame de Estadó».
+
+Art, 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todás as autoridades, a quem o conhecimento e execução«do' preseite decreto com fórça de lei pertencer, o façam cumprir e guardar tam inteiramente -como nele se contêm. .
+
+Os Ministros de todas as Repartições o façam publi-car. Paços do Govêrno da República, 29 de Abril de -1919. — João po Canto E CAsTRO SILVA ÂNTUNES — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baps “tista—Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — João Lopes Soares — Leonardo José Coimbra — Augusto Dias da Silva — Jorge. de Vasconcelos Nunes — Luis de Brito “Guimarides.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9209-1923-373037
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9209-1923-373037
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23300/12741274.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68ee5aaffb0826933003cbbb32965ff5de03602cffced71ad5348871513f290a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:39Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9209
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12741274.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12741274.pdf)
+
+Tendo a Câmara Municipal do concelho do Penedono, em satisfação das reclamações dos agricultores do con-«celho, ponderado a conveniência de se ordenarem providências tendentes a diminuir os coelhos e lebres, cuja abundância se.vai tornando prejndicial à agricultura, autorizando-se para 8sse efeito o uso de furo na caça aos .coelhos e lebres, no período que decorre de 15 de Agosto «de cáda ano a 15 de.Março.do' ano imediato, permissão Sine convém. que "se estérida atô 15 de Março de 1993: dei por bein, nos ternos do artigó 25.º da lei n:º 15; de 7 de Julho de “1913, tendo sido onvida a Comissão Venatória Regional do Norte, autorizar o uso de furão na caça Ros coelhos e lebres no concelho de Penedono, permissão que se prolongará até 15 de Março de 1925, observando-se o disposto no § 5.º do artigo 8.º da mosma
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Novembro de 1923. — ManuEL TEIXEIRA GOMES — António Maria

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6903-1930-658955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6903-1930-658955
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/19900/17471748.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf81c6a2d0dc03d0ee28c904a3e8c45fe99ffc58866ee4928cfbfe8fd9931ecb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:33Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6903
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19900/17471748.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19900/17471748.pdf)
+
+Tendo a comissão nomeada pela portaria de 9 de Setembro de 1929 proposto no relatório que apresentou dos estudos a que procedeu para o emprêgo do citómetro de Sommer & Runge, oficialmente adoptado para a determinação do pêso específico do trigo, as normas especiais a observar no funcionamento do mesmo citômetro : manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que provisóriamente sejam elas observadas na determinação do pêso especifico do trigo, para o que se publicam : -
+
+1.º Despejar e misturar bem em local bem limpo vários sacos de trigo a pesar;
+
+2.º Carregar o tubo de encher até à marca;
+
+3.º Apoiar, muito ligeiramente e sem fazer pressão, a parte do tubo de encher sôbre a borda do tubo superior da balança;
+
+4.º Despejar o trigo do tubo de encher para o tubo superior, de maneira a que o enchimento dêste se faça, para a balança da capacidade de 1 litro, num espaço de tempo aproximadamente de doze a quinze segundos, e de oito a dez segundos para a de capacidade de !/, de litro;
+
+5.º Colocar o tubo de encher sôbre a mesa e ràpidamente tirar a guilhotina e introduzi-la de novo na fenda imediamente após o choque;
+
+6.º Deve haver todo o cuidado em durante o enchimento do tubo superior e até a introdução da guilhotina na fenda após o choque não agitar ou tremer o aparelho. Logo que haja suspeitas de ter havido qualquer abalo ou estremecimento deve rejeitar-se a pesagem;
+
+7.º Despejar todo o trigo que ficou sôbre a guilhotina,
+
+1748 o o | separar o tubo superior e pesar o tubo inferior sem a guilhotina ;
+
+8.º O pêso achado e corrigido pelas tabelas que acompanham o aparelho dá directamente o pêso de heciolitro expresso em quilogramas ;
+
+. "9.º Quando o trigo acusar um pêso superior ao máximo das tabelas de correcção, . adoptar-se há o factor constante de correcção, O,75, a adicionar ao pêso dado pela balança, depois de reduzido a quilogramas.
+
+Paços do Govêrno da República, 25 de Agosto de 1930. — O Ministro da Agricultura, Henrique Linhares de Lima.
+
+reef KI arma

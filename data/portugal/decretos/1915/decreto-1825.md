@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1825-1915-410740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1825-1915-410740
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/15800/07470747.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:10:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1928fac0562d10443fb74e720b433136210efc3d73f85a4a4db68e487549087c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:10:47Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1825
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15800/07470747.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15800/07470747.pdf)
+
+Havendo o Conselho do Serviço Técnico Aduaneiro declarado omissos na pauta dos direitos de importação os ferros ou aços laminadôs, golpeados e estirados, provenientes da General Fireproofing Company, da cidade de New-York, e destinados a ser utilizados como material de construção: hei por bem, sob proposta do Ministro das Finanças, baseada em consulta do referido Conselho, e nos termos do disposto no n.º 6.º do artigo 1.º do decreto com fórça de lei, n.º 1, de 27 de Maio de 1911, determinar que o aludido material de ferro ou de aço seja tributado com o direito de 408 por quilograma, inserindo-se oportunamente na classe 6.º da pauta aduaneira, já citada, um novo artigo com os seguintes dizeres : «Ferro ou aço golpeado e estirado, próprio para construções, simples, pintado ou envernizado, quilograma 808».
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República em 7, e publicado em 12 de Agosto de 1915. — Joaquim Teófilo Braga — Vitorino Máximo de Carvalho Guimarães. - ' . .

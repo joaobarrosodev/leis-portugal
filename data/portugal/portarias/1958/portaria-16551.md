@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16551-1958-303802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16551-1958-303802
+  content_url: https://files.diariodarepublica.pt/1s/1958/01/01200/00280028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21a12fddb64ab295bc2445669f7485f3278033d653dec60196642d6e5892e620
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:50Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16551
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/01/01200/00280028.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/01/01200/00280028.pdf)
+
+Pelo Comité International des Transports foram ela-" boradas novas disposições complementares uniformes à Convenção Internacional Relativa ao Transporte de Mercadórias por Caminho de Ferro (CIM), destinadas a uniformizar a sua aplicação aos transportes internacionais.
+
+Verificando a vantagem da sua aplicação às linhas férreas do continente:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, que sejam aprovadas as disposições complementares uniformes da CIM, que fazem parte integrante desta portaria.
+
+Ministério das Comunicações, 21 de Janeiro de 1958. — O Ministro das Comunicações, Manuel Gomes de Araújo.
+
+Disposições complemeniares uniformes da Convenção Internacional Relativa ao Transporte de Mercadorias em Caminho de Ferro (CIM), de 25 de Outubro de 1952.
+
+ARTIGO 4.º
+
+3 -—No tráfego, com a Finlândia por Estocolmo-“Turun satama (Abo ham), as substâncias e objectos designados no anexo 1 à CIM, os transportes fúnebres e os animais vivos são excluídos do transporte.
+
+Os objectos que formem um todo indivisível pesando mais de 5000 kg não são admitidos senão sob condições particulares a determinar em cada caso pelo caminho de ferro.
+
+ARTIGO 17.º
+
+A taxa de utilização dos contentores e as despesas de aluguer dos encerados são calculadas em conformidade com a tarifa do caminho de ferro expedidor para todo o percurso interessado; são indivisíveis e consideradas como despesas por operações acessórias do caminho de ferro expedidor; da mesma forma o são outras despesas e as feitas por operações acessórias, quando forem calculadas em conformidade com a tarifa do caminho de ferro expedidor para todo o percurso interessado.
+
+ARTIGO 28.º
+
+As disposições do $ 2 são aplicáveis igualmente às despesas por operações acessórias e a outras despesas.
+
+Ministério das Comunicações, 21 de Janeiro de 1958. — O Ministro das Comunicações, Manuel Gomes de Araújo. .

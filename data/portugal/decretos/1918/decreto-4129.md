@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4129-1918-404333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4129-1918-404333
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08500/04440444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2cdb57fadaa6ddce8e495531652cff67bbb7da20fc7afe439eb1aee9c378771d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:05Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08500/04440444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08500/04440444.pdf)
+
+Em nome da Nação o Govêrno da República Portuguesa decreta, o cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O § 6.º do artigo 18.º do decreto n.º 4:075, de 11 de Abril do 1918, é substituído pelo seguinte :
+
+«§ 6.º É considerado conio extraordinário o scrviço de estações de ambulâncias c do construção e reparação do linhas, desempenhado no periodo compreendido entre as O o 24 horas aos domingos e foriados nacionais pelo pessoal dependente da Administração Geral. Ao pessoal ambulante do serviço das ambulâncias e-aos carteiros que exccutarem os serviços que lhes competir nestes dias é fizado o abono extraordinário em um dia de vencimento».
+
+Art. 2.º Fica revogada a legislação em contrário. ' Determina-se portanto que todas as autoridades, a quem o conhecimento e a exceução do presente decreto com fôrça de lei pertencer, o cumpram e façam eumprir e guardar tam inteiramente como nele se contêm. .
+
+O Ministro do Comércio o faça. publicar. Paços do Govêrno da República, 22 de Abril do 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia— Manuel José Pinto Osório— Jaão Tamagnini de: Squsa Barbosa — José Alfredo Mendes de Magalhêtes — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — Antônio Maria de Azevedo Machado Santos...
+
+Rectificação
+
+No decreto n.º 4:075, de 11 do corrento mês, publicado no Diário do Govêrno n.º 75, 1.º série, de'12, no artigo 6.º, ondo se lê: «oficiais dos armazéns», devem, eliminar-se as palavras «dos armazêns». .
+
+No artigo 20.º, a seguir à pulavra «fiéis», devem eliminar-se as palavras «de 1.º e 2.º classes»:
+
+Secretaria Geral, 20 de Abril de 1918. — O Secretário Geral, José Maria Cordeiro de Sousa. o

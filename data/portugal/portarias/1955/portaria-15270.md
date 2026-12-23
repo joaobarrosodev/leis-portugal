@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15270-1955-538264
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15270-1955-538264
+  content_url: https://files.diariodarepublica.pt/1s/1955/02/04200/01430144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff661c39c3dd4bc0c3fad0aef717c43a85908c0b0f9b075ba99e4952ed57ad15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:36Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15270
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04200/01430144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/04200/01430144.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do n.º m da base LEXXVIII da Lei Orgânica do Ultramar Português, que seja publicado no Boletim Oficial da província de Moçambique, para nela ter a devida execução, o Acordo concluído em Lisboa por troca de Notas entre os Governos de Portugal e do Reino Unido, em representação do Governo da Federação da Rodésia e Niassalândia, para abolição recíproca de vistos a Ee e e O arm entre Moçambique e a Federação, publicado no Diário do Governo n.º 281, 1.º série, de 17 de Dezembro de 1954.
+
+Ministério do Ultramar, 23 de Fevereiro de 1955. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de Moçambique.— M. M. Sarmento Rodrigues.

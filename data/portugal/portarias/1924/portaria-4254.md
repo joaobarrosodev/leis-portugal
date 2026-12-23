@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4254-1924-558997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4254-1924-558997
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/24100/15641564.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:38:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0e2f3fae2de4d460f04b12f3f9e9766fe9e2d9f1792a967f65350ceb096ad6c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:38:55Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4254
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24100/15641564.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24100/15641564.pdf)
+
+Na conformidade do disposto no artigo 1.º de decreto “B:º9:418, de 11 de Fevereiro de 1924, que providencia no -sentido de se proibir, restringir ou.condicionar a impor-“tagão de géneros e mercadorias que não séjam indispensáveis à conservação da vida e ao desenvolvimento do trabalho nacional: manda o Govêrno da República Por. tuguesa, pelo Ministro das Finanças, o seguinte:
+
+18) Fica proibida a importação para consumo de tecidos de sêda natural ou artificial, veludos de sêda.e al-godão, penas e peles de agasalho e adômo é objectos de vestuário confeccionados com estes materiais; e de queijo, chocolate e produtos de confeitaria, bolachas e biscoitos, conservas de toda a espécie e preparados de carne, como fiambre, salame, mortadela, foie gras e semelhantes;
+
+b) Da prescrição da:alinea anterior exeeptuam-se aquelas mercadorias que à data desta portaria já estejam nas alfândegas, venham em viagem, estejam despachadas nas estações aduaneiras da origem ou se mostre iniludivelmente estarem já pagas.
+
+Paços do Govêrno da República, 27 de Outubro de 1924.— O Ministro das Finanças, Daniel José Rodrigues.

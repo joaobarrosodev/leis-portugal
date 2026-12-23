@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10793-1925-212847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10793-1925-212847
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/11400/05770578.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cf739947c5852c5b2e4ca0b8e0f96a507c9245b629e3fae0f44c7d938a93d20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:07Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11400/05770578.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11400/05770578.pdf)
+
+Resaltando do desenvolvimento das operações da Caixa Geral de Depósitos a necessidade de rectificar algumas verbas da receita e despesa do orçamento daquele estabelecimento pura o corrente ano econômico ;
+
+Tendo em vista o determinado no artigo'3.º e seu § único do decreto-lei n.º 5:519, de 8 de Maio de 1919, ' aplicável nos serviços autónomos por fórça do disposto no 8 único do artigo 13.º do mesmo decreto :
+
+Hei por bem, sob proposta do Ministro das Finanças, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto, a favor do mesmo, Ministério, um crédito especial de 2:792.785$45, destinado à reforçar, em conformidade com o mapa anexo n esto decreto, e quo dêle faz parte integrante, as verbas do despesa de gerência e administração e lucros prováveis da Caixa Geral de Depósitos no ano económico de 1924-1925, devendo as verbas de receita do orçamento do mesmo estabelecimento referente ao citado ano económico ser aumentadas de quantia igual à acima descrita, em harmonia com o mapa anexo a êste decreto, observando-se na aplicação dêste decreto o princípio estabelecido no já citado artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919.
+
+Êiste decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, examinado e visado pelo Conselho Superior de Finanças, nos termos da alínes a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 do Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças: e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Maio de 1925. — MAntEL TEIXEIRA GOMES. — Vitorino Máximo de Carvalho Guimarães — Vitorino Hen-. vigues Godinho —- Adolfo Augusto de Oliveira Coutinho — António Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva — Joaquim Pedro Martins — Frederico Antônio Ferreira de Simas — Henrique Monteiro Correia da Silva — Rodolfo Auvier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Reis.
+
+(Registado na Direcção Geral da Contabilidade Páblica e visado no Conselho Superior de Finanças em 19 do corrente).
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

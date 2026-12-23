@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1584-1915-277631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1584-1915-277631
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/09700/04580458.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4430f4529e4f61edc3cf6d22fcdbfc6f5b29cd0c9f904680d19b69959b203da5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:44Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1584
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09700/04580458.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09700/04580458.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e' nos termos do artigo 104.º do decreto toni fôrça do lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho do, Barreiro, distrito de Lisboa, seja cedida, a título do artendamente, a sacris-tia da antiga igreja patoquial da freguesia de Santo António da Chamusca, fechada ho culto hi mais de quatro, anós, a fim de nela sc instalar um pôsto dé consultas médicas gratuitas, sem prejuizo. do exercício do culto, no caso de ser reaberta a igreja, mediante a renda anual de 63, que será paga à Comissão Central de execução da citada Jei, por intermédio da sua delegada no referido concelho, devendo-se fechar, para emquanto durar esta concessão, as comunicações de dependência com a igreja, e remover para esta as imagens roligiosas que so encontram na sacristia de que .so trata, e.ficando à cargo da cessionária ais despesas de conservação, instalação e seguro da mesma dependência da igreja. . Vo
+
+Dado nos Paços do Govêrno da República, e publicado em 25 de Maio de 1915. — Manuel de Arriaga — “ Paulo José Falcão.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28887-1938-363362
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28887-1938-363362
+  content_url: https://files.diariodarepublica.pt/1s/1938/07/17300/11311132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7d9f2ee4feb5d1f897466b50eeb03933bac2254c1d45523ccb53b15f4bd7201
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:33Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28887
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/17300/11311132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/17300/11311132.pdf)
+
+Atendendo ao que foi representado pelo governador e pelas fôrças vivas da colónia de Cabo Verde;
+
+Considerando à conveniência de rever as bases em que assenta a organização e funcionamento da Escola Profissional da eidade da Praia, da mesma colónia;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+TCsando da faculdade conferida pelo n.º 1.º do § 1.º do artigo 10.º e pelo § 2.º do mesmo artigo, com referência no artigo 91.º, § 4.º, todos da Carta Orgânica do Império Colonial, o Govêrno decreta e eu promulgo, nos termos do & 2.º do artigo 80.º da Constituíção, o seguinte: |
+
+Artigo 1.º Fica susponsa a execução dos artigos 21.º a 34.º, inclusive, 36.º a 46.º, inclusive, e 53.º e 54.º do decreto n.º 28:114, de 26 de Outubro de 1937.
+
+Art. 2.º Até ulterior providência, o Liceu de Cabo Verde, que passará a denominar-se Liceu Gil Eanes, funcionará no regime previsto no artigo 1.º do decreto n.º 28:299, de 24 de Novembro de 1937.
+
+Art. 3.º Os casos omissos serão resolvidos pelo Ministro das Colónias, mediante simples despacho.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 28 de Julho de 1938.— AxTÔNXIO DE OLIVEIRA SALAZAR — Manuel Rodrigues Júnior.

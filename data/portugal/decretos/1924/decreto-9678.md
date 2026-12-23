@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9678-1924-545239
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9678-1924-545239
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10500/06510651.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 256700bbec9871829b8966911b501223313a362916d28abfb48beb0fd59a47ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:09Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9678
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10500/06510651.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10500/06510651.pdf)
+
+Considerando que o pagamento das dividas provenientes de encargos pios não cumpridos, e que revertom em benefício dos Hospitais Civis e Misericórdia de Lisboa e de outros estabelecimentos de assistência, se está ainda efectuando de harmonia com o disposto no artigo 2.º da lei de 26 de Julho de 1855, o qual preceitua que «as missas e mais sufrágios serão liquidados pelas taxas determinadas na actual constituição do arcebispado de Lisboa, adicionadas com 60 por cento da sua importância, nas contas de legados ou encargos pios, tomadas aos possuidores dos bens onerados ou a quaisquer testamenteiros, herdeiros ou executores de últimas vontades a favor dos estabelecimentos a que as mesmas dívidas, provenientes de legados ou encargos, pertencerem» ;
+
+Considerando que, sendo o preço de cada missa esti-
+
+Le certa AR em pulado, de conformidade com o citado artigo, de 405, acrescido de 60 por cento, ou na sua totalidade de 808, os responsáveis não as mandam celebrar, não só porque assim não as têm de pagar aos párocos pelos preços por que clas actualmente são ditas, mas se livram também da exigência da citada lei, que manda que as certidões das mesmas missas sejam passadas com juramento, pelos sacerdotos que as celebrarem, corroboradas pelos respectivos párocos e reconhecidas por notário dentro do ano a que respcitarem sob pena de não serem admitidas; | .
+
+Considerando que, constituindo as missas a maior parto dos encargos pios, da falta do seu cumprimento não resulta, porém, para os estabelecimentos de assistência, mais do que uma receita de 408 por cada missa;
+
+Considerando, portanto, a necessidade de actualizar as taxas das missas e outros sufrágios, reportando-as à constituição que estiver em vigor no patriarcado de Lisboa;
+
+Usando da autorização conferida ao Govêrno pela lei n.º 1:545, de 7 de Fevereiro de 1924, e nos termos do n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa: . *
+
+Hei por bem decretar:
+
+Artigo 1.º As dívidas provenientes de legados pios não cumpridos de missas e mais sufrágios serão liquidadas pelas taxas determinadas na constituição em vigor no patriarcado de Lisboa, adicionadas com .60 por cento da sua importância, nas contas de legados ou encargos pios,: tomadas aos possuidores dos bens onerados, ou a quaisquer testamenteiros, herdeiros ou executores de últimas vontades a favor dos estabelecimentos a que as mesmas dividas pertencerem.
+
+Art. 2.º Fica assim alterado o primeiro período do artigo 2.º da lei de 26 do Julho de 1855.
+
+O Presidente do Ministério o Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Maio de 1924. —MaxuEL TEIXEIRA GOMES — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso —José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva— Domingos Leite Pereira — Nuno Simões — Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro. -
+
+PRE RS e SS A, a

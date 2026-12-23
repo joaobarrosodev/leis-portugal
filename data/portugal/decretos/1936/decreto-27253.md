@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27253-1936-322895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27253-1936-322895
+  content_url: https://files.diariodarepublica.pt/1s/1936/11/27600/14911491.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 479888bd3b8401ae782a9bb78fc37baf8e786325624b181781c9ec664022ae95
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:30Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/27600/14911491.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/27600/14911491.pdf)
+
+Considerando que se torna necessário adjudicar à firma Siemens (Companhia de Electricidade) o fornecimento de motores eléctricos e sua adaptação a algumas máquinas, “que passam do velho para o novo Arsenal, e à firma Durán Garcia & C.º o fornecimento de uma prensa de rebaixar cantoneiras, para o que se abriu concurso, tendo-se preenchido todas as formalidades legais;
+
+Considerando que, pelas cláusulas dos respectivos contratos a celebrar entre o Govêrno Português e as firmas adjudicatárias, os prazos de entrega dos materiais vão além do têrmo da gorência do ano económico de 1936, pelo que os encargos resultantes dos mesmos contratos não podem ser pagos pela verba inscrita no capitulo 8.º, artigo 275.º, n.º 1), do orçamento do Ministério da Marinha para o citado ano económico ;
+
+Com fundamento nas disposições da alínea a) do artigo 30.º do decreto n.º 22:257, de 25 de Fevereiro de 1933, e do artigo 4.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Intendência do Arsonal do Alfeite, a celebrar com a firma Siemens (Companhia de Electricidade) o contrato para o fornecimento de onze motores e sua adaptação às seguintes máquinas, que passam do Arsenal de Lisboa para o do Alfeite: seto engenhos de furar radiais, uma calandra para virar chapas, um grupo compressor de ar (compreende dois motores) e numa máquina de rebaixar chapas. ,
+
+Art. 2.º E autorizado o mesmo Ministério, por intermédio do referido conselho administrativo, a celebrar com a firma Durán Garcia & C.º o contrato para o fornecimento c montagem no Arsenal do Alfeite de uma prensa de rebaixar cantoneiras e respectivas ferramentas.
+
+Art. 3.º O citado Ministério inscreverá no seu orçamento para o ano económico de 1937 a verba de 8316.7755, destinada ao pagamento daqueles fornecimentos, sendo a importância de +6.775$ correspondente ao fornecimento indicado no artigo 1.º e a de 270.000$ ao do artigo 2.º do presente decreto.
+
+Art. 4.º Este decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro de 1936. — Anróxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaguim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

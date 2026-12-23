@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5794-1919-363077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5794-1919-363077
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10000/13561356.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33fd4380ae953209aa3f30146b486a8eea2a19b04e5db1f706685921cd97badd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:57Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5794
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10000/13561356.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10000/13561356.pdf)
+
+Considerando que na tabela II, anexa ao decreto de 17 de Junho de 18982, de tares a deduzir do p&so bruto dos géneros que forem despachados pela pauta dos di-“reitos de consumo em Lisboa, não figuram as latas que acondicionam carnes;
+
+Considerando que, por experiências que foram mandadas executar, se reconhecen que um desconto de 25 por cento no pêso bruto daqueles volumes, quando contenham carnes cm salmoura, é na verdade equitativo:
+
+Hei por bem decretar, sob proposta do Ministro das Finanças, baseada em consulta do Conselho do Serviço Técnico Aduaneiro, que à referida tabela se acrescente “o seguinte dizer : -
+
+Carnes em latas, com salmoura, 25 por cento.
+
+O Ministro das Finánças assim o tenha entondido é - faça executar, Paços do Governo da República, 26 de
+
+Maio de 1919. -- João Do Canto E Castro Siva Ax-TUNES— Amilcar da Silva Ramada Curto. ,

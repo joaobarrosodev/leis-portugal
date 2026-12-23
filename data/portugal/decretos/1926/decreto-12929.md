@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12929-1926-143522
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12929-1926-143522
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29100/23872387.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b94ccf1a5721fec437db3d8f82e06a85494a2324d2d26c02f4779cf7bf58ca2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:16Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12929
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23872387.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23872387.pdf)
+
+- Tendo sido reconhecida na vigência do Govêrno anterior a 28 de Maio último a urgente e indispensável aqui-. sição de cobertores para as praças do exército;
+
+Tendo-se adquirido 10:000 artigos daquela natureza, cujo pagamento, na importância de 500.000$, não pôde ser efectuado pela verba orçamental respectiva, por ser esta deficiente;
+
+Tendo-se tomado o compromisso do referido pagamento com a Sociedade Industrial de Gonveia, que forneceu aqueles artigos: )
+
+Em nome da Nação, o Govêrno da República Portugucsa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º j aberto no Ministério das Finanças, a favor do Ministério da Guerra, um crédito especial da quantia de 500.000$, importância esta que será inscrita no artigo 57.º do capítulo 6.º do orçamento do Ministério da Guerra para 1926-1927, sob a epigrafe seguinte: «Para pagamento à Sociedade Industrial de Gonveia, pelo Depósito Gerul do Material de Aquartelamento, do fornecimento de 10:000 cobertores para as praças do exército».
+
+Art. 2.º Fica revogada a legislação em contrário. | Determina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fórça de lei pertencer o cumpram o façam cumprir e guardar tam inteiramento como nêle so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da - República, oem 18 'de Dezembro de 1926. — AxTÓNIO
+
+SCAR DE Fragoso CARMONA — José Ribeiro Castanho — Manuel Rodrigues Júnior — Abilio Augusto Paldês de Passos e Sousa — Jaime Afreixo — António Maria de Beitencourt Rodrigues — Júlio César de Carvalho Teigeira--- João Belo— José. Alfredo Mendes de Magalhies— Felisberto Alves Pedrosa.
+
+DOCES O AT Te A TE

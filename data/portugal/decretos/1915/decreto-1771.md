@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1771-1915-410537
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1771-1915-410537
+  content_url: https://files.diariodarepublica.pt/1s/1915/07/14500/06640664.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:10:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9e7396e53f4934b3024c2bf52780db2837c3a58cf2fa7302536f1acd2bcbbd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:10:13Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1771
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14500/06640664.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14500/06640664.pdf)
+
+Considerando que o artigo 55.º do.decreto com Íôrça de lei n.º 8, de 24 de Dezembro de 1901, apenas determina que os exames do 2.º grau sejam presididos por "um professor oficial de instrução. secundária, nomeado pelo Govêrno, e ainda pelo sub-inspector respectivo quando as necessidades do serviço exigirem, sem determinar quem deve nomear Os vogais para os respectivos úris:
+
+' Hei por bem, sob proposta da Ministro de Instrução Pública, decretar que seja revogado o disposto no artigo 181.º do decreto regulamentar de.19 de Setembro de 1902, na parte que diz respeito à nomeação dos vogais para júris dos exames do 2.º grau no sentido de que à nomeação dos professores primários deverá ser proposta pelos inspectores da circunscrição, tendo em vista as disposições do artigo 11.º do decreto n.4 1:709 de 1 de Julho corrente, e préviamento submetida a aprovação do
+
+Ministério de Instrução Pública antes de entrar 'em exera - cício os respectivos professores. Para êstç fim, deverão os inspectores das circunscrições escolares enviar à Se-cretaria Geral do Ministério da Instrução Pública até o dia 28 do corrente mês do.Julho, as suas propostas acompanhadas das notas que os inspectores do circulo lhes tenham enviado sôbre a competênciã do professorado primário a que se réfere o supracitado decreto de 1 -de Julho corrente.
+
+. O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, em:23 e publicado em 26 de Julho de 1915. . Joaquim Teófilo Braga-—João Lopes da Silva: Martink

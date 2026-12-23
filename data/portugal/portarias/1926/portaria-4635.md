@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4635-1926-153497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4635-1926-153497
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/11300/05410541.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 207fc8a38f52670f73d525ae169b4e31cb7e6acd4950b3d350c68c264e0e3926
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:28Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4635
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/11300/05410541.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/11300/05410541.pdf)
+
+Para cumprimento do disposto no artigo 1.º da lei n.º 1:838, de 8 de Janeiro de 1926, na parte respeitante à povoação de Espinho, assolada pelos temporais de 20 de Dezembro de 1926: manda o Govêrno da República Portuguesa, pelo Presidente do Ministério e Ministro do Interior e pelos Ministros das Finanças e do Comércio e Comunicações, determinar o seguinte:
+
+1 | Artigo 1.º Do crédito aberto pela referida lei n.º 1:828 é destinada à, povoação dé Espinho a quantia de 600.000, levando-se em conta a de 20.000$ autorizada em 22 de Janeiro de 1926, sob o n.º 1:685.
+
+Art. 2.º A mencionada verba de 600.000 será administrada pela comissão nomeada por portaria de 26 de Março último, publicada em 30 do mesmo mês, e que entre si escolherá o presidente e o tesoureiro.
+
+Art. 3.º O presidente da comissão requisitará à 3.º Repartição da Direcção Geral da Contabilidade Pública, a favor do respectivo tesonreiro, as importâncias que forem sendo necessárias, empregando para êsse fim os modelos n.º 72 e 73 do catálogo «Diversos» da Imprensa Nacional de Lisboa.
+
+Art. 4.º Com excepção da primeira requisição, todas , “as demais deverão ser acompanhadas dos documentos justificativos da aplicação que haja sido dada às importâncias anteriormente recebidas pela comissão.
+
+& único. A 3.º Repartição da "Direcção Geral da Contabilidade Pública não dará andamento às requisições que não satisfaçam ao disposto neste artigo.
+
+Art. 5.º As funções da comissão de que trata o artigo 2.º são gratuitas.
+
+Art. 6.º É considerada oficial a correspondência expedida pela mesma comissão.
+
+Paços do Govêrno. da República, 26 de Maio de 1926. António Maria da Silva — Armando Marques Guedes — Manuel Gaspar de Lemos. '
+
+DULLOSSOCOOLSOCOCE CE SEG SOCOS SOS SSDos

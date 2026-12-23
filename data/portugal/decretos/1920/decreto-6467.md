@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6467-1920-630224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6467-1920-630224
+  content_url: https://files.diariodarepublica.pt/1s/1920/03/06000/05190519.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:27:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23281e30d609fe29310c9c394edfe913c93e5302b2ecfe270ea9626dc9428376
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:27:18Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6467
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/06000/05190519.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/06000/05190519.pdf)
+
+Sendo uma das principais preocupações do Govêrno a integral execução do seu programa pelo que respeita à promulgação de medidas conducentes ao rápido barateamento do custo da vida, provocado pelo abaixamento de preços dos géneros alimentares de primeira necessidade e bem assim dos artigos de vestuário e calçado;
+
+Considerando que a alta dos preços da maioria dêstes artigos foi provocada mais pela ganância criminosa dos comerciantes sem escrúpulos, do que pela escassez real dos mesmos artigos;
+
+Sendo certo que nem a situação angustiosa do consumidor, nem a delicada situação do Tesouro impedem que essas criaturas continuem usando e abusando de tam inqualificáveis processos ;
+
+Tendo chegado ao conhecimento do Govêrnó que a grave depreciação da nossa moeda tem facilitado uma, intensa exportação dos tecidos e malhas de Iã e de algodão e especialmente dos que são fabricados no norte do país, concorrendo assim para um maior. agravamento dos preços dêstes artigos, já hoje julgados incomportáveis pela grande maioria da população;
+
+Convindo dar remédio a tam prejudicial comércio, que alêm de comprometer a economia da Nação constitui um poderoso elemento de revolta e indisciplina social;
+
+Usando da autorização concedida pela lei n.º 933, de 9 de'Fevereiro de 1920;
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, o seguinte:
+
+. Artigo 1.º É proibida a exportação de tecidos e malhas de lã e de algodão para os países estrangeiros.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 24 de Março de 1920. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria Baptista— José Ramos Preto—Francisco Pira Esteves Lopes—Jodo Estêvão Águas— Joaquim Pedro Vieira Júdice Bicker-— Ravier da Silva — Anibal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado — Vasco Borges — Bartolomeu de Sousa Severino—Jodo Luis Ricardo.
+
+— Doce —
+
+Administração Geral dos Correios e Telégrafos

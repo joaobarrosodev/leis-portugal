@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14652-1953-649117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14652-1953-649117
+  content_url: https://files.diariodarepublica.pt/1s/1953/12/27500/15641564.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:01:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b29cc723e232d061a77d14925d165defc8e227d4f427a93dc77dd02e25389a42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:01:19Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14652
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/27500/15641564.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/27500/15641564.pdf)
+
+Tornando-se necessário regulamentar as disposições do artigo 7.º e seu § único do Decreto n.º 38 909, de 12 de Setembro de 1952: manda o Governo da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Para efeitos do Decreto n.º 38 909 e desta portaria, são produtores de sal os proprietários de salinas que as explorem directamente, os rendeiros e os que, por virtude de contrato de parceria ou qualquer outro título, sejam interessados na sua exploração.
+
+2.º Os produtores são obrigados a manifestar a sua produção nos grémios 'da lavoura até 31 de Outubro, de cada ano.
+
+Quando haja qualquer colheita posterior àquela data, terá de ser entregue manifesto suplementar.
+
+3.º Os manifestos devem ser preenchidos por forma clara e deles coristarão, entre outras, as seguintes indicações :
+
+«) Nome é residôncia do manifestante ;
+
+b) Quantidade do produto ;
+
+c) Lugar de produção e armazenamento.
+
+d.º Os manifestos devem ser assinados pelo manifestante ou por outrem a seu rogo e a assinatura reconhecida por notário ou autenticada pelo regedor on pelo grémio da lavoura respectivo, ou ainda por dois produtores da área do grémio, os quais são responsáveis pela veracidade da declaração.
+
+5.º Os manifestos são feitos em modelo fornecido pela Comissão Reguladora, à qual compete a sua verificação, apuramento e aprovação.
+
+6.º Quando se verifique que algum produtor de sal deixou de apresentar manifesto nos termos estabelecidos na presente portaria, ou o fez com diferenças superiores a 10 por cento, procederá a Comissão Reguladora ao respectivo inquérito e preenchimento do boletim.
+
+T.º Os manifestos, feitos nos termos dos artigos ante- riores, servirão de base à cobrança da respectiva taxa.
+
+8.º À inobservância do disposto nesta portaria será punida nos termos do artigo 30.º do Decreto n.º 30 270, de 12 de Janeiro de 1940, considerando-se para estes efeitos inscritos na Comissão Reguladora dos Produtos Químicos e Farmacêuticos os produtores de sal.
+
+Ministério da Economia, 12 de Dezembro de 1953. — O Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

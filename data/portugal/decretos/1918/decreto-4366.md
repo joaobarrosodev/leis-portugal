@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4366-1918-171732
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4366-1918-171732
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12500/08700871.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:18:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2214a168ef3ccff59af6a193939acc28f38af688e066ff0c703eeae22eecd1ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:18:42Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4366
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12500/08700871.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12500/08700871.pdf)
+
+Considerando que o elenco das disciplinas da Escola Industrial e Comercial de Brotero, em Coimbra, fixado no quadro II do decreto de 24 de Dezembro de 1901, foi modificado pelo decreto n.º 1:028, de 5 de Novembro de: 1914, eliminando-se nele a IX disciplina (química industrial), que é indispensável na constitulção dos cursos professados naquela escola ; '
+
+Considerando que foi provido o lugar de professor da VIII disciplina (física e mecânica industrial) que não se encontrava vago, porque o professor efectivo se encontra em comissão de serviço público.
+
+Considerando que muito convêm ao ensino acrescentar-se ao curso comercial ali professado a XI disciplina (língua inglesa) e estenografia, dactilografia e caligrafia, o que tem sido instantemente reclamado pelas corporações comerciais daquela cidade:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O quadro das disciplinas da Escola Industrial Comercial de Brotero passa a ser o seguinte :
+
+Disciplinas:
+
+I— Desenho geral e elementar ;
+
+IH — q) Desenho arquitectónico ;
+
+b) Desenho mecânico ;
+
+c) Desenho ornamental e modelação ;
+
+HI — Lingua portuguesa ;
+
+IV — Aritmética e geometria;
+
+V — a) Corografia e história pátria;
+
+b) Geografia geral;
+
+VI— Lingua francesa;
+
+VII— a) Princípios de física o química;
+
+b) Elementos de história natural;
+
+VIII — Física é mecânica industrial;
+
+TX — Química industrial;
+
+X — Noções gerais de comércio, escrituração e cál-
+
+- culo comercial;
+
+RI — Língua inglesa;
+
+Estenografia, dactilografia e caligrafia.
+
+Art. 2.º Será colocado como professor da IX disciplina um dos dois professores da VIII disciplina que actualmente fazem parte do corpo docente da Escola.
+
+Art. 3.º São criados na referida escola os cargos de mestre de estenografia, dactilografis e caligrafia, o de auxiliar de física o mecânica industrial e o de auxiliar de química industrial.
+
+Art. 4.º Fica revogada toda a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto, com fôrça de lei, pertencer, o cumpram e façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros das Finanças e da Instrução Pública assim o tenham entendido e façam publicar. Paços do Govêrno da República, 8 de Maio de 1918. — Sipónio Paris — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — José Alfredo Mendes de Magalhães — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

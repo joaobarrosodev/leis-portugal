@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4217-1918-402956
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4217-1918-402956
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09900/06730673.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0758e644f5ef308e6597ae708589122a7f5bed55ef3e2edeb3cf3616e478d23a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:15Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4217
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09900/06730673.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09900/06730673.pdf)
+
+Tendo sido, por decreto n.º 4:157, de 13 de Abril de 1918, estabelecido o subsídio de renda de casa para us oficiais generais do exército;
+
+Não sendo justo privar os oficiais generais da armada do benefício concedido aos seus camaradas do exéreito:
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lci, o seguinte:
+
+Artigo 1.º São estensivos aos Oficiais generais da armada os subsídios de renda de casa estabelecidos para os oficiais do exército pelo artigo 1.º e seu & único do decreto n.º +:157, de 13 de Abril de 1918.
+
+Art. 2.º Êsste decreto entra em execução em 1 do Abril do corrente ano.
+
+Art. 3.º À despesa a fazer com o abono de que trata êste decreto será satisfeita pela verba «Despesas excepcionais resultantes da guerra».
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento c execução do presente decreto com fôrca de lei pertencer, o cumpram c façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro da Marinha q faça publicar. Paços do Govêrno da República, 1 de Maio de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Auvier Esteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa— José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior— Eduardo Fernandes de Oliveira— Antônio Maria de Azevedo Machado Suntos.

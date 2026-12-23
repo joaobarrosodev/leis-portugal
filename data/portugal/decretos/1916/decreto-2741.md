@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2741-1916-257795
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2741-1916-257795
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10081009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf1c74f28c5e633c7d3fd772fb70c0ad6a76693deaabd4b5d885ca75d7bd5421
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:55Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10081009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10081009.pdf)
+
+Tendo em atenção o que representou o governador da colônia da Guiné sôbre a necessidade de reorganizar o corpo de polícia civil de Bolama e de criar um corpo de polícia civil em Bissau;
+
+Considerando que o número de guardas que actualmente existe no corpo de polícia de Bolama é insuficiente para as necessidades do serviço, e que sendo a vila de Bissau o centro comercial mais importante indispensável é dotá-la com um corpo de polícia civil o que satisfará uma das mais justas aspirações dos seus habitantes;
+
+Ouvido o Conselho de Ministros e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º É reorganizado o corpo de polícia civil de Bolama, nos termos da tabela anexa a êste decreto, que dele faz parte integrante e baixa assinada pelo Ministro das Colónias.
+
+Art. 2.º É criado um corpo de polícia civil em Bissau, com a composição e vencimentos constantes da tabela mencionada no artigo antecedente.
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Novembro de 1916. — BerxaRDINO MACHADO — António José de Almeida. o
+
+Tabela a que se refere o decreto desta data
+
+Polícia civil de Bolama
+
+1 Comissário (o administrador do concelho). . «cce. rs
+
+1 Chefe de polícia:
+
+Vencimento de categoria . .. 240800
+
+Vencimento de exercicio . . 00 540500
+
+1 Cabo de polícia — Vencimento diário, à 875 +... . 0. 273875
+
+4 Guardas de 1.º classe — Vencimentos diários, a 860 . .. 949800
+
+20 Guardas de 2.º classe — Venoimentos diários, a 860 .. . 4.380$00 6.1425875
+
+2
+
+— Expediente, luzes e despesas miúdas da .
+
+policia, pagas pela municipalidade. . É ga 875
+
+Palícia civil de Bissau
+
+1 Comissário (o administrador do concelho). «cc. e
+
+1 Chefe de polícia :
+
+Vencimento de categoria . .. 240800
+
+Vencimento de exercício . . . 300800 540800
+
+2 Guardas de 1.º classe— YVencimentos diários, a 865 4743850
+
+10 Guardas de 2.º classe — Vencimentos diários, a 860 - -2.190$00 3.204$50
+
+14
+
+— Expediente, luzes e despesas miúdas da policia, pagos pela municipalidade. . + 3 204550
+
+9,3475825 Paços do Govêrno da República, 7 de Novembro de 1916. — O Ministro das Colônias, António José de Aimeida. E 7. mea .

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27176-1936-323307
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27176-1936-323307
+  content_url: https://files.diariodarepublica.pt/1s/1936/11/26600/14061406.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:27:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8889a6f79d13ce2d131577a70fe35380f86043b4a92ca6cc23846303c350a71f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:27:21Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27176
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26600/14061406.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26600/14061406.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea a) do decreto n.º 18:381, de 24 de Maio de 1930, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do axtigo 9.º do decreto-lei n.º 22:470, do 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govôrno decreta e ou promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 1.000$, destinado a satisfazer despesas com o concurso para o Monumonto ao Infante D. Henrique, devendo a mesma importância constituir a dotação de um novonúmero — n.º 2) — sob a rubrica «Para pagamento de todas as despesas a efectuar, nos tormos do artigo 7.º do regulamento do concurso para o Monumento ao Infante D. Honrique o artigo 9.º do decreto-lei n.º 26:464, de 28 de Março de 1936», do artigo 38.º, capitulo 8.º, do orçamento do aludido Ministério respeitante ao corrente ano ceonómico.
+
+Art. 2.º É anulada a quantia de 1.000$ na verba de 20.000$ inscrita no n.º 1) do artigo 38.º, capítulo 3.º, do referido orçamento.
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 86.º do decreto n.º 18:381, do 24 de Maio de 1930.
+
+Publique-se e cumpra-so como nêlo so contém.
+
+: Paços do Govêrno da República, 12 de Novembro de 1936. — Axrónio Oscar DE Fragoso CARMONA — António de Oliveira Salazar.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9618-1924-649746
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9618-1924-649746
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/09200/05790580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:46:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae9c8a1de22ffaf89781e0cf60e1245bd7a307b9fb866708318d90ddeea769dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:46:48Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9618
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/09200/05790580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/09200/05790580.pdf)
+
+Sob proposta do Ministro das Finanças, com fandamento no artigo 46.º da lei n.º 1:355, de 15 de Setembro de 1922: )
+
+Hei por bem, tendo ouvido .o Conselho de Ministros, decretar o seguinte:'
+
+É aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 25:000.000$ a fim de reforçar a verba:de 60:000.000$ inscrita no capítulo 22.º, artigo 91.º, do orçamento do referido Ministério, aprovado para o ano ecônómico de 1923-1924, sob a rubrica «Melhorias de vencimentos, ajudas do custo de vida é quaisquer outros abonos extraordinários».
+
+Esto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 26 de Abril de 1924. — MANUEL TEIXEIRA GOMES — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Nuno Simões — Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro.
+
+Direcção Geral das Contribuições e Impostos

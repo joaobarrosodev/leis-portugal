@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30451-1940-180810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30451-1940-180810
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/11700/06070607.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bff743388363cd5d152b5325283dec2c51c243b4ba8b7465a0881634212b851f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:58Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/11700/06070607.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/11700/06070607.pdf)
+
+Considerando que os encargos resultantes de alguns dos contratos a realizar em execução do Plano de radiodifusão nacional para 1940, aprovado pelo Govêrno em 9 de Janeiro de 1940, deverão ser distribuídos pelos anos económicos de 1940 e 1941;
+
+* Considerando que pela verba inscrita no capítulo 14.º, artigo 161.º, do orçamento do Ministério das Obras Públicas e Comunicações para o actual ano económico, serão feitos os primeiros pagamentos, correspondentes aos encargos fixados para o ano de 1940;
+
+'Fendo em vista o preceituado no § único do artigo 4.º do decreto-lei n.º 27:568, de 13 de Março de 1987;
+
+Tsando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Para execução do Plano de radiodifusão nacional para 1940, aprovado pelo Govêrno, é autorizado o Ministério das Obras Públicas e Comunicações, por intermédio da Comissão Administrativa dos Estúdios das Emissoras Nacionais (Emissora Nacional de Radiodifusão), a celebrar contratos para várias aquisições e realizar outras despesas, até à Importância prevista no referido Plano.
+
+Art. 2.º Os encargos a que se refere o artigo anterior serão distribuídos pelos anos económicos de 1940 e 1941, não podendo exceder durante o presente ano a importância de 5:000 contos inscrita no capítulo 14.º, artigo 165.º, do orçamento do Ministério das Obras Públicas e Comunicações e no ano de 1941 igual importância ou o saldo que se verificar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Maio de 1940. — António Óscar DE FRracoso CARMONA — Ántónio de Oliveira Salazar — Duarte Pacheco.

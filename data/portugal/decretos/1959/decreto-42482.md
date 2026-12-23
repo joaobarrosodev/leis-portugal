@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42482-1959-431984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42482-1959-431984
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/19900/10221022.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be38f7966d48b4e77dd368a7e79a7b6a9db7ae901a530d1c2fb89a3d07c5c75d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:28Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42482
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19900/10221022.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19900/10221022.pdf)
+
+Atendendo ao que representaram a Câmara Municipal, a Associação Comercial e alguns organismos corporativos da cidade de Benguela, no sentido de ser introduzido o ensino comercial na escola de ensino profissional ali já existente, por força do Decreto n.º 39 850, de 15 de Outubro de 1954;
+
+Visto o parecer favorável do governador-geral da província;
+
+Atendendo às circunstâncias de urgência previstas na alínea a) da base x, n.º rv, da Lei Orgânica do Ultramar, pois se pretende providenciar em relação ao próximo ano lectivo;
+
+Usando da faculdade conferida pelo § 1.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É dada a classificação de industrial e comercial à Escola Industrial de Benguela, criada pelo Decreto n.º 39 850, de 15 de Outubro de 1954.
+
+Art. 2.º São aumentados os seguintes lugares aos quadros de professores e mestres do ensino profissional e comercial do ultramar com destino à Escola Industrial e Comercial de Benguela:
+
+a) Um professor efectivo de cada um dos seguintes grupos: 6.º, 7.º, 8.º, 9.º, 10.º e 11.º;
+
+b) Um professor adjunto do 6.º grupo;
+
+c) Um mestre de grafias e uma mestra de formação feminina.
+
+Art. 3.º É autorizado o Governo-Geral de Angola a abrir, observadas as disposições legais aplicáveis, os créditos necessários para suportar os encargos criados pelo presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 31 de Agosto de 1959. — Américo Deus Ronricues THoMaz — Antómo de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Angola. — Vasco Lopes Alves.

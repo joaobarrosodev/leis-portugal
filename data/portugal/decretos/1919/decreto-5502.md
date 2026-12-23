@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5502-1919-203985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5502-1919-203985
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:54:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d97428b2a458be3b8039500400470268c16cb959140900930e06f0314d3aca85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:54:06Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5502
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf)
+
+Tendo em vista que o § 1.º do artigo 14.º do decreto com fôrça de lei n.º 4:624, de 12 de Julho de 1919, manda contar como tempo de serviço militar o tempo que os sargentos artífices julgados incapazes do serviço pela Junta de Saúde Naval, com pelo menos quinze anos de serviço efectivo na armada, tenham servido como operários, quando os mesmos artífices tenham provindo dos quadros do Arsenal de Marinha; .
+
+Considerando que, pela letra do parágrafo acima citado, aos sargentos condutores de máquinas que tambêm tenham provindo de operários dos quadros daquele arsenal lhes não pode ser aplicado aquele benefício, o que por certo foi lacuna do legislador, que não notou: que a ualificação de artífices só se poderia aplicar às classes e artífices serralheiros, artífices carpinteiros, artífices torpedeiros, artifices artilheiros e artífices caldeireiros, quando é certo que há sargentos condutores de máquinas que tambêm provieram de operários do Arsenal de Marinha, sem que comtudo sejam denominados sargentos artífices:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinto:
+
+igo 1.º O artigo 4.º do decreto com fôrça de lei n.º 4:624, de 12 de Julho de 1918, fica substituído pelo seguinte : .
+
+Aos sargentos condutores de máquinas o aos sargentos artífices julgados incapazes pela Junta de Saúde Naval, salvo caso da incapacidade de qualquer das cireunstâncias exaradas no artigo 7.º só é concedida a reforma quando contem pelo menos quinze anos de serviço na armada, no total do sen tempo de serviço.
+
+§ 1.º A estas praças quando provenientes dos quadros do Arsenal da Marinha, será contado como tempo de serviço militar, o tempo de serviço como operários.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades, a quem o conhecimento & execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir tam inteiramente como nele so contêm.
+
+O Ministro da -Marinha o faça publicar. Paços do Govêrno da República, 5 de Maio de 1919. — João no Canto E CastRO SILVA ANTUNES — Domingos Leite Pereira— Vitor José de Deus de Macedo Pinto — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares—Leonardo José Coimbra — Augusto Dias da Silva-— Jorge de Vasconcelos Nunes — Luts de Brito Guimarães.

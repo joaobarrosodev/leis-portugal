@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15680-1928-587404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15680-1928-587404
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/15500/14601461.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:28:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8be7eb2b5de05bc6b23ebed9941d0de96c6f4098852a6a7498f5762286a0812
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:28:28Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15500/14601461.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15500/14601461.pdf)
+
+Tendo o governador geral do Estado da Índia mostrado a conveniência de ser adstrita ao cargo de sub-chefe de saúde no quadro da colónia a chefia da secção técnica da Direcção dos Serviços de Saúde, visto que “o sub-chefe: pode desta. forma, com vantagem para O serviço, dar ao chefe uma colaboração mais activa, acome panhando mais de perto pelas suas novas funções. todos os assuntos técnico-sanitários da província;
+
+9 DE JULHO DE. 1928
+
+Tendo ouvido o Conselho Superior das Colónias;
+
+Usando da faculdade que me. confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de -1926, por fórga do disposto no artigo 1.º do decreto - n.º 15:33], de 9 de Abril de 1928, sob proposta do Ministro das Colônias:
+
+" Hei por bem decretar o seguinte :.
+
+Artigo 1.º Na Índia o cargo de chefe da seoção técnica de saúde, a que se refere a base 5.º do decreto n.º 5:727, de 10 de Maio de 1919, é adstrito ao sub-director dos serviços de saúde e higiene.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro dos Colônias assim o tenha entendido e faça executar.
+
+Para ser publicado no «Boletim Oficial» do Estado da Índia.
+
+Paços do CGovêrno da República, 9 de Julho de. 1928. — AnTóxiO Óscar DE- Fragoso CARMONA — José Bacelar Bebiano. .

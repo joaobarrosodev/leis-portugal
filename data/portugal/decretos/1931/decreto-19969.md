@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19969-1931-434041
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19969-1931-434041
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/14801/13561356.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:33:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f996982dc0d3025814356b92c30282af38ee781c1a271631932d5d55a1f3dfd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -104,18 +107,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:33:29Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19969
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14801/13561356.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14801/13561356.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do ar tigo 2.º do decreto n.º 12:740, de 26 de Novembro de. 1926, por fôrça de disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Ártigo 1.º O último escalão da tabela do artigo 92.º do decreto-lei n.º 16:731, de 13 de Abril de 1929, é desdobrado pela forma seguinte:
+
+1:000.,0003 | Demais 5:000.000$ | 5:000.000$ A favor de descendentes. . . . .. 1... 8% 9% A favor de ascendentes . . .. ... .. 15 9%, 16 0%, Entre cônjuges . . . ... e 15% 16 º%, Entreirmãos . 0... 20 9% 22 %, "Entre parentes colaterais em 3.º grau. . . 25 %,g 27 % Entre outras quaisquer pessoas. . . ... 35 %, 38 %, — Art. 2.º Nas liquidações posteriores à publicação dêste decreto, além das taxas do imposto sôbre as sucessões e e doações, constantes da tabela a que alude o artigo anterior, com a modificação ali estabelecida, será aplicada uma nova taxa uniforme de 2 por cento, que incidirá sôbre o quantitativo global das heranças, líquido dos encargos legalmente comprovados.
+
+.S único. A liquidação desta taxa será feita nos termos aplicáveis do regnlamento de 23 de Dezembro de 1899, e a sua importância paga proporcionalmente por todos aqueles a quem foram transmitidos os bens, quando pela transmissão fôr devida qualquer das taxas da tabela.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrca de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 29 de Junho de 1931.— AntÓNIO
+
+SCAR DE FraGOSO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo— Luiz António de Magalhãis Correia — Fernando Augusto Branco— Jodo Antunes Guimardis — Armindo Rodriques Monteirô— Gustavo Cordeiro Ramos— Henrique Linhares de Lima.
+
+—— ECM——————o

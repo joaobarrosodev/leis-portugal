@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8397-1922-209188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8397-1922-209188
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/20400/10661066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d84847c85ce276d4c8d1dc5c12228519eaa23bd54f3beaf1b194580cc7b5b18f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:47Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8397
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20400/10661066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20400/10661066.pdf)
+
+Encontrando-se demasiadamente reduzidos os proventos da corporação dos pilotos da barra de Lisboa e rio Tejo, apesar de nela existirem quiuze vagas, e tendo aumentado considerâvelmente as despesas com encargos inadiáveis, não só para esta corporação como para as demais das barras e portos do continente e ilhas adjacentes, e sendo de urgente necessidade acudir-se-lhes para obstar à paralisação dêsses serviços, o que muito afectaria a + conomia nacional;
+
+Usando da autorização que foi concedida ao Govêrno pela lei n.º 1:371, de 22 de Setembro de 1922, e nos termos do § 3.º do artigo 88.º da Constituição Política da República Portuguesa: havemos por bem, sob propostãá do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º São aumentadas de 200 por cento as taxas das tabelas A, Be O da lei n.º 1:036, de 25 de Agosto de 1920, e de 50 por cento as das tubelas D, E e F da mesma lei.
+
+Art. 2.º A quantia a distribuir pelos membros da corporação dos pilotos da barra de Lisboa e rio Tejo não oderá exceder 60 por conto do rendimento das taxas ão pilotagem fixadas por êste decreto, devendo o restante ser aplicado à aquisição, reparação e conservação de material necessário, e a que se refere o artigo 89.º do decreto de 20 de Agosto de 1914.
+
+Art. 3.º A tabela F da referida lei é aditado o seguinte:
+
+No pôrto de Leixões, por permanência, a bordo, dos pilotos, quando requisitados em virtude de mau tempo ou mandados pela Capitania do pôrto pelo mesmo motivo — cada dia, 108 '
+
+Art. 4.º As taxas de pilotagem cobradas no pôrto de Angra do Heroismo serão as constantes das tabelas A e B do regulamento de 2U de Agosto de 1914; e nos demais portos dos Açôres, excepto Horta e Ponta Delgada, quando os serviços dos pilotos sejam uiilizados, as taxas a cobrar serão 50 por cento das importâncias estabelecidas nas mesmas tabelas.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 26 de Setembro de 1922. — António Maria da Silva João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — António Xavier Correia Barreto — V3tor Hugo de Azevedo Coutinho — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+MINISTÉRIO -DO COMÉRCIO E COMUNICAÇÕES

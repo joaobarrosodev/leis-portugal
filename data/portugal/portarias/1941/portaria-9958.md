@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9958-1941-368212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9958-1941-368212
+  content_url: https://files.diariodarepublica.pt/1s/1941/12/28900/12801280.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 34ccdce7aa404293154920a4438476c3bf38b847b13b34b6d46c131186f937e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:58Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9958
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/28900/12801280.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/28900/12801280.pdf)
+
+Ao abrigo do disposto no n.º 2.º do artigo 1.º do decreto-lei n.º 31:564, de 10 de Outubro de 1941: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Consideram-se requisitadas as quantidades de milho existentes na posse dos produtores dos concelhos de: Caminha, Vila Nova da Cerveira, Valença do Minho, Monção, Meigaço, Arcos de Valdevez, Ponte da Barca, Terras do Bouro, Montalegro e Chaves.
+
+2.º O milho requisitado pela forma estabelecida no númoro anterior só pode ser vendido à Federação Nacional dos Produtores de Trigo (F. N. P. T.) o será pago por êste organismo ao preço fixado oficialmente.
+
+3.º AF.N.P.7T. poderá também solicitar a entrega do que fôr necessário para o abastecimento público, ao preço acima indicado.
+
+4º AF, N.P. T. providenciará especialmente quanto ao abastecimento nos concelhos referidos nesta portaria.
+
+Ministério da Economia, 12 de Dezembro de 1941. — O Ministro da Economia, Rafael da Silva Neves Duque.

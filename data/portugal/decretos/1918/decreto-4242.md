@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4242-1918-168014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4242-1918-168014
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10100/06850686.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:12:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cb5f264d3cf16b87bd87923bf8d923eb85ab0258e3a4f4de74b29724382227f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:12:08Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4242
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06850686.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06850686.pdf)
+
+Atendendo a que na Secretaria do Ministério dos Negócios Estrangeiros serve há mais de trinta amos um empregado que, pelo disposto no urtigo 8.º da lei de 14 de Junho de 1913, foi considerado na disponibilidade;
+
+Considerando que o seu vencimento fóra equiparado ao de amanuense por lei de 29 de Maio de 1907 e que por ele tem pago cota para a Caixa de Aposentações e para direito de encarte: o
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São aplicáveis ao empregado na disponibilidade, nos termos da lei de 14 de Junho de 1913, em servico na Direcção Geral dos Negócios Políticos e Diplomáticos as disposições do § 1.º do artigo l.ºo artigo 4:º do decreto com fórça de lei n.º 4:101, de 27 de Abril corrente, sem direito, contudo, a imgressar nos quadros de mesmo Ministério.
+
+Art. 2.º Para o efeito de aposentação é-lhe contado o tempo de serviço efectivo a partir de 29 de Abril de 1881, considerado na actual classe de terceinos oficiais desde que esta existe em subsistituição da de amanuonses e quite de cotas pretéritas para a Caixa de «Aposentações. .
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros das Finanças e dos Negócios Estrangeiros o façam publicar. Paços do Govêrno da República, 30 de Abril de 1918. — Srpónio Pars — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier isteves — José Curlos da Maia — Manuel José Pinto Osório --João Tamagnini de Sousa Barbosa— José Alfredo Mendes de Magalhães — José Feliciano da Costa Jtnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

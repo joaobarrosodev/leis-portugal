@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39338-1953-639893
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39338-1953-639893
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/18700/11211122.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:34:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ee6ad62b875116ca5aaaa0ecc27b063d6cd4abb80a4af4647e234a9404d03a08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:34:45Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39338
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18700/11211122.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18700/11211122.pdf)
+
+Considerando que o Corpo de Marinheiros da Armada, ao contrário do que sucede com outras unidades militares, não possui actualmente guião e que a sua falta se faz sentir, sobretudo quando em formaturas com outras unidades ;
+
+Considerando que no século passado o Corpo de Marinheiros possuiu um guião e que o seu restabeleci. inento reata uma tradição militar que interessa manter ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promuigo o seguinte :
+
+Artigo único. É restabelecido o uso do antigo guião
+
+8 Bo & pelo Corpo de Marinheiros da Armada, do modelo junto e com as características e dimensões seguintes :
+
+De branco, com duas âncoras de negro, passadas em aspa e amarras de sua cor; bordadura de azul. Cordões e borlas de prata e de negro. Caracteristicas dimensionais e outras, conforme o o modelo:
+
+Dimensões do guião: 80 cm >< 80 cm;
+
+Largura da bordadura: 13,5 em (arredondamento de += 13.38);
+
+Bainha com presilhas: 4 presilhas ;
+
+Amarras de cabo de sua cor: castanhas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Agosto de 1953. — Fraxcisco Higrxo Craveiro LorEs — António de Oliveira Salazar — Fern: ndo dos Santos Costa — Américo Deus Rodrigues Thomaz,
+
+Superintendência dos Serviços da Armada

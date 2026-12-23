@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24628-1934-448171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24628-1934-448171
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/25900/19581959.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:51:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3360b266181843930397d5f71cb9343ac509ea3a1a56a8780bcd3a6c750c6b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:51:32Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24628
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/25900/19581959.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/25900/19581959.pdf)
+
+Tendo o governador da colónia de Timor proposto várias alterações à organização militar da colónia;
+
+Ouvido o Conselho Superior das Colônias;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial; o
+
+Usando da faculdade conferida pelo $& 1.º do artigo 10:º da Carta Orgânica do Império .Colonial. Portaguês, .o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É extinta a companhia mixta de polícia militar da colónia de Timor e criada, em sua substituição, a companhia de caçadores de Timor, com o efectivo designado no quadro anexo n.º 2.
+
+§ 1.º O pessoal da. extinta companhia mixta de polícia militar tem passagem à companhia de caçadores, sendo licenciadas as praças indígenas que excederem o efectivo desta última companhia e ficando adidas, até ulterior destino, as praças europeias.
+
+§ 2.º A sedo da companhia de caçadores de Timor é em Dili, devendo manter um pelotão destacado em Fohorem, sem que o pessoal que o. compõe tenha direito a ajuda de custo.
+
+Art. 2.º O pelotão indígena de cavalaria passa a designar-se por pelotão de polícia da fronteira, com & composição constante do quadro anexo n.º 3, tendo a sua sede em Bobonaro.
+
+Art. 3.º A Repartição Militar e o depósito de material de guerra passam a ter a composição constanto dos quadros anexos n.ºº 1 e 4, devendo o chefe da Repartição Militar acumular êsto cargo com o de comandante da companhia de caçadores de Timor.
+
+Art. 4.º As disposições dêste decreto entrarão em vigor a partir da data dêste diploma.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Timor.
+
+Paços do Govêrno da República, 3 de Novembro de 1934. — António Oscar DE Fragoso CARMONA — Armindo Rodrigues Monteiro.
+
+QUADRO N.º 1 Repartição Militar a q E a = a 2 o aq Ela 5 |[S8|8. | E E PI GE jSals = a un E “us 2? É Designaçã > 8 õ a ç £ Ê :
+
+> £ S Selgãa | s s E 5 | EB lr E Elálalaã ê Chefe. .. ...co.. ()1|] — - - - -Adjunto. .. cc. — 1 — .- - — Amanuenses. ...... - - |(d)3 - -Arquivista . . cc... — — - 1 - -Encarregado do depósito de fardamentos e material de aquartelamento | — -= (91) - - -Continuo +... ..... - — - - I(g1] -Serventes. . .c.. +... - - - - I(og3
+
+Oficiais. . 1) à - — - -Soma Praças. . | — - 4,1 1 3 (a) É o comandante da companhia de caçadores.
+
+d) 1 da companhia de caçadores de Timor é 2 da secção de depósito, to Da companhia de caçadores de Timor.
+
+Ministério das Colónias, 3 de Novembro de 1934, — O Ministro das Colónias, Armindo Rodrigues Monteiro.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

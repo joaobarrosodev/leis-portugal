@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14911-1928-652340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14911-1928-652340
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01500/01490150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50a294cb5140b3e07efd33d438daa697611a9e796eba116222c69ccd3554f8c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:40Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14911
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01500/01490150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01500/01490150.pdf)
+
+Usando da faculdado quo mo confero o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 do Novembro de 1926, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Os donos ou usuários do propriedades sujeitas ao regimo florestal com resorva do caça podem fora do tempo do veda, e som depondência de qualguer autorização ou licença, usar do furão, ratooiras, rêdes, laços e armadilhas do qualquer espécie, com o fim de. destruir animais bravios que se tornem prejudiciais às suas sementeiras ou plantações.
+
+8 1.º Quando os referidos donos ou usuários usarem de arma do fogo na destruição dos animais bravios terão de munir-so da rospcectiva licença, sendo-lhes neste caso permitida a espora ou emboscada para apanhar os referidos animais.
+
+8 2.º As faculdades conferidas no artigo e parágrafo anterior não isentam os donos c usuários das propriedades sujeitas ao regime florostal com reserva de caça da obrigação de indemnizações quo legitimamento possam sor-lhes exigidas.
+
+Art. 2.º No tempo do veda os proprietários o usuários dos prédios sujeitos ao rogimo florestal com resorva do caça só poderão usar dos meios facultados nas disposições anteriores para destruição de animais bravios depois do a autoridado administrativa competente, a requerimento dêles, havor verificado que os animais bravios estio sondo prejudiciais às sementeiras o plantações existentos nos aludidos prédios, caso em que concederá a respectiva licença.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fôrça de lei pertencer o cumpram o façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros do todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 do Janeiro de 1928. — António Os-=" meo mae meneame ma
+
+CAR DE Fragoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes —” Abílio Augusto Valdês de Passos e Sousa — Agnelo Por. tela — António Maria de Bettencourt Rodrigues — Al. fredo Augusto de Oliveira Muchudo e Costa — Artur Jvens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

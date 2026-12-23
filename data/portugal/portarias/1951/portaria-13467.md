@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13467-1951-323753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13467-1951-323753
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/04400/01830183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:56:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 498a77c03bb289e6a2fb90e7df0d622b7efb53b451fa5b35e255f34891c50f2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,28 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:56:47Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13467
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04400/01830183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04400/01830183.pdf)
+
+Tendo-se reconhecido à conveniência de ajustar às actuais circunstâncias a regra estabelecida nas instruções pura a arrematação e adjudicação de obras públicas e fornecimentos e suas respectivas liquidações, aprovadas pela Portaria n.º 7:70º, de 24 de Outubro de 1933, no tocante à assistência aos concursos do proeurador-geral da República ou de um seu delegado: . manda o Governo da República Portuguesa, pelo Ministro das Obras Públicas, determinar o seguinte :
+
+1.º Aos concursos para adjudicação de obras ou fornecimentos com base de licitação superior a 1:500.000$ assistirá sempre o procurador-geral da República ou um seu representante.
+
+2.º Fica revogado o disposto no § único do artigo 9.º dus instruções aprovadas pela Portaria n.º 7:702, de 24 de Outubro de 1933.
+
+Ministério das Obras Públicas, 6 de Março de 1951. — O Ministro das Obras Públicas, José Frederico do Casal Ribeiro Ulrich.

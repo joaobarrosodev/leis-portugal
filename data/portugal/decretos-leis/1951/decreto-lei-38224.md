@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38224-1951-331046
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38224-1951-331046
+  content_url: https://files.diariodarepublica.pt/1s/1951/04/07600/02640264.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 003e06636dd5fc86a26475f8485203419a755405fd3ab28bc6e7dcfc77d1732b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,62 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:55Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/07600/02640264.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/07600/02640264.pdf)
+
+Considerando que a Casa da Moeda se encontra já dotada com maquinismos destinados ao fabrico de selos por processos fotbmecânicos;
+
+Considerando a necessidade de modificar as condições em que presentemente é feito o recrutamento de gravadores daquele estabelecimento, dada a dificuldade, senão impossibilidade, de completar os quadros de gravadores com indivíduos diplomados com o curso da Escola de Belas-Artes;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2,º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Os serviços técnicos da Casa da Moeda compreenderão, além do gabinete de estudos e projectos e a gravura, os serviços fotomecânicos.
+
+Art. 2.º É criado o lugar de chefe de fotomecânica no quadro técnico dos serviços fabris da Casa da Moeda, * com a remuneração correspondente ao grupo designado pela letra 1: do artigo 12.º do Decreto-Lei n.º 26:115, de 23 de Novembro de 19B5.
+
+Art..3.º À nomeação do chefe de fotomecânica far-se-á por escolha do Ministro das Finanças, mediante proposta do administrador da Casa da Moeda, entre indivíduos que possuam como habilitação mínima um dos cursos da Escola de Belas-Artes ou o curso dos liceus (2.º ciclo) ou equivalente e tenham obtido aprovação em provas práticas, segundo programa a estabelecer por portaria.
+
+§ único. À nomeação do chefe de fotomecânica será feita por contrato pelo prazo de um ano, sucessivamente renovável, podendo, porém, converter-se em definitiva depois de seis anos de bom e efectivo serviço.
+
+Art. 4.º O preenchimento dos lugares de gravadores da Casa da Moeda far-se-á por meio de concurso documental entre indivíduos habilitados com o curso preparatório de admissão à Escola de Belas-Artes.
+
+§ 1.º Os candidatos aprovados serão admitidos condicionalmente pelo administrador da Casa da Moeda nas vagas existentes durante um período de estágio de seis meses, findo o qual serão submetidos a provas práticas adequadas, sendo dispensados os que não obtiverem aprovação.
+
+8 2.º Os candidatos aprovados serão contratados por três anos, findos os quais, se obtiverem informações favoráveis do engenheiro chefe dos serviços fabris sobre capacidade profissional e diligência no serviço e merecerem aprovação nas provas práticas a' que forem submetidos, serão nomeados definitivamente.
+
+8 3.º Existindo candidatos com as habilitações previstas neste artigo e com um passado profissional que os categorize como bons gravadores, poderão ser nomeados definitivamente gravadores desde que sejam aprovados em provas especiais prestadas na Casa da Moeda.
+
+Art. 5.º Os gravadores da Casa da Moeda nos períodos de estágio e de contratados terão, respectivamente, os vencimentos correspondentes às letras S'e Q do artigo 12.º do citado Decreto-Lei n.º 26:115. |
+
+Art. 6.º À nomeação do gravador-chefe será feita pelo Ministro das Finanças, mediante proposta do administrador, entre os gravadores da Casa da Moeda que tenham boas informações sobre capacidade profissional e de chefia e sejam diplomados pela Escola de Belas-Artes e, na sua falta, que possuam cadeiras dessa Escola consideradas indispensáveis e a designar por portaria. |
+
+Art. 7.º Nos casos em que o recrutamento normal de gravadores ofereça dificuldades à boa execução dos serviços ou haja vantagem para a Casa da Moeda em admitir indivíduos com excepcionais merecimentos profissionais, poderá ser nomeado como gravador auxiliar um indivíduo com habilitações literárias elementares, que ocupará uma vaga de gravador.
+
+8 1.º À nomeação a que se refere o corpo deste artigo será precedida de provas práticas tendentes a comprovar o valor profissional do candidato. '
+
+§ 2.º Ao gravador auxiliar é fixada a remuneração correspondente à letra O do artigo 12.º do Decreto-Lei n.º 26:115.
+
+Art. 8.º São revogados os artigos 11.º do Decreto n.º 19:967, de 20 de Junho de 1931, 24.º do Decreto-Lei n.º 28:902, de 8 de Agosto de 1938, e 5.º do Decreto-Lei n.º 32:430, de 24 de Novembro de 1942.
+
+Art. 9.º Os encargos resultantes da aplicação no actual ano económico do disposto neste decreto-lei serão satisfeitos de conta das sobras da verba inscrita no n.º 1) do artigo 353.º, do capítulo 17.º, do orçamento do Ministério das Finanças. :
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Abril de 1951. — AxtTÓxIO ÓscAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite— Fernando dos Santos Costa — Joaquim Trigo de Negretros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Aguedo de Oliveira— Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Virissimo Cunha— José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrégues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presente à Assembleia Nacional.

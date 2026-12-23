@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6166-1929-296440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6166-1929-296440
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/11800/12361236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6fd21f045bd7c9abd7dc0f92d509f967f8d2ff2b8ac1da23d2cbbcebefe99ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:23Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11800/12361236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11800/12361236.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-nistro do Comércio e Comunicações," concordando com o parecer do Conselho Superior de Caminhos de Ferro, que sejam aprovados os tipos de carruagens mixtas de 1.º e 2.º classes e de 3.º classe, cujos projectos ficam arquivados na Direcção Geral de Caminhos de Ferro, com as seguintes alterações:
+
+1.º As rodas devem ser de centro cheio;
+
+2.º Estabelecer dispositivos que impeçam a utilização das dobradiças no acesso às portas por onde em cada | sentido de marcha se faz o serviço de passageiros;
+
+3.º Assegurar uma intercomunicação segura entre as carruagens, segundo projecto que será aprovado pela Direcção Geral de Caminhos de Ferro;
+
+4.º Deverão ser colocadas interiormente nas carruagens chapas ou letreiros indicativos das estações por forma a facilitar o serviço.
+
+Paços do CGtovêrno da República, 23 de Maio de 1929. O Ministro do Comércio e Comunicações, José Vicente de Freitas.

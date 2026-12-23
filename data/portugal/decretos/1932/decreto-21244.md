@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21244-1932-556848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21244-1932-556848
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/11400/08590859.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:48:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2bbbf11148b67fdd262a626ccaf104e702064c9410be819a42188a96be6685d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:48:58Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21244
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11400/08590859.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11400/08590859.pdf)
+
+Convindo harmonizar a doutrina dos decretos n.º 18:630, de 17 de Julho de 1930, e n.º 18:798, de 27 de Agosto de 1930;
+
+Tornando-se necessário ampliá-la a outras categorias do pessoal dós Hospitais Civis de Lisboa, de modo a tornar os serviços mais eficientes ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Serão providos de futuro por assalariados designados por alvará do enfermeiro-mor, de entre og indivíduos que satisfaçam às condições gerais de admissão, os Ingares dos seguintes funcionários e empregados dos quadros dos Hospitais Civis de Lisboa: pessoal dos serviços industriais, com excepção do director, chofes de serviço ou secção, chefe fiel de roupas, encarregados da recepção e distribuição de roupas o apontador, fiel da arrecadação de fatos dos doentes, fiel e ajudanto de fiel do arsenal cirúrgico, costareiras do economato, cozinheiros chefes e cozinheiros, barbeiros, porteiros, serventes-continuos, capataz dos serventes, serventes e criadas,
+
+8 1.º Nas vagas que ocorrerem nos lugares actualmente providos poderão ser nomeados vitaliciamente ou por contrato outros dos actuais empregados vitalícios ou contratados que satisfaçam as condições de idoneidade e boa conduta.
+
+8 2.º O salário será pago mensalmente e poderá ir até o voncimento fixado para o pessoal vitalício das mesmas categorias.
+
+Art. 2.º As disposições do artigo 1.º são também aplicáveis ao seguinte pessoal do quadro do Manicômio Bombarda: servente-contínuo, serventes, despenseiro, ajudante de despenseiro, cozinheiro chefe, cozinheiro, ajudante de cozinha, caseiro, chefe da oficina de carpinteiro e chefe da oficina de sapateiro.
+
+Art. 3.º O pessoal adventício além dos quadros que fôr nocessário admitir para ocorrer às exigências extraordinárias do serviço será todo assalariado e pago pela verba destinada a pessoal assalariado inscrita no orçamento dos Hospitais Civis de Lisboa.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decroto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam intoiramente como nêle se contém. -
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 17 de Maio de 1982. — AnTÓNIO SCAR DE Fragoso CarMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antônio Lopes Mateus — Luiz António de Magalhais Correia — Fernando Augusto Branco — João Antunes Guimardis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

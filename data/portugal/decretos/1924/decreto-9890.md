@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9890-1924-543484
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9890-1924-543484
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/14600/09230924.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7348b860d2649fbbb4ad9fa0bd935d5e9a580851369718cbdb93d15a653770e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:29Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9890
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/14600/09230924.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/14600/09230924.pdf)
+
+Considerando o desenvolvimento que, por diplomas subsequentes ao da criação da Junta do Fomento Agricola, tem sido dado às atribuições da mesma Junta, como administradora do Fundo do Fomento Agrícola;
+
+E convindo que dessa Junta participem, além das entidades que actualmente a constituem, novas entidades que possam facilitar a alta missão que lhe compete, proporcionando-lhe já o conhecimento detalhado dos problemas técnicos a resolver, já o constante apoio parlamentar de que inteiramente carece a obra do fomento de que é primeiro órgão propulsor a referida Junta do Fomento Agrícola:
+
+Hei por bem, sob proposta do Ministro da Agrieultura, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º À constituição da Junta do Fomento Agrícola, consignada no artigo 1.º do decreto n.º 9:110, de 7 de Setembro de 1923, passará a ser a seguinte:
+
+Director geral do Jnsino e, Fomento, que servirá de presidente; :
+
+Dois representantes do Congresso da República, delegado um da comissão de agricultura da Câmara dos Deputados e outro da secção do fomento do Senado, pelas quais serão indicados ;
+
+Dois representantes da agricultura, delegado um da
+
+Associação Central da Agricultura Portuguesa é ontro das federações dos sindicatos agrícolas ; Inspector dos Serviços Agrícolas; é
+
+Chefe da Divisão dos Serviços de Investigação é
+
+Demonstração da Direcção Geral do Ensino e Fomento. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças é os Miristros das demais Repartições assim o tenham entendido o façam executar. Paços do Govêrno da República, 2 de Julho de 1924. — MAnvEL TeixemAa Gomes — Álvaro Xavier de Castro —A Ifredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da -Silva— Domingos Leite Pereira — Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Rideiro.

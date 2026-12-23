@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14312-1927-677203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14312-1927-677203
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/21100/18891889.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:17:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e74ff19a65d935808d1b55dfd1609a3dd4b93d0d3ac5f9d0caa2d870407fbc43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:17:28Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14312
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21100/18891889.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21100/18891889.pdf)
+
+Considerando quo em Inglaterra, França e Espanha se determinou que a hora legal fôsso alterada om a noite de 1 para 2 do Outabro próximo ;
+
+Considerando que, não se providenciando idênticamente em Portugal, graves dificuldades surgiriam para os serviços de caminhos de ferro, de serviços de corroios e telégrafos o marítimos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de
+
+Imepaensa Nacronar DS LISBOA ções :
+
+Hei por bem decretar, para valer como lei, o so gunte:
+
+Artigo 1.º A hora legal sorá atrasada sessenta minutos em a noite do 1 para 2 de Outubro. ,
+
+§ único. Para os efeitos dôste artigo todos os relógios do continente da República deverão ser atrasados de sessonta minutos às vinte e quatro horas do dia 1 de Outubro.
+
+Art. 2.º Pela hora legal serão regulados todos os servigos públicos e particulares.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Ropública, em 23 de Setembro de 1927. — AnTÓNIO ÓSCAR DE Fragoso CarMoNAr-José Vicente de Freitas— Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa —- Ágnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — João Belo--José Alfredo Mendes de Magalhães — Felisberto Álves Pedrosa.

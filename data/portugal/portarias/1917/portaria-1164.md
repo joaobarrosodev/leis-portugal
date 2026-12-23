@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1164-1917-510983
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1164-1917-510983
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22300/13951395.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2194b9ec050a14a9a6721d400d840f9643bfa687458b72168aeca773d7608155
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:26Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1164
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22300/13951395.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22300/13951395.pdf)
+
+Tendo sido considerávelmente agravadas as causas determinantes dos abonos suplementares provisóriamente concedidos ao pessoal das linhas férreas do Estado, que todavia não eram extensivos a todos os funcionários que prestam serviço naquelas linhas férreas;
+
+Considerando que não é justo que êsses funcionários sejam excluídos de um benefício concedido para, atenuar circunstâncias que tambêm os afectam:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio, que, por espaço de um ano, a partir de 1 do corrente, sejam elevadas, respectivamente, a 60, 50, 40 e 30 por cento as actuais percentagens sôbre os vencimentos do pessoal.
+
+Outrossim, manda o Govêrno da República Portuguesa que aos funcionários da Administração dos Caminhos de Ferro do Estado que não usufruíam daquela concessão seja abonada a percentagem de 20 por cento sôbre os respectivos vencimentos de categoria e exercicio, abrangendo o pessoal técnico, sendo excluídos destas concessões os agentes já contemplados por deliberações anteriores com subvenções a titulo de carestia da vida; e bem assim que os abonos suplementares concedidos anteriormente aos chefes de secção, tesoureiros, inspectores e sub-inspectores sejam substituídos pela referida, percentagem de 20 por cento.
+
+Paços do Govêrno da República, 19 de Dezembro de 1917. — O Ministro do Comércio, Francisco Xavier Esteves.

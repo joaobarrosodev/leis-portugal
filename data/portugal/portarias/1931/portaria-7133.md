@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7133-1931-530993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7133-1931-530993
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/14600/12491249.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:15:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf126c8cf161657a5f0ad3885c8265c6c252d539df495c6bc3df5035bad6af25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:15:54Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14600/12491249.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14600/12491249.pdf)
+
+Atendendo à falta de pessoal existente nas diversas brigadas da armada e à necessidade de se ir promovendo desdo já o adestramento de praças para guarnecerem os futuros navios mandados construir: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que, em harmonia com as disposições estabelecidas no regulamento geral orgânico das brigadas da armada, aprovado por decreto n.º 10:062, de 2 de Setembro de 1924, sejam. admitidos na armada até 300 voluntários como praças do marinhagem, assim distribuídos: 120 destinados à brigada de marinheiros; 80 à brigada de artilheiros e 100 à brigada de mecânicos, devendo satisfazer às condições seguintes:
+
+1.º Ser cidadão português ;
+
+2.º Ter de idade 16 a 20 anos feitos no ano civil da admissão ;
+
+3.º Ter bom comportamento atestado por certidões dos registos criminal o policial;
+
+d.º Per boa aptidão física ;
+
+9.º Ter a altara mínima de' 1”,58 para os destinados à brigada de marinheiros, de 17,60 para os da brigada. do mecânicos e maior que 17,65 para os da brigada de artilheiros; , ,
+
+6.º Ter autorização legal dos pais, ou de quem legalmonte os represente, para assentar praça na armada por seis anos como voluntário ;
+
+7.º Ter como mínimo de habilitações literárias : instrução primária do 2.º grau (4.º classe) ou habilitações equivalentes. ,
+
+São condições de preferência :
+
+1.º Sor de profissão marítima ou ter prática comprovada em algum dos oficios seguintes: serralheiro, torneiro, ferreiro, caldeireiro ou carpinteiro ;
+
+2.º Ter mais habilitações literárias ;
+
+3.º Ser filho de militar da armada;
+
+4.º Ser pobre ou órfão de pai.
+
+Os concorrentes doverão remeter ou entregar no comando dos serviços auxiliares de marinha, até trinta dias da data da publicação desta portaria no Diário do Govêrno, os seus requerimentos. acompanhados dôs respectivos documentos e, depois do prêviamente seleccionados pelas brigadas a que são destinados, serão submetidos a uma junta médica a fim de'júlgar das suas condigões físicas para o serviço da armada, sendo depois, os que forem julgados aptos por esta junta, alistados condicionalimento, e o seu alistamento apenas se tornará definitivo quando hajam concluído com aproveitamento o curso do 1,º grau de especialização. —
+
+As despesas de transporte e alimentação dos concorrentes são da sua própria conta até o seu alistamento, o :
+
+Paços do Govêrno da República; 26 de Junho de 1931. — O Ministro da Marinha, Luiz António de Magalhãis Correia. -

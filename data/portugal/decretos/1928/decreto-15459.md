@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (4 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15459-1928-592328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15459-1928-592328
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/10700/11311134.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:39:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 266af9bfb932a4711767346b8d1ff4717dec85ca0f0070d71dbc71e26914a2d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:39:42Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15459
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10700/11311134.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10700/11311134.pdf)
+
+* Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do artigo 1.º do decreto n.º 15:331, do 9 de Abril do ano corrente, sob proposta dos Ministros de todas as Repartições:
+
+Frei por bem decretar, para valer como lei, o seguinte: Artigo 1.º & aprovado e pôsto em execução o regulamento para nomeações e substituições de professores, instrutores e demonstradores da Escola Naval, que vai anexo a êste decreto e baixa assinado pelo Ministro da Marinha.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presento decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 11 de Maio de 1928. .— António Oscar. DE Fragoso Carmona — José Vicente de Freitas — José da Silva Monteiro — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Aníbal de Mesquita Guimarães — António Maria de Bettencourt Rodrigues — José Bacelar Bebiano— Duarte Pacheco — Joaquim Nu-“nes Mexia.
+
+Regulamento para nomeações e substituições de professores, instrutores e demonstradores da Escola Naval.
+
+Condições de admissão
+
+Artigo 1.º O provimento dos lugares de professoros da Escola Naval será feito mediante concurso documental perante o conselho dos professores efectivos, constituído em júri nos termos do artigo 7.º, concurso em que só podem entrar primeiros tenentes com tirocínio para o pôsto imediato, capitães-tenentes e capitães de fragata.
+
+§ único. Só podem concorrer à 1.º e à 6.º cadeira oficiais do marinha ou engenheiros construtores navais ou engenheiros maquinistas; à 14.º cadeira oficiais da administração naval e à 15.º oficiais de marinha ou de administração naval.
+
+As restantes cadeiras só podem concorrer oficiais de marinha.
+
+Art. 2.º Será aberto concurso por provas públicas : a) Quando qualquer dos concorrentes admitidos o requerer, até a véspera da data marcada para reiúnião do conselho para escolha do candidato, data que deve ser do conhecimento prévio dos concorrentes ; .
+
+b) Quando o conselho julgar os documentos dos concorrentes insuficientes para se pronunciar na escolha.
+
+Art. 3.º Os candidatos ao concurso de professores deverão apresentar o respectivo requerimento instruído com a nota de assentamentos, podendo juntar todos os documentos que julguem conveniente apresentar e a nota ou exemplares dos livros ou dos trabalhos que tenham publicado.
+
+Formalidades prévias dos concursos
+
+Art. 4.º Quando se der alguma vaga de professor, o director primeiro comandante convocará o conselho de

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10602-1925-437243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10602-1925-437243
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05200/02790279.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ee21f6ff88a8525bd0e74249f8d052c7988ca402c2b8c217a780cea9e4cc6c59
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:59Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10602
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05200/02790279.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05200/02790279.pdf)
+
+Considerando que se torna necessário esclarecer certas dúvidas que se têm suscitado sôbre licenças e comissões de serviço público ;
+
+Usando da faculdade que me confere o n.º 3.º do arato tigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro do Trabalho, e tendo ouvido o Cunselho de Ministros, decretar 0 seguinte:
+
+Artigo 1.º As licenças concedidas ao pessoal dependente da Direcção Geral dos Hospitais Civis de Lisboa, quer pelo Ministro do Trabalho, quer pelo respectivo director geral, estão sujeitas ao pagamento dos competentes emolumentos e imposto de sêlo, sendo êste pago por . meio de estampilha, que será aposta no papel selado do requerimento, se a licença fôr concedida.
+
+§ 1.º São isentas do pagamento de emolumentos e imposto de sêlo as licenças disciplinares concedidas nos termos dos artigos 25.º e 27.º do regulamento disciplinar dos funcionários civis de 22 de Fevereiro de 1913.
+
+§ 2.º E da competência do director geral dos hospitais a concessão de licenças aos empregados de sua nomeação, qualquer que seja o prazo da duração, excepto quando elas tenham de ser gozadas fora do continento da República. .
+
+Artigo 2.º Os funcionários subordinados à Direcção Geral dos Hospitais Civis de Lisboa poderão deixar do exercer os seus cargos na referida Direcção Geral, de conformidade com as disposições do decreto-lei n.º 4:641, de 13 de Julho de 1918, respeitantes a situações, licenças e faltas, tornadas extensivas aos mesmos funcionários peio decreto n.º 10:414, de 27 de Dezembro de 1924, ou quando o Ministro do Trabalho, precedendo informação favorável do respectivo director geral, conceda autorização para o desempenho de comissões transitórias de serviço público, cujas nomeações hajam sido foitas por qualquer Ministério.
+
+Art. 3.º Fica revogado o decreto n.º 10:444, de 9 de Janeiro de 1925, e legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Fevereiro de 1925. — MAnvEL TEIXEIRA Gc-MES — José Domingues dos Santos — Pedro Augusto Pereira de Custro — Manuel Gregório Pestana Júnior — Helder Armando dos Santos Ribeiro — João de Barros — Plinio Octávio de Sant'Ana e Silva — Carlos Eugénio de Vasconcelos — António Joaquim de Sousa Júnior — João de Deus Ramos — Ezequiel de Campos.

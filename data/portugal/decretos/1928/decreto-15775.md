@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15775-1928-587590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15775-1928-587590
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/16800/15611562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:29:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d7c5d13244f18e1370e4d0981f9b7dbb6f9cf40ff7f9717995db62d7ed6a33f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:29:09Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16800/15611562.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16800/15611562.pdf)
+
+Reconhecendo-se a conveniência: de que o Instituto Central de Higiene, o Laboratório de Bacteriologia do Pôrto e os Laboratórios de Higiene do Pôrto e Coimbra voltem a estar anexados às Faculdades de Medicina das respectivas Universidades; e
+
+Atendendo a que dessa anexação resulta benefício pedagógico e mais prestimoso desempenho das respectivas atribuições oficiais, localizando nesses estabelecimentos, môrmente no Instituto Central de Higiene, como repre» sentoa a Faculdade de Medicina de Lisboa, o ensino da higiene, como centro de investigações e trabalhos scientíficos e como instrumento para as pesquisas que a saúdo | pública demanda; n
+
+Usando da faculdade que me confere o n.º 2.º de artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob .proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+. Artigo 1.º A contar de 1 do mês corrente ficam pertencendo ao Ministério da Instrução Pública, com as organizações por que actualmente se regem, o Instituto Central de Higiene, o Laboratório de Bacteriologia do Pórto e os Laboratórios de Higiene do Pôrto e de Coimbra, com o pessoal que. à data dêste diploma neles se encontra em exercício e com todas as suas instalações: e material, devendo para êsse efeito ser inscritas as cometentes dotações no orçamento do Ministério da Instrução Pública para o ano económico de 1928-1929.
+
+Art. 2.º O Instituto Central de Higiene ficará anexado à Faculdade de Medicina de Lisboa, e o Laboratório de Bacteriologia do Pórto e os de Higiene da mesma cidade e deCoimbra ficarão anexados. às respectivas Faculdades de Medicina. ,
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como pêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 25 de Julho de 1928. — AnTÓNIO Oscar DE Fragoso Carmona — José Vicente de Freitas — José da Silva Monteiro — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães— António Maria de Bettencourt Rodrigues — José Dias de Araújo Correia— José Bacelar Bebiano—Duarte Pacheco — Joaquim Mendes do Amarál.
+
+GESSO DEDO a

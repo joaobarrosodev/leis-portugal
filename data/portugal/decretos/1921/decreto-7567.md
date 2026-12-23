@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7567-1921-510847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7567-1921-510847
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/12900/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 34c5ba22524cc2e078bbf660e2c0c24e69df1d1a66ec42a5ccfe8426d948f506
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:55Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7567
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/12900/09010901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/12900/09010901.pdf)
+
+A fim de dar o conveniente cumprimento, em harmonia com a organização actual do Ministério da Marinha, ao artigo 236.º do deereto com fôrça de lei de 25 de Maio de 1911, alterado pela lei n.º 66, de 17 de Julho de 1913, que criou o Conselho Superior de Defesa Nacional: hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, e sob proposta do Ministro da Marinha, decretar o seguinte :
+
+Artigo 1.º O Conselho Superiur da Armada terá a seguinte composição :
+
+Vice-presidente: o Ministro da Marinha.”
+
+Vogais:
+
+Major general da armada, relator geral.
+
+Chefe do estado maior do exército.
+
+- Chefe do estado maior naval.
+
+. Comandante da base naval de Lisbóa.
+
+Oficiais generais ou comodoros comandantes de fórças navais na metrópole.
+
+Oficial do estado maior naval, mais graduado e antigo, que servirá de secretário.
+
+Art. 2.º As atribuições do Conselho Superior da Armada são somente as que lhe pertencem como órgão integrante do Conselho Superior de Defesa Nacional determinadas na sua lei orgânica.
+
+Art. 3.º Ficam revogadas todas as determinações relativas ao Conselho Superior da Armada como órgão independente do Conselho Superior de Defesa Nacional, e designadamente os decretos n.º 1:411, de 17 de Março de 1915, e n.º 1:722, de 8 de Julho do mesmo ano.
+
+O Ministro da Marinha assim o tenha entendido e faça execntar. Paços do Govêrno da República, 25 de Junho do 1921. — António Josk DE ALMEIDA — Ricardo Pais omes.

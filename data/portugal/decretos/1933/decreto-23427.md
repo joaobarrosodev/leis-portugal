@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23427-1933-325906
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23427-1933-325906
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/29800/22292229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba63b8d3f593e778e8578317ecd1b5ec17ccc6a64d909f5a1876eda4ddbbb66c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:00Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23427
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29800/22292229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29800/22292229.pdf)
+
+Não tendo, por lapso, transitado para as isenções anexas à tabela geral do imposto de sêlo, aprovada pelo decreto-lei n.º 21:916, de 28 de Novembro de 1932, o disposto no artigo 4.º do decreto-lei n.º 17:224, de 14 de Agosto de 1929;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo único. Ao capítulo «Outras isenções» anexo à tabela geral do imposto do sêlo, aprovada pelo decreto-lei n.º 21:916, de 28 de Novembro de 1932, é adicionado o seguinte:
+
+XLV — Os despachos dos objectos importados pelos embaixadores, ministros plenipotenciários ou residentes e encarregadoskde?negóciosfacreditados junto do Govêrno da República e isentos de direitos, nos termos do n.º 1.º do artigo 62.º dos preliminares das pautas, e bem assim os títulos de propriedade que nas alfândegas hajam de ser conferidos e autenticados nos termos da legislação vigente, para servirem de base aos aludidos despachos e quaisquer pedidos ou declarações que aos mesmos respeitem.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Dezembro de 1933. — António Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar.

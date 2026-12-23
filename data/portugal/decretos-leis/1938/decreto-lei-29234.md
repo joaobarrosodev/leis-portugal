@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29234-1938-349972
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29234-1938-349972
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28400/16131614.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:01:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cda5f3eee9f1a5cc4c759d6f367188c37527bb74f1cac097742ec60d3e9fc5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,64 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:01:51Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29234
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28400/16131614.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28400/16131614.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os quadros do pessoal das delegações, dos serviços de acção social, dos serviços administrativos do Instituto Nacional do Trabalho e Previdência e dos tribunais do trabalho, a que se refere o decreto-lei n.º 23:053, de 23 de Setembro de 1933, são aumentados com os seguintes lugares: |
+
+Delegações do Instituto Nacional do Trabalho e Previdência
+
+3 subdelegados.
+
+4. escriturários de 1.º classe.
+
+1 escriturário de 2.º classe.
+
+Serviços de acção social
+
+1 assistente.
+
+“Secretaria chefe de secção.
+
+primeiro oficial.
+
+segundo oficial.
+
+escriturários de 1.º classe.
+
+escriturários de 2.º classe.
+
+Tribunais do trabalho
+
+5 ajudantes de chefes de secretaria.
+
+1 servente.
+
+S§ único. O ajudante de chefe de secretaria a colocar no Funchal será pago pela Junta Geral do distrito do Funchal.
+
+Art. 2º A Secção do Trabalho e Corporações do Instituto Nacional do Trabalho e Previdência é desdobrada em duas secções, com as designações de Secção do Trabalho e Secção da Organização Corporativa.
+
+Art. 3.º Os lugares de escriturários e de servente serão providos por contrato e por períodos renováveis de um ano. :
+
+Art. 4.º Éste decreto entra em vigor em 1 de Janeiro de 1939.
+
+Publique-se e cunypra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 de Dezembro de 1938. — ANTÓNIO ÓscAR DE FraAGOSO CaRMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

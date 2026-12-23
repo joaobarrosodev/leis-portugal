@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16388-1957-280714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16388-1957-280714
+  content_url: https://files.diariodarepublica.pt/1s/1957/08/18600/08190819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 013c2c1077971c9b6b7c689c4a5ffde0b633d215faea44024097444921474ade
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:33Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16388
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/08/18600/08190819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/08/18600/08190819.pdf)
+
+Manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, de acordo e para os efeitos do disposto no & 2.º do artigo 21.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945, alterar pela seguinte forma o mapa 1 anexo ao mesmo diploma:
+
+MAPA I
+
+Quadro e vencimentos do pessoal da Direcção-Geral de Saúde
+
+Vencimentos Niimero segundo do Categorias o artigo 13.º funcio- do nários Decreto-Lei n.º 26 118 a) Pessoal maior:
+
+1) Pessoal técnico:
+
+i Director-geral. . . . cc sa B 4 Inspectores superiores de saúde e higiene G 4 Directores dos serviços técnicos. . ....l|l(a)D 1 Engenheiro sanitário ......co.. F 1 Inspector do exercicio farmacêutico . (D) 3 1 Inspector de águas minerais .. (5) 3 4 Adjuntos . ...c cc J
+
+2) Pessoal de secretaria:
+
+1 | Chefe de repartição .. cc coco. F 3 Chefes de secção. . . cc... cccc o. J 4 Primeiros-oficiais L 8 Segundos-oficiais . N 12 | Terceiros-oficiais . ... Q 12 Escriturários de 1.º classe Ss 12 Escriturários de 2.º classe Ú 10 | Dactilógrafos . . .. Ú b) Pessoal menor:
+
+1 Contínuo de 1.º classe . +... cc... V 2 Contínuos de 2.º classe . RPA X 2 Ausziliares de limpeza .....ccc.. A E Máximo a abonar, nos termos do § 2.º do artigo 21.º de Decreto-Lei n.º 35 108. b) As gratificações a que os iuspectores têm direito são as fixadas na tabela anexa ao Decreto-Lei n.º 26 116, de 23 de Novembro de 1935, o encontram-se sujeitas no regimo estabelecido nos $$ 1.º e 2.º do artigo 8.º deste decreto.
+
+Ministérios do Interior e das Finanças, 20 de Agosto de 1957. —O Ministro do Interior, Joaguim Trigo de Negreiros. — O Ministro das Finanças, António Manuel Pinto Barbosa.

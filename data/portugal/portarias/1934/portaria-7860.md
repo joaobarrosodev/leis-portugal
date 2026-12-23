@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7860-1934-468005
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7860-1934-468005
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/17000/13581358.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:47:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05281202d0067504f95ae0c18d37fa1c7f6fca0d90f9851466b247c7b78dfb2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:47:09Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17000/13581358.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17000/13581358.pdf)
+
+Tendo-se suscitado dúvidas sôbre a entidade-a quem, nos julgados municipais, competem as funções de contador e tesoureiro do juízo, e ainda sôbre a remuneração que cabe aos funcionários dos mesmos julgados nos processos em que o regime de emolumentos por cada acto foi substituído pelo das percentagens sôbre o valor das causas, visto que nos juízos de direito — cujas regras sôbre taxação, contageni e distribuição de emolumentos são seguidas nos julgados municipais — a parte que daquelas percentagens cabia aos magistrados e a alguns oficiais de justiça passou a constituir receita dos cofres dos magistrados e das secretarias judiciais;
+
+Considerando que, preceituando o § único do artigo 676.º do Estatuto Judiciário que nos julgados municipais e de paz todos os serviços de secretaria serão chefiados pelo respectivo escrivão, é êste o chefe de secretaria e, consequentemente, é a êle que, nos termos do artigo 2.º do decreto n.º 24:090 e artigo 677.º do Estatuto Judiciário, competem as funções de distribuidor, contador e tesoureiro do juízo, anteriormente da competência dos respectivos subdelegados:
+
+Manda o Govêrno da República Portuguesa, pelo, Ministro da Justiça, esclarecer que, nos julgados municipais, as funções de distribuidor, contador e tesoureiro competem aos respectivos escrivãis, e que das percentagens a que se referem os artigos 22.º e 23.º da tabela dos emolumentos judiciais, respeitantes aos processos dos mesmos julgados, cabem: ao Estado, 20 por cento; ao juiz, 12 por cento; ao subdelegado, 4 por cento; ao escrivão, 34 por cento; ao oficial, 8 por cento; ao cofre dó juízo, 8 por cento; ao cofre dos magistrados, 6 por cento; ao cofre dos oficiais de justiça, 8 por cento. Nos processos que, tendo início nos julgados municipais, tenham de continuar nas comarcas, pertencerão àqueles as partes de percentagens lá cobradas como preparos e aos juízos de direito o res: tante de toda a percentagem legal.
+
+Ministério da Justiça, 21 de Julho de 1934. — O Ministro da Justiça, Manuel Rodrigues Júnior.
+
+DOS KIDD DIDDO e 39

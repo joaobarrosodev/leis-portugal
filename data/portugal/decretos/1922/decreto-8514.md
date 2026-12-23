@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8514-1922-207442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8514-1922-207442
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e01418c6008f20df30527152081d52e58e537ce4098771eb9e74e6f80a3b4229
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:25Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8514
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24800/14121412.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 5.º do artigo 25.º da 3.º das cartas do lei de 9 de Setembro de 1908:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: ,
+
+São transferidas das verbas de 1.200$ e de 1.500$, inscritas no capitulo 1h.º, artigo 62.º, do orçamento do Ministório das Finanças aprovado para o ano económico de 1922-1923, respectivamonto para «l analista» e «2 ajudantes de analista a 7508. as quantias de 3608 e 2405, na totulidado de 6008, que constituirá a dotação da rubrica «Para gratificação ao analista e ajudantes de analista da Direcção Geral das Alfândegas, quando se dêem as circunstâncias indicadas nas observações 6.º e 7.º da tabela 1.º anexa ao decreto n.º +:560, de 8 de Julho de 1918», do artigo 69.º do citado capítulo do aludido orxçamento. .
+
+O Presidente do Ministério o. Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Novembro de 1922. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Vitorino Má-ximo de Carvalho Guimarães — Antônio Xavier Correia Barreto — Vitor Lugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco | Borges — Ernesto Júlio Navarro. *

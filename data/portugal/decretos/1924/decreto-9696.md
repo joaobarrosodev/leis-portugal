@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9696-1924-544084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9696-1924-544084
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11100/06770677.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d36af519ea8b60ddd9bebc8022c84816661eb82ab1973483cf2cd0ccfae323c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:48Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9696
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11100/06770677.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11100/06770677.pdf)
+
+Não se tendo realizado, por falta de comparência de eleitores, as eleições das Juntas de Freguesia de Santa Maria e S. Salvador, da vila e concelho de Odemira: hei por bem, usando da faculdade que me confere o D.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, designar o dia 6 de Julho próximo para a realização das mencionadas eleições.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços dv Govêrno da República, 20 de Maio de 1924. —ManurL TeixeIRA GOMES — Alfredo Ernesto de Sá Cardoso.
+
+Considerando que o exercício de lotarias por meio de tômbolas automáticas é congéneres, autorizado por despachos ministeriais de 13 de Junho de 1915 e 24 de Novembro de 1917, tem sido desvirtuado, afastando-se a maior parte dos que a êle se dedicam dos fins humahitários que justificaram as referidas autorizações ;
+
+Considerando que tal exercício mais tem servido para ludibriar o público e para desmoralizar a javentude do que para auxiliar as instituições de assistência, à sombra das quais e com insignificante lucro para estas se tem praticado uma série de abusos que necessário se torna reprimir ;
+
+Considerando que tal qual como essas lotarias estão sondo exercidas delas resultam apenas avultados lucros para os estabelecimentos onde se efectuam e principalmente para os directos exploradores, o que é imoral permitir-se em nome da assistência pública, que até agora tem recebido com tal pretexto uma irrisória percentagem; ,
+
+Considerando que as lotarias exercidas pelo sistema de tômbolas e congéneres servem de incentivo ao crime de furto doméstico por parte de menores, que são os melhores contribuintes de semelhantes máquinas ;
+
+Considerando finalmente que o artigo 272.º do Código Penal não permite êste exercício de lotarias pela forma como se encontra estabelecido:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a respeito de tômbolas, quermesses, rifas, e em geral em todas as operações a que se refere o § 1.º do artigo 270.º do Código Penal, se observe o seguinte:
+
+1.º Cessam todas as autorizações concedidas até esta data para o estabelecimento de todas e quaisquer operações acima referidas, com escepção apenas das lotarias autorizadas por lei especial, e nenhuma autorização de carácter definitivo poderá ser concedida de faturo que não seja nas condições dos números seguintes.
+
+2.º Por ocasião das feiras, arraiais, quermesses e quasiquer outras festividades ou divertimentos, podem os governadores civis respectivos, como delegados do Govêrno, conceder autorização para o estabelecimento de operações consideradas lotarias, mas somente quando requeridas para auxiliar instituições ou fins de beneficência, e só para a venda de objectos móveis.
+
+3.º As operações consideradas lotarias só poderão ser exploradas directamente pelas instituições de beneficência ou por outrem com os mesmos fins, revertendo sempre e integralmente o produto bruto para os mesmos tins ou instituições e observando-se as prescrições seguintes:
+
+a) Será apresentada ao magistrado superior do distrito, ou ao seu delegado nos concelhos, a lista dos prémios e a designação do valor aproximado de cada um deles, valor por que à requerente concessionária respon-

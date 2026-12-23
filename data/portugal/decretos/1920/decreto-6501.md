@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6501-1920-630024
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6501-1920-630024
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/06700/05460546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:26:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fe5883418457e536b46e5795fa332e29104dc5e849d1efea743e9bcccf8ee8af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:26:48Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6501
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06700/05460546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06700/05460546.pdf)
+
+Sob proposta do Ministro das Finanças, com fandamento no n.º 6.º do artigo 34.º da 3.º das cartas de lei de 9 de Setembro de 1908 e de harmonia com o § único do artigo 4.º da lei de 29 de Abril de 19137 hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+º É aberto no Ministério das Financas e a seu favor um * crédito especial da quantia de 50.000$, destinado a reforçar a verba de 35.000$, inscrita no capítulo 6.º, artigo 28.º, da proposta orçamental para o ano econômico de 1919-1920.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro do 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea q) do n.º 2.º do artigo 13.º do regimento do mesmo Consolho, de 17 do Agosto de 1915.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Ropública, 1 de Abril de 1920. — ANTÓNIO Josg DE ALMEIDA — António Maria Baptista — José Ramos Preto — Francisco Pina Esteves Lopes — João Estêvão Águas — Joaquim Pedro Vieira Júdice Bioker— Xavier da Silva — Anibal Lúcio de Azevedo — Fernando Puis Teles de Utra Machado — Vasco Borges — Bartolomeu de Sousa Severino — João Luis icardo.
+
+DESSAS STD T
+
+NUNISTÉRIO DA MARINHA

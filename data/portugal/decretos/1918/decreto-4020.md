@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4020-1918-403773
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4020-1918-403773
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06500/03260326.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8665a2ae49873bd87d3e06ab8c864b04e3781d3a68f0309cb5399735be5965b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:50Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03260326.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03260326.pdf)
+
+Preceituando o artigo 3.º da lei de 21 de Maio de 1912 que nas tabelas de despesa dos Ministérios em que estejam servindo oficiais do exército e da armada, requisitados para serviços dêsses Ministérios, se inclua à verba necessária para ocorrer ao dumento da despesa, sob a rubrica «Diferença de vencimentos extraordinários» ;
+
+Sendo necessário promover o pagamento do complemento de vencimentos de dois astrônomos de 1.º classe do Observatório. Astronômico de Lisboa, coronéis de engenharia ; ,
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e promulgo, para valer como lei, o seguinte: ]
+
+Artigo único. E inserita no capítulo 5.º, artigo 39.º, do orçamento do Ministério da Instrução Pública — Pessoal do quadro do Observatório Astronómico de Lisboa — sob a epigrafe «Diferença de vencimentos extraordiná-rios, lei de 21 de Maio de 1912», a verba de 602813, reduzindo-se em concorrente quantia a dotação de 1.200$ com aplicação aos vencimentos de dois ajudantes cujos lugares se encontram por prover.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente deereto com força de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 28 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Muia— Manuel José Pinto Osório — Jodo Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

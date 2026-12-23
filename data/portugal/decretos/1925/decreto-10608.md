@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10608-1925-437257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10608-1925-437257
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05400/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 335a11d60512806a6d63474339b8a6362efcede411cdcb3a42072b8894517940
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:06Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10608
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05400/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05400/02860286.pdf)
+
+Com fundamento no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, sob proposta do Ministro da Guerra, e tendo ouvido o Conselho de Ministros: hei por bem decretar que, dentro do capítulo 1.º da proposta orçamental da despesa ordinária do Ministério da Guerra para o ano económico de 1924-1925, seja transferida do artigo 18.º e da epígrafe «Escolas de Repetição» para o artigo 23.º «Ajudas de custo e bagageiras» a quantia de 450.000. ' ste decreto será registado na Direcção Geral da Contabilidade Pública e-publicado em seguida no Diário do Govêrno.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repú-« bliea, 11 de Março de 1925.— MANUEL TEIXEIRA Qo-. MES — Vitorino Máximo de Carvalho Guimarães — Vitorino Tenriques Godinho — Adolfo Augusto de Oliveira Coutinho — Ernesto Maria Vieira da Rocha— Fernando Augusto Pereira da Stlva— Joaquim Pedro Martins — Frederico António Ferreira de Simas — Henrique Monteiro Correia da Silva— Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia-— Francisco Coelho do Amaral Reis. :

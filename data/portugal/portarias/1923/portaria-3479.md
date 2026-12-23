@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3479-1923-338977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3479-1923-338977
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/04000/02420242.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:06:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d123fe976ca7f398f65e71b45574babbd18b706a91d007f1ba885a34056d1c9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:06:12Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/04000/02420242.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/04000/02420242.pdf)
+
+Tendo a Junta da Freguesia de Santa Catarína, do concelho de Caldas da Rainha, requerido, em 23 do corrente, autorização para aplicar na restauração de pontes e caminhos bem como noutros melhoramentos locais a verba de 6005 que lhe foi concedida pela portaria n.º 2:420, de 3 de Setembro de 1920, porquanto presentemente se torna desnecessária para auxiliar a construção do cemitério da sede da mesma freguesia, à que se destinava, visto já estarem concluídas as respectivas obras quando a Junta recebeu do anterior presidente a mencionada importância: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder a aludida autorização... À
+
+Paços do Govêrno da República, 27 de Fevereiro de 1923.— O Ministro do Trabalho, Alberto da Cunha Rocha Saraiva. '

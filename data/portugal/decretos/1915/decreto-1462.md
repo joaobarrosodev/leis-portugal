@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1462-1915-285727
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1462-1915-285727
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/06300/02870287.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4fbd85f28bf67b45da2bd2a3a27066234265c17ef40ef078a4a7ad7e9565d39a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:38Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1462
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02870287.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06300/02870287.pdf)
+
+Tendo-se reconhecido à necessidade de regular algumas das situações em que podem encontrar-se os empregados aduaneiros não previstas nas disposições do decreto n.º 1, de 27 de Maio de 1911: hei por bem, sob proposta do Ministro das Finanças, de conformidade com o parecer do Conselho da Direcção Creral das Alfândegas e usando da faculdade conferida ao Govêrno pelo § único do artigo 2.º do citado decreto decretar o seguinte:
+
+Artigo 1.º Não se consideram faltas as ausôncias ao serviço por motivo de exercício das funções de Ministro.
+
+§ único. Fica assim ampliado o disposto no § único do artigo 112.º do decreto n.º 1, de 27 de Maio do 1911.
+
+Art. 2.º Fica exceptuada da disposição a que alude o n.º 4.º do artigo 175.º do já mencionado decreto à ausência ao serviço aduaneiro motivada pelo exercício do lugar de chefe do Gabinete ou de secretário particular de qualquer Ministro.
+
+Art. 3.º E permitido ao empregado aduaneiro que exercer as funçãõos indicadas no artigo antecedente acumular essas funcies com as do serviço cfeetivo na Direcção Ceral das Alfândegas ou na Alfândega do Lisboa, embora pertença ao quadro doutra alfândoga.
+
+§ único. Quando so não dê a acumulação prevista neste artigo, o empregado aduaneiro será considerado, nas alfindegas, em falta justificada durante o tempo em quedesempenhar o Jugar de chefe de Ctabinete on de Secretirio particular do Ministro e nenhum voncimento porcoberá pelo quadro a que pertença.
+
+Art. d.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido o faça executar. Dado nos Paços do Govêrno da República, em 27, e publicado em 30 de Março do 1915. — Manuel de Arriaga — José Jerónimo Rodrigues Monteiro.

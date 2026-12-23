@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1396-1915-285536
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1396-1915-285536
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04900/02390239.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 184fb46695fe6bf6dd1db8d2fc79e99f708df0321ebac32b2e61691195500f26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:57Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04900/02390239.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04900/02390239.pdf)
+
+Atendendo ao que me representaram os Ministros das Pinanças c do Fomento;
+
+Usando da faculdade quo me 6 conferida pela lei de 8 do Agosto de 1914 ce tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar que o secretário goral do Ministério das Finanças e director geral da Fazenda Pública, o o. director geral da Agricultura, que nesse sentido ropresentaram aos seus respectivos Ministros, deixem de fazer parto da comissão de subsistências, a quo se refere o artigo 1.º do decreto n.º 1:329, de 12 de Fevereiro último, sendo substituídos na refurida comissão pelo director geral da Contabilidade Pública e pelo presidente da Associação Comercial dos Lojistas de Lisboa.
+
+O Presidente do Ministério e Ministro da Guerra c os Ministros das demais Repartições assim 0 tenham entontido o façam executar. Dado nos Paços do Goyêrno da República, em 9, 0 publicado em 12 de Março de 1915. — Mamnnel de Arriaga — Joaquim Pereira Pimenta de Custro— Pedro (iomes Teixeira — Guilherme Alves Moreiru— José Jerônimo Rodrigues Monteiro — José Jowpein Nuvier de Brito— José Numes da Ponte — Teófilo José da Trindude — Manuel Coulurt de Medeiros.

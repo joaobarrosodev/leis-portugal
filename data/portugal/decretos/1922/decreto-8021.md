@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8021-1922-570078
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8021-1922-570078
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/02700/01170117.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5174a787ac5de6da3564618885c059991ca4462372e82834fec0cc73b68395f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:50Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8021
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02700/01170117.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02700/01170117.pdf)
+
+Sob proposta do Ministro das Finanças, com-fundamento no n.º 5.º do artigo 25.º da 3.º das tartas de lei. de 9 de Setembro de-1908:
+
+- Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: |
+
+1y transferida da verba do 625.367$14, inscrita para “Empregados aposentados e reformados» no capítulo. 18.º, artigo 85.º da proposta orçamental do Ministério das Finanças para o actual ano económico, a quantia de 10.000$ para o artigo 85.A do referido capítulo para refôrço da verba de 15.000$ descrita sob a rubrica de «Para pagamento dos soldos dos funcionários que, nos termos da lei n.º 1:141, de 7 de Abril de 1921, forem promovidos a capitães». . “O Presidente do Ministério e Ministro do Interior ec os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 4 de Fevereiro do 1922. -- ANTÓNIO JOSÉ DE ALMEIDA — Francico Pinto da Cunha Leul — Antônio Abranches Ferrão — Vitorino Máximo de Carvalho Guimardes — Fernando Augusto Freiria— João Manuel de Carvalho — Júlio Dantas — Nuno Simões — Francisco da - Cunha Rêgo Chaves — Alberto da Cunha Rocha Saraiva — Augusto Joaquim Alves dos Santos — Mariano Mar-

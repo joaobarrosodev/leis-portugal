@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2482-1920-393457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2482-1920-393457
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/21700/14581458.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:58:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2436c4639a0cf2dd700749537b00b596855c73280f81c32f1b78f1158e296f7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:58:53Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2482
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21700/14581458.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21700/14581458.pdf)
+
+Considerando que o decreto de 12 de Junho do corrento ano, que reorganizou o ensino secundário, substituíu o exame de instrução primária, 2.º grau, pelo exame de admissão aos liceus, o qual serve únicamente de habilitação à matrícula no respectivo licou ;
+
+Atendendo a que o programa do curso de'habilitação para segundo sargento contêm matéria mais desenvol-. vida do que o actual programa dos exames de admissão aos liceus: |
+
+Manda o Govêrno da R-pública Portuguesa, pelo Ministro da Guerra:
+
+Que a condição 6) do artigo 10.º do regulamento para a promoção aos postos inferioros do exército, aprovado por portaria de 1 de Março de 1913, passe a ter a seguinte redacção:
+
+b) Terem sido classificados no grupo 4 no exame a que se refere o artigo 391.º do decreto de 25 de Maio de "1911, por terem exame de instrução primária, 2.º grau, ou terem obtido aprovação no curso de habilitação para segundo sargento das aulas regimentais.
+
+Paços do Govêrno da Repúrlica, 27 de Outubro de 1920. — O Ministro da Guerra, Helder Armando dos Santos Ribeiro.

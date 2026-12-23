@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4181-1918-403081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4181-1918-403081
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09300/05660566.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5efc0925bc25212ddf6515ae4e095d6e35f7baf215ab8d6cd546a25245a35da7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:32Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09300/05660566.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09300/05660566.pdf)
+
+Teérido: encarecido bastante os géneros de primeira ne: cessidade, e bem assim todos os produtos farmacêutis cos: e
+
+Hei por bem, sob proposta do Ministro do Interior, decretar que as taxas dos doentes pensionistas admitidos nos: Hospitais da Universidade de Coimbra sejam fisadas, durante o estado de guerra, pela seguinte forma:
+
+Pensionistas de 1.º, 2.º é 3.º classe, respectivamente, 2850, 28 e 450 diários, mantendo-se no restante o estatuído pelas disposições legais existentes e referentes ao assunto: -.
+
+Aquelas taxas serão aplicadas a partir do dia ime, diato aó da publicação no Diário do Govêrno deste decreto, para.ós doentes que desde 6sse dia sejam admitidos nos citados hospitais, e só três meses depois para os que se acharem já internados. .
+
+Ficam revogadas .as disposições em contrário:
+
+"Paços dó Govêrno da República, 27 de Abril de 1918. — Sidónio Pais — Henrique Forbes de Bessa.
+
+COS CCD LHTEOSDSS GO GDSSSDSDSS SDS S

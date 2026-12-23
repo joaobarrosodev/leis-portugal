@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31160-1941-416626
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31160-1941-416626
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/05300/02390240.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:32:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d741c147fe0434d75ab9f3ae34cceb11a84a0e6d30d4762ba229e26ed72de48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:32:56Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31160
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/05300/02390240.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/05300/02390240.pdf)
+
+Atendendo a que o abono fixado para os auxiliares das tesourarias da Fazenda Pública permite o seu recrutamento entre indivíduos com a necessária competência e que sirvam efectivamente nas tesourarias como so faz com os propostos, quando recebem retribuíção igual ou superior a 2508 mensais;
+
+Atendendo a que por esta razão, sem quebra do princípio da liberdade de nomeação que a natureza especial do serviço justifica, se devem condicionar e titular estas nomeações com intervenção da Direcção Geral da Fazenda Pública, que assegurará a realização das condi-ções fundamentais do preenchimento dêstes empregos:
+
+Atendendo à que, como resulta necessàriamente dos diplomas já publicados, a atribuíção, aos tesoureiros que servem em tesourarias de maior movimento, de verba para auxiliar obedeceu à preocupação de lhes facultar os meios de cumprirem bem e os serviços serem executados sem perda de tempo para os contribuintes; = Atendendo ainda — de harmonia com o princípio de que em cada tesouraria só deve haver o pessoal estritaquando se verifique que o pode ser sem inconveniente:
+
+Nestes termos:
+
+Usando da facnldade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal auxiliar das tesourarias da Fazenda Pública será nomeado e exonerado livremente pelos respectivos tesoureiros, por meio de alvará, instruído com o documento comprovativo das habilitações literárias e as declarações a que se referem o artigo 3.º da lei n.º 1:901, de 21 de Maio de 1935, e o artigo 1.º do decreto lei n.º 27:003, de 14 de Setembro de 1936.
+
+8 1.º No prazo de trinta dias a contar da data dêste diploma serão passados os alvarás respeitantes aos actuais auxiliares que continuem ao serviço, independentemente de habilitações literárias, desde que os tesoureiros declarem nos alvarás, sob compromisso de honra, que êles são competentes e têm exercido efectivamente o emprêgo há mais de seis meses,
+
+§ 2.º De futuro as nomeações dos auxiliares só recai. rão em indivíduos que tenham, pelo menos, o exame de instrução primária ou de admissão aos liceus.
+
+§ 3.º Os auxiliares podem gozar anualmente licença graciosa do quinze dias, por despacho do respectivo tesoureiro da Fazenda Pública. /
+
+Art. 2.º O número e vencimento dos auxiliares em cada tesouraria é o que resulta do disposto nos 88 1.º e 2.º e suas alíneas do artigo 52.º do decreto-lei n.º 292:798, de 24 de Junho de 1933, correspondendo cada verba indicada nestas disposições à uma unidade. À
+
+§ 1.º Nas tesourarias com direito a mais de um auxiliar, e euja verba para remuneração corresponda a vencimentos de propostos de classe diferente, a remuneração mais elevada caberá ao mais competente, sob proposta do tesoureiro, por despacho do director de finanças, e não havendo esta razão de. preferência será distribuída com igualdade.
+
+§ 2.º Continuam sem direito a pessoal auxiliar às tesourarias de 3.º classe.
+
+Art. 3.º Os auxiliares a que se refere o & 1.º do artigo 1.º que venhum à ser exonerados, salvo por falta de competência ou de honostidade, e bem assim os que, sem ser por qualquer dêstes motivos, forem dispensados do serviço por excederem o limite fixado no arti£o 2.º, poderão ser roadmitidos na mesma ou em qualquer outra tesouraria, ainda que não possuam as habilitações exigidas no § 2.º do artigo 1.º
+
+Art. 4.º Os alvarás de nomeação dos auxiliares produzem efeitos imediatos, sem prejuízo da confirmação da Direcção Geral da Fazenda Pública, e não estão sujeitos a visto do Tribunal de Contas.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

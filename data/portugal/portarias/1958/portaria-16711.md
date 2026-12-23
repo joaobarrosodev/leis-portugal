@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16711-1958-353900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16711-1958-353900
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/11000/03550355.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4a2f301481f34f65c91f5561f2c90d21a73b7dbdae90bf61648ea52bce96f95
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:10Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16711
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/11000/03550355.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/11000/03550355.pdf)
+
+Considerando que o número de contratorpedeiros e fragatas existentes aconselha, para a sua melhor utilização, não só quanto ao ponto de vista operacional como também sob os aspectos administrativo e logístico, o seu agrupamento numa flotilha com comando e conselho administrativo próprios:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, o seguinte:
+
+1.º Que, com os contratorpedeiros e fragatas oportuuamente designados, seja constituída a flotilha de escoltas oceânicos.
+
+2.º Que o comando da flotilha seja exercido por um capitão-de-mar-e-guerra.
+
+3.º Que o cargo de chefe de estado-maior da fotilha seja exercido por um capitão-de-fragata.
+
+4.º Que na fotilha os serviços de máquinas e de abastecimentos sejam chefiados, respectivamente, por um capitão-tenente engenheiro maquinista ou maquinista naval e por um capitão-tenente de administração naval e que os restantes serviços sejam chefiados, em acumulação, pelos oficiais mais graduados ou antigos que chefiam esses serviços nos navios da flotilha.
+
+5.º Que na flotilha seja constituído um conselho administrativo, tendo como presidente o comandante da flotilha, como vogais o oficial de marinha que se lhe seguir em antiguidade e o chefe do serviço de abastecimentos da flotilha e como secretário-tesoureiro um oficial do mesmo serviço de abastecimentos.
+
+6.º Que o actual conselho administrativo do agrupamento de contratorpedeiros e os das fragatas sejam extintos em 1 de Julho de 1958, devendo até essa data encerrar as. suas contas de caixa e proceder às transferências de responsabilidades em conformidade com as disposições em vigor.
+
+Ministério da Marinha, 23 de Maio de 1958. — O Ministro da Marinha, interino, Raul Jorge Rodrigues Ventura.

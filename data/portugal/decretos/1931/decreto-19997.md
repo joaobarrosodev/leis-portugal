@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19997-1931-530426
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19997-1931-530426
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:16:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e21252cb4722f360c980581e9bc072151ce2bf50d8fb2fc320738a1c0241f7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:16:48Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19997
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15200/13871387.pdf)
+
+Considerando que pelas disposições do decreto n.º 18:040, de 18 de Outubro de 1930, não foram salvaguardados intorêsses criados ;
+
+Considerando que é excessiva a exigência de quatrocontos o cinqiienta dias de embarque aos praticantos e ajudantes de comissários que à data da publicação do decroto acima referido já se tinham dedicado a essa carreira; :
+
+Usando da faculdade que mo confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novelabio de 1926, por fórçã do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril 'do 1928, sob proposta dos Mi. nistros de todas as Repartições: |
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Sorão passadas cartas de comissários do 3.º classô ays inscritos marítimos que à data da publi. cação do decreto n.º 18:940, de 18 de Ouinbro de 1930, já so tivessem matriculado como praticantes de comissários, logo que. provem ter naquela qualidade e em viagens consecutivas duzentos e quarenta dias do embarque em vapores portugueses do passageiros, fora do pôrto do armamento, e um ano de serviço desdo à data da primeira matrícula, com bom comportamento e aproveitamento.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Dotormina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força do loi pertencer o cumpram e façam cumprir e guardar tam intoiramento como nôlo so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goyêrno da tepública, em 3 de Julho de 1931. — Axróxio Óscar pk Fragoso Carmoxa — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luiz António de Mugalhis Correia — Fernando Augusto Branco -— João Antunes Quimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Ilemvique Linhares de Lima.
+
+EESDEDSS SLIM DOIDO SCCO eis

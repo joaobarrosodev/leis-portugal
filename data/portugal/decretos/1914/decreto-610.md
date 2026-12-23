@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/610-1914-479432
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/610-1914-479432
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/10700/04110411.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:22:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8182738ee8dc5e3dfff73082079fd795b7f7ece064e9a0f2b59e8a0c65c78c46
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:22:10Z'
+  checked_at: '2026-12-23T14:46:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 610
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/10700/04110411.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/10700/04110411.pdf)
+
+Tendo sido anulado o acto eleitoral na assemblea do Almoster, concelho de Alvaiázere, para eleição da respectiva câmara municipal e do procurador à junta geral do distrito de Leiria, o, qual foi mandado repetir no dia 1 de Março último, por decreto de 26 de Fevereiro: hei por bem, sob proposta do Ministro do Interior, e no Uso da faculdade que mc confere o n.º 3.º do artigo 47.º, da Constituição Política da República Portuguesa, marcar nova úpoca para repetição daquele acto eleitoral na alidida assemblea de Almoster, para o qual é fisado o dia 26 de Julho próximo.
+
+O Presidentc do Ministério e Ministro do Interior, assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, c publicado em 30 de Junho de 1914.== Manuel de Arriaga== Bernardino Machado.

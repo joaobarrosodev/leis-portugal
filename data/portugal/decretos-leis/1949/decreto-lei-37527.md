@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37527-1949-264494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37527-1949-264494
+  content_url: https://files.diariodarepublica.pt/1s/1949/08/18200/05860586.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e42aca2443a84627c96e3b60077b7673617aee40159b74d3f972ff31d8207823
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:34Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37527
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/18200/05860586.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/18200/05860586.pdf)
+
+Reconhecendo-se que o desenvolvimento e a importância das instalações de marinha no Alfeite aconselham, como medida de segurança militar proposta pelo Ministério da Marinha, a alteração dos limites da zona de protecção das mesmas instalações, fixada pelo Decreto-Lei n.º 33:742, de 28 de Junho de 1944;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A zona de protecção do conjunto das instalações de marinha do Alfeite, definida no artigo 2.º do Decreto-Lei n.º 33:742, de 28 de Junho de 1944, é aumentada com os terrenos das propriedades do Estado no Alfeite, delimitados a norte pela linha da baixa-mar da margem do rio que corre desde o limite sueste das instalações do Corpo de Marinheiros até à Ponta dos Corvos e a sul e sudoeste pela linha extrema das mesmas propriedades do Estado, desde a Ponta dos Corvos até ao mesmo limite sueste das instalações do Corpo de. Marinheiros.
+
+Art. 2.º Continuam em vigor as disposições não alterodas do Decreto-Lei n.º 33:742, de 28 de Junho de 1944.
+
+Publique-se € cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Agosto de 1949. — AnTÓNIO Óscar DE FraGoso CarRMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich— Teófilo Duarte — Fernando Andrade BRires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

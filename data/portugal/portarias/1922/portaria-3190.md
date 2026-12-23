@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3190-1922-544578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3190-1922-544578
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/09800/04790479.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2312f80448df500f2c2c1e2b336d56e87acedb8f6fa3814b153beaee7d69b9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:13Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3190
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09800/04790479.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/09800/04790479.pdf)
+
+Tendo chegado ao conhecimento do Govêrno da Repú-» blica que em algans concelhos se pretende exigir o pagamento de impostos municipais indirectos sObre géneros e outros artigos destinados ao fornecimento das fôrças militares estacionadas nos mesmos concelhos: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, chamar a atenção das autoridades competentes. para a doutrina da portaria de 11 de Julho do 1893, que ” para estes efeitos está em pleno vigor, por se darem ninda as circunstâncias nela expendidas.
+
+Paços do Govêrno da República, 19 de Maio de 1922.— O Ministro do Interior, António Maria da Silva.
+
+O preço dos auúncios (pagamento adiantado), é do 060 a Unha, acresoido de fOS de sôlo por cada um. Exceoptuam-se os onsos previstos nos $8 1.º o 2.º doartigo 9.º da lel n.º 1:043, publicada no Diário do Govêrno n.º 168, 1.º sórie, S1-v1D-1980,

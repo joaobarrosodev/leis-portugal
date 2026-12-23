@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7799-1934-672872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7799-1934-672872
+  content_url: https://files.diariodarepublica.pt/1s/1934/04/07700/04250426.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16718533f17862540bf57af2467952544381c1fce4bc0edaa165040bd94ba477
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:27Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7799
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/07700/04250426.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/07700/04250426.pdf)
+
+O decreto-lei n.º 23:406, de 27 de Dezembro de 1938, ao remodelar as disposições que devem regular 0 recenseamento a que tem de se proceder antes da promulgação do novo Código Eleitoral, determinou que a legislação que sôbre o assunto viesse à vigorar nas colónias obedecesse aos princípios que o inspiraram.
+
+A heterogeneidade dos meios coloniais aconselha que as providências a adoptar para a execução dêste decreto-lei tenham carácter genérico, deixando-se aos governos coloniais a faculdade de publicarem os diplomas adequados, dentro da orientação preconizada no decretolei em questão. . .
+
+Em vista destas considerações :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, e em conformidade com o que ficou determinado no artigo 12.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1933, que nos actos a efectuar nas colônias para o recenseamento eleitoral que tem de preceder a execução do novo Código Eleitoral se cumpra, no que fôr aplicável, o disposto no referido decreto-lei n.º 23:406, observando-se ainda o seguinte:
+
+1.º As funções atribuídas a juntas de freguesia no artigo 1.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1933, serão nas colónias desempenhadas pelas câmaras municipais, comissões municipais, juntas locais ou administradores de circunscrição, conforme os casos.
+
+2.º À importância estabelecida no n.º 4.º do artigo 2.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1938, será no seu quantitativo fixada e expressa na moeda em curso na colónia onde fôr executado o decreto-lei.
+
+§ único. Na Índia, Macau e Timor a importância fixada no artigo 2.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1933, será, respectivamente, de 13 rupias ou 13 patacas.
+
+3.º À Direcção Geral da Administração Política e Civil, mencionada no § 2.º do artigo 7.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1933, é substituída pela Direcção dos Serviços da Administração Civil ou pelo organismo que, nos termos do artigo 282.º da Reforma Administrativa Ultramarina, exercer as suas funções.
+
+4.º As datas marcadas no artigo 8.º do decreto-lei n.º 23:406, de 27 de Dezembro de 1933, serão alteradas no corrente ano por portaria dos governos coloniais, mas de forma que todos os actos do recenseamento. eleitoral se possam efectuar com observância da data que ficou expressa no artigo 12.º dêsse decreto-lei.
+
+5:º Os govbrnadores colotials ficam autorizados a publiesr os diplomas reguladores do recenseamento eleitor&l, observando a orientação seguida pelo, decreto-lei n.º 23:406, de 27 de Dezembro de 1983, devendo porert substituir as entidades que nôle tenham de intervir, e que na colónia não existam, pelas que existirem e possam desempenhar as funções que lhes estão atribuídas.
+
+6.º Os diplomas mencionados no número anterior deverão estar publicados nos Boletins Úficiais até trinta dias depois da recepção na colónia do Diário do Govêrno em que for publicada a presente portaria, seguindo-se imediatamente e por sua ordem a execução dos actos nêles determinados para cumprimento do decreto-lei n.º 23:406, de 27 de Dezembro de 1933.
+
+7.º Os governos coloniais observarão nos diplomas a publicar referentes ao recenseamento eleitoral, e na parte que lhes fôr aplicável, as determinações da parte III da Reforma Administrativa Ultramarina, aprovada por decreto-lei n.º 23:229, de 15 de Novembro de 1933, tendo em vista 0 disposto no artigo 32.º do Acto Colonial.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias,
+
+. Ministério das Colónias, 3 de Abril do 1934. — O. Ministro das Colónias, Armindo Rodrigues Monteiro. COCIDENDEDDDDISADD ODDS LT TOCO

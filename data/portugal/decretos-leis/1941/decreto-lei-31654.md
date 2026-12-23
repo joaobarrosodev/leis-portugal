@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31654-1941-368587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31654-1941-368587
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/27100/10071008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a752bf5de02af1319ce872e755c711905fb4e4611b4e6626dc753034f630568d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:30Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31654
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/27100/10071008.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/27100/10071008.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e en promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários das juntas antónomas dos portos, sempre que, por motivo da sua nomeação, transferência ou promoção, hajam de deslocar-se do continente para as ilhas adjacentes, destas para o continente, ou de uma para outra das mesmas ilhas, além dos abonos a que têm direito pela legislação em vigor, serão abonados das despesas de transporte marítimo da família que os acompanhe, nas mesmas condições em que êles viajarem.
+
+8 1.º Aos funcionários transferidos a sen pedido ou por motivo disciplinar não será aplicável o disposto neste artigo.
+
+§ 2.º O abono das despesas de viagem à família dos funcionários só terá lugar nos casos de nomeação ou colocação em lugares dos quadros.
+
+Art. 2.º Os funcionários, ao requisitarem as despesas de viagem, deverão indicar, sob compromisso de honra, quais as pessoas de família que os acompanham desde logo com. direito a essas despesas e aquelas para quem pedem que seja reservado o abono, não podendo esta reserva exceder o prazo de seis meses.
+
+CD AAA a aenEEEEEE na snes!
+
+§ 1.º São considerados pessoas de família dos fancionários, para os efeitos dêste artigo, a mulher, a mãi viúva ou o pai inválido, os filhos legítimos menores de dezóito anos e as filhas legítimas solteiras, os netos órfãos de pai e mãi e as irmãs solteiras que com êles vivam e que não tenham rendimentos suficientes.
+
+8 2.º O número de pessoas de família dos funcionários com direito ao abono a que se refore o artigo 1.º não poderá ser superior a cinco, salvo tratando-se apenas de mulher e filhos, pois nosse caso não haverá limite de número. i
+
+Art. 3.º O pagamento dos abonos a que se refere êste decreto será feito pelas juntas autónomas dos portos onde forem colocados os funcionários.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Novembro de 1941. — AntTÓóNIO Óscar DE FraGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

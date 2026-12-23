@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28161-1937-435000
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28161-1937-435000
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/26500/12031203.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c638e7ae685534ab82a953c63f693940d51bc04fe58a76a8cc7d91b38dd0061e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:38Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28161
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12031203.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12031203.pdf)
+
+Os candidatos às vacaturas de professor efectivo e de professor auxiliar da cadeira de patologia exótica, e clínica, do Instituto de Medicina Tropical, para as quais foi recentemente aberto eoncurso, residem quási todos no ultramar, onde desempenham funções ofietais.
+
+Cumpre providenciar quanto às condições em que deve fazer-se a sua deslocação para a metrópole, quando chamados a prestar as provas públicas exigidas pelas bases xt e XII da lei n.º 1:992$, de 29 de Maio de 1935.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os médicos dos quadros coloniais que forem admitidos a concurso de provas públicas para o. provimento dos lugares vagos do corpo docente do Instituto de Medicina Tropical podem ser autorizados pelo Ministro das Colónias a vir à metrópole nas condições do presente decreto se os respectivos governadores informarem que a sua ausência não prejudica o serviço.
+
+Art. 2.º O período de demora concedido aos candidatos será, em regra, de dois meses para os médicos das colónias de Angola, S. Tomé e Príncipe e Cabo Verde, e de três meses para os da Guiné, Moçambique, Índia, Macau e Timor, contados desde a data do embarque até à do regresso à colónia respectiva; mas poderá ser prorrogado por despacho ministerial em caso de força maior, reconhecido pelo Ministro das Colónias.
+
+Árt. 3.º Os candidatos perceberão até ao dia do desembarque os vencimentos a que tiverem direito na co-Jlánia. :
+
+S único. Durante a sua permanência na metrópole receberão o vencimento inscrito mo orçamento da metrópole para o médico adjunto da Repartição dos Serviços de Saúde e Higiene do Ministério das Colónias, se outro maior lhes não competir na situação de licença graciosa.
+
+Art. 4.º O transporte da colónia para a metrópole e O regresso à col. nia ficam a eargo dos candidatos.
+
+Art. 5.º O eandidato que venha a ser provido na vacatura a enjo preenchimento concorreu será reembolsado pelo Instituto de Medicina TFropical da importância do seu transporte. |
+
+Art. 6.º Se o candidáãto que fôr aprovado não tomar posse do lugar no prazo de trinta dias, contados da publicação do respectivo diploma no Diário do Govêrno, será demitido do cargo que exercia na respectiva colónia. ;
+
+Art. 7.º Os candidatos que não forem nomeados professores e não embarquem no primeiro transporte para a colómia a que pertencerem deixam desde logo de ser abonados de quaisquer vencimentos e serão demitidos do cargo que exercerem na colónia, salvo se a falta fôr motivada por doença que importe perigo de vida e seja como tal declarada pela Junta de Saúde das Colónias.
+
+Art. 8.º Para execução do artigo anterior, o Ministro das Colónias providenciará para que seja reforçada, caso "seja necessário, a verba de transportes de pessoal inscrita no orçamento do Instituto de Medicina Tropical.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 13 de Novembro de 1987. — AnTÓNIO ÓscaR DE FraGoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

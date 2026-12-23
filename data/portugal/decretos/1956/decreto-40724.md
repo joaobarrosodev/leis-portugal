@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40724-1956-232490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40724-1956-232490
+  content_url: https://files.diariodarepublica.pt/1s/1956/08/16400/12721272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8de55647c49749538348017f73e41d6146ab3ee077a0ab0011be156f5abfcf96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:16Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40724
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/16400/12721272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/16400/12721272.pdf)
+
+Tendo-se modificado as circunstâncias que determinaram a fixação do estacionamento em tempo de paz das unidades da arma de cavalaria e da sua Escola Prática e sendo conveniente promover as concentrações que as dificuldades de quadros impõem;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º O estacionamento em tempo de paz e a área de recrutamento e mobilização das unidades da arma de cavalaria e da sua Escola Prática são os constantes do quadro seguinte :
+
+Áreas do recrutamento Unidades Sedes e mobilização
+
+Regimento de lancei-| Elvas . . ... 3.1 e 4.º regiões militares.
+
+ros n.º 1.
+
+Regimento de lancei- | Lisboa. . ... Governo Militar de Lisros n.º 2. boa e 1.º região militar. Regimento de cavala- | Estremoz. . . .| 4º região militar.
+
+ria n.º 3
+
+Regimento de cavala- | Santa Margarida | Nacional.
+
+ria n.º 4.
+
+Regimento de cavala-| Viseu (a). . . .| 2.º região militar.
+
+ria n.º 5.
+
+Regimento de cavala-| Guimarães [b). .| 1.º região militar.
+
+ria n.º 6
+
+Regimento de cavala-| Lisboa. . ... Nacional.
+
+ria n.º 7.
+
+Regimento de cavala- | Castelo Branco | 3.º região militar.
+
+ria n.º 6.
+
+Escola Prática de Ca- | Santarém . | Nacional.
+
+valaria, e e rr me a) Provisodriamente em Aveiro.
+
+(8 Provisôriamente no Porto.
+
+Art. 2.º O grupo divisionário de carros: de combate eventualmente constituído nos termos do artigo 1.º do Decreto-Lei n.º 40 394, de 23 de Novembro de 1955, passa a fazer parte orgânica do regimento de cavalaria n.º 4, Igualmente transita para a subordinação do regimento de cavalaria n.º 4 o grupo de carros de combate destinado a fornecer esquadrões regimentais de carros, com a organização constante do quadro 1 da Portaria n.º 15 414, de 8 de Junho de 1955.
+
+Art. 3.º Até ao final do corrente ano recolherá à sua sede provisória, no Porto, o esquadrão destacado do regimento de cavalaria n.º 6.
+
+Publique-se e cumpra-so como nele se contém.
+
+Paços do Governo da República, 3 de Agosto de 1956. — AxtóxIO DE OLIVEIRA SALAZAR — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3986-1924-652108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3986-1924-652108
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/08300/05390540.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:06:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41cba78f3349480faee2fc655119907533bf98566e82501cdd1adc02d7a3ab32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:06:09Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3986
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/08300/05390540.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/08300/05390540.pdf)
+
+" 'Tendo-se suscitado dúvidas acêrca da observância do artigo 9.º do decreto n.º 9:418, de 11 de Fevereiro do corrente ano, na parte respeitante aos despachos adnaneiros referentes a encomendas postais procedentes do estrangeiro: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, esclarecer que o citado artigo 9.º do decreto n.º 9:418, de 11 de Fevereiro de 1924, não tem aplicação aos despachos aduaneiros de mercadorias vindas do estrangeiro, por meio de encomendas postais, devendo considerar-se, como documentos justificativos indispensáveis para a obtenção, na Inspeeção do Comércio Bancário, da autorização de compra de cambiais, quando a tal haja lugar, o duplicado do respectivo bilhete de despacho, passado pelas competentos estações fiscais aduaneiras, o talão do aviso do correio com a indicação do pagamento efectuado e a demais documentação exigida pela referida Inspecção.
+
+Paços do Govêrno da República, 15: de Abril de 1924. -- O Presidente do Ministério e Ministro -das Finanças, Alvaro Xavier de Castro.
+
+CDC
+
+MINISTÉRIO DA GUERRA R Direcção Geral dos Serviços Administrativos
+
+. do Exército

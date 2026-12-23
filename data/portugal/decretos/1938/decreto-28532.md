@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28532-1938-230158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28532-1938-230158
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06400/05790580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52b176761ff61dd7ae0b69f6d3a5ae51b488f772e0f52d479f4cea2931190ab8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:35Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28532
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06400/05790580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06400/05790580.pdf)
+
+Considerando que nas lotações das Capitanias dos portos da Horta e de Ponta Delgada não figuram sotas-pilotos-mores nem cabos pilotos, mas apenas pilotos-mores e pilotos ;
+
+Considerando que o artigo 19.º do regulamento para os portos artificiais de Ponta Delgada e Horta, mandado pôr em execução pelo decreto de 30 de Dezembro de 1913, estabelece que a nomeação do pessoal das capitanias e das corporações de pilotos seja efectuada conforme as disposições do regulamento geral das capitanias e do de pilotagem ;
+
+Considerando que o citado regulamento geral do serviço de pilotagem não prevê a forma de prover as vacaturas de pilôto-mor nas corporações de pilotos onde não existam sotas-pilotos-mores ou cabos pilotos ;
+
+Considerando, em vista do exposto, que se torna necessário, a bem do serviço, aclarar o assunto, fixando doutrina a seguir;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Às vacaturas de pilotos-mores das Capitanias de Ponta Delgada e Horta são providas por con-<meta a emma curso entre os pilotos da Capitania, sendo condição indispensável saber ler e escrever correntemente, devendo o provimento da vaga recair no que fôr classificado em primeiro lugar em mérito relativo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Março de 1938. — Axróxro Óscar DE Fragoso CARMONA — .Intóuio de Oliveira Salazar — Manuel Ortins de Bettencowt. PESADA SECOS

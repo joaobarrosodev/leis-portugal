@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7201-1920-396090
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7201-1920-396090
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/25800/17291729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 820f66728a5bc26ab589b42666bba0c31ef71eead989877d23b247f88381742b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:41Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7201
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25800/17291729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25800/17291729.pdf)
+
+Considerando que a falta de regulamentação dos serviços das Direcções Gerais dai Marinha tem dado lugar a que não seja exocutada rigorosamente a organização da Base Naval de Lisboa, provindo dai duplicação de serviços e portanto o correspondente aumonto de pessoai e de despesa; ;
+
+Considerando que as circunstâncias actuais do Tesouro não permitem despesas que não sejam de comprovada utilidade:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte: ' ,
+
+Artigo 1.º Ficam suspensos provisóriamente os serviços dependentes da Base Naval de Lisbua, com excepção dos seguintes, que passam a ficar subordinados: «
+
+A 1.º Direcção Geral da Marinha, a esquadrilha de submersíveis, navios, estação do- barreiras c minas € à
+
+Direcção dos Serviços Maritimos;
+
+A 4.º Direcção Geral da Marinha, o serviço de abastecimentos. . j
+
+Art. 2.º Serão restabelecidos os serviços da Base Naval do Lisboa quando estiverem regulamentados os serviços das Direcções Gerais de Marinha, as circunstâncias financeiras do país permitirem ec o estado do material naval o justifique.
+
+Art. 3.º No prazo de dois meses, a contar da data do presente decreto, deverão as Direcções Gerais de Marinha que ainda não regulamentaram os seus serviços” apresentar os respectivos regulamentos em harmonia com a organização publicada no decreto n.º 4:451, do 16 de
+
+Junho de 1918, e remodelação publicada pclo decreto n.º 5:318, de 25 de Março de 1919. .
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido c faça executar. Paços do Govêrno da República, 18 de Do-
+
+“zembro de 1920. — AxTÓxIO Jos DE ÁLMEIDA — Júlio do
+
+Patrocinio Martins.
+
+cernaroo nano nona
+
+INPRENSA NACIONAL DE LISBOA Semestre O preço dos anúnvios (pagamento adiantado),
+
+) 18900 é de 460 a linha, avresoido de 401(5) de sêlo por cada um. Exveptuam-se os vasos previstos nos | 881.ºe 2º doartigo 8.º da leln.º 1:048, publicada no Diário do Govêrno n.º 169, 1.º sárie, 81-v111-1920,

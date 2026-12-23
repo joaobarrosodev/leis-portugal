@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12927-1926-143520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12927-1926-143520
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29100/23862386.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb53a90f24dbef31ffde1d63e1b8fa6cdac7373e43626611efb3c8dca2120918
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:16Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12927
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23862386.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23862386.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no § único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919:
+
+Havemos por bem, de harmonia com a resolução do Conselho de Ministros, decretar o seguinte:
+
+É aberto no Ministério das Finanças, e a seu favor, -um. crédito especial da quantia de 8:000.000$, a inscrever no capitulo 5.º, artigo 29.º, do orçamento decretado para o ano económico de 1926-1927, sob a rubrica «Fundo Nacional de Assistência», devendo no orçamento da receita do mesmo Ministério adicionar-se igual soma à quantia de 1:631.000$, inscrita no capítulo 8.º, artigo 134.º, para o «Fundo Nacional de Assistência».
+
+Esto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, e oxaminado e visado pelo Conselho Superior de Finanças, nos da alínea a) do artigo 10.º do decreto n.º 5:595, de 8 de Maio de 1€19.
+
+O Prosidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam execntar. Paços do Govêrno da República, 16 de Dezembro de 1926. — AntTÓxIO OSCAR DE FRAGOSO CARMONA — José Pibeiro Costanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo —. António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — Jofto Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

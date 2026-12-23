@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2884-1916-261542
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2884-1916-261542
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24300/11151115.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d213ac5c120443c89e8ce5fb95ed675d6b6ee3fc93882248329b959bd4fb0ec7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:51Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24300/11151115.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24300/11151115.pdf)
+
+Atendendo a que nos hospitais e mais estabelecimentos de saúde das colónias, estritamente militares, com pessoal militar, sómente os oficiais médicos e farmacêuticos dos quadros de saúde das colónias é que prestam serviços da sua especialidade;
+
+Atendendo ainda a que são obrigados nos termos da lei a prestarem todo o serviço clínico, cirúrgico e farmacêutico para as unidades das guarnições ultramarinas ;
+
+Considerando que pelo decreto n.º 2:650, de 30 de Setembro do corrente ano, foram considerados arregimentados os referidos oficiais do exército da metrópole, quando em serviço nos hospitais militares e no Depósito de Material Sanitário;
+
+Usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa e tendo ouvido o Conselho Colonial e o Conselho de Ministros:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º São tornadas extensivas as disposições do decreto à.º 2:650, de 30 de Setembro de 1916, para os oficiais médicos e farmacénticos dos quadros de saúde das colónias, prestando serviço nos hospitais militares ou em . quaisquer outros estabelecimentos scientíficos, tambêm militares, quer nas províncias ultramarinas, quer na metrópole.
+
+Art. 2.º Fica revogada a legislação em contrário e nomeadamente a determinação 4.º, publicada no Boletim Militar das Colónias, n.º 17, de 27 de Setembro de 1912.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Novembro de 1916. -— BerxaRDINO MACHADO — António José de Almeida. iate

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15751-1956-306411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15751-1956-306411
+  content_url: https://files.diariodarepublica.pt/1s/1956/03/04600/03050307.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a27c62f1aeb774fb2fa09f3b1045b1e3baeb5e597c92d2cd62a3bcd582132e34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:32Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15751
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/04600/03050307.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/04600/03050307.pdf)
+
+Considerando o disposto na base xvir da Lei n.º 2020, de 19 de Março de 1947, que manda fixar os vencimentos do pessoal contratado ou assalariado dos estabelecimentos fabris do Ministério do Exército segundo as normas previstas no Decreto-Lei n.º 26 115 e tendo em atenção os salários e férias usualmente pagos pela indústria particular ;
+
+Considerando a necessidade de actualizar e uniformizar as remunerações do referido pessoal civil, dentro dos princípios. que têm orientado a atribuição de vencimentos aos servidores do Estado ;
+
+Tendo presentes as tabelas de vencimentos aprovadas para o pessoal civil dos diversos serviços do Ministério do Exército, nomeadamente as que constam do Decreto- --Lei n.º 36 611, de 24 de Novembro de 1947, é da Portaria n.º 15 425, de 17 de Junho de 1955:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças, do Exército e das Corporações e Previdência Social, aprovar e pôr em execução a partir " de 1 de Janeiro de 1956, a seguinte tabela de vencimentos e salários, actualizados nos termos do artigo 1.º do Decreto-Lei n.º 39 842, de 7 de Outubro de 1954, a abonar ao pessoal civil, contratado e assalariado, dos estabelecimentos fabris do Ministério do Exército:
+
+contratado |
+
+Retribuição mensal
+
+, , | Classe única | 18 classe | 2.º classe | 8.º classe

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21873-1932-596930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21873-1932-596930
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/27100/22362237.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:49:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a197dbeedd438f8ed087433fc64ade1096e764837e1af6d6a7ba0512594a4d05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:49:58Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21873
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27100/22362237.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27100/22362237.pdf)
+
+Tornando-se necessário esclarecer se a doutrina dos artigos 71.º a 75.º do Estatuto do Ensino Secundário é ou não aplicável aos professores em serviço no Colégio Militar e Instituto Feminino de Educação e Trabalho;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, do 9 de Abril de 1928, ouvida a Secção do Ensino Secundário do Conselho Superior de Instrucão Pública e sob proposta dos Ministros da Instrução Pública e da Guerra:
+
+Hei por bem decretar, para valer como lei; o seguinte:
+
+Artigo 1.º São aplicáveis aos professores do Colégio Militar e aos do curso preparatório do Instituto Feminino de Educação e Trabalho, quando habilitados ao exercício do magistério secundário nos liceus, as disposições do Estatuto do Ensino Secundário, de que trata O decteto n.º 20:741, de 18 de Dezembro de 1931, referentes à classificação dos seus serviços docentes.
+
+Art. 2.º Para os fins de que trata o artigo antecedente são cometidas aos directores do Colégio Militar e Instituto Feminino de Educação e Trabalho as funções atribuídas aos reitores dos licous no referido Estatuto do Ensino Secundário.
+
+Cr ted e eee aaa marea
+
+Art, 3.º Fica revogada a legislação em contrário.
+
+Os Ministros da Instrução Pública o da Guerra assim o tenham cntondido e façam executar. Paços do Govêrnó da República, 18 do Novembro de 1932. — ANTÓNIO Oscar DE Fragoso CarMoNA — Gustavo Cordeiro Ramos — Dantel Rodrigues de Sousa,

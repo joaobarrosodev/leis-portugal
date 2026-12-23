@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27880-1937-428419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27880-1937-428419
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/16800/07090709.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:27:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0353c464deafdbc0f8c37bc5cd7f51672532ff1e14d66439b8bfe3101f58f49f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:27:21Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16800/07090709.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16800/07090709.pdf)
+
+Com fundamento nas disposições do artigo 3.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+'" Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a 7.º Repartição da Direcção Geral da Contabilidade Pública a satisfazer em conta da verba inscrita no artigo 33.º, capítulo 5.º, do orçamento do Ministério dos Negócios Estrangeiros para o ano económico de 1937 as quantias abaixo designadas, provenientes de despesas de anos económicos findos que excederam as respectivas dotações orçamentais :
+
+A Embaixada de Portugal no Rio de Janeiro —
+
+Réis brasileiros, 5:4058200.
+
+A Legação de Portugal em Berlim — Marcos,
+
+2:996,44.
+
+A Legação de Portugal em Berna — Francos suígos, 47,90. .
+
+À Legação de Portugal em Bruxelas — Francos belgas, 537,10. ' A Legação de Portugal em Buenos Áires — Pesos,
+
+213,60.
+
+A Legação de Portugal em Paris — Francos,
+
+3:015,95.
+
+A Legação de Portugal em Pequim — £ 33-11-9. A Legação de Portugal em Praga — Coroas, 501,20. À Legação de Portugal em Roma (Quirinal) — Liras, 3:017,00. o
+
+À Legação de Portugal em Roma (Vaticano) —
+
+Liras, 750,75.
+
+A Legação de Portugal em Tóquio — Yens, 613,19. À Legação de Portugal em Varsóvia — Zlotys,
+
+130,16.
+
+A Legação de Portugal em Washington — Dólares,
+
+61,09.
+
+A Companhia Portuguesa Radio Marconi — Dóla- res, 854,77.
+
+A Administração Geral dos Correios e Telégrafos —
+
+54.018$75. -
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Julho de 1937. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

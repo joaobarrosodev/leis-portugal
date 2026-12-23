@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3316-1922-166593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3316-1922-166593
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/18100/09310931.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43504764391f7da02244ff849e8aeb14361f3df9b3f77c4cd22eedb6c5aab58b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:55Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3316
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/18100/09310931.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/18100/09310931.pdf)
+
+Tendo-se suscitado dúvidas acêrca da interpretação a dar à doutrina da portaria n.º 3:256, de 12 de Julho corrente, que põe têrmo aos abusos que se têm praticado ao abrigo da portaria n.º 2:105, de 6 de Janeiro de 1920, sôbre licenças de porte de arma: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, declarar que o atestado do registo policial a que se refere o artigo 1.º do decreto n.º 6:221, de 2 de Janeiro de 1920, deve ser relativo aos últimos três anos e passado pela autoridade policial do concelho ou concelhos em que o impetrante da licença tenha residido nos últimos três anos aludidos.
+
+. Outrossim se declara que o uso e porte de arma sem licença, concedida a funcionários a quem a lei dá essa faculdade, só pode ser aplicada quando no exercício das suas funções que lhes estio cometidas, não se considerando por isso dispensados da licença a que se refere 0 artigo 6.º da lei n.º 15, de 7 de Junho de 1913, quando pretendem caçar.
+
+Paços do Govêrno da República, 2 de Setembro “do 1922. O Ministro do Interior, António Maria da Silva.

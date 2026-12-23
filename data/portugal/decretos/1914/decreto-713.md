@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/713-1914-487914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/713-1914-487914
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/13000/06190619.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9af00405314eba5c3de696262f91c0e036d8d97386910b7a0605c7763a14cdcd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:34Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/13000/06190619.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/13000/06190619.pdf)
+
+Em conformidado com a alínea d) do artigo 34.º da carta de lei de 9 de Sotembro de 1908. mantida em vigor pelo artigo 80.º da Constituição Política da República Portuguesa;
+
+Guardadas as prescrições do § 3.º do citado artigo 34.º da referida carta do lei, de 9 de Setembro, e as do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, e tendo ouvido o Conselho de Ministros:
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, decretar que no Ministério das Finanças seja aberto, a favor do Ministério do Instrução Pública, e devidamonte registado na Direcção (teral da Contabilidado Pública, um crédito especial da quantia do 2.425$34, a fim de reforçar as verbas consignadas no orçamento do segundo dos referidos Ministérios, para o ano económico de 1913-1914, nos termos seguintes:
+
+Capítulo 3.º, artigo 31.º — Escolas móveis. . 200800 Capitulo 10.º, artigo 127.º — Despesas eveatuais dos serviços de instrução: Subsídio para construção duma escola . . 2.220$34
+
+, 2.425$34 Da referida quantia, proveniento de diferentes donativos com aplicação no desenvolvimento da instrução nacional, a importância de 100 deu entrada no Banco de Portugal no ano económico de 1913-1914, e a de 2.325$84, «depositada na Caixa Geral de Depósitos, devo agora dar entrada no mesmo Banco, por ordem do Ministério de Instrução Pública, em conta do mesmo ano de 1913-1914.
+
+O Conselho Superior da Administração Financeira do Estado julgou ôste crédito nos termos logais de sor docretado.
+
+O Prosidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam exceutar. Dado nos Paços do Govêrno da República, e publicado om 31 de Julho do 1914..- -Januel. de .lrriagu== Bernardino Machado: Iduardo Augusto de Sousa Monteiro --: António dos Nantos Lucas -Intónio Júlio da Costa Pereira de Eça. .lugunto Eduardo Neuparth===.. Freire de Andrade João Muria de «Iimeida Lima-. Alfredo .Jugusto Lisbou de Lima José de Matos Sobral Cid.

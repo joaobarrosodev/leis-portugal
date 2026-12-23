@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9822-1941-330189
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9822-1941-330189
+  content_url: https://files.diariodarepublica.pt/1s/1941/06/14200/05490550.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc5440b8aae8575aeab784b1893ad612dee2a8e5793a51a95ac84c6afebbf352
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:03Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9822
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14200/05490550.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14200/05490550.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, nos termos do artigo 5.º do decreto n.º 28:326, de 27 de Dezembro de 1937, abrir um crédito especial da importância de 48.967$, com contrapartida no saldo positivo das contas do ano económico de 1940 do Instituto de Medicina Tropical, a adicionar ao orçamento do, mesmo Instituto para o corrente ano económico, aprovado pela portaria n.º 9:699, de 7 de Dezembro de 1940, sob a seguinte rubrica:
+
+Artigo 12.º — Despesas de anos económicos findos:
+
+X.º 1) Para pagamento de despesas desta natureza. ..cccrcccccc css 48.967,00 Ministério das Colónias, 21 de Junho de 1941. — O Ministro das Colónias, Francisco José Vieira Machado.

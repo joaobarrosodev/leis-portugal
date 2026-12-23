@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31902-1942-168398
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31902-1942-168398
+  content_url: https://files.diariodarepublica.pt/1s/1942/03/05300/02120212.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:12:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2dafb345e2ccf29b555424846107932b815cf76c4cd3baca395434bfd82e1fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:12:38Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05300/02120212.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05300/02120212.pdf)
+
+Considerando que a redacção da alínea d) do 8 1.º do artigo 7.º do regulamento aprovado pelo decreto-lei n.º 31:317, de 13 de Junho de 1941, pode suscitar dúvidas quanto à admissão a concurso para tesoureiro da Fazenda Pública de 3.º classe dos indivíduos que, não sendo já propostos à data da sua abertura, exerceram por período não inferior a três anos êste cargo, ou o de tesoureiro interino, que. é equivalente para êsse fim ;
+
+“Considerando ainda que não foi intuito do legislador, ao codificar no citado regulamento a legisiação existente , sôbre a forma de provimento dos lugaros dos quadros do Ministério das Finanças, afastar do concurso os cândidatos nessas condições, aos quais, no domínio da legislação anterior, já era reconhecido êsse direito, no que haveria manifesto préjuízo para o provimento das tesourarias por pessoas competentes e grave injustiça para êsses indivíduos, que-podem ser exonerados de propostos por livre vontade dos tesoureiros; e
+
+Considerando, finalmente, que já se realizou um concurso em que foram admitidos e mereceram aprovação candidatos nestas condições, por ter sido dada à citada disposição o entendimento que fica referido ; o
+
+Usando da faculdade conferida pelo n.º 3.º do: artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. A disposição da alinea d) do artigo 7.º do regulamento aprovado pelo decreto-lei n.º 31:317, de 13 de Junho de 1941, deve ser interpretada como abrangendo os indivíduos que tenham exercido, por período não inferior a três anos, o cargo de proposto ou de proposto e de tesoureiro interino, exerçam ou não estas funções à data da abertura do concurso para tesoureiro da Fazenda Pública de 3.º classe e reúnam as restantes condições de admissão estabelecidas na citada disposição.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da' República, 6 de Março de 1942. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

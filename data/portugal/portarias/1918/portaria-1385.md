@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1385-1918-167460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1385-1918-167460
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/11700/08350836.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85c17e8a532fe8329732fa8e220b8454f3714a3ba5a7c6220df75b9a2cb67be3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:55Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1385
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11700/08350836.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11700/08350836.pdf)
+
+Tornando-se, por vezes, necessário obviar à falta de direcção nas Repartições de Finanças concelhias quando nelas ocorre impedimento dos respeetivos secretários e se reconheça que os aspirantes se não acham habilitados a suprir êsse impedimento, ou porque seja grande q atraso dos serviços ou porque se trate de Repartições cuja importância demande funcionário de categoria superior que por elas idóneamente responda;
+
+Considerando que a restrição constante do disposto no artigo 43.º do decreto-lei de 26 de Maio de 1911 respeita apenas a colocações definitivas e que a do artigo 66.º de decreto n.º 1 de 24 de Dezembro de 1901, quando observada estritamente antes da completa renovação do pessoal de finanças nos termos da sua organização actual, traria inconveniéntes graves para « administração das receitas do Estado:
+
+Manda o Govêrno da República Portuguesa, pelo Secretário de Estado das Finanças, declarar que sempre que nas Repartições de Finanças se dê qualquer impedimento dos secretários, ou mesmo, em caso de vacatura, emquanto o respectivo provimento se não faça, deve, se assim fôr julgado conveniente, ser incumbida a direcção interina dessas Repartições a funcionário que para isso a Direcção Geral das Contribuições e Impostos nomeie de entre o pessoal seu dependente, sem prejuízo do serviço que tenha a seu cargo e mediante a ajuda de custo legal que lhe competir pela deslocação.
+
+Paços do Govêrno da República, 25 de Maio de 1918. — O Secretário de Estado das Finanças, Francisco Xavier Esteves.
+
+DOCK DCD TANTA TT

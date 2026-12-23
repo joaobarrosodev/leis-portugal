@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2515-b-1916-300263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2515-b-1916-300263
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/14201/710A710A.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:09:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab92ae2d31bcc02f69fcbcdbe6f9fdc558ddfc1c112eae481e86144d6d847f26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:09:17Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2515-B
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14201/710A710A.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14201/710A710A.pdf)
+
+Sendo conveniente aplicar às ilhas adjacentes as disposições do decreto n.º 2:453, de 9 de Junho último;
+
+Usando das atribuições que me confere a lei n.º 491, dg 12 de Março de 1916:
+
+Hei por bem, sob proposta do Presidente do Ministério, e ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º As disposições dos artigos 1.º e 8.º do deereto n.º 2:433, de 9 de Junho de 1916, são extensivas às ilhas adjacentes.
+
+Art. 2.º O novo horário começará a vigorar nas ilhas adjacentes às 23 horas do dia imediato em que o presente decreto, publicado no Diário do Govêrno, chegar à sede do respectivo distrito.
+
+O Presidente do Ministério e os Ministros de todas as outras Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Julho de 1916. — BernaRDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Joaquim Pedro Martins — Franeisco José Fernandes Costa — Antônio Maria da Silva.
+
+Êste suplemento é distribuido com o «Diário do Govêrno» de 19 de Julho de 19146.

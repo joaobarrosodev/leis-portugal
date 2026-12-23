@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5884-1919-364329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5884-1919-364329
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2750f7fd7f59cf4ae3e0c9ae8eafa2b990ad8088514a92e8c8c87a9a86b8a1f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:26Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf)
+
+Sob proposta do Ministro das Colônias, usando da faculdade que ao Govêrno é conferida pelo 8 único do artigo 20.º da lei de 20 de Março de 1907, e de harmonia com o n.º 5.º do artigo 25.º da terceira das cartas de lei de 9 de Setembro de 1908: hei por bom, tendo ouvido o Conselho de Ministros, decretar que da verba descrita no artigo 11.º, capítulo 2.º, da despesa ordinária do orçamento do Ministério das Colónias em vigor no ano económico de 1918-1919 seja transferida para o artigo 15.º do mesmo capítulo a importância de 707818.
+
+Os Ministros de todas as Repartições assim 0 tenham entendido e façam executar. Paços do Governo da Re- pública, 18 de Junho de 1919. — JoÃo po Caxto E Cas-TRO SILVA ANTUNES — Domingos Leite Pereira — Antóuio Joaquim Granjo — Amilcar da Silva Ramada Curto— Antônio Maria Baptista -— Vítor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do Patroeínio Martins — João Lopes Soares — Leonardo José Coimbra-— Jorge de Vasconcelos Nunes — Luis de Brito Guimardes.

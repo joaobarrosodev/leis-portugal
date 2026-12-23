@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42356-1959-433017
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42356-1959-433017
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/15000/07500750.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53e5b6aa1ee7859674f2ae6c5a890f3cd5a0e74fddb19b4e3eb7ddb780313aa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:42Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42356
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15000/07500750.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15000/07500750.pdf)
+
+Usando da faculdade conferida pela 1.º parte do º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único, O artigo 77.º e o seu S 1.º do regulamento aprovado pelo Decreto-Lei n.º 37 313, de 21 de “Fevereiro de 1949, passam a tera seguinte redacção:
+
+“Art. 77.º Todos os artigos. de armamento ou munições entregues voluntàriamente em qualquer estação policial, e bem assim os encontrados ao. abandono e os apreendidos por qualquer autoridade, serão remetidos ao Comando-Geral da Polícia de Segurança Pública, que promoverá a sua venda em hasta pública e onde serão admitidos a licitar, em praças alternadas, os indivíduos ou firmas habilitados ao comércio de armas e munições e as entidades designadas no p.º 1.º do artigo 1.º, mas estas apenas” quanto às armas de defesa a que se refere 'a alínea b) do n.º 2.º e n.º 3.º do artigo 1.º e res-'pectivas munições.
+
+§ 1.º Os artigos em depósito serão postos em praça depois de publicados avisos na imprensa diária, re-, tirando-se. da venda quando não convenha o preço atingido em almoeda, preço que não deverá ser inferior ao valor atribuído à mercadoria por uma comissão de peritos da Polícia de Segurança Pública.
+
+SIA LO IL LO ID ? OO CD DORM e ' oe D'e 'o'o e o o
+
+"os
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da' República, 3 de Julho de 1959. — Américo Drus Roprigues TmoMAZ — Antóno de Oliveira Salazar — Pedro Theotónio Pereira — Júlko Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela— António ' Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintamlha Mendonça Dias — “ Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos. Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

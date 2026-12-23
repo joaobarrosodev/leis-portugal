@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5755-1928-602346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5755-1928-602346
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/27100/23862386.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed7c84edc404f3218136d6e0a4db6e96473d8cd060eadb58ba633451265280e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:06Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5755
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/27100/23862386.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/27100/23862386.pdf)
+
+Tendo sido publicado no Diário do Govêrno n.º 2632, 1.º série, do 13 do corrente mês, o decreto n.º 16:137, que aplica às colônias portuguesas a Convonção Rudiotelegráfica Internacional, assim como o regulamento: geral e q regulamento adicional anexos à mesma Convenção, assinados em Washington em 25 de Novembro de “1927: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, declarar, para todos os efeitos legais, que a Convenção e os regulamentos aludidos, que deverão ser publicados nos Boletins Oficiais de todas as colônias, são os publicados em tradução e aprovados para a metrópole pelo decreto n.º 15:976, do 7 de Agosto do corrente ano.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 29 de Novembro de: 1928. O Ministro das Colónias, José Bacelar Bebiano

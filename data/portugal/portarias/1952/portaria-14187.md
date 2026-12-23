@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14187-1952-669789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14187-1952-669789
+  content_url: https://files.diariodarepublica.pt/1s/1952/12/27600/12951295.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8812fbefd5d63c440df1223feb7c87e8f2b6b78dc7d26afd9f6026b70a5bd71c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:45Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14187
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27600/12951295.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27600/12951295.pdf)
+
+O distrito de Lisboa é dos que possuem melhores condições para criação das espécies cinegéticas indígenas, quer pelo seu clima, quer pela natureza das suas culturas.
+
+Apesar destes factores, devido à densidade populacional, facilidade de comunicações e número de caçadores, os concelhos desta área sofrem desbastes que impõem a adopção das necessárias medidas de defesa.
+
+A Comissão Venatória Regional do Sul, com o parecer unânime das comissões venatórias concelhias do distrito de Lisboa, reunidas especialmente para esse fim, propôs que em todo o mesmo distrito a caça às espécies indígenas termine no próximo dia 15, por não ser viável qualquer repovoamento cinegético depois da data normal do encerramento da caça ou durante o período venatório e ser assim indispensável favórecer o repovoamento natural.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, que no corrente ano seja encerrada em 15 de Dezembro a caça das espécies indígenas em toda a área do distrito de Lisboa.
+
+Ministério da Economia, 10 de Dezembro de 1952. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

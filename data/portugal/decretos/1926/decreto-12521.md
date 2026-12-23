@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12521-1926-161714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12521-1926-161714
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23500/16551655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6065f8e94163ac72521656bbef3945451c367f5e91d3c0ccd2cd27b9de2ea1c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:35Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12521
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23500/16551655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23500/16551655.pdf)
+
+Atendendo a que as disposições legais que regulavam a constituição e funcionamento das dissolvidas comissão central de execução da Lei da Separação do Estado das Igrejas e comissão jurisdicional dos bens das extintas congregações religiosas davam a uns dos seus componentes a qualidade de vogais natos e a outros a qualidade de vogais permanentes, incumbindo a estes, em especial, o estudo e relato dos processos e a solução dos assuntos de expediente do carácter mais urgente;
+
+Considerando que à comissão administrativa dos bens que pertenciam às Igrejas o às congregações, nomeada por decreto de 24 de Agosto deste ano, incumbem as funções quo eram da competência daqueles organismos dissolvidos ;
+
+Considerando que para regularidade dos serviços que a essa comissão incumbem convém manter as disposições logais que regulavam o funcionamento das comissões dissolvidas ; .
+
+Considerando que é justo e equitativo actualizar o quantitativo das gratificações estabelecidas nos S&, 4.º, 5.º e 6.º do decreto n.º 5:021, de 29 de Novembro de 1918:
+
+Em nome da Nação, o Governo da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º São vogais natos da comissão administrativa dos bens que pertenciam às Igrejas e às congregações o secretário director geral do Ministério da Justiça e dos Cultos, o administrador e inspector geral dos Serviços Jurisdicionais e Tutelares do Menores e o director de serviços da 4.º Repartição da Direcção Geral da Contabilidade Pública. .
+
+Art. 2.º São vogais permanentes da mesma comissão, e por ela indicados, três dos seus membros, a quem compete, em especial, o estudo e relato dos processos e a solução dos assuntos de expediente de carácter mais urgente. .
+
+Art. 3.º São elevadas a, respectivamente, 108 e 68 por cada sessão e a 1.200$ anuais, triplicadas, nos termos do artigo 26.º da lei n.º 1:452, as gratificações fixadas nos $$ 4.º, 5.º e 6.º do artigo 50.º do decreto n.º 5:021, de 29 de Novembro de 1918.
+
+§ único. Ao presidente compete, nos termos dêste artigo, a gratificação fixada no $& 6.º do artigo 50.º do mesmo decreto.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. no
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Outubro de 1926. — Antônio Óscar de Fragoso Carmona — Manuel Rodrigues Júnior— João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Redrigues — Abilio Augusto Valdês de Passos e Sousa — Jodo Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+DDCLDOCL DOS Da: DLL CSS LDSO

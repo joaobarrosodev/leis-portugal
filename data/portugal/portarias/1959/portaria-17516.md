@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17516-1959-442164
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17516-1959-442164
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29900/21042105.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7a5144990daf72beff6c3ecc78f7872300686875fbf98631f02e2400a23a37d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:58Z'
+  checked_at: '2026-12-23T14:49:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17516
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29900/21042105.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29900/21042105.pdf)
+
+Entrando em vigor a partir de 1 de Janeiro de 1960 o Decreto-Lei n.º 42 564, de 7 de Outubro de 1959, que promulga a reorganização do Ministério do Exército, e tornando-se necessário estabelecer normas, a partir desta data, quanto à extinção de alguns conselhos administrativos e à progressiva criação de outros:
+
+Manda 6 Governo da República Portuguesa, pelo Ministro do Exército:
+
+1.º É autorizado, a partir de 1 de Janeiro de 1960, a cmação dos seguintes conselhos administrativos:
+
+Da Direcção. do Serviço de Material.
+
+Da Direcção do Serviço de Transportes.
+
+Da Direcção do Serviço de Fortificação e Obras
+
+Militares.
+
+2.º São extintos, a partir da mesma data, os conselhos administrativos:
+
+Da Direcção da Arma de Infantaria.
+
+Da Direcção da Arma de Cavalaria.
+
+Da Direcção da Arma de Artilharia.
+
+Da Direcção da. Arma de Engenharia.
+
+Do Depósito Geral de Material de Guerra.
+
+Do Depósito Geral de Material Sanitário.
+
+Do Depósito Geral de Material de Engenharia. Do Depósito Geral de Fardamento e Calçado.
+
+Do Depósito Geral do Material de Aquartelamento. Estes serviços deverão promover desde já a nomeação das comissões liquidatárias dos respectivos conselhos administrativos.
+
+3.º São alteradas as designações dos conselhos administrativos da 1.º e 2.º Direcções-Gerais, da 3.º Direcção-Geral e da Direcção do Serviço de Administração Militar, respectivamente, para conselho administrativo da chefia do serviço do orçamento e administração, conselho administrativo do Estado-Maior do Exército e conselho administrativo da Direcção do Serviço de Intendência.
+
+- 4º Enquanto não entrar em funcionamento a Direc-' ção do Serviço de Fortificações e Obras Militares, é mantido o conselho administrativo da Direcção da Arma de Engenharia, cessando este a sua actividade logo que começar a funcionar aquela Direcção.
+
+5.º Enquanto não for criada a Direcção do Serviço de Transportes, serão os respectivos encargos liquidados através do conselho administrativo de chefia do serviço de orçamento e administração.
+
+Ministério do Exército, 30 de Dezembro de 1959. — O Ministro do Exército, Afonso Magalhães de Almeida Fernandes.

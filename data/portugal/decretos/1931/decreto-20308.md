@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20308-1931-501653
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20308-1931-501653
+  content_url: https://files.diariodarepublica.pt/1s/1931/09/21200/20442045.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cbe3f848990c7f06b7d5674800de782279f73e2343c79adcc8cddc16aadc023f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:54Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20308
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/21200/20442045.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/21200/20442045.pdf)
+
+“Foi a Companhia dos Caminhos de Ferro Portugueses autorizada pelo artigo 1.º do decreto n.º 19:718 a proceder, dentro do prazo de quatro meses, à unificação das tarifas das redes ferroviárias por ela exploradas, | segundo uma fórmula estabelecida de barmonia com as. normas pela mesma Companhia apresentadas à comissão. nomeada por portaria de 15 de Novembro de 1930, e que venha a ser aprovada pelo Ministro do Comércio é Comunicações, com prévio parecer da Delegação do Govêrno nos Caminhos de Ferro do Estado, da Direcção Geral de Caminhos de Ferro e do Conselho Superior de Caminhos de Ferro.
+
+Estudado o projecto de unificação por aqueles organismos, foram emitidos pareceres favoráveis em princípio; mas nêles, e em declarações de voto apensas, salientam -se inconvenientes que importa remover e sugerem-se alvitres dignos de estudo. o
+
+Assim, o Conselho Superior de Caminhos de Ferro, no aditamento. ao seu parecer n.º 745, pronuncia-so pela aprovação genérica, a título de ensaio e com carácter ww] acena arremate e peter meeemeeeeeee maa provisório por dois anos, mas com a recomendação de a Direcção Geral de Caminhos de Ferro diligenciar que sejam atendidas pela Companhia Portuguesa, nos limites do possível, certas reclamações -referidas e apreciadas no parecer, quási todas dimanadas das associações económicas,
+
+Tambem declara que os parágrafos do artigo 101:º dá -tarifa só poderiam ser aprovados sob condição do estabelecimento de uma-senha provisória, já aprovada.
+
+Contudo, tratando-se de serviços de tam grande influência na vida económica, entende o Govêrno dever diligenciar-se desde já o possível aperfeiçoamento. do re-ferido projecto, para que, na experiência a realizar, se deminuam os inconvenientes e aumentem as vantagens que a Nação espera de tam oportuna providência.
+
+« Às considerações feitas aconselham um adiamento que permita rever no sentido indicado o projecto de unificação de tarifas antes da sua aprovação, mesmo que o venha a ser apenas a título transitório. .
+
+Por isso, usando da faculdado que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem- decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É prorrogado até 81 de Dezembro do ano corrente e. nas condições estabelecidas - no 'deereto n.º 19:718, de 1 de Maio último, o prazo indicado no seu artigo 1. º
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça, de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da - República, om 14 de Setembro de 1931. —AnTÔNIO OscAR . DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eu- Sébio— António de Oliveira Salazar — Luiz António de Magalháis Correia - Fernando Augusto Brânco — João Antunes Guimardis— Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

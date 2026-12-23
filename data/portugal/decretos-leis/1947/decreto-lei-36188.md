@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36188-1947-414631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36188-1947-414631
+  content_url: https://files.diariodarepublica.pt/1s/1947/03/06300/02210222.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:30:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbb8c6de761f75b525d4cff5b87d1f8fcfa8c4080fc393017bc542b02a56915c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:30:55Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36188
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/06300/02210222.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/06300/02210222.pdf)
+
+Organizada e em funcionamento à Direcção do Serviço do Fiscalização da Intendência Geral dos Abastecimentos, promove-se agora a extinção da Secção de Fiscalização, a que estiveram atribuídos os serviços cametidos àquela Direcção.
+
+E, considerando o número e a natureza dos processos decorrentes dos delitos de carácter antieconómico, cria-se na Intendência Geral uma Secção de Contencioso.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É extinta a Secção de Fiscalização da Intendência Geral dos Abastecimentos.
+
+Art. 2.º É criada na Intendência Geral dos Abastecimentos a Secção de Contencioso, com as atribuições seguintes :
+
+1.º Dar parecer sobre as questões de carácter jurídico que sejam postas à Intendência Geral dos Abastecimentos e em especial promover o aperfeiçoamento das disposições reguladoras da prevenção e repressão dos delitos de natureza antieconómica;
+
+2.º Estudar, informar e promover o andamento dos processos remetidos à Intendência Geral dos Abastecimentos pelas diversas entidades fiscalizadoras;
+
+3.º Informar o intendente geral sobre os processos em que baja lugar a aplicar o disposto no artigo 26.º do decreto-lei n.º 35:809, de 16 de Agosto de 1946;
+
+4.º Exercer as demais funções que lhe sejam cometidas pelo intendente geral.
+
+S único. Nos termos do artigo 16.º do decreto-lei n.º 35:007, de 13 de Outubro de 1945, considera-se delegada na Secção de Contencioso à competência para proceder à instrução preparatória nos processos que tenham por objecto crimes de açambarcamento, especulação, contra a economia nacional, matança clandestina, falta de exactidão de manifestos, circulação ou transporte irregular de mercadorias ou produtos, infracção dos preceitos estabelecidos sobre racionamento, restrições alimentares e fabrico e venda de pastelaria. Esta competência não é limitada territorialmente.
+
+Art. 3.º O intendente geral poderá distribuir o pessoal da extinta Secção de Fiscalização pelos diversos serviços da Intendência Geral dos Abastecimentos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Março de 1947. — AntóNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz — José Caeirs da Matta— José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de 4draújo.
+
+Para ser presente à Assembleia Nacional.

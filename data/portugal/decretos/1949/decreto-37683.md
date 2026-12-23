@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37683-1949-268585
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37683-1949-268585
+  content_url: https://files.diariodarepublica.pt/1s/1949/12/27300/09500950.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2efc1c2170fbfa3fb4d0954771c90c145896c1d626f662ac0adb946c9915e636
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:11Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37683
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27300/09500950.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/27300/09500950.pdf)
+
+Convindo regulamentar o disposto no artigo 1.º e seu § único do Decreto com força de lei n.º 22:037, de 27 de Dezembro de 1932, no que se refere à designação como produtos de fabricação nacional dos aparelhos, máquinas ou outros produtos fabris montados no País, mas parcialmente constituídos por peças importadas;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte: |
+
+Artigo 1.º Os aparelhos, máquinas ou outros produtos fabris montados no País, embora parcialmente constituídos por peças importadas, só são considerados produtos de fabricação nacional quando o respectivo preço de custo total na fábrica inclua parcelas correspondentes ao preço de materiais e mão-de-obra portugueses e a outras despesas no País num total sempre superior a 60 por cento daquele preço de custo. :
+
+8 único. À marca dos produtos referidos neste artigo respeitará o determinado no capítulo nm do Código da Propriedade Industrial (Decreto n.º 30:679, de 24 de Agosto de 1940). :
+
+Art. 2.º A designação de produto de fabricação nacional, quando se verificarem as condições referidas no artigo anterior, é concedida em cada caso pelo Ministro 'da Economia, a requerimento dos interessados.
+
+§ 1.º O requerimento deve ser acompanhado de uma memória descritiva da qual constem os seguintes elementos:
+
+a) Projecto esquemático do produto, com indicação pormenorizada de todas as peças constituintes e suas características de preço, qualidade e locais de aquisição;
+
+d) Descrição do produto, com indicação da marca respectiva e do preço de custo suficientemente decomposto e preciso para que possa provar-se a condição referida no artigo 1.º; ' c) Nos casos de indústrias abrangidas pelo condicionamento industrial, documento firmado por entidade fabril concessionária da autorização necessária” para a fabricação ou montagem do produto, provando habilitação * para realização da fabricação ou montagem no seu estabelecimento fabril.
+
+§ 2.º Conjuntamente com a documentação referida no parágrafo anterior serão entregues, a título devolutivo, dois protótipos dos produtos' projectados, os quais deverão servir de padrão a todos os que forem fabricados de acordo com o projecto apresentado. .
+
+Art. 3.º A Direcção-Geral dos Serviços Industriais dará parecer acerca da pretensão do requerente, depois de ouvidos os organismos que julgar conveniente.
+
+Art. 4.º O Ministro da Economia atribuirá por portaria a designação de produto de fabricação nacional, aos casos referidos no artigo 1.º, após conclusão do processo organizado nos termos dos artigos anteriores, contendo o referido diploma a marca e as características essenciais do produto.
+
+§ único. O Ministro da Economia poderá fixar em cada caso, se isso for julgado conveniente, o preço máximo de venda ao público do produto em função'do preço de custo referido no § 1.º do artigo 2.º
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Dezembro de 1949. — ANnTÓNIO Oscar DE FraGOSO CARMONA — António de Oliveira Salazar — António Júlio de Castro Fernandes.

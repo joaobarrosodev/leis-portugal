@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/808-1914-486892
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/808-1914-486892
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/15400/07680768.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 045103c592877e3fb2ddf3c124ae634166d1c7d20983f2ee92abe1ea9c9431d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:42Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 808
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15400/07680768.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/15400/07680768.pdf)
+
+Atendendo a que por decreto n.º 766, de 18 do corrente, está o Govêrno autorizado a proceder à instalação dos armazêns gerais industriais necessários para auxílio das indústrias que mais atingidas são pelo estado anormal em que se encontra a Europa;
+
+Atendendo ao disposto no § 4.º do artigo 3.º do regulamento dos armazêns gerais industriais àprovado por decreto n.º 783, de 21 do corrente, que manda decretar a instalação dos armazêns gerais industriais sem mais detença e usando da faculdade que me confere a lei n.º 275, de 8 do corrente;
+
+Hei por bem, sob proposta dos Ministros de todas as Repartições, decretar o seguinte: /
+
+1.º Que sejam instalados em Setúbal, Olhão e Portimão armazêns gerais industriais destinados a auxiliar as indústrias que se ocupam do fabrico de conservas alimentícias e que ficarão subordinados ao disposto no referido decreto n.º 766, de 18 do corrente e ao. regulamento para execução do mesmo decreto, aprovado por decreto n.º 783, de 21 do corrente. :
+
+2.º Que sejam instalados em Lisboa, Evora e Faro armazêns gerais industriais destinados a auxiliar as indústrias corticeiras que ficarão subordinadas ao disposto nos decreto e regulamento já: citados.
+
+3.º Que cada armazêm forme uma área de depósitos com várias secções.
+
+O Presidente do Ministério c os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 28 de Agosto de 1914. = Manuel de Arriaga = Bernardino Machado = Eduurdo Augusto de Sousa !Monteiro== António dos Santos Lucas == António Júlio da Costa Pereira de Eça== Augusto Eduardo Neuparth = A. Freire de Andrade = João Maria de Almeida Lima == Alíredo Augusto Lisboa de Lima == José de Matos Sobral

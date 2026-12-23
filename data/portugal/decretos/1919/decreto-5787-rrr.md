@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-rrr-1919-274582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-rrr-1919-274582
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09823/1346ZZZZ1346ZZZZ.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45e582d48b573ff01cbc4832e96866f72f9607555c4507be9b3ecaed28dbbe9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:18Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-RRR
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346ZZZZ1346ZZZZ.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346ZZZZ1346ZZZZ.pdf)
+
+Sendo insuficiente a dotação prevista no orçamento em vigor, para ocorrer aos encargos de edificios públicos, visto manterem-se ainda as causas que levaram o Estado a admitir nas suas obras grande número de operários:
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte :
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do do Comércio e Comunicações, um crédito especial de 980.000$, a inscrever no orçamento do segundo dos referidos Ministérios, no capítulo 2.º e artigo 23.º «Construção, censervação, melhoramentos e reparação de edifícios públicos».
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir tam inteiramento como nele se contêm.
+
+O Ministro do Comércio é Comunicações o faça publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João Do Canto E Castro SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luts de Brito Guimarães.
+
+CECOSSSSDOSSOEDDSDDSS DS

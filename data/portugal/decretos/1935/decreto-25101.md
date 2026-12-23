@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25101-1935-380117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25101-1935-380117
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05200/03440344.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07851a770f8f188bcf3271c8dfa60dd0836d5302e076b0ca00c80068bcfa52f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:47Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25101
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05200/03440344.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05200/03440344.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decrota o eu pro mulgo o seguinte:
+
+São definitivamente cedidos à comissão administrativa da Câmara Municipal do concelho de Castro Daire os materiais de construção e o terreno da capela em ruínas, denominada de Santa Comba, no lugar de Campo Bemfeito, freguesia de Gozende, do referido concelho, para, depois de demolida, se fazerem no local obras de saneamento, alargando uma rua é construindo uma fonte pública, com bebedouro e lavadouro, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 2508, que sorão pagos à comissão jurisdicional dos bens cultuais, por intermédio da comissão sua delegada no concelho de Castro Daire, logo após a publicação do presente decreto, que ficará sem efeito, sem que a cessionária tenha direito a qualquer indemnização ou restituição, so aos bens cedidos fôr dada aplicação diversa da consignada, se as obras de sancamento não se concluírem no prazo do dois anos, contados desta data, ou se a indemnização fixada não fôr paga como se determina. .
+
+Publique-se e cumpra-se como nêlo se contém.
+
+Paços do Govêrao da República, 6 de Março de 1935. — AxtÓxIO ÓSCAR DE FRAGOSO CARMONA — Manuel Rodrigues Júnior.

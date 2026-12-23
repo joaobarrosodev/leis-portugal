@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15221-1955-539058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15221-1955-539058
+  content_url: https://files.diariodarepublica.pt/1s/1955/01/01700/00630063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0668c17a058ad1247970418f9d7bcca0edb3ca6206d200f625b8d87d7127a7e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:30Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15221
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/01700/00630063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/01700/00630063.pdf)
+
+Verificando-se a conveniência de agrupar, sob um comando único, pequenas unidades .aéreas, de constituição eventual, normalmente estacionadas na Portela de Sacavém:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional:
+
+1.º O aeródromo base n.º 1 é transferido, a título transitório, para os limites da cidade de Lisboa, com sede nas instalações das forças aéreas da Portela de Sacavém,
+
+2.º Na sede do aeródromo base n.º 1 será organizado um agrupamento eventual constituído por uma esquadrilha de aviões de transporte e pela esquadrilha de ligação e treino do comando de instrução e treino das forças aéreas. Este agrupamento será comandado por um oficial superior piloto aviador, que ficará na directa dependência do comando de instrução e treino das forças aéreas, . excepto para o planeamento da actividade do' serviço dos transportes aéreos militares, que será directamente submetido à aprovação do chefe do estado-maior das forças aéreas. .
+
+3.º As actuais instalações do aeródromo de Espinho serão entregues ao Ministério do Exército, que manterá em estado de utilização a pista de rolagem e outras instalações necessárias à aterragem e descolagem de aviões. Para o apoio dos aviões as forças aéreas manterão uma diligência em Espinho de composição mínima, de acordo com as necessidades momentâneas do tráfego aéreo.
+
+4.º Ao Ministério do Exército será também entregue o material de qualquer natureza que não interesse imediatamente às forças aéreas e esteja ainda na sede do extinto aeródromo de Espinho.
+
+Gabinete do Ministro da Defesa Nacional, 21 de Janeiro de 1955. -- O Ministro da Defesa Nacional, Fernando dos Santos Costa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10543-1925-436818
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10543-1925-436818
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03400/01680168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27dfc69435ca1954488cf4a3c2f937e48fe573e15df9c1ed234d449852857832
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:44Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10543
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03400/01680168.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03400/01680168.pdf)
+
+Considerando que o actual regulamento geral orgãnico do Ministério da Marinha atendeu à necessidade de uma maior eficiência dos serviços relativos à marinha mercante, organizando uma repartição destinada a considerar exclusivamente as questões que interessam ao pessoal de bordo e outra repartição afecta aos problemas do material flutuante, do comércio marítimo e legislação; .
+
+Considerando a conveniência de um contrato directo entre o armamento e estas daas repartições por meio da comissão consultiva da marinha mercante, mencionada no artigo 174.º do regulamento aprovado pelo decreto n.º 9:720, de 23 de Maio de 1924;
+
+Considerando o interôsse que ao estudo é administra: ção da indústria das pescas devem merecer os assuntos que, correndo pela Direcção da Marinha Mercante, são tratados nosta comissão consultiva;
+
+Considerando a necessidade de se favorecer o desenvolvimento do comércio marítimo pelo estudo de todas as condições técnicas e jurídicas da exploração comercial do navio por meio de funcionários cuja ilustração permita um amplo contacto com a evolução de idênticas condições nos países estrangeiros;
+
+Considerando a conveniência de a comissão possuit um funcionário civil em serviço no Ministério da Marinha, a quem possa ser dado o encargo de secretário:
+
+Hei por bem, sob proposta do Ministro da Marinha, é usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte :
+
+Artigo 1.º A comissão consultiva da marinha mercante, prévista pelo artigo 147.º do regulamento aprovado por decreto n.º 9:20, de 23 de Maio de 1924, será constituída pelo director da marinha mercante, um representante da Comissão Central de Pescarias, um oficial superior em serviço na 1.º Repartição da Direcção da Marinha Mercante, o inspector das Construções Navais da Marinha Mercante, um engenheiro construtor naval em serviço na Direcção Geral de Marinha, um oficial do estado maior naval, um delegado do Ministério do Comércio, um representante das associações comerciais, um representante das associações industriais, um representante dos armadores, um representante dos oficiais da marinha mercante é um funcionário civil em serviço .no Ministório da Marinha, que servirá de secretário, sem voto.
+
+Art. 2.º À comissão consultiva da marinha mercante será presidida pelo director geral de marinha e funcionará junto da Direcção da Marinha Mercante.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro interino da Marinha assim o tenha entendido e faça executar. -Paços do Govêrno da República, 13 de Fevereiro de 1925. — ManuzL TExxERA GoONEs — José Domingues dos Santos.

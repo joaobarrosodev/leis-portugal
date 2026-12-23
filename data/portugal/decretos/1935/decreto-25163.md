@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25163-1935-379141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25163-1935-379141
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06600/04070407.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e547972d0530eb9461d41478a6d249bb056fc8ffbcc6bf67c9170cd4319828f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:12Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25163
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06600/04070407.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06600/04070407.pdf)
+
+Com fundamento no disposto no 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929 e no artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu pro-' mulgo o seguinte:
+
+Artigo único. São transferidas, no orçamento do Ministério da Instrução Pública para o ano económico de 1934-1935: .
+
+CAPITULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instrução universitária
+
+Universidade de Lisboa '
+
+Anexa à Faculdade de Ciências
+
+Observatório Central Meteorológico
+
+Despesas com o material:
+
+Do artigo 259.º — Aquisições de utilização permanente :
+
+1) Aquisição de móveis:
+
+d) Mobiliário ..ccclcc. 1.000$00 Do artigo 260.º — Despesas de conservação e aproveitamento do material:
+
+1) De imóveis:
+
+a) Prédios urbanos:
+
+* Reparação no edifício do Observatório e nos dos postos . . ... 1.000$00
+
+2.000$00 Para o artigo 259.º--. Aquisição de utilização permanente:
+
+1) Aquisição de móveis:
+
+a) Máquinas, aparelhos, instrumentos, etc. 2.000$00
+
+CTniversidade do Pôrto
+
+Reitoria, Secretaria Geral o Museu de Arqueologia Histórica
+
+Despesas com o material:
+
+Do artigo 306.º — Material de consumo corrente:
+
+1) Impressos ....cccclcclc 500800 Para o artigo 306.º — Material de consumo corrente:
+
+2) Diversos não especificados, incluindo artigos de expediente, ete.. . ........s = 500300 Este decreto foi registado na Direcção Geral da Con-. tabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1980.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da. República, 22 de Março de 1935. — Axróxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Eusébio Tamagnini de Matos Encarnação.
