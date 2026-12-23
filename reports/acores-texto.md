@@ -174,3 +174,16 @@ Ressalvas:
 - O sumário destes atos vem do DRE e já está publicado; não foi tratado aqui.
 
 As regras novas foram também passadas aos 12.048 textos já escolhidos: saíram os três com a morada de uma casa ligada a uma pessoa (acima).
+
+## Sumários com dados de particulares (23/12)
+
+Os sumários vêm do DRE e já eram públicos antes de haver texto. Muitos dizem a quem foi dada uma casa, um empréstimo ou uma licença, e alguns dizem onde fica a casa.
+
+- **Procura:** nos 28.353 registos dos Açores com sumário, 994 tinham um nome por reconhecer ou uma casa. Uma segunda procura, mais larga, juntou 368. Leu-se o trecho à volta de cada nome (Claude, uma só leitura); nas 368, só depois de tirar os casos que uma regra dava por lugares ou cargos.
+- **Cortados:** 289. São 31 de casas, 75 de apoios, terrenos e heranças, 56 de contratos com pessoas em nome próprio, 125 de pessoal sem cargo de chefia e 2 com um número de identificação.
+- **Ficam:** membros do Governo, diretores, delegados, chefes de gabinete, representantes e administradores nomeados, empresas com forma jurídica (Lda., S.A.), escolas, ruas e prédios classificados com nome de pessoa. Na dúvida cortou-se.
+- **No texto:** 82 dos 289 têm texto com os mesmos dados, que saem também, mesmo quando o texto traz o nome por inteiro. Quem assina fica.
+- **Ensaio numa cópia dos 289 registos:** 289 mudados, nenhum dos nomes cortados do sumário ficou no texto, e a segunda corrida não muda nada. **O `data/` não mudou.**
+- **Já publicado:** os 289 estão na exportação de 27/11 do GitHub. No índice do Hugging Face estão 84, segundo a cópia local da versão de 18/12, que é a última publicada; o alojamento não foi consultado.
+- **Não visto:** os sumários do resto do acervo. A 2.ª Série nacional tem atos do mesmo género.
+- **Limite:** a lista cobre os casos encontrados. Um nome que nenhuma das duas procuras reconheceu continua lá.

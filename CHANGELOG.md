@@ -6,6 +6,10 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Sumários sem dados de particulares
+- `reports/sumarios-sem-particulares.jsonl` (novo) tem o sumário a gravar em 289 registos dos Açores, com `[nome]`, `[morada]` ou `[número]` no lugar do que se cortou. O `summary` destes registos deixa de ser igual ao da fonte, e o texto perde os mesmos dados. `notes` diz que houve cortes.
+- A lista aplica-se a cada gravação: uma nova recolha não volta a pôr os dados. O `data/` só muda com `scripts/aplicar_sumarios_limpos.py`, no checkout principal.
+
 ### Jornal Oficial dos Açores: texto dos números completos
 - `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.
 - Cada um destes registos diz de onde vem o texto, no corpo, em `notes` e em `validation.warnings`: «Texto obtido por OCR do PDF oficial» nos números digitalizados, «Texto tirado do PDF do número completo» nos outros.

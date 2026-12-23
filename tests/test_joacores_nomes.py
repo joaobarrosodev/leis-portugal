@@ -102,7 +102,9 @@ def test_limpeza_corta_o_particular_e_deixa_quem_assina():
         "O Governo resolve ceder a António Silva Pereira, casado, residente na Rua do Zambujo, n.º 9, um lote de terreno.\n"
         "O Presidente do Governo Regional, Fulgêncio Xarepe Ventura."
     )
-    clean = _clean(text)
+    # Os pares conhecidos vêm dos atos já prontos, que trazem quem assina. Sem eles, o resultado dependia de outro teste
+    # ter carregado antes as listas de nomes.
+    clean = _clean(text, {("fulgêncio", "xarepe"), ("xarepe", "ventura")})
     assert "A... S... P..." in clean
     assert "Silva" not in clean and "Zambujo" not in clean
     assert "Fulgêncio Xarepe Ventura" in clean
