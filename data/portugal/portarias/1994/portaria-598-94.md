@@ -134,7 +134,7 @@ validation:
 
 de 13 de Julho
 
-Pela [Portaria n.º 722-B7/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-b7-1992-617480), de 15 de Julho, foi concedida a Maria Mayor de Castelo Lobo Pimentel de Brito Tavares Correia de Campos uma zona de caça turística com uma área de 507,0750 ha, situada no município de Arraiolos.
+Pela [Portaria n.º 722-B7/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-b7-1992-617480), de 15 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 507,0750 ha, situada no município de Arraiolos.
 
 A concessionária requereu agora a anexação de outras propriedades com uma área de 100,25 ha.
 
@@ -148,9 +148,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados "Herdades das Canas, Aranha e Aranha de Baixo", sitos na freguesia de Vimieiro, município de Arraiolos, com uma área de 607,3250 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a Maria Mayor de Castelo Lobo Pimentel de Brito Tavares Correia de Campos, entidade equiparada a pessoa colectiva com o n.º 810951304 e sede na Herdade das Canas, Arraiolos, a zona de caça turística da Herdade das Canas (processo n.º 1202 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade das Canas (processo n.º 1202 do Instituto Florestal).
 
-3.º Maria Mayor de Castelo Lobo Pimentel de Brito Tavares Correia de Campos, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

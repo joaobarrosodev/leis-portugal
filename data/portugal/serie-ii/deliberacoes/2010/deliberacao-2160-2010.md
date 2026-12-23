@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Susana Margarida Romão Ferreira Soares Paulino
 
-Data de nascimento: 8 de Janeiro de 2010
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

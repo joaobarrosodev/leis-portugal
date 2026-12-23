@@ -156,7 +156,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Joaquim Daniel Lopes Ferro; Naturalidade: Estremoz; Data de Nascimento: 14.6.1961
+Joaquim Daniel Lopes Ferro; Naturalidade: Estremoz; Data de Nascimento: [data]
 
 Habilitações Literárias e Profissionais: Licenciatura em Direito (79/84) pela FDL; Curso Pós Graduação em Administração Hospitalar (84/86) pela ENSP; Curso Pós Graduação em Estudos Europeus (87/88) pela FDL; Mestrando em Recursos Humanos (03/05) pelo ISCTE.
 
@@ -166,7 +166,7 @@ Atividades Docentes: Orientação e discussão de estágios, dissertações, Cur
 
 Comunicações e Trabalhos Publicados: 24 Comunicações em seminários, jornadas, Workshop's, congressos no país e no estrangeiro sobre Gestão de Recursos Humanos, Gestão da Qualidade, Planeamento e Controlo de Gestão, etc.; 6 Trabalhos/artigos publicados em livros e revistas da especialidade sobre Gestão Hospitalar, Gestão de Recursos Humanos e Gestão da Qualidade; 1 Livro publicado sobre Organização e Gestão de Arquivos Clínicos, editado pelo Ministério da Saúde.
 
-José António Completo Ferrão; Local e data de nascimento: Lisboa, 28.06.1959
+José António Completo Ferrão; Local e data de nascimento: Lisboa, [data]
 
 Nacionalidade portuguesa; Licenciatura em Direito, pela Faculdade de Direito da U.Clássica de Lisboa (1984); Pós-graduação em Administração Hospitalar, pela E.N.S.P., (1988).
 
@@ -176,7 +176,7 @@ II) S.Privado: 2003-2004 - consultor de grupo privado de imagiologia, a Rede Dia
 
 Outras atividades exercidas (na área da saúde): Membro de júris de concursos de pessoal e de comissões técnicas e grupos de trabalho. Formador em vários cursos (Lagos, Setúbal, Egas Moniz, D. Estefânia, I.P.O. Lisboa), nas áreas de: regime jurídico da função pública e do contrato individual de trabalho, quadros e carreiras, p. administrativo e controlo de gestão; Participação em alguns grupos de trabalho/comissões, para o M. Saúde: nova regulamentação dos quadros particulares e exercício da atividade privada nos hospitais; nova receita médica; módulo da aplicação Sonho para o Bloco Operatório; software de R.H. e Vencimentos; bug do ano 2000; Participação em vários grupos de trabalho (com ACSS, SPMS, principais Hospitais e ARS's), no processo de negociação com os mais importantes credores dos Hospitais do SNS, para pagamento de dívidas em atraso, no âmbito do O. E. Rectificativo/2012, que atribuiu para este efeito a quantia de 1500M(euro)(2012); Membro da Comissão Paritária, nomeado pelos Hospitais/M.Saúde no âmbito do ACT celebrado entre o C.H. Coimbra, E.P.E. e outros e a FNAM e o SIM - avaliação de desempenho dos médicos a exercer funções em Hospitais E.P.E.(2012).
 
-Maria de Lourdes Caixaria Bastos, Data de nascimento - 29 de Julho de 1957, Naturalidade - Angola, Nacionalidade - Portuguesa.
+Maria de Lourdes Caixaria Bastos, Data de nascimento - [data], Naturalidade - Angola, Nacionalidade - Portuguesa.
 
 Habilitações académicas e profissionais: Licenciatura em Relações Económicas Internacionais (1977/1982); Licenciatura em Economia (FEP 1987); Pós-graduação em Administração Hospitalar (ENSP -1992/1994); Formação complementar - Programa de Alta Direção de Instituições de Saúde, (AESE 2006); CAGEP - Curso Avançado de Gestão Pública (INA 2006).
 
@@ -186,7 +186,7 @@ Outras atividades relevantes: Membro de várias comissões e grupos de trabalho,
 
 Foi preletora e formadora em vários cursos e ações de formação na área de gestão de serviços de saúde.
 
-Ana Paula Breia dos Santos Neves; pbreia@hgo.min-saude.pt; Naturalidade: Lisboa; Residência: Rua António Xavier Machado Cerveira n.º1 5.º Dto. 2780-017 Paço D'Arcos
+Ana Paula Breia dos Santos Neves; pbreia@hgo.min-saude.pt; Naturalidade: Lisboa; Residência: [morada]
 
 Habilitações Literárias e Profissionais: Licenciatura em Medicina em 1985 pela Faculdade de Ciências Médicas de Lisboa. Especialista em Neurologia pela Ordem dos Médicos em janeiro de 1993. Competência em EEG / Neurofisiologia Clínica em maio de 1995 pela Ordem dos Médicos. Mestre em Fisiologia - Faculdade de Ciências Médicas de Lisboa em abril de 2001. Curso de Gestão e Liderança (2011/2012) Universidade Católica.
 
@@ -222,7 +222,7 @@ Trabalhos/artigos publicados em revistas nacionais e internacionais, nas áreas 
 
 Odília Maria Taleigo das Neves
 
-Data de nascimento - 17/4/1960.
+Data de nascimento - [data].
 
 Naturalidade - Caparica.
 

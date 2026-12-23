@@ -115,7 +115,7 @@ Súmula curricular
 
 Nome: António José Táboas Lages Amorim.
 
-Data de nascimento: 12 de janeiro de 1976.
+Data de nascimento: [data].
 
 Naturalidade: Arcos de Valdevez.
 

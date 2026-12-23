@@ -118,7 +118,7 @@ Nota curricular
 
 Hélder António Serra Leal;
 
-Data de nascimento: 23 de novembro de 1974.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

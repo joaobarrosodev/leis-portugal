@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Elisabete Maria Viegas Frutuoso;
 
-Data de Nascimento: 3 de março de 1968.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

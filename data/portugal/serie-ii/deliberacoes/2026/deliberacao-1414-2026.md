@@ -99,7 +99,7 @@ Neste sentido, em 12/11/2026, o Conselho Diretivo da Administração Central do 
 
 Dados pessoais:
 
-Nome: Ana Graciela Moura Amaro Data de nascimento: 03/05/1989 Nacionalidade: Portuguesa
+Nome: Ana Graciela Moura Amaro Data de nascimento: [data] Nacionalidade: Portuguesa
 
 Habilitações académicas e profissionais:
 

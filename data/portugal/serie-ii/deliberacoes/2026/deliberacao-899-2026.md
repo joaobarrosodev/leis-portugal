@@ -99,7 +99,7 @@ Neste sentido, em 23/07/2026 o Conselho Diretivo da Administração Central do S
 
 Nome: Filipe Ricardo Oliveira Magalhães.
 
-Local e data de nascimento: Fafe, 16 de janeiro de 1979.
+Local e data de nascimento: Fafe, [data].
 
 Nacionalidade: portuguesa.
 

@@ -107,7 +107,7 @@ Dados pessoais:
 
 Nome: João Carlos Pereira Rebelo do Carmo Parreira;
 
-Data de nascimento: 16 de julho de 1971;
+Data de nascimento: [data];
 
 Nacionalidade: Portuguesa.
 

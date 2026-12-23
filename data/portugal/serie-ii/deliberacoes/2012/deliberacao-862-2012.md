@@ -129,7 +129,7 @@ Súmula Curricular
 
 Nome: Maria Teresa Madureira dos Santos
 
-Data de nascimento: 14 de maio de 1956.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

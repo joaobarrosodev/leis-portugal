@@ -108,7 +108,7 @@ Dados pessoais:
 
 Nome: Rui Jorge Pereira Sequeira.
 
-Data de Nascimento: 02/08/1968.
+Data de Nascimento: [data].
 
 Habilitações Académicas: Licenciatura em Engenharia Biofísica pela Universidade de Évora (1995), Especialização do Mestrado em “Gestão de Recursos Biológicos”, Universidade de Évora (1997-1998), Mestre em “Ciências da Paisagem, área de especialização de Dinâmica e Gestão da Paisagem Rural”, Universidade de Évora (2008/10).
 

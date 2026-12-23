@@ -119,7 +119,7 @@ I - Dados pessoais:
 
 Nome: Ana Sofia Alves Coutinho;
 
-Data de nascimento: 16 maio de 1973.
+Data de nascimento: [data].
 
 II - Habilitações literárias:
 

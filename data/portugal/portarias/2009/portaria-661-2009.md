@@ -5,8 +5,8 @@ title: Portaria n.º 661/2009
 short_title: null
 summary: Desanexa da zona de caça turística da Herdade da Defesa da Bobadela de Baixo e outras (processo n.º 146-AFN) o prédio
   rústico denominado Herdade da Defesa da Bobadela de Cima, sito na freguesia de Capelins, município do Alandroal, e concessiona,
-  pelo período de 12 anos, a João de Almeida Dias Coutinho a zona de caça turística da Herdade da Defesa do Abadel, englobando
-  o prédio rústico denominado Herdade da Defesa da Bobadela de Cima, sito na mesma freguesia e município (processo n.º 4994-AFN)
+  pelo período de 12 anos, a [nome] a zona de caça turística da Herdade da Defesa do Abadel, englobando o prédio rústico denominado
+  Herdade da Defesa da Bobadela de Cima, sito na mesma freguesia e município (processo n.º 4994-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -147,7 +147,7 @@ Pela [Portaria n.º 1421/2002](https://diariodarepublica.pt/dr/detalhe/portaria/
 
 Pela [Portaria n.º 1037-D/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1037-d-2004-528437), de 12 de Agosto, foi a concessão da zona de caça acima referida transmitida para a Carvalho & Martins, S. A.
 
-A entidade concessionária requereu a desanexação de um prédio rústico e, em simultâneo, veio João de Almeida Dias Coutinho requerer a concessão de uma zona de caça turística nos terrenos objecto da desanexação.
+A entidade concessionária requereu a desanexação de um prédio rústico e, em simultâneo, veio [nome] requerer a concessão de uma zona de caça turística nos terrenos objecto da desanexação.
 
 Assim:
 
@@ -157,7 +157,7 @@ Com base no disposto no artigo 46.º do [Decreto-Lei n.º 202/2004](https://diar
 
 > Alterado pelo/a [Portaria n.º 891/2010](https://diariodarepublica.pt/dr/detalhe/portaria/891-2010-341443), publicado em 2010-09-13.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a João de Almeida Dias Coutinho, com o número de identificação fiscal 105569100, residente na Herdade da Defesa do Abadel, apartado 39, 7100 Estremoz, a zona de caça turística da Herdade da Defesa do Abadel (processo n.º 4994-AFN), constituída pelo prédio rústico denominado Herdade da Defesa da Bobadela de Cima, sito na freguesia de Capelins, município de Alandroal, com a área de 508 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número], residente na [morada], a zona de caça turística da Herdade da Defesa do Abadel (processo n.º 4994-AFN), constituída pelo prédio rústico denominado Herdade da Defesa da Bobadela de Cima, sito na freguesia de Capelins, município de Alandroal, com a área de 508 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 > Alterado pelo/a [Portaria n.º 891/2010](https://diariodarepublica.pt/dr/detalhe/portaria/891-2010-341443), publicado em 2010-09-13.
 

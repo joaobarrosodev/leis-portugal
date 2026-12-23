@@ -125,7 +125,7 @@ Presidência do Conselho de Ministros, 25 de julho de 2019. - Pelo Primeiro-Mini
 
 Elisa do Rosário Fernandes Dias.
 
-Data de Nascimento: 14 de fevereiro de 1971
+Data de Nascimento: [data]
 
 Formação Académica e Profissional:
 

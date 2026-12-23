@@ -79,7 +79,7 @@ Processo 10260/2011 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 3158/2015 1 - O Pedido
-Mário Rui de Almeida Branco, com domicílio em Rua Américo Martins Pereira, Casa do
+Mário Rui de Almeida Branco, com domicílio em [morada]
 Serrado - Albergaria-a-Velha notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 O requerente presta serviços médicos.

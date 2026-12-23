@@ -4,8 +4,8 @@ id: pt:dre:197541:por
 title: Portaria n.º 163/95
 short_title: null
 summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade de Valverde», «Serro dos Galos», «Alcaria
-  do Marco» e «Achada Seca», sitos nas freguesias de Espírito Santo e São Sebastião dos Carros, município de Mértola. Revoga
-  a Portaria n.º 722-L9/92, de 15 de Julho
+  do Marco» e «Achada Seca», sitos nas freguesias de [nome], município de Mértola. Revoga a Portaria n.º 722-L9/92, de 15
+  de Julho
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -150,11 +150,11 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Pelo presente é declarada extinta a concessão do regime cinegético especial atribuída pela [Portaria n.º 722-L9/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-l9-1992-617756), de 15 de Julho, à SONEPAC - Sociedade Nacional de Exploração Pecuária, Agrícola e Cinegética, S. A.
 
-2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Valverde», «Serro dos Galos», «Alcaria do Marco» e «Achada Seca», sitos nas freguesias de Espírito Santo e São Sebastião dos Carros, município de Mértola, com uma área de 951,0625 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
+2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Valverde», «Serro dos Galos», «Alcaria do Marco» e «Achada Seca», sitos nas freguesias de [nome], município de Mértola, com uma área de 951,0625 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a Luís Jorge Fiúza Lopes, entidade equiparada a pessoa colectiva com o n.º 814899056 e sede na Casa dos Cedros, Venda do Pinheiro, Malveira, a zona de caça turística do Monte da Costa (processo n.º 489 do Instituto Florestal).
+3.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Monte da Costa (processo n.º 489 do Instituto Florestal).
 
-4.º Luís Jorge Fiúza Lopes, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

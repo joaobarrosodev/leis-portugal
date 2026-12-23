@@ -122,7 +122,7 @@ Nota curricular
 
 Nome: Gonçalo Luís Planas Raposo;
 
-Data de nascimento: 4 de dezembro de 1958;
+Data de nascimento: [data];
 
 Naturalidade: Coimbra;
 

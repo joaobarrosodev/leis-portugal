@@ -97,7 +97,7 @@ O recurso sobe imediatamente, nos próprios autos, com efeito devolutivo.
 
 As alegações de recurso para o Supremo Tribunal de Justiça, nas quais o recorrente afirma ter suscitado a questão de constitucionalidade que pretende ver apreciada, têm o seguinte teor:
 
-A., casado, Juiz Desembargador na situação de licença sem vencimento de longa duração, residente na Rua …, n.° .., em Bragança, notificado que foi para, querendo, ALEGAR, no prazo de 10 dias, vem fazê‑lo nos termos seguintes:
+A., casado, Juiz Desembargador na situação de licença sem vencimento de longa duração, residente na [morada], notificado que foi para, querendo, ALEGAR, no prazo de 10 dias, vem fazê‑lo nos termos seguintes:
 
 1. Mantém-se tudo o que foi invocado e arguido na petição inicial.
 
@@ -171,7 +171,7 @@ A Relatora proferiu Despacho ao abrigo do artigo 75º‑A da Lei do Tribunal Con
 
 O recorrente respondeu o seguinte:
 
-A., Juiz Desembargador a prestar serviço no Tribunal da Relação do Porto, onde tem o domicílio profissional, e residente em Bragança à Rua Cardoso Borges, n.° 2, tendo sido notificado para, ao abrigo do disposto no art.° 75°-A da LTC, explicitar a dimensão normativa que, tendo sido aplicada pela decisão recorrida, pretende ver apreciada pelo Tribunal Constitucional, vem dizer o seguinte:
+A., Juiz Desembargador a prestar serviço no Tribunal da Relação do Porto, onde tem o domicílio profissional, e residente em Bragança em [morada], tendo sido notificado para, ao abrigo do disposto no art.° 75°-A da LTC, explicitar a dimensão normativa que, tendo sido aplicada pela decisão recorrida, pretende ver apreciada pelo Tribunal Constitucional, vem dizer o seguinte:
 
 1. O Recorrente arguiu de modo claro uma inconstitucionalidade normativa perante o Supremo Tribunal de Justiça, relativamente ao regime legal das licenças sem vencimento de longa duração, concretizada nas normas dos artigos 78°, 79° e 82°, n.° 7, do DL 100/99, de 31 de Março, conjugadas com os artigos 32° e 11° do Estatuto dos Magistrados Judiciais, questionando certa interpretação desse conjunto normativo, tal como foi feita na deliberação impugnada do Conselho Superior da Magistratura, isto é, imputando à interpretação normativa um sentido ou uma interpretação restritivas e lineares, como foi adoptada pelo Conselho Recorrido, que obstou à reintegração do Recorrente na Magistratura Judicial, como Juiz‑Desembargador, no Tribunal da Relação de Guimarães, com efeitos a partir de 13 de Outubro de 2005.
 

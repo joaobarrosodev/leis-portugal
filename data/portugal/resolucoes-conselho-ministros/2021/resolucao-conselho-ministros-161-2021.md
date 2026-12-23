@@ -147,7 +147,7 @@ Presidente do conselho de administração da Autoridade Nacional da Aviação Ci
 
 Nome: Tânia Sarmento da Silva Reis Cardoso Simões.
 
-Data de Nascimento: 16 de junho de 1972.
+Data de Nascimento: [data].
 
 Naturalidade: Lisboa.
 
@@ -187,7 +187,7 @@ Vogal do conselho de administração da Autoridade Nacional da Aviação Civil
 
 Nome: Ana Cristina Rodrigues Vieira da Mata.
 
-Data de Nascimento: 18 de novembro de 1973.
+Data de Nascimento: [data].
 
 Naturalidade: Lisboa.
 

@@ -149,11 +149,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «A das Casinhas», «Panasqueira», «Monte do Outeiro» e outros, sitos na freguesia e município de Ferreira do Alentejo, com uma área de 1136,1125 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Francisco José do Ó Sabino, entidade equiparada a pessoa colectiva com o n.º 803977271 e sede em Ferreira do Alentejo, a zona de caça turística do Monte Novo do Outeiro Alto (processo n.º 1972 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística do Monte Novo do Outeiro Alto (processo n.º 1972 da Direcção-Geral das Florestas).
 
-3.º Francisco José do Ó Sabino, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Francisco José do Ó Sabino fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 3 meses, o projecto do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 3 meses, o projecto do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

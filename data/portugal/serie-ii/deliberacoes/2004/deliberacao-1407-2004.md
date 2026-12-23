@@ -94,13 +94,13 @@ Síntese curricular
 
 Nome - Maria José Pacheco Figueira.
 
-Data de nascimento - 3 de Agosto de 1953.
+Data de nascimento - [data].
 
 Estado civil - solteira.
 
-Morada - Estrada da Falagueira, 19, 1.º, esquerdo, 2700-356 Amadora.
+Morada - [morada].
 
-Telefones - 214943007 e 912507187.
+Telefones - [número] e 912507187.
 
 Habilitações literárias e profissionais - licenciatura em Organização e Gestão de Empresas (ISCTE). Inscrita na Câmara dos Técnicos Oficiais de Contas.
 

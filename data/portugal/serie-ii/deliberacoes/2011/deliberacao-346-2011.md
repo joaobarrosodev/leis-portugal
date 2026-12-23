@@ -129,7 +129,7 @@ I - Dados pessoais
 
 Nome - Graça Maria Albuquerque Fernandes
 
-Data de nascimento - 12 de Setembro de 1961
+Data de nascimento - [data]
 
 II - Habilitações literárias
 

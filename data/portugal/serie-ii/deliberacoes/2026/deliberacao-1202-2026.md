@@ -108,7 +108,7 @@ Notas curriculares
 
 Maria da Luz Guilherme Rebelo Pessoa e Costa
 
-Nasceu a 30 de janeiro de 1964 e conta com mais de 40 anos de experiência profissional dedicada à Administração Pública e, em particular, às áreas do emprego, formação profissional, reabilitação profissional e desenvolvimento de políticas públicas.
+Nasceu a [data] e conta com mais de 40 anos de experiência profissional dedicada à Administração Pública e, em particular, às áreas do emprego, formação profissional, reabilitação profissional e desenvolvimento de políticas públicas.
 
 Desde março de 2025 exerce funções de Diretora do Departamento de Formação Profissional do Instituto do Emprego e Formação Profissional, I. P. (IEFP), sendo responsável pelo apoio à definição, coordenação e acompanhamento das políticas e medidas de formação e reabilitação profissional, pela atualização dos instrumentos técnico-normativos da área e pela implementação de investimentos financiados pelo Plano de Recuperação e Resiliência (PRR) e pelo Fundo Social Europeu Mais (FSE+).
 
@@ -126,7 +126,7 @@ Complementa a sua experiência profissional com formação especializada em gest
 
 Maria Francisca Simões
 
-Data de nascimento: 28 de outubro de 1971.
+Data de nascimento: [data].
 
 Habilitações académicas e profissionais:
 

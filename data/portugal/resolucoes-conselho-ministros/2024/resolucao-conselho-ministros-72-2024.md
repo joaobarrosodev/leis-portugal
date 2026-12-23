@@ -173,7 +173,7 @@ Paula Pinto Leite Cabral Oliveira
 
 Naturalidade: Coimbra.
 
-Data nascimento: 29 de janeiro de 1980.
+Data nascimento: [data].
 
 Habilitações literárias, formação académica e cursos de especialização:
 

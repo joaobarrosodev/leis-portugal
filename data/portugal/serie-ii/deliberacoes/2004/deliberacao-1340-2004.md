@@ -100,7 +100,7 @@ A presente nomeação produz efeitos a partir de 1 de Outubro de 2004, sendo efe
 
 Nome: João Emanuel Santos Pinheiro.
 
-Data de nascimento: 30 de Maio de 1959.
+Data de nascimento: [data].
 
 Naturalidade: Moçambique.
 

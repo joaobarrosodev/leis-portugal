@@ -166,7 +166,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo iii ao [De
 
 Miguel Ângelo Madeira Rodrigues
 
-Data de nascimento: 12 de dezembro de 1977.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

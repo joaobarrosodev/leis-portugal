@@ -109,7 +109,7 @@ Nota curricular
 
 Nome: Hélder Miguel Pereira de Sousa Esménio.
 
-Data de nascimento: 16 de junho de 1982.
+Data de nascimento: [data].
 
 Formação académica:
 

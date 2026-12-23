@@ -135,7 +135,7 @@ Manda o Governo, pelos Ministros da Economia, da Agricultura, do Desenvolvimento
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Espírito Santo, município de Mértola, com uma área de 4244,8278 ha.
 
-2.º Pela presente portaria é concessionada, até 31 de Maio de 2007, a Luís Jorge Fiuza Lopes, entidade equiparada a pessoa colectiva com o n.º 814899056 e com sede na Rua do Dr. Afonso Costa, 33, Mértola, a zona de caça turística de Entre Vascão e Guadiana (processo n.º 2105 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, até 31 de Maio de 2007, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística de Entre Vascão e Guadiana (processo n.º 2105 da Direcção-Geral das Florestas).
 
 3.º Por despacho do Secretário de Estado do Comércio e Turismo de 27 de Agosto de 1997, foi a presente concessão considerada de relevante interesse, nos termos da alínea b) do n.º 2 do artigo 66.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionado à apresentação na Direcção-Geral do Turismo da proposta de recuperação do Monte dos Colgadeiros e respectivo projecto, habilitando-o a servir de pavilhão de caça, no prazo de 2 meses, devendo a obra estar concluída no prazo de 12 meses, ambos a contar da data de publicação da presente portaria.
 

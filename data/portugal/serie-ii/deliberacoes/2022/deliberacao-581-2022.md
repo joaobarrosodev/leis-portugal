@@ -105,7 +105,7 @@ I - Dados pessoais:
 
 Nome: Eunice Beatriz de Freitas Duarte Ferreira
 
-Data de nascimento: 30.05.1973
+Data de nascimento: [data]
 
 II - Formação Académica:
 

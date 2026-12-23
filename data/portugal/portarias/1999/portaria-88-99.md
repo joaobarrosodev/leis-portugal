@@ -155,7 +155,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Almodôvar, com uma área de 991,7650 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a António José Paleta Silva Júlio, entidade equiparada a pessoa colectiva com o n.º 803331746 e com sede na Rua de Serpa Pinto, 8, Almodôvar, a zona de caça turística do Monte do Beato (processo n.º 2096 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística do Monte do Beato (processo n.º 2096 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à aprovação do projecto de arquitectura do pavilhão de caça apresentado e à conclusão da obra no prazo de 12 meses contados a partir da data de publicação da presente portaria.
 

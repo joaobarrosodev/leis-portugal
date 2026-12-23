@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade do Mar», sito na freguesia de Santa Maria do Castelo, município de Alcácer do Sal, com uma área de 357,88 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Luís Emídio Cardoso Rodrigues, empresário em nome individual com o número de identificação 818429542 e domicílio na Rua de Nuno Velho Pereira, 9, 4.º, esquerdo, Santarém, a zona de caça turística da Herdade do Mar (processo n.º 2287 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], empresário em nome individual com o número de identificação 818429542 e domicílio na [morada], a zona de caça turística da Herdade do Mar (processo n.º 2287 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à execução da sua obra no prazo de 12 meses contado a partir da data de notificação da aprovação do referido projecto, bem como à verificação da conformidade da obra com o projecto aprovado.
 

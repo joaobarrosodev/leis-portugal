@@ -103,7 +103,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Pedro Miguel da Costa Araújo Sampaio, nascido a 6 de Agosto de 1984.
+Pedro Miguel da Costa Araújo Sampaio, nascido a [data].
 
 Mestrado Integrado em Medicina, 2002/2008 (Faculdade de Medicina da Universidade do Porto).
 

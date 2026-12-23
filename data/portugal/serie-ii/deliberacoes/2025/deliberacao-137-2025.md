@@ -111,7 +111,7 @@ Mais delibera o conselho diretivo que a nomeação como coordenadora da Academia
 
 ## ANEXO — Nota Curricular
 
-Ana Cristina Viveiro Martins Rodrigues, nascida a 18 de maio de 1963, em Moçambique.
+Ana Cristina Viveiro Martins Rodrigues, nascida a [data], em Moçambique.
 
 1 - Habilitações académicas e formação complementar mais relevante:
 

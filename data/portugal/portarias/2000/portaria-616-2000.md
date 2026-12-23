@@ -144,7 +144,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Casa Branca», «Herdade das Sesmarias e Vale de Panitos» e «Herdade dos Alfaiates», sitos na freguesia de São Matias, município de Beja, com uma área de 514,10 ha, «Herdade de Vale de Pães» e «Herdade do Paral» e «Misericórdia», sitos na freguesia de Selmes, município da Vidigueira, com uma área de 798,2740 ha, e «Baldio», sito na freguesia e município de Cuba, com uma área de 172,6750 ha, perfazendo uma área total de 1485,0490 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 10 anos, a Ezequiel Bernardino Peixeiro Maroto, entidade equiparada a pessoa colectiva com o n.º 800412990 e sede em Évora, a zona de caça turística da Herdade do Paral, Misericórdia e outras (processo n.º 2268 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística da Herdade do Paral, Misericórdia e outras (processo n.º 2268 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses, a contar da data de notificação da aprovação do projecto, bem como à verificação da conformidade da obra com o projecto aprovado.
 

@@ -112,7 +112,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Paulo Jorge Barbosa Carvalho, nasceu a 30/3/1962, no Porto.
+Paulo Jorge Barbosa Carvalho, nasceu a [data], no Porto.
 
 Licenciado em Medicina pela Faculdade de Medicina da UP, que concluiu em outubro de 1986, com a média final de 13 valores.
 
@@ -164,7 +164,7 @@ Pertenceu à comissão que realizou a acreditação dos serviços dos hospitais 
 
 José Fernando da Rocha Barros
 
-Nasceu a 05 de fevereiro de 1961, em Irivo, Penafiel.
+Nasceu a [data], em Irivo, Penafiel.
 
 Formação académica:
 

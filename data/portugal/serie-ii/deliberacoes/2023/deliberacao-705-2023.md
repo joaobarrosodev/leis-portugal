@@ -111,7 +111,7 @@ I - Dados Pessoais:
 
 Nome: José Pacheco Tenreiro de Pina
 
-Data de nascimento: 03/11/1975
+Data de nascimento: [data]
 
 II - Formação académica e profissional
 

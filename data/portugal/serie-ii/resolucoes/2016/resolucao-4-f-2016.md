@@ -163,7 +163,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 João Porfírio Carvalho de Oliveira
 
-Nascido em Perosinho - Vila Nova de Gaia, em 24 de junho de 1968.
+Nascido em Perosinho - Vila Nova de Gaia, em [data].
 
 Formação:
 
@@ -191,7 +191,7 @@ IT Manager - Minas e Metalurgia, SA., 1995-1997.
 
 Analista Programador e formador na Segafredo Zanetti, IllyCaffè e Centro de Formação Prof. Indústria do Calçado, 1992-1995.
 
-Manuel Amaro Fernandes Ferreira, nacionalidade portuguesa, nascido a 21 de março de 1969, com morada na rua das Pedreiras, n.º 13 - Figueiredo, 4705-740 Braga.
+Manuel Amaro Fernandes Ferreira, nacionalidade portuguesa, nascido a [data], com morada na [morada].
 
 Habilitações Académicas e Formação Profissional Complementar:
 
@@ -207,7 +207,7 @@ Formador do módulo "Financial Management in Delivery" do curso de formação "L
 
 Fernando Alberto Alves
 
-Nascido em Edral Vinhais, em 27 de novembro de 1956.
+Nascido em Edral Vinhais, em [data].
 
 Habilitações académicas:
 

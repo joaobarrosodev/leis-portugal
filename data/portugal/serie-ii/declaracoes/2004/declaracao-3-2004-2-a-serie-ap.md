@@ -88,9 +88,9 @@ validation:
 
 Declaração n.º 3/2004 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Coimbra, por deliberação de 29 de Dezembro de 2003, a pedido da Câmara Municipal de Coimbra, declarou a utilidade pública da expropriação, com carácter urgente, e autorizou a posse administrativa das parcelas de terreno a seguir identificadas e assinaladas na planta anexa:
 
-Parcela B - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 7533 m2, pertencente a Carlos Eduardo de Carvalho Erse Tenreiro, residente na Rua do General Humberto Delgado, 444, 3.º, direito, Coimbra;
+Parcela B - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 7533 m2, pertencente a [nome], residente na [morada];
 
-Parcela C - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 2924 m2, pertencente a Carlos Eduardo de Carvalho Erse Tenreiro, residente na Rua do General Humberto Delgado, 444, 3.º, direito, Coimbra.
+Parcela C - parcela de terreno, a destacar do prédio rústico, inscrito na matriz sob o artigo 1807, sito na Quinta do Areeiro, freguesia de Santo António dos Olivais, com a área de 2924 m2, pertencente a [nome], residente na [morada].
 
 A expropriação tem por fim a construção da Circular Externa de Coimbra - ligação Portela/Quinta da Fonte.
 

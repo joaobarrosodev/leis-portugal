@@ -119,7 +119,7 @@ Nota curricular
 
 Nome: Célia Maria Mendes Fernandes.
 
-Data de Nascimento: 23 de março de 1975.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 

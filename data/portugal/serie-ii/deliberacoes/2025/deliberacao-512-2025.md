@@ -111,7 +111,7 @@ Nota curricular
 
 Nome: João Gonçalo Rebelo Fernandes Costa.
 
-Data de nascimento: 24 de setembro de 1976, natural de Coimbra.
+Data de nascimento: [data], natural de Coimbra.
 
 2 - Habilitações académicas:
 

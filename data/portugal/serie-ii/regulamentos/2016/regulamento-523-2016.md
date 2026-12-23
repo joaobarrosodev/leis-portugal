@@ -310,7 +310,7 @@ Contrato de Alojamento Temporário de Emergência Social (ATES)
 
 Entre:
 
-I - O Município de Gondomar, com sede na Praça do Município, 4420-193 Gondomar (S. Cosme), pessoa coletiva n.º 506 848 957, representado pelo seu Presidente, Dr. Marco André Martins, portador do cartão de cidadão n.º 11215618, válido até 09/04/2019, com poderes para o ato, adiante designado por primeiro outorgante,
+I - O Município de Gondomar, com sede na Praça do Município, 4420-193 Gondomar (S. Cosme), pessoa coletiva n.º 506 848 957, representado pelo seu Presidente, Dr. Marco André Martins, portador do cartão de cidadão n.º [número], válido até [número], com poderes para o ato, adiante designado por primeiro outorgante,
 
 II - (nome completo, BI/CC, contribuinte fiscal e morada) na qualidade de titular do agregado familiar do contrato de Alojamento Temporário de Emergência Social e adiante designado por segundo outorgante,
 

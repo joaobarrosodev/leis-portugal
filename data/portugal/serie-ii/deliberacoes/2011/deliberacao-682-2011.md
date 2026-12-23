@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome - Rui Manuel Marinheiro Carvalheiro
 
-Data de nascimento - 18 de Setembro de 1955
+Data de nascimento - [data]
 
 II - Habilitações académicas
 

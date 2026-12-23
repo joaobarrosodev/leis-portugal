@@ -102,7 +102,7 @@ Identificação:
 
 Nome: Ana Paulino de Assunção.
 
-Data de nascimento: 1 de maio de 1984.
+Data de nascimento: [data].
 
 Formação Académica:
 

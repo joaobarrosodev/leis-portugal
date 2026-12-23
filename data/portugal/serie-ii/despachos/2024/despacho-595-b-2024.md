@@ -104,7 +104,7 @@ Dados pessoais:
 
 Nome: Bertolino José Raposo Campaniço
 
-Data de Nascimento: 10 de outubro de 1975
+Data de Nascimento: [data]
 
 Habilitações académicas:
 

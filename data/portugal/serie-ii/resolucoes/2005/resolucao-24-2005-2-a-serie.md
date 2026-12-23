@@ -135,7 +135,7 @@ Nos termos da alínea d) do n.º 1 do artigo 199.º da Constituição, o Conselh
 
 Curriculum vitae
 
-Ângelo Nelson Rosário de Souza, nascido a 11 de Dezembro de 1954.
+Ângelo Nelson Rosário de Souza, nascido a [data].
 
 Habilitações - licenciado em Finanças (1975), pelo Instituto Superior de Economia.
 

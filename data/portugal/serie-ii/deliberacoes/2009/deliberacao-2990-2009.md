@@ -118,7 +118,7 @@ Foi nomeada, por deliberação do Conselho Directivo em 22 de Outubro de 2009, a
 
 Nome: Carla Maria da Fraga Benera.
 
-Data de Nascimento: 19 de Junho de 1971
+Data de Nascimento: [data]
 
 II - Habilitações académicas:
 

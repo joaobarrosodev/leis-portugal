@@ -125,7 +125,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-Luís Manuel de Sousa Matias, nascido a 18/05/1957, é natural de Arrimal, Porto de Mós.
+Luís Manuel de Sousa Matias, nascido a [data], é natural de Arrimal, Porto de Mós.
 
 Formação - É Licenciado em Filosofia pela U. C. P., e frequentou, sem concluir, o curso de Direito na mesma universidade. É pós-graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública. Fez curso de capacitação e treino em áreas de pedagogia e gestão pedagógica; gestão de conflitos e gestão de organizações, na Herman Gmainer Akademy de Innsbruck (Áustria). Efetuou formação profissional complementar em múltiplas ações com mais de 3000 horas de formação, e participou como Monitor ou preletor em mais de 800 horas de atividade formativa. Professor convidado da Universidade dos Açores de 2009 a 2012. Frequentou o Conservatório de Música do Porto (Piano, Composição, História da Música e formação Musical).
 
@@ -135,7 +135,7 @@ Famalicão de 1975/1990; Matosinhos de 1990/1992; Póvoa de Varzim de 1992/1997;
 
 Responsabilidade Social - Associação das Aldeias de Crianças SOS de Portugal: Diretor da Aldeia de Crianças SOS de Gulpilhares (1990 a 2004); Vogal do Conselho Diretivo Nacional de 1996 a 2002; Vice presidente do Conselho Diretivo Nacional de 2002 a 2005; Presidente da Associação das Aldeias de crianças SOS de Portugal de 2005 a 2008. Representou Portugal em Assembleias Gerais mundiais da Kinderdorf International em 1998, 2002 e 2006.
 
-Horácio Carlos de Figueiredo Santos Feiteiro, nascido a 23 de abril de 1952, em Lisboa.
+Horácio Carlos de Figueiredo Santos Feiteiro, nascido a [data], em Lisboa.
 
 Licenciatura em Medicina em julho de 1978, na Faculdade de Medicina da Universidade de Lisboa.
 
@@ -177,7 +177,7 @@ Provedor da Santa Casa da Misericórdia de Odemira de 1998 até 2003.
 
 Diploma de Mérito por "Serviços Prestados no Distrito na área da Saúde", concedido pelo Exmo. Senhor Governador Civil do Distrito de Beja em 2001.
 
-Alda Maria Figueiredo Machado Pinto Dinis da Fonseca, data de nascimento 06/08/1973, natural de Seia.
+Alda Maria Figueiredo Machado Pinto Dinis da Fonseca, data de nascimento [data], natural de Seia.
 
 Formação Académica - Licenciada em Medicina pela Faculdade de Medicina da Universidade de Coimbra em 1999. Pós-graduada em Direito da Medicina pelo Centro Biomédico da Faculdade de Direito da Universidade de Coimbra, com a defesa da tese "Intervenções e tratamentos médico-cirúrgicos arbitrários". Formação específica em Cirurgia Geral, no Hospital de Santa Maria - Centro Hospitalar de Lisboa Norte, E. P. E. XXV Programa de Alta Direção de Instituições de Saúde, AESE Business School.
 
@@ -197,7 +197,7 @@ Obteve o Grau de Assistente Hospitalar e de Especialista em Cirurgia Geral em 20
 
 Miguel Ângelo Madeira Rodrigues
 
-Data de Nascimento: 12/12/1977
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -215,7 +215,7 @@ Experiência profissional:
 
 Iniciou a atividade profissional no Instituto de Gestão Informática e Financeira da Saúde em 08/1994, onde permaneceu até 07/2005, tendo desenvolvido diferentes projetos, nomeadamente na área da colheita e transplantação de órgãos. De 08/2005 a 01/2006, exerceu funções como administrador hospitalar no Centro Hospitalar das Caldas da Rainha (Aprovisionamento, Especialidades Médicas e Cirúrgicas, Urgência, MCDT e Bloco Operatório). Em 02/2006, exerceu funções como administrador hospitalar no Hospital D. Estefânia (Serv. Financeiros). De 03/2006 a 02/2008, exerceu funções como Diretor da Unidade de Compras da Santa Casa da Misericórdia de Lisboa. De 03/2009 a 09/2011, exerceu funções como administrador hospitalar no Centro Hospitalar do Oeste Norte (Hospital Dr. Bernardino Lopes de Oliveira - Alcobaça, Serviço de Urgência, Instalações e Equipamentos, Especialidades Médicas e Aprovisionamento). De 02/2008 a 06/2015, exerceu funções como administrador hospitalar no Departamento da Qualidade na Saúde da Direção-Geral da Saúde (Programa de Auditorias Clínicas às NOC, Formulário Eletrónico de atribuição de Produtos de Apoio, Gestão Integrada da Doença - Doença Renal Crónica). De 06 a 10/2015 exerceu funções de Coordenador da Unidade Acompanhamento dos Hospitais da ACSS tendo assumido em 11/2015 a Coordenação da Unidade de Orçamento e Controlo da mesma entidade. Desde 04/2016 desempenhou funções como Vogal Executivo do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E.
 
-Amaro Silva Pinto nasceu em 09 de outubro de 1966 em Sobral de S. Miguel - Covilhã.
+Amaro Silva Pinto nasceu em [data] em Sobral de S. Miguel - Covilhã.
 
 Habilitações académicas e profissionais: Pós-graduando no Executive Master em Administração e Gestão em Saúde pela CESPU (2016-2017); Mestrado em Enfermagem (2012-2013); Pós-licenciatura de Especialização em Enfermagem Médico-cirúrgica (2010-2011); Pós-Graduado em Enfermagem Médico-cirúrgica vertente Urgência e Emergência (2007-2008), pela Escola Superior de Saúde do Instituto Politécnico de Setúbal. Pós-Graduado em Gestão e Auditorias da Qualidade, pelo Instituto Superior de Ciências da Saúde do Sul em Almada (2002); Licenciado em Enfermagem pela Escola Superior de Saúde do Instituto Politécnico de Beja (2002). Bacharelato em Enfermagem pela Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco (1986-1988).
 

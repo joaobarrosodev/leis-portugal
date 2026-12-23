@@ -105,7 +105,7 @@ Marisa Isabel da Conceição Castilho
 
 Nome: Marisa Isabel da Conceição Castilho
 
-Data de Nascimento: 20/10/1979
+Data de Nascimento: [data]
 
 Natural de Beja
 

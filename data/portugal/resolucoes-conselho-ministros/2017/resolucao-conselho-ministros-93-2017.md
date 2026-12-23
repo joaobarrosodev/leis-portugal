@@ -166,7 +166,7 @@ Presidência do Conselho de Ministros, 22 de junho de 2017. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-José António Albino Gonçalves e Silva, nascido na Figueira da Foz em 14 de julho de 1958, casado, dois filhos. Pós-graduação em Direito das Empresas pela Faculdade de Direito da Universidade de Coimbra, 2003/2004. Pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública - Lisboa, 1986/1988. Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra, 1976/1985.
+José António Albino Gonçalves e Silva, nascido na Figueira da Foz em [data], casado, dois filhos. Pós-graduação em Direito das Empresas pela Faculdade de Direito da Universidade de Coimbra, 2003/2004. Pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública - Lisboa, 1986/1988. Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra, 1976/1985.
 
 Vogal Executivo do Conselho de Administração do Hospital Distrital da Figueira da Foz, E. P. E., desde janeiro de 2015 até à data. Vogal Executivo do Conselho de Administração do Hospital Distrital da Figueira da Foz, E. P. E., desde janeiro de 2012 até janeiro de 2015. Administrador Hospitalar da Área I no Hospital Distrital da Figueira da Foz, E. P. E., de março de 2010 a janeiro de 2012. Vogal Executivo do Conselho de Administração do Hospital Distrital de Pombal, de novembro de 2003 a março de 2010. Administrador-Delegado do Hospital Distrital de Pombal, de março de 2001 a outubro de 2003. Administrador Hospitalar de 2.ª Classe do Quadro do Hospital Distrital da Figueira da Foz, Provimento em fevereiro/2000.
 
@@ -176,7 +176,7 @@ Associado da Associação Portuguesa de Administradores Hospitalares, APAH. Asso
 
 Foi-lhe atribuído público louvor pelo Diretor do Hospital Distrital de Lagos, publicado no Diário da República, 2.ª série, n.º 142, de 22.06.94 na página 6134.
 
-Zita Cristina da Costa do Espírito Santo, nasceu a 13 de fevereiro de 1968, no concelho de Soure, distrito de Coimbra.
+Zita Cristina da Costa do Espírito Santo, nasceu a [data], no concelho de Soure, distrito de Coimbra.
 
 Formação académica:
 

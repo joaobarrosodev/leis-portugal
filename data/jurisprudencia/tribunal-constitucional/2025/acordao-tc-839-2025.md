@@ -385,7 +385,7 @@ Quanto à reclamação que consta do requerimento apresentado pelo mandatário d
 
 Assunto: Recurso para Tribunal Constitucional.
 
-Eu, Pedro Póvoa Barreto, na qualidade de Mandatário da Candidatura do PPD/PSD aos Órgãos Autárquicos do círculo eleitoral de Nisa, portador do Cartão de Cidadão n.º 30839886 e com Número de Identificação Fiscal 249375508, venho, por este meio, ao abrigo do art. 29.º, n.º 1 da Lei Orgânica n.º 1/2001 - Lei Eleitoral dos Órgãos das Autarquias Locais, doravante, LEOAL
+Eu, Pedro Póvoa Barreto, na qualidade de Mandatário da Candidatura do PPD/PSD aos Órgãos Autárquicos do círculo eleitoral de Nisa, portador do Cartão de Cidadão n.º [número] e com Número de Identificação Fiscal [número], venho, por este meio, ao abrigo do art. 29.º, n.º 1 da Lei Orgânica n.º 1/2001 - Lei Eleitoral dos Órgãos das Autarquias Locais, doravante, LEOAL
 
 Factos
 

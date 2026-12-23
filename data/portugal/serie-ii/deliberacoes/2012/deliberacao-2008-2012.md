@@ -101,7 +101,7 @@ Ao abrigo do disposto no artigo 14.º, n.º 2 do [Decreto-Lei n.º 143/2012](htt
 
 Nota curricular
 
-João Carlos Dinis Candeias, nascido em 17 de setembro de 1971, em Portalegre.
+João Carlos Dinis Candeias, nascido em [data], em Portalegre.
 
 Mestre em Organização e Sistemas de Informação pela Universidade de Évora em maio de 2000, Bacharel em Contabilidade, pela Escola Superior de Tecnologia e Gestão de Portalegre em julho de 1998 e Licenciado em Economia pela Universidade Católica Portuguesa em março de 1994.
 

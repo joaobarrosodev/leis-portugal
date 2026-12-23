@@ -113,7 +113,7 @@ Nota curricular
 
 Nome: Maria Manuela Lourenço de Oliveira.
 
-Data de Nascimento: 15-04-1969.
+Data de Nascimento: [data].
 
 Habilitação Académica - Curso Superior de Ciências Sociais, Conclusão 12/2016, Universidade Aberta
 

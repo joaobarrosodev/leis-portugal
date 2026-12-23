@@ -127,7 +127,7 @@ Nota Curricular
 
 1 - Dados biográficos:
 
-Nome: José Luís Palma Viseu Laia Rodrigues; Data de nascimento: 19-08-1958.
+Nome: José Luís Palma Viseu Laia Rodrigues; Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

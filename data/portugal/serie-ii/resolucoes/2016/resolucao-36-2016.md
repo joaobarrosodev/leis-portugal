@@ -120,7 +120,7 @@ Nos termos do artigo 14.º dos Estatutos da Autoridade da Concorrência, aprovad
 
 Nome: Margarida Isabel Rebelo de Matos Rosa.
 
-Data de nascimento: 03 de janeiro de 1973.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

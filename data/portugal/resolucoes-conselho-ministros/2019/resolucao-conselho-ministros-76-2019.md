@@ -155,7 +155,7 @@ Presidência do Conselho de Ministros, 18 de abril de 2019. - O Primeiro-Ministr
 
 Luís Manuel Martins Amaro.
 
-Nascido a 21 de junho de 1958.
+Nascido a [data].
 
 Natural da Vila da Marmeleira, Rio Maior.
 
@@ -227,7 +227,7 @@ Instituto Superior de Setúbal - Escola Superior de Saúde (fevereiro de 2010 a 
 
 Nuno Miguel da Silva Marques.
 
-Nascido a 4 de fevereiro de 1978.
+Nascido a [data].
 
 Doutorado em Medicina Tropical na especialidade de patologia e clínica das doenças tropicais, Instituto de Higiene e Medicina Tropical de Lisboa, Universidade Nova de Lisboa (2018).
 
@@ -259,7 +259,7 @@ Integrou a equipa de coordenadores do Grupo das Hepatites Víricas do Serviço d
 
 Ana Paula Realista Carvalho Rodrigues.
 
-Nascida em 29 de novembro de 1968.
+Nascida em [data].
 
 Licenciada em Enfermagem.
 
@@ -339,7 +339,7 @@ Dezembro de 1997 a agosto de 1998: Consultora Técnica, na Comissão Nacional do
 
 Outubro de 1994 a julho de 1995: Monitora, no ISEG/UTL.
 
-Vera Sofia Pinheiro Branco de Almeida nasceu a 6 de maio de 1985 em Chaves.
+Vera Sofia Pinheiro Branco de Almeida nasceu a [data] em Chaves.
 
 Habilitações e atividade académica: concluiu o Mestrado Integrado em Engenharia Biomédica na Universidade do Minho em 2008 e o Curso de Especialização em Administração Hospitalar na Escola Nacional de Saúde Pública em 2012. Desenvolveu o seu trabalho de campo de Administração Hospitalar no Hospital de São João, E. P. E., que culminou na publicação de um artigo na Intensive Care Medicine intitulado «Cost analysis of miniaturized ECMO in H1N1-related ARDS managed by a single caregiver».
 

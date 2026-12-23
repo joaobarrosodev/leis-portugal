@@ -108,7 +108,7 @@ Notas Curriculares
 
 Dora Gaspar Bernardino Ribeiro
 
-Data de nascimento: 20 de janeiro de 1968.
+Data de nascimento: [data].
 
 1 - Habilitações académicas e formação complementar:
 
@@ -156,7 +156,7 @@ Representante do IEFP, I. P. na Comissão alargada da CPCJ do concelho de Alcoba
 
 Sónia Pereira Cardiga
 
-Nascida a 8 de julho de 1976.
+Nascida a [data].
 
 Licenciada em Economia pela Universidade de Évora.
 

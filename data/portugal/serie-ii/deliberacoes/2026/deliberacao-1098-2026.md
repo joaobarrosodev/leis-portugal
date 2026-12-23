@@ -114,7 +114,7 @@ Notas Curriculares
 
 Nuno Miguel Mota Ribeiro.
 
-Nascido em 13 de novembro de 1972.
+Nascido em [data].
 
 Licenciado em Gestão pelo Instituto Superior de Gestão (ISG), Lisboa (1991-1996), concluiu o Programa de Formação em Gestão Pública (FORGEP), promovido pelo Instituto Nacional de Administração, I. P. (INA, I. P.), em 2016.
 
@@ -140,7 +140,7 @@ Membro da Ordem dos Contabilistas Certificados desde 07 de dezembro de 2001 com 
 
 César Augusto Pinto Teixeira
 
-Nascido a 02 de novembro de 1971.
+Nascido a [data].
 
 Licenciado em Tecnologia e Artes Gráficas, variante Multimédia, pela Escola Superior de Tecnologia de Tomar.
 
@@ -250,7 +250,7 @@ Júri do sistema nacional de certificação na área das Artes Gráficas e Produ
 
 Maria Manuela da Graça Tinoco de Faria Cecílio dos Santos
 
-Nascida a 8 de julho de 1967.
+Nascida a [data].
 
 Licenciatura em Gestão, pela Universidade Lusíada, em 1992.
 

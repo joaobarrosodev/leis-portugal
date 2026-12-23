@@ -102,7 +102,7 @@ Dados biográficos:
 
 Nome - Fernando Manuel Rodrigues Santos Vieira;
 
-Data de nascimento - 27 de Fevereiro de 1962;
+Data de nascimento - [data];
 
 Naturalidade - Lisboa.
 

@@ -163,9 +163,9 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 António Alberto Brandão Gomes Barbosa
 
-Data de nascimento: 24 de julho de 1954.
+Data de nascimento: [data].
 
-Naturalidade e residência: Vila Nova de Famalicão.
+Naturalidade e residência: [morada].
 
 Habilitações Académicas:
 
@@ -185,7 +185,7 @@ Administrador Executivo da «PARS - Sociedade Corretora, S. A.» (de 1991 a 1997
 
 Victor Manuel Oliveira Araújo Boucinha
 
-Data de nascimento: 3 de abril de 1955, no Porto.
+Data de nascimento: [data], no Porto.
 
 Habilitações Académicas e Profissionais:
 
@@ -221,7 +221,7 @@ Membro da Equipa de Prevenção de Violência em Adultos do HSMM - (de 2015 a 20
 
 Manuel José Teixeira Rodrigues
 
-Data de nascimento: 12 de fevereiro de 1967, Peso da Régua.
+Data de nascimento: [data], Peso da Régua.
 
 Formação Académica:
 
@@ -239,7 +239,7 @@ Presença em vários cursos e congressos como participante ou orador.
 
 Deolinda Maria Correia do Vale
 
-Data de nascimento: 9 de julho de 1962.
+Data de nascimento: [data].
 
 Formação Académica:
 

@@ -125,7 +125,7 @@ Deliberada pela Comissão Diretiva, em reunião datada de 31 de janeiro de 2025
 
 Nome: Paulo Jorge dos Santos Carvalho Miranda
 
-Data de nascimento: 06.08.1972
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais:
 

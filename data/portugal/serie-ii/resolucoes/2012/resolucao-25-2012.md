@@ -142,7 +142,7 @@ Nota curricular de João de Almada Moreira Rato
 
 Nome: João de Almada Moreira Rato.
 
-Data de nascimento: 29 de setembro de 1971.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -180,7 +180,7 @@ Nota curricular de Cristina Maria Nunes da Veiga Casalinho
 
 Nome: Cristina Maria Nunes da Veiga Casalinho.
 
-Data de nascimento: 3 de agosto de 1968.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

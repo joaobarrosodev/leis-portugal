@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Isabel Maria da Costa de Almeida e Melo, nascida a 8 de Maio de 1960.
+Isabel Maria da Costa de Almeida e Melo, nascida a [data].
 
 Licenciada em Psicologia, pela Universidade de Letras de Coimbra.
 

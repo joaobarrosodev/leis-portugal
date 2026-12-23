@@ -99,7 +99,7 @@ Dados pessoais:
 
 Nome: João Paulo Alves Sequeira Teixeira.
 
-Data de Nascimento: 5/10/1962.
+Data de Nascimento: [data].
 
 Grau Académico: Mestre.
 

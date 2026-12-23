@@ -107,7 +107,7 @@ Nota curricular
 
 Nome - Filipa Cabral de Andrade Duarte Ribeiro Vicente de Sousa
 
-Data de nascimento - 30 de Abril de 1967
+Data de nascimento - [data]
 
 Habilitações literárias
 

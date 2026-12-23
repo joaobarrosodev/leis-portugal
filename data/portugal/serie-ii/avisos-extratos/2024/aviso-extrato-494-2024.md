@@ -94,7 +94,7 @@ I - Identificação
 
 Nome: Rui dos Santos Moreira Vila Verde.
 
-Data de nascimento: 26 de fevereiro de 1977.
+Data de nascimento: [data].
 
 Ingresso no Quadro de Pessoal da Câmara Municipal de Mirandela: 24/08/1998.
 

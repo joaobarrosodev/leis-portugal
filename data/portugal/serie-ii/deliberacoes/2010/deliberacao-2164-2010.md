@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: António Manuel Monteiro Cardoso
 
-Data de nascimento: 8 de Setembro de 1950
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

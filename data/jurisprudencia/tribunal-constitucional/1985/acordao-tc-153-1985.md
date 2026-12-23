@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – ENQUADRAMENTO DA QUESTÃO:
 
-1. A., SARL, com sede na Rua .., .., Senhora da Hora, Matosinhos, propôs no 9.º Juízo Cível da Comarca do Porto, contra B., residente na Rua …, …, em Beja, execução sumária para pagamento de quantia certa, titulada por uma letra de câmbio emitida e pagável em território português, havendo sido proferido despacho de indeferimento liminar da petição, por força da recusa de aplicação da norma do artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho, julgado inconstitucional por violação do artigo 8.º da Constituição.
+1. A., SARL, com sede na Rua .., .., Senhora da Hora, Matosinhos, propôs no 9.º Juízo Cível da Comarca do Porto, contra B., residente na [morada] para pagamento de quantia certa, titulada por uma letra de câmbio emitida e pagável em território português, havendo sido proferido despacho de indeferimento liminar da petição, por força da recusa de aplicação da norma do artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho, julgado inconstitucional por violação do artigo 8.º da Constituição.
 
 Com efeito, além do mais, pode ler-se no referenciado despacho:
 

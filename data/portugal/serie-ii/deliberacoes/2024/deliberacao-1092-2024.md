@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nome: Miguel Joaquim Tavares Cebolas.
 
-Data de Nascimento: 3 de junho de 1976.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas
 

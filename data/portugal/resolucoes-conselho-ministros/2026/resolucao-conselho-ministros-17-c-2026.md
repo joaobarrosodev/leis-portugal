@@ -164,7 +164,7 @@ Presidência do Conselho de Ministros, 1 de fevereiro de 2026. - O Primeiro-Mini
 
 Nota Curricular
 
-Paulo Alexandre Bernardo Fernandes, nascido em São Sebastião da Pedreira a 5 de junho de 1972.
+Paulo Alexandre Bernardo Fernandes, nascido em São Sebastião da Pedreira a [data].
 
 Habilitações Académicas:
 

@@ -150,7 +150,7 @@ Nos termos dos artigos 6.º e 13.º dos estatutos constantes do anexo ao [Decret
 
 ## ANEXO — Notas curriculares
 
-António Maria Vieira Pires, nascido em Vendas Novas - Alto Alentejo, em 18/03/1950.
+António Maria Vieira Pires, nascido em Vendas Novas - Alto Alentejo, em [data].
 
 Concluiu a Licenciatura em Medicina, em 1976, na Faculdade de Medicina de Lisboa.
 
@@ -200,7 +200,7 @@ Sandra Maria Nunes Duarte
 
 Naturalidade: Sabugal
 
-Data de Nascimento: 27/01/1972
+Data de Nascimento: [data]
 
 Casada, dois filhos.
 
@@ -234,7 +234,7 @@ Membro de júri de diversos concursos na área dos Recursos Humanos e Aquisiçã
 
 Vogal Executiva do Conselho de Administração da ULSCB, EPE desde 01 de setembro de 2013
 
-José Tavares Fernandes, nasceu a 01/12/1952, no Concelho de Proença-a-Nova.
+José Tavares Fernandes, nasceu a [data], no Concelho de Proença-a-Nova.
 
 Licenciado em Medicina, pela Universidade de Coimbra.
 
@@ -262,7 +262,7 @@ Serviço Médico à Periferia no concelho de Castelo Branco, de 01/02/1981 a 31/
 
 Médico Policlínico no Hospital Amato Lusitano de Castelo Branco no período de 01/01/1979 a 31/01/1981.
 
-João Carlos Lourenço Nunes, nascido em Moçambique, em 10/03/1959.
+João Carlos Lourenço Nunes, nascido em Moçambique, em [data].
 
 Licenciado em Enfermagem
 

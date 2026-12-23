@@ -104,7 +104,7 @@ A presente deliberação produz efeitos a 01/01/2025.
 
 ## ANEXO — Sinopse curricular
 
-Ana Maria dos Santos Sério, nascida a 24 de julho de 1973.
+Ana Maria dos Santos Sério, nascida a [data].
 
 Licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lisboa;
 

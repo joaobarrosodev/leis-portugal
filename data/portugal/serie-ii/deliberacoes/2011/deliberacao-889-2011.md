@@ -102,7 +102,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Nuno Artur Esteves Ferreira Rodrigues, nascido a 25 de Maio de 1973.
+Nuno Artur Esteves Ferreira Rodrigues, nascido a [data].
 
 Licenciado em Engenharia Electrotécnica, no ramo de Automação, Energia e Electrónica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 

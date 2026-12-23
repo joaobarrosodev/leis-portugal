@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-1. (Introdução) A Caixa Económica do Funchal, anexa à Associação de Socorros Mútuos 4 de Setembro de 1982, com sede no Funchal, à Rua João Tavira, 30, intentou na comarca do Funchal acção, de processo ordinário, contra Dr. A., residente na Rua …,..3, Funchal, B., residente na Estrada …, …, Funchal, e Dr. C., residente na Rua …, .., Funchal, para que fossem condenados a pagar-lhe o “quantum” de duas livranças passadas e pagáveis em Portugal, acrescidas dos respectivos juros moratórios, às taxas máximas legais de 31,5%, desde o vencimento das livranças até 01/07/84, e de 30,5% desde 02/07/84 até total pagamento da divida (Portaria n.º 807-U1/83, de 30/07, e aviso do Banco de Portugal de 20-06-84, publicado no Diário da República, II Serie, n.º 142, da mesma data).
+1. (Introdução) A Caixa Económica do Funchal, anexa à Associação de Socorros Mútuos 4 de Setembro de 1982, com sede no Funchal, à Rua João Tavira, 30, intentou na comarca do Funchal acção, de processo ordinário, contra Dr. A., residente na [morada], e Dr. C., residente na [morada], para que fossem condenados a pagar-lhe o “quantum” de duas livranças passadas e pagáveis em Portugal, acrescidas dos respectivos juros moratórios, às taxas máximas legais de 31,5%, desde o vencimento das livranças até 01/07/84, e de 30,5% desde 02/07/84 até total pagamento da divida (Portaria n.º 807-U1/83, de 30/07, e aviso do Banco de Portugal de 20-06-84, publicado no Diário da República, II Serie, n.º 142, da mesma data).
 
 Por sentença de 14-10-85 do Juiz do 1.º Juízo da comarca do Funchal, foram os réus condenados nesses exactos termos.
 

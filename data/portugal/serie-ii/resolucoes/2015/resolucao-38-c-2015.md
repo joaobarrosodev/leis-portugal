@@ -132,7 +132,7 @@ Presidente licenciado Luís Miguel Silva Ribeiro
 
 Nome: Luís Miguel Silva Ribeiro
 
-Data de Nascimento: 27 de dezembro de 1971
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 
@@ -164,7 +164,7 @@ Vice-presidente licenciado Carlos Seruca Salgado
 
 Nome: Carlos Seruca Salgado
 
-Data de Nascimento: 15 de junho de 1953
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 

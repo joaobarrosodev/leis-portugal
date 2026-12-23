@@ -85,7 +85,7 @@ Acordam na 1ª Secção do Tribunal Constitucional:
 
 I
 
-1. A, residente na Rua ...em Paris, França, requereu a suspensão de eficácia, nos termos dos arts. 76º e seguintes da Lei do Processo nos Tribunais Administrativos (LPTA), do acto administrativo praticado pelo Director do Parque Natural da Ria Formosa, que lhe ordenou a demolição, num prazo de cinco dias, da obra de construção de uma moradia, em ..., devendo repor a situação anteriormente existente, invocando, para tal, os prejuízos de difícil reparação decorrentes da execução desse acto administrativo. Apresentou esse requerimento ao Tribunal Administrativo de Círculo de Lisboa, em 29 de Março de 1994.
+1. A, residente na [morada], requereu a suspensão de eficácia, nos termos dos arts. 76º e seguintes da Lei do Processo nos Tribunais Administrativos (LPTA), do acto administrativo praticado pelo Director do Parque Natural da Ria Formosa, que lhe ordenou a demolição, num prazo de cinco dias, da obra de construção de uma moradia, em ..., devendo repor a situação anteriormente existente, invocando, para tal, os prejuízos de difícil reparação decorrentes da execução desse acto administrativo. Apresentou esse requerimento ao Tribunal Administrativo de Círculo de Lisboa, em 29 de Março de 1994.
 
 A autoridade recorrida respondeu ao pedido de suspensão, o representante do Ministério Público entendeu que a providência não devia ser concedida, por a referida suspensão causar lesão grave para o interesse público, interesse este que deveria prevalecer sobre o interesse do requerente.
 

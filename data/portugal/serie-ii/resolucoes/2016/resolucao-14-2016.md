@@ -162,7 +162,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii do [Dec
 
 ## ANEXO — Notas curriculares
 
-Francisco João Velez Roxo nasceu em Alter do Chão em 10 de agosto de 1952.
+Francisco João Velez Roxo nasceu em Alter do Chão em [data].
 
 Fez os estudos básicos e secundários no Externato Diogo Mendes de Vasconcelos, em Alter do Chão, e os exames dos 1.º, 2.º e 3.º ciclos liceais no Liceu Nacional de Portalegre (1960-1971). Licenciou-se em Organização e Gestão de Empresas depois de obter o bacharelato em Economia no ISEG e obteve o grau de mestre em Comunicação Multimédia na UT Lisboa (1972-1988). Candidato com Estudos de Doutoramento no IEP da UCP Lisboa (2008-2010). Complementou a formação universitária desde 1977, com a obtenção de Diplomas de Pós-Graduação em Engenharia Industrial (AliRati-Suécia) e do International Teachers Program (HEC/London Business School). Obteve certificados de cursos de Estratégia e Marketing de média e curta duração em várias Business Schools: INSEAD (França), IMEDE (Suíça), HEC (França), Columbia University (EUA) e Harvard Business School (EUA) e IESE/AESE. Participou em dezenas de conferências e colóquios como participante e interventor na área de Gestão de Serviços em especial na Gestão de Serviços de Saúde, tanto a nível nacional como internacional. Apresentou comunicações em Congressos de Estratégia, Marketing, Gestão da Saúde e tecnologias da informação, e escreveu artigos técnicos e divulgação científica para revistas portuguesas especializadas em temas de General Management.
 
@@ -170,7 +170,7 @@ Tem repartido, desde 1977, a sua atividade profissional entre o trabalho como t�
 
 Como profissional em gestão da saúde exerceu desde 2011 e, sucessivamente, como vogal executivo atividades de gestor no SNS no CH Leiria (2011-2014), ULS Litoral Alentejano (2015-2016) e vogal executivo no HF Fonseca (2016-...).
 
-Maria de Fátima Campos de Sena e Silva, nascida em 08.10.1961, em Lisboa. Administradora hospitalar de 3.ª classe, do quadro do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+Maria de Fátima Campos de Sena e Silva, nascida em [data], em Lisboa. Administradora hospitalar de 3.ª classe, do quadro do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
 Habilitações académicas e profissionais: Graduada em Administração Hospitalar - ENSP (1994); Leadership in Healthcare Delivery - Nova SBE (2015); Curso de Gestão Estratégica - INA (2007); Curso de Alta Direção para a Administração Pública (CADAP) - INA (2005); Seminário Avançado de Gestão e Investimento Serviços de Saúde - AESE (2000); Curso de Gestão de Unidades de Saúde - UCP (1997); Especialização em Saúde Infantil e Pediátrica - ESEMFR (1988); Licenciatura em Enfermagem - ESECGL (1985).
 

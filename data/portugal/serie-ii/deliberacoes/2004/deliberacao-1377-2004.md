@@ -98,7 +98,7 @@ Deliberação n.º 1377/2004. - 1 - Por aviso publicado na bolsa de emprego púb
 
 Nome - João Luís Moreira Mocho.
 
-Data de nascimento - 18 de Maio de 1955.
+Data de nascimento - [data].
 
 Nacionalidade - portuguesa.
 

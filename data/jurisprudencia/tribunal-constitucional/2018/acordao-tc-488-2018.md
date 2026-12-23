@@ -89,7 +89,7 @@ Acordam na 2.ª Secção do Tribunal Constitucional
 
 I – Relatório
 
-1. A., nascida no dia 1 de dezembro de 1968 e registada como filha de pai incógnito, intentou, em 6 de maio de 2016, ação de investigação de paternidade contra B., que ocupa a posição de investigado ou de pretenso pai ainda vivo à data da interposição da ação.
+1. A., nascida no dia [data] e registada como filha de pai incógnito, intentou, em 6 de maio de 2016, ação de investigação de paternidade contra B., que ocupa a posição de investigado ou de pretenso pai ainda vivo à data da interposição da ação.
 
 Foi proferido despacho saneador sentença que julgou procedente a exceção de caducidade e absolveu o Réu do pedido.
 

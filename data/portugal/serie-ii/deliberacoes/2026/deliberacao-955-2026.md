@@ -118,7 +118,7 @@ Síntese curricular
 
 Nome: Marco Filipe Fernandes Neto Bento.
 
-Data de nascimento: 03 de julho de 1981.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

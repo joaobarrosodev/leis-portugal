@@ -96,7 +96,7 @@ A - Tendo em conta as alterações verificadas com o funcionamento da Unidade de
 
 B - Tendo em conta a rearborização da Rua Capitão Ramalho Ortigão com laranjeiras;
 
-C - Tendo em conta que o munícipe Luís Paulino, morador na Rua Dr. Couto Jardim, 39-A, em Vila Viçosa, requereu lugar de estacionamento junto à moradia, apresentando, para o efeito, documentação comprovativa de incapacidade multiúsos e cartão de estacionamento para pessoa com deficiência.
+C - Tendo em conta que o munícipe [nome], morador na [morada], requereu lugar de estacionamento junto à moradia, apresentando, para o efeito, documentação comprovativa de incapacidade multiúsos e cartão de estacionamento para pessoa com deficiência.
 
 Propõe-se alterar o Regulamento de Trânsito de Vila Viçosa, da forma seguinte:
 

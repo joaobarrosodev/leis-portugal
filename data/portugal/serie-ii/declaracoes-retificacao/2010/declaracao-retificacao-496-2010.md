@@ -93,7 +93,7 @@ Nota curricular
 
 Nome: António Manuel Rosa Salvado.
 
-Nascido em Lisboa a 1 de Outubro de 1960.
+Nascido em Lisboa a [data].
 
 Coronel de transmissões desde 2004.
 

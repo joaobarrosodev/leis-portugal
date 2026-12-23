@@ -115,7 +115,7 @@ Nota curricular
 
 Nome - José Pedro Rodrigues Pinheiro;
 
-Data de nascimento - 19 de maio de 1956;
+Data de nascimento - [data];
 
 2 - Formação académica:
 

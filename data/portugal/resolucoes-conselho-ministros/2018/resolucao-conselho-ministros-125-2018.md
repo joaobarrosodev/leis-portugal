@@ -124,7 +124,7 @@ Nota curricular
 
 Pedro Manuel Souto Morais Gonçalves de Proença
 
-Nascido a 31 de dezembro de 1961, é licenciado em Direito pela Universidade Livre de Lisboa (1985), com a classificação final de 16,3 valores, e frequentou o curso de mestrado (parte escolar) da Universidade Católica de Lisboa, na vertente de Ciências Jurídicas.
+Nascido a [data], é licenciado em Direito pela Universidade Livre de Lisboa (1985), com a classificação final de 16,3 valores, e frequentou o curso de mestrado (parte escolar) da Universidade Católica de Lisboa, na vertente de Ciências Jurídicas.
 
 Experiência Profissional:
 

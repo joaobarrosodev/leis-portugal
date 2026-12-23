@@ -162,7 +162,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Silvério dos Santos Brunhoso Cordeiro, nascido em 04/12/1962, residente em V. N. Gaia
+Silvério dos Santos Brunhoso Cordeiro, nascido em [data], residente em V. N. Gaia
 
 Formação Académica:
 
@@ -198,7 +198,7 @@ Autor do livro "Estruturas Organizacionais Emergentes de Parcerias Público-Priv
 
 Autor de vários artigos publicados em revistas nacionais e internacionais.
 
-Luís Filipe Ferreira da Cruz Matos, nascido a 10 de maio de 1973.
+Luís Filipe Ferreira da Cruz Matos, nascido a [data].
 
 Habilitações Académicas:
 
@@ -224,7 +224,7 @@ Experiência Académica:
 
 Docente da cadeira de Sistemas de Informação no MBA da Universidade Lusíada do Porto e da cadeira de Instalações Hospitalares na Escola Superior de Biotecnologia da Universidade Católica no Porto.
 
-Luís Manuel Pereira de Almeida Costa, nascido em 3 de maio de 1971, natural de Vila Nova de Famalicão, residente na Póvoa de Varzim.
+Luís Manuel Pereira de Almeida Costa, nascido em [data], natural de Vila Nova de Famalicão, residente na Póvoa de Varzim.
 
 Licenciado em Direito na vertente de ciências jurídico-económicas e mestrando no curso de Mestrado em Direito em Ciências Jurídicas Empresariais pela Universidade Lusíada do Porto.
 
@@ -236,7 +236,7 @@ No mesmo período desempenhou funções como presidente da Comissão de Avaliaç
 
 De 1989 a 1998 exerceu funções de direção intermédia em várias empresas, sendo que de 1998 a 2002 exerceu a advocacia e gestão de empresas.
 
-Ana da Natividade Preto Marcos, nascida a 26 de novembro de 1965.
+Ana da Natividade Preto Marcos, nascida a [data].
 
 Formação Académica:
 

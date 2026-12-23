@@ -93,7 +93,7 @@ I. Relatório
 
 Pela sentença agora recorrida, foi concedido provimento à impugnação, nos seguintes termos:
 
-«A., residente na Rua …, …, em Lisboa requereu benefício do apoio judiciário nas modalidades de dispensa de taxa de justiça e demais encargos do processo, nomeação e pagamento de honorários de patrono, pagamento faseado de taxa de justiça e demais encargos com o processo, de honorários de patrono e de remuneração de solicitador de execução, para a acção declarativa de que os presentes são apenso.
+«A., residente na [morada] requereu benefício do apoio judiciário nas modalidades de dispensa de taxa de justiça e demais encargos do processo, nomeação e pagamento de honorários de patrono, pagamento faseado de taxa de justiça e demais encargos com o processo, de honorários de patrono e de remuneração de solicitador de execução, para a acção declarativa de que os presentes são apenso.
 
 *
 

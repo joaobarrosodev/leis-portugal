@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:666964:por
 title: Portaria n.º 234/2006
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Manuel Braizinha Sebastião a zona de caça turística da Herdade de Dorde,
-  englobando vários prédios rústicos sitos na freguesia de Santana de Cambas, município de Mértola (processo n.º 4190-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade de Dorde, englobando vários prédios
+  rústicos sitos na freguesia de Santana de Cambas, município de Mértola (processo n.º 4190-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -122,7 +122,7 @@ Ouvido o Conselho Cinegético Municipal de Mértola:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a José Manuel Braizinha Sebastião, com o número de pessoa colectiva 196033560, com sede na Quinta das Carochas, 7750 Mértola, a zona de caça turística da Herdade de Dorde (processo n.º 4190-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Santana de Cambas, município de Mértola, com a área de 720 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de pessoa colectiva [número], com sede na [morada], a zona de caça turística da Herdade de Dorde (processo n.º 4190-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Santana de Cambas, município de Mértola, com a área de 720 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza até ao máximo de 10% da área total da zona de caça.
 

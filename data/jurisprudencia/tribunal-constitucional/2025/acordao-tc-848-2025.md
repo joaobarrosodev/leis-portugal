@@ -507,7 +507,7 @@ Deve a decisão de admissão da Candidatura do Grupo de Cidadãos Eleitores “I
 
 8. O recurso apresentado pelo recorrente Arlindo Dias Gonçalves, datado de 10‑09‑2025, pelas 09:03 horas, assumiu o seguinte teor:
 
-«Arlindo Dias Gonçalves, portador do Cartão de Cidadão n.º 3164822-3ZY7, na qualidade de mandatário do Grupo de Cidadãos Eleitores INDEPENDENTE, candidato à eleição da Assembleia Municipal de Boticas, Câmara Municipal de Boticas e Assembleia de Freguesia de Dornelas, vem, nos termos legais, apresentar o seguinte:
+«Arlindo Dias Gonçalves, portador do Cartão de Cidadão n.º [número], na qualidade de mandatário do Grupo de Cidadãos Eleitores INDEPENDENTE, candidato à eleição da Assembleia Municipal de Boticas, Câmara Municipal de Boticas e Assembleia de Freguesia de Dornelas, vem, nos termos legais, apresentar o seguinte:
 
 1. Foi apresentada, em tempo, a candidatura INDEPENDENTE à Assembleia Municipal de Boticas, Câmara Municipal de Boticas e Assembleia de Freguesia de Dornelas, acompanhada das proposituras exigidas pela Lei Orgânica n.º 1/2001, de 14 de agosto (Lei Eleitoral dos Órgãos das Autarquias Locais, doravante LEOAL). Ver anexo 1 - proposituras.
 
@@ -595,7 +595,7 @@ Deve o recurso apresentado pelo Grupo de Cidadãos Eleitores “Independente I�
 
 14. Fernando Eirão Queiroga, na qualidade de Mandatário do PPD/PSD, veio responder da seguinte forma:
 
-«Fernando Eirão Queiroga, portador do CC n.º 08431148 7 ZW7, NIF: 188316310, com residência em Rua Doutor Rogério Martins, n.º 10, Bl B, 2º Dtº, Boticas, 5460-317 Boticas, na qualidade de Mandatário do Partido Social Democrata - PPD/PSD, tendo sido notificado do recurso apresentado pelo Grupo de Cidadãos Eleitores "Independente I”, vem pronunciar-se quanto ao seu conteúdo, o que faz nos termos e com os seguintes fundamentos:
+«Fernando Eirão Queiroga, portador do CC n.º [número], NIF: [número], com residência em [morada], na qualidade de Mandatário do Partido Social Democrata - PPD/PSD, tendo sido notificado do recurso apresentado pelo Grupo de Cidadãos Eleitores "Independente I”, vem pronunciar-se quanto ao seu conteúdo, o que faz nos termos e com os seguintes fundamentos:
 
 1. O recurso apresentado pelo mandatário da candidatura do Grupo de Cidadãos "Independente I”, faz-se menção ao anexo I, que é uma "Declaração de Propositura/Lista de Proponentes”, mais se afirmando que a mesma foi apresentada “em tempo” no Tribunal Judicial. Ora,
 

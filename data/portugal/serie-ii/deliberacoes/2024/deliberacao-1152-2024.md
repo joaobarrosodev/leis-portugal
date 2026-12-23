@@ -153,7 +153,7 @@ Chefe de projeto: Daniel da Silva Monteiro, equiparado a Diretor de Serviços pa
 
 Nome: Daniel da Silva Monteiro
 
-Data de nascimento: 25 de maio de 1982.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

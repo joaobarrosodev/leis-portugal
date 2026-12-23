@@ -128,7 +128,7 @@ Notas curriculares
 
 Nome: Carlos Gomes Nogueira.
 
-Data de nascimento: 16 de dezembro de 1954.
+Data de nascimento: [data].
 
 Naturalidade: Águeda, Aveiro.
 
@@ -168,7 +168,7 @@ Professor Auxiliar Convidado do ISCTE-IUL, da disciplina de Projeto Empresarial 
 
 Nome: Sérgio Abrantes Machado;
 
-Data de nascimento: 17 de novembro de 1956;
+Data de nascimento: [data];
 
 Naturalidade: Lisboa.
 
@@ -210,7 +210,7 @@ Especialista em Manutenção Industrial pela Ordem dos Engenheiros, e pelo Ensin
 
 Nome: Ana Maria dos Santos Malhó;
 
-Data de nascimento: 16 de fevereiro de 1972;
+Data de nascimento: [data];
 
 Naturalidade: Lisboa.
 

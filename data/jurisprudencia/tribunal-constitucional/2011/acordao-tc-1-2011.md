@@ -93,7 +93,7 @@ Da decisão de inadmissão recorre Luís Filipe Botelho Ribeiro, nos seguintes t
 
 [...]
 
-Luís Filipe Botelho Ribeiro, professor universitário, portador do bilhete de identidade nº 7678228, emitido em 7 de Dezembro de 2004 pelo Arquivo de Identificação do Porto, e do cartão de eleitor nº 5866 da freguesia de Castelões de Cepeda, concelho de Paredes, nascido a 17 de Novembro de 1967, natural de Santo Tirso, filho de Luís dos Santos Ribeiro e de Maria Júlia Pereira Botelho, residente na Rua Dr. José Correia, nº 79 em Paredes, vem respeitosamente recorrer da decisão relatada no acórdão nº 505/10, relativa à candidatura presidencial.
+Luís Filipe Botelho Ribeiro, professor universitário, portador do bilhete de identidade nº [número], emitido em [número] pelo Arquivo de Identificação do Porto, e do cartão de eleitor nº 5866 da freguesia de Castelões de Cepeda, concelho de Paredes, nascido a [data], natural de Santo Tirso, filho de Luís dos Santos Ribeiro e de Maria Júlia Pereira Botelho, residente na [morada], vem respeitosamente recorrer da decisão relatada no acórdão nº 505/10, relativa à candidatura presidencial.
 
 A capacidade eleitoral de todos os proponentes desta candidatura será imediatamente certificada pela Direcção Geral de Administração Interna (DGAI), a pedido deste respeitável tribunal, à semelhança do que é prática corrente, da DGAI, em relação a pedidos similares de qualquer tribunal português.
 

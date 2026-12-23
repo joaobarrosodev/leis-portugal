@@ -94,13 +94,13 @@ Síntese curricular
 
 Nome - Inácio Francisco Simões de Oliveira.
 
-Data de nascimento - 29 de Janeiro de 1953.
+Data de nascimento - [data].
 
 Estado civil - casado.
 
-Morada - Rua das Meloas, 27, 1.º, esquerdo, 2800-465 Almada.
+Morada - [morada].
 
-Telefones - 919480285; 212595565; 213038693.
+Telefones - [número].
 
 Habilitações literárias e profissionais:
 

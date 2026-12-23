@@ -102,7 +102,7 @@ Nota curricular
 
 Maria da Assunção Crespo Abranches de Soveral
 
-Nascida em Viseu em 23 de dezembro de 1950
+Nascida em Viseu em [data]
 
 Licenciada em Engenharia Eletrotécnica pelo Instituto Superior Técnico (IST)
 
@@ -132,7 +132,7 @@ Nota curricular
 
 Gonçalo Manuel Bragança Rúbio Barreira Vieira
 
-Nasceu em Lisboa em 18 de agosto de 1962.
+Nasceu em Lisboa em [data].
 
 Licenciado em Engenharia Civil, pelo Instituto Superior de Engenharia de Lisboa possui uma pós-graduação em Estatística e Gestão de Informação (ISEGI/UNL) e o Curso de Estudos Avançados em Gestão Pública do Instituto Nacional de Administração (INA). Frequenta o Programa de Doutoramento em Sociologia (tese "Software Livre em iniciativas de Governo Eletrónico "na Especialidade de "Sociedade de Informação e do Conhecimento) no ISCTE.
 
@@ -156,7 +156,7 @@ Nota curricular
 
 Margarida Maria Coelho Cabral Joanaz de Melo
 
-Data de nascimento: 25 de setembro de 1962
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -214,7 +214,7 @@ Nota curricular
 
 Gisela Rute Ferreira do Coito Rodrigues;
 
-Data de nascimento: 27 de julho de 1972.
+Data de nascimento: [data].
 
 Habilitações Académicas:
 
@@ -234,7 +234,7 @@ Nota curricular
 
 Joana do Ó dos Santos Coradinho
 
-Nascida em Lisboa, em 21 de julho de 1975
+Nascida em Lisboa, em [data]
 
 Formação académica:
 
@@ -276,7 +276,7 @@ Nota curricular
 
 Sandra Maria Ferreira Rodrigues
 
-Nasceu em Luanda, a 28 de maio de 1971.
+Nasceu em Luanda, a [data].
 
 Licenciada em Direito, em 1995, pela Faculdade de Direito da Universidade Lusíada de Lisboa.
 
@@ -296,7 +296,7 @@ Nota curricular
 
 Nome: Paulo Jorge dos Santos Emerenciano
 
-Data de nascimento: 04 de abril de 1970
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar:
 
@@ -326,7 +326,7 @@ Nota curricular
 
 Mariana Fogaça do Canto e Castro
 
-Nasceu em Lisboa, a 29 de novembro de 1967.
+Nasceu em Lisboa, a [data].
 
 Licenciada em Direito, em 1990, pela Faculdade de Direito de Lisboa (Universidade Clássica), com especialização na vertente de Ciências Jurídicas.
 
@@ -344,7 +344,7 @@ Nota curricular
 
 Maria João da Silva Abreu Figueiredo
 
-Nasceu em Seia, em 31 de janeiro de 1971.
+Nasceu em Seia, em [data].
 
 Licenciada em Gestão e Desenvolvimento Social, em 1994, pela Universidade Católica Portuguesa.
 
@@ -362,7 +362,7 @@ Nota curricular
 
 Maria de Aires V. Barroso de Campos Antunes
 
-Data de nascimento: 24 de junho de 1963.
+Data de nascimento: [data].
 
 Habilitações Académicas:
 
@@ -388,7 +388,7 @@ Nota curricular
 
 Nome: Inês Maria da Silveira de Carvalho Passão
 
-Data de nascimento: 29 de outubro 1971
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -426,7 +426,7 @@ Nota curricular
 
 Maria Helena Barroso Geraldes
 
-Nasceu em Lisboa, a 5 de maio de 1961
+Nasceu em Lisboa, a [data]
 
 Licenciada em Economia, pela Faculdade de Economia da Universidade Nova de Lisboa, em 1985.
 
@@ -442,7 +442,7 @@ Nota curricular
 
 Graça Raquel Mendes Moreira Rocha
 
-Nascida em Angola em 20 de março de 1965
+Nascida em Angola em [data]
 
 Licenciada em Geografia, variante de Planeamento Regional e Local pela Faculdade de Letras da Universidade de Lisboa (1988)
 
@@ -462,7 +462,7 @@ Nota curricular
 
 Maria Teresa Pereira de Oliveira
 
-Data de nascimento: 3 de fevereiro de 1964
+Data de nascimento: [data]
 
 Naturalidade. Batalha
 
@@ -490,7 +490,7 @@ Nota Curricular
 
 Sílvia Maria da Silva Estêvão
 
-Data de Nascimento: 22 de novembro de 1962
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -518,7 +518,7 @@ Nota curricular
 
 Ana Paula Figueiredo Duarte
 
-Nascida em Lisboa, em 22 de março de 1973
+Nascida em Lisboa, em [data]
 
 Formação académica:
 
@@ -556,7 +556,7 @@ Identificação:
 
 Teresa Maria Filipe Cruz
 
-Data de nascimento: 24 de dezembro de 1971
+Data de nascimento: [data]
 
 Naturalidade. Santarém
 

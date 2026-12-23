@@ -135,7 +135,7 @@ Departamento de Instrumentos Financeiros/Divisão de Apoio à Gestão dos Fundos
 
 Nota curricular - Fernanda Maria Bonito Viola
 
-Data de nascimento: 15 de setembro de 1968
+Data de nascimento: [data]
 
 Habilitações académicas:
 

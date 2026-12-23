@@ -141,9 +141,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades da Natária e Aguilhão», sitos na freguesia de Crato e Mártires, município do Crato, com uma área de 842,25 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, pelo período de 12 anos, a António Bandola Galveia, entidade equiparada a pessoa colectiva com o n.º 804040966 e sede no Bairro Novo, Fronteira, a zona de caça turística das Herdades de Aguilhão e Natária (processo n.º 1806 do Instituto Florestal).
+3.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística das Herdades de Aguilhão e Natária (processo n.º 1806 do Instituto Florestal).
 
-4.º António Bandola Galveia, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

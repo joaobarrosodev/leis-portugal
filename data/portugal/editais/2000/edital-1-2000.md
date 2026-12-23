@@ -94,7 +94,7 @@ validation:
 
 Pedido de declaração de ilegalidade de normas n.º 3931/00, da 1.ª Secção.
 
-Recorrente: João Tiago de Freitas, viúvo, aposentado, residente no Beco do Pão Duro, 10-B, 9050 Funchal.
+Recorrente: [nome], viúvo, aposentado, residente no [morada].
 
 Entidade recorrida: Ministro da Administração Interna.
 

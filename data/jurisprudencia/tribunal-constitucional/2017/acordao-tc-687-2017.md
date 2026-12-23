@@ -131,7 +131,7 @@ O que faz nos termos e com os seguintes fundamentos:
 
 3. Nos presentes autos de impugnação judicial da decisão da autoridade administrativa, foi considerado como provado que o Arguido praticou a aludida infração entre dezembro de 2013 e junho de 2014
 
-4. Sendo facto provado que o denunciante teve conhecimento pelo menos (diz-se pelo menos, pois foi a data da ata, documento escrito junto aos autos, sendo certo que o conhecimento foi imediato à construção, pelos moradores Rua Fausto Sampaio - Galerias São Sebastião, 23, 3780 - 231 Anadia do prédio) em 28 de junho de 2014, data em que ficou tal situação descrita em ata, e presente a intenção de denúncia às entidades competente;
+4. Sendo facto provado que o denunciante teve conhecimento pelo menos (diz-se pelo menos, pois foi a data da ata, documento escrito junto aos autos, sendo certo que o conhecimento foi imediato à construção, pelos moradores [morada]) em 28 de junho de 2014, data em que ficou tal situação descrita em ata, e presente a intenção de denúncia às entidades competente;
 
 5. A “construção” foi feita à vista de todos, autorizada pelo condomínio e durante a mesma, ninguém levantou qualquer questão, ou exerceu um qualquer direito que impedisse a mesma.
 

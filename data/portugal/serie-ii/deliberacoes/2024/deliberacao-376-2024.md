@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 15 de dezembro de 2
 
 ## ANEXO — Nota Curricular
 
-Ana Luísa Fernandes Ribeiro, nascida a 20 de setembro de 1970, em Pinheiro Grande - Chamusca.
+Ana Luísa Fernandes Ribeiro, nascida a [data], em Pinheiro Grande - Chamusca.
 
 Habilitações académicas:
 

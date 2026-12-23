@@ -128,7 +128,7 @@ Nota curricular
 
 Nome: Pedro Miguel Campos Moreira
 
-Data de nascimento: 31 de outubro de 1974
+Data de nascimento: [data]
 
 Formação académica:
 

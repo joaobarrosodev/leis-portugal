@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Maria Celeste Simões Figueira
 
-Data de nascimento: 23 de Outubro de 1954
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

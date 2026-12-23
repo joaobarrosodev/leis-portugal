@@ -124,15 +124,15 @@ validation:
 
 de 29 de Abril
 
-Pela [Portaria n.º 534/92](https://diariodarepublica.pt/dr/detalhe/portaria/534-1992-303418), de 23 de Junho, foi concessionada a Faustino Ribeiro Rito a zona de caça turística da Corte Ligeira (processo n.º 897-DGF), situada no município de Beja, com a área de 644,2875 ha, válida até 23 de Junho de 2002.
+Pela [Portaria n.º 534/92](https://diariodarepublica.pt/dr/detalhe/portaria/534-1992-303418), de 23 de Junho, foi concessionada a [nome] a zona de caça turística da Corte Ligeira (processo n.º 897-DGF), situada no município de Beja, com a área de 644,2875 ha, válida até 23 de Junho de 2002.
 
-Veio agora António Joaquim Serra Rodeia requerer a renovação e simultaneamente a mudança de concessionário, uma vez que Faustino Ribeiro Rito não reunia os requisitos previstos na alínea b) do artigo 28.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro.
+Veio agora [nome] requerer a renovação e simultaneamente a mudança de concessionário, uma vez que [nome] não reunia os requisitos previstos na alínea b) do artigo 28.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro.
 
 Cumpridos os preceitos legais, com fundamento no disposto no n.º 8 do artigo 44.º, em articulação com o disposto na alínea a) do n.º 2 do artigo 36.º e no n.º 2 do artigo 164.º, da legislação atrás citada, e ouvido o Conselho Cinegético Municipal:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 10 anos, a António Joaquim Serra Rodeia, entidade equiparada a pessoa colectiva com o n.º 804426031 e sede na Rua dos Mirantes, 12, Beringel, 7800 Beja, a concessão da zona de caça turística da Corte Ligeira (processo n.º 897-DGF), abrangendo vários prédios rústicos sitos na freguesia de Cabeça Gorda, município de Beja, com a área de 644,2875 ha.
+1.º Pela presente portaria é renovada, por um período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada]), abrangendo vários prédios rústicos sitos na freguesia de Cabeça Gorda, município de Beja, com a área de 644,2875 ha.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º do citado diploma, parecer favorável condicionado à verificação da conformidade da obra do pavilhão de caça com o projecto aprovado em 16 de Maio de 2002.
 

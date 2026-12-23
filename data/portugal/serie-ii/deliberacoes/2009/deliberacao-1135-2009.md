@@ -111,7 +111,7 @@ I - Dados pessoais:
 
 Nome: Eulália Joaquina Miguel Martins
 
-Data de nascimento: 7 de Outubro de 1954
+Data de nascimento: [data]
 
 II - Habilitações Literárias - Licenciatura em Finanças pelo Instituto Superior de Economia da Universidade Técnica de Lisboa em 1976, com média final de 15 valores.
 

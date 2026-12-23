@@ -114,6 +114,6 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 O artigo único da Portaria n.º 631/2008, de 23 de Julho, passa a ter a seguinte redacção:
 
-«Pela presente portaria, a zona de caça turística do Azinhal (processo n.º 700-AFN), situada na freguesia de Azinheira de Barros, município de Grândola, é transferida para Pedro Sacadura Teixeira Cabral Duarte da Silveira, com o número de identificação fiscal 182972330 e sede na Avenida do Infante Santo, 66-A, 5.º, direito, 1350-180 Lisboa.»
+«Pela presente portaria, a zona de caça turística do Azinhal (processo n.º 700-AFN), situada na freguesia de Azinheira de Barros, município de Grândola, é transferida para Pedro Sacadura Teixeira Cabral Duarte da Silveira, com o número de identificação fiscal [número] e sede na [morada]»
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 16 de Julho de 2009.

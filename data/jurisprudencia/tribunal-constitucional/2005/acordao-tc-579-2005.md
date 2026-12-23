@@ -89,7 +89,7 @@ ACORDAM NO TRIBUNAL CONSTITUCIONAL
 
 Venerandos Juizes Conselheiros,
 
-O Partido Socialista aqui apresentado por Maria Odete Teixeira Seguro Sanches Alexandre, mandatária da lista de candidatos do Partido Socialista dos Órgãos Autárquicos de Almada, residente na Rua Trindade Coelho, n.º 6-1° Esq., 2800-297 Almada, VEM interpor recurso da decisão da Assembleia de apuramento Geral, nos termos e com os seguintes fundamentos:
+O Partido Socialista aqui apresentado por Maria Odete Teixeira Seguro Sanches Alexandre, mandatária da lista de candidatos do Partido Socialista dos Órgãos Autárquicos de Almada, residente na [morada], VEM interpor recurso da decisão da Assembleia de apuramento Geral, nos termos e com os seguintes fundamentos:
 
 I. Legitimidade e tempestividade do recurso:
 

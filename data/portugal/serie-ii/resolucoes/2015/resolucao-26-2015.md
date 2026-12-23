@@ -187,7 +187,7 @@ Estilo de vida: Leituras, Viagens e Desportos ao ar livre. Voluntariado.
 
 Projeto de vida: Learning by Doing porque na escuridão do futuro a escada tem sempre mais um degrau.
 
-Horácio Carlos Figueiredo Santos Feiteiro, nascido a 23 de abril de 1952, em Lisboa.
+Horácio Carlos Figueiredo Santos Feiteiro, nascido a [data], em Lisboa.
 
 Licenciatura em Medicina em julho de 1978, na Faculdade de Medicina da Universidade de Lisboa.
 
@@ -233,7 +233,7 @@ Provedor da Santa Casa da Misericórdia de Odemira de 1998 até 2003.
 
 Diploma de Mérito por "Serviços Prestados no Distrito na área da Saúde", concedido pelo Exmo. Senhor Governador Civil do Distrito de Beja em 2001.
 
-Carlos Adrián Aldeia de Jesus, nascido a 3 de abril de 1971.
+Carlos Adrián Aldeia de Jesus, nascido a [data].
 
 Licenciatura em Medicina em novembro de 1996, na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
@@ -259,7 +259,7 @@ Em março de 2015 obteve o Grau de Consultor da carreira médica hospitalar. Foi
 
 Frequentou cursos de gestão de grupos, equipas e recursos humanos; de gestão da qualidade e de processos; de acreditação de laboratórios; de seguração e organização de laboratórios. Formação em auditorias internas da qualidade.
 
-Susana Maria Garlito Sanches, nascida a 8 de maio de 1974, em Portalegre.
+Susana Maria Garlito Sanches, nascida a [data], em Portalegre.
 
 Membro da Ordem dos Enfermeiros com o n.º 5-E-26717.
 

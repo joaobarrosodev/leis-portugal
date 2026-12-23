@@ -105,7 +105,7 @@ Nome - Fernando José dos Santos Neves de Carvalho;
 
 Naturalidade - Alverca do Ribatejo;
 
-Data de nascimento - 9 de Abril de 1960.
+Data de nascimento - [data].
 
 Habilitações:
 

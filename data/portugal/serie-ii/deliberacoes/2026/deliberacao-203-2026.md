@@ -129,7 +129,7 @@ Visto e aprovado em 20 de fevereiro de 2026
 
 Nome: Carla Cristina da Silva Marques
 
-Data de nascimento: 07 de maio de 1971
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 

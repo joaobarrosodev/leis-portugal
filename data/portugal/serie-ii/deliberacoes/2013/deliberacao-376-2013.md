@@ -181,7 +181,7 @@ Departamento Administrativo e Financeiro (integra as Divisões de Recursos Human
 
 Nota curricular - Rui Manuel Simões Almeida
 
-Data de nascimento: 10 de abril de 1972
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -215,7 +215,7 @@ Departamento de Instrumentos Financeiros (integra a Divisão de Apoio à Gestão
 
 Nota curricular - Matilde da Graça da Silva e Costa
 
-Data de nascimento: 20 de dezembro de 1962
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -235,7 +235,7 @@ Departamento de Gestão de Áreas Classificadas, Públicas e Proteção Floresta
 
 Nota curricular - Zita Delfina Foja Costa
 
-Data de nascimento: 30 de setembro de 1954
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -259,7 +259,7 @@ Departamento de Recursos Naturais e Conservação da Natureza (integra as Divis�
 
 Nota curricular - Ana Gamboa Zúquete
 
-Data de nascimento: 24 de abril de 1964
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -281,7 +281,7 @@ Departamento de Gestão e Produção Florestal (integra as Divisões de Gestão 
 
 Nota curricular - João Alexandre da Silva Rocha Pinho
 
-Data de nascimento: 19 de junho de 1970
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -309,7 +309,7 @@ Gabinete de Auditoria e Qualidade
 
 Nota curricular - Teresa Sofia Rodrigues Louzada Mouro Ferreira Gündersen Marques
 
-Data de nascimento: 29 de julho de 1970
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -331,7 +331,7 @@ Divisão de Apoio Jurídico
 
 Nota curricular - Emília Maria Gago Afonso
 
-Data de nascimento: 05 de abril de 1966
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -357,7 +357,7 @@ Gabinete de Sistemas e Tecnologias de Informação
 
 Nota curricular - José Carlos Barreiros Correia
 
-Data de nascimento: 23 de setembro de 1973
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -385,7 +385,7 @@ Divisão de Informação e Comunicação
 
 Nota curricular - Anabela de Sousa Isidoro
 
-Data de nascimento: 1 de março de 1964
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -417,7 +417,7 @@ Departamento: Administrativo e financeiro/Divisão de contabilidade e orçamento
 
 Nota curricular - Paulo Jorge de Melo Chaves e Mendes Salsa
 
-Data de nascimento: 09 de junho de 1978
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -447,7 +447,7 @@ Departamento Administrativo e Financeiro/Divisão Contratação e Logística
 
 Nota curricular - João Luís Rodrigues Guedes
 
-Data de nascimento: 28 de março de 1965
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -479,7 +479,7 @@ Departamento Administrativo e Financeiro/Divisão de Património
 
 Nota curricular - Carla Maria Cabrito Mesquita Jané
 
-Data de nascimento: 11 de junho de 1964
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -515,7 +515,7 @@ Departamento de Planeamento e Assuntos Internacionais/Divisão de Avaliação Am
 
 Nome: Maria Inês Lopes Leão Trigo
 
-Data de nascimento: 2 de outubro de 1971
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -563,7 +563,7 @@ Departamento de Planeamento e Assuntos Internacionais/Divisão de Planeamento e 
 
 Nota curricular - Teresa Paula Leonardo Limas Serafim
 
-Data de nascimento: 5 de Outubro de 1964
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -601,7 +601,7 @@ Departamento de Gestão de Áreas Classificadas, Públicas e de Proteção Flore
 
 Nota curricular - Rui Manuel Lopes da Cunha Almeida
 
-Data de nascimento: 14 de janeiro de 1967
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -649,7 +649,7 @@ Departamento de Recursos Naturais e Conservação da Natureza/Divisão de Gestã
 
 Nota curricular - João José de Bastos Loureiro
 
-Data de nascimento: 18 de janeiro de 1960
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -677,7 +677,7 @@ Departamento de Recursos Naturais e Conservação da Natureza/Divisão de Conser
 
 Nota curricular - Maria de Lurdes Martins de Serpa Carvalho
 
-Data de nascimento: 24 de setembro de 1960
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -705,7 +705,7 @@ Departamento de Recursos Naturais e Conservação da Natureza/Divisão de Gestã
 
 Nota curricular - Gonçalo Nuno Carrasqueira Lopes
 
-Data de nascimento: 19 de abril de 1971
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -745,7 +745,7 @@ Departamento Gestão e Produção Florestal /Divisão Gestão Florestal
 
 Nota curricular - Maria da Conceição Laires Cortes Figueiredo Ferreira
 
-Data de nascimento: 8 dezembro 1958
+Data de nascimento: [data]
 
 Habilitações académicas:
 
@@ -775,7 +775,7 @@ Departamento Gestão e Produção Florestal /Divisão de Apoio à Produção Flo
 
 Nota curricular - Cristina Maria Pereira dos Santos
 
-Data de nascimento: 04 de janeiro de 1967
+Data de nascimento: [data]
 
 Habilitações académicas:
 

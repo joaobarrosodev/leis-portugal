@@ -112,7 +112,7 @@ Notas curriculares
 
 Luís Miguel de Oliveira Gonçalves Raposo
 
-Nascido em Santiago do Cacém, a 2 de julho de 1970.
+Nascido em Santiago do Cacém, a [data].
 
 Licenciado em Ciências Sociais - Área Vocacional de Psicologia Social, pela Universidade Aberta.
 

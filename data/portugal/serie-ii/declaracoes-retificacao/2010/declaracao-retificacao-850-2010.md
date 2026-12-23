@@ -94,7 +94,7 @@ Dados biográficos:
 
 Nome - Catarina da Silva de Brito Camacho Gomes de Almeida.
 
-Data de nascimento - 4 de Setembro de 1979.
+Data de nascimento - [data].
 
 Formação académica e profissional:
 

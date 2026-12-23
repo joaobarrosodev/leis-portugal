@@ -123,7 +123,7 @@ I - Dados Pessoais:
 
 Nome - Maria Helena Tarrafa Girão;
 
-Data de nascimento - 28 de Julho de 1966;
+Data de nascimento - [data];
 
 II - Habilitações literárias:
 

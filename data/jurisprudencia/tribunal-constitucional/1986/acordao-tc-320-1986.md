@@ -85,7 +85,7 @@ Relator: Conselheiro Cardoso da Costa
 
 Acordam na 2ª Secção do Tribunal Constitucional:
 
-I. Em processo penal sumário, foi A., residente em Vila Boa de Quires, comarca de Marco de Canavezes, condenado pelo Tribunal desta comarca pela prática da contravenção prevista e punida no art.º 46.º, n.º 1, alínea a), do Código da Estrada.
+I. Em processo penal sumário, foi A., residente em [morada] pelo Tribunal desta comarca pela prática da contravenção prevista e punida no art.º 46.º, n.º 1, alínea a), do Código da Estrada.
 
 Inconformado, recorreu para o Tribunal da Relação do Porto, mas o recurso não foi admitido, por o M.º Juiz o haver considerado intempestivo, atento o disposto no art.º 651.º, § único, do Cod. Proc. Penal. Deste despacho de não admissão, recorreu então o Ribeiro Correia para o Tribunal Constitucional, invocando o disposto no art.º 70.º da respectiva Lei, e o facto de este Tribunal já haver anteriormente julgado inconstitucional a norma aplicada pelo despacho recorrido.
 

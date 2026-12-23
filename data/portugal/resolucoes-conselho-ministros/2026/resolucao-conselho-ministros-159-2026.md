@@ -149,7 +149,7 @@ Nota curricular
 
 Carla Maria Andrade Costa Ares.
 
-Data de nascimento: 4 de julho de 1979.
+Data de nascimento: [data].
 
 Habilitações académicas e profissionais:
 

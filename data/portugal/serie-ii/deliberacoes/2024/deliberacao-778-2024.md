@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Patrícia Alexandra Antunes Mendes;
 
-Data de nascimento: 16 de maio de 1971.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

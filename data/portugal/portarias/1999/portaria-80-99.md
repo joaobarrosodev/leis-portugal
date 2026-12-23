@@ -143,7 +143,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Cerca do Fatoquedo, Canhada da Tranca, Mofadinha e Cerca do Pintado», sitos na freguesia e município de Barrancos, com uma área de 942,2125 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Maria da Conceição Sousa Cabral Fialho, entidade equiparada a pessoa colectiva com o n.º 810196263 e com sede na Travessa das Nunes, 1, 1.º, esquerdo, Évora, a zona de caça turística do Pintado (processo n.º 2129 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística do Pintado (processo n.º 2129 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi a presente concessão considerada de relevante interesse, nos termos da alínea b) do n.º 2 do artigo 66.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionada à concretização do pavilhão de caça no prazo de 12 meses a contar da data de publicação da presente portaria. Deve ser garantido pela entidade concessionária o alojamento dos caçadores sempre que pretendido, face à carência, no concelho de Barrancos, de equipamento para o efeito.
 

@@ -101,7 +101,7 @@ Nos termos do disposto no artigo 25.º do Dec-[Lei n.º 28/2008](https://diariod
 
 Agostinho Albano da Costa Carvalheira Lobo
 
-Nasceu a 30-06-1949 na freguesia e concelho de Sever do Vouga.
+Nasceu a [data] na freguesia e concelho de Sever do Vouga.
 
 Concluiu a licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra em 1975.
 

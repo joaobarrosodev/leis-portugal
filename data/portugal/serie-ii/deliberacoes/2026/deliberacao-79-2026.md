@@ -130,7 +130,7 @@ Dados pessoais:
 
 Fernando José Soares Morgado.
 
-Data de nascimento: 25 de julho de 1974.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

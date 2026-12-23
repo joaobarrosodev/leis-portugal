@@ -88,13 +88,13 @@ Processo n.º 49/07.2TBMCN
 
 Insolvente - Teixeira & Carvalho, Lda.
 
-Credor - José Teixeira e outro(s).
+Credor - [nome] e outro(s).
 
 No 1.º Juízo do Tribunal da Comarca de Marco de Canaveses, no dia 22 de Janeiro de 2007, pelas 14 horas, foi proferida sentença de declaração de insolvência do devedor Teixeira & Carvalho, Lda., número de identificação fiscal 501335404 e sede no lugar da Freita, Fornos, 4630-000 Marco de Canaveses.
 
-É administrador do devedor José Teixeira, com domicílio em Freita, Fornos, 4630-000 Marco de Canaveses.
+É administrador do devedor [nome], com domicílio em [morada].
 
-Para administrador da insolvência é nomeada a Dr.ª Paula Peres, com domicílio na Praça do Bom Sucesso, 61, Bom Sucesso Trade Center, 5.º, sala 507, 4150-146 Porto.
+Para administrador da insolvência é nomeada a Dr.ª [nome], com domicílio na [morada].
 
 Ficam advertidos os devedores do insolvente de que as prestações a que estejam obrigados deverão ser feitas ao administrador da insolvência e não ao próprio insolvente.
 

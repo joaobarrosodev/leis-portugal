@@ -104,7 +104,7 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Sinopse curricular
 
-Dados pessoais - Maria Benvinda Aires Jesus Costa, nascida em 11 de Setembro de 1955, no concelho de Coimbra, casada, residente em Condeixa-a-Nova.
+Dados pessoais - Maria Benvinda Aires Jesus Costa, nascida em [data], no concelho de Coimbra, casada, residente em Condeixa-a-Nova.
 
 Formação académica - licenciatura em Economia pela Universidade de Coimbra, 1986.
 

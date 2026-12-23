@@ -167,7 +167,7 @@ Razão pela qual não pode o recorrente concordar com a decisão sumária aprese
 
 3.2 O recorrente B. apresentou requerimento de reclamação com o teor seguinte (cf. fls. 5811-5817):
 
-«B., contribuinte fiscal n° 239 801 296, residente no lugar de Barreiro, Lote 11, 5100-774 Sande/Lamego,
+«B., contribuinte fiscal n° [número], residente no [morada]
 
 porque não se conforma com a, aliás douta, decisão sumária n° 148/2020 que negou provimento ao recurso de constitucionalidade referenciado em epígrafe, dele reclama para a Conferência, ao abrigo do disposto no art° 78º- A, 3, da LTC, nos termos e com os fundamentos que seguem.
 

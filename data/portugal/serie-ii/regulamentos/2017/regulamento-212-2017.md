@@ -378,7 +378,7 @@ Os Segundos Outorgantes,
 
 Termo de Responsabilidade
 
-EU,, residente na Rua, n.º 4560-000 PENAFIEL, contribuinte n.º ., e BI/CC n.º ,na qualidade de legítimo proprietário, declaro de forma irrevogável, ter tomado conhecimento dos riscos inerentes às obras de adaptação ao abrigo do "COMÉRCIO + ACESSÍVEL - Programa de Promoção da Acessibilidade a Espaços Comerciais", no prédio urbano sito na Rua, n.º , entre os quais:
+EU,, residente na [morada], contribuinte n.º ., e BI/CC n.º ,na qualidade de legítimo proprietário, declaro de forma irrevogável, ter tomado conhecimento dos riscos inerentes às obras de adaptação ao abrigo do "COMÉRCIO + ACESSÍVEL - Programa de Promoção da Acessibilidade a Espaços Comerciais", no prédio urbano sito na Rua, n.º , entre os quais:
 
 O legítimo proprietário,
 

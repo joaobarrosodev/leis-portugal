@@ -125,7 +125,7 @@ Presidência do Conselho de Ministros, 20 de abril de 2017. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Isabel Natividade Carvalho Coelho Cruz Antunes, nascida a 25 de novembro de 1955, médica, licenciada pela Faculdade de Medicina da Universidade de Coimbra.
+Isabel Natividade Carvalho Coelho Cruz Antunes, nascida a [data], médica, licenciada pela Faculdade de Medicina da Universidade de Coimbra.
 
 Assistente Graduada Sénior de Medicina Geral e Familiar, Coordenadora e Médica de Família da USF A Ribeirinha, do ACES da Guarda.
 
@@ -147,7 +147,7 @@ Foi por duas vezes docente na Escola Secundária Afonso de Albuquerque, respetiv
 
 Colaborou em diversos projetos de Investigação na área dos Cuidados de Saúde Primários.
 
-Maria de Fátima Clemente Lima, nasceu em Viseu (Sta. Maria) a 25 de agosto de 1959.
+Maria de Fátima Clemente Lima, nasceu em Viseu (Sta. Maria) a [data].
 
 Em 4 de outubro de 1984 concluiu a licenciatura em Medicina, pela Faculdade de Medicina da Universidade de Coimbra.
 
@@ -167,7 +167,7 @@ A 24/01/2006 foi nomeada Diretora do Centro de Saúde de Gouveia (Sub-Região de
 
 Ao longo do seu percurso profissional frequentou vários cursos e formações ligados à Formação Profissional e Gestão; fez parte de júris de concursos públicos para a progressão na carreira de Medicina Geral e Familiar; publicou artigos em revistas da Especialidade; integrou e integra grupos de trabalho e equipas, a nível local e distrital, em áreas ligadas ao Álcool, Drogas, Tabaco e Cuidados Continuados; produziu material didático, com vista a intervenções preventivas em várias áreas ligadas à saúde; participou na Organização de Encontros e Seminários; interveio (como formadora, preletora e monitora) em Cursos de Formação; fez várias intervenções (como oradora e moderadora), em Sessões, Workshops, Jornadas, Encontros e Ações de Formação.
 
-Maria de Fátima Domingues Azeredo Cabral, nasceu a 12 de março de 1955.
+Maria de Fátima Domingues Azeredo Cabral, nasceu a [data].
 
 Iniciou funções como médica do Internato Geral nos Hospitais da Universidade de Coimbra de 2 de janeiro de 1980 até 31 de janeiro de 1982.
 
@@ -189,7 +189,7 @@ Desde 2005 é Professora Convidada no Departamento de Ciências Médicas da Univ
 
 De dezembro de 2011 a novembro de 2012, foi Diretora Clínica para os Cuidados Hospitalares do CA da ULS da Guarda.
 
-Sandra Isabel da Costa Rodrigues Gil, nascida a 12 de março de 1978, em Viseu.
+Sandra Isabel da Costa Rodrigues Gil, nascida a [data], em Viseu.
 
 Habilitações académicas e profissionais: Licenciatura em Direito (2001), pela Faculdade de Direito da Universidade de Coimbra, com a média de 15 valores; Curso de Especialização em Administração Hospitalar (2003), pela Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, com a média de 16 valores, Curso Avançado de Gestão Pública (2006), pelo Instituto Nacional de Administração Pública, com a média de 17 valores.
 
@@ -199,7 +199,7 @@ Experiência profissional: (2008 ao presente) - Administradora Hospitalar na Uni
 
 (2004-2005) - Gestora no Hospital Distrital de Santarém, S. A., responsável pelo Bloco Operatório, Unidade de Cirurgia de Ambulatório, Serviço de Anestesiologia, Unidade Hospitalar de Gestão de Inscritos para Cirurgia, Departamento de Psiquiatria e Saúde Mental, Departamento de Urgência, Unidade de Cuidados Intensivos e Serviço de Patologia Clínica.
 
-Nélia Paula dos Santos Faria, natural do Funchal, nascida em 10 de julho de 1972.
+Nélia Paula dos Santos Faria, natural do Funchal, nascida em [data].
 
 Formação Académica: Doutoranda em Gestão na Universidade da Beira Interior; Mestre em Gestão de Unidades de Saúde pela Universidade da Beira Interior; A frequentar o Curso de Extensão Universitária - II Curso Internacional de Qualidade em Saúde e Segurança do Paciente, na Escola Nacional de Saúde Publica - UNL; Licenciatura em Enfermagem pela Universidade da Madeira/Instituto Politécnico da Guarda.
 

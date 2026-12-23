@@ -155,7 +155,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Alfredo Afonso Lacerda Cabral
 
-Data de Nascimento: 1 de agosto de 1952
+Data de Nascimento: [data]
 
 Naturalidade: Tabuaço - Distrito de Viseu
 
@@ -205,7 +205,7 @@ Teresa do Carmo Sousa Magalhães Barbosa
 
 Naturalidade: Porto
 
-Data de Nascimento: 20 de setembro de 1971
+Data de Nascimento: [data]
 
 Habilitações Literárias e Profissionais:
 
@@ -241,7 +241,7 @@ Atividade em Carreira Anterior:
 
 Álvaro José Vaz Pinheiro de Almeida
 
-Data de Nascimento: 22 de outubro de 1962
+Data de Nascimento: [data]
 
 Naturalidade: Maputo - Moçambique
 
@@ -281,7 +281,7 @@ Missão Técnica PICATFin (Programa Integrado de Cooperação e Assistência Té
 
 Quitéria Agostinho Mateus Rato
 
-Data de Nascimento: 9 de março de 1961
+Data de Nascimento: [data]
 
 Naturalidade: Vialonga - Vila Franca de Xira
 
@@ -309,7 +309,7 @@ Consultora Clínica do Grupo de Investigação Cardiovascular, Unidade I&D, do I
 
 Olga Maria dos Santos Ferreira
 
-Data de Nascimento: 3 de março de 1957
+Data de Nascimento: [data]
 
 Naturalidade: São Salvador - Distrito de Viseu
 

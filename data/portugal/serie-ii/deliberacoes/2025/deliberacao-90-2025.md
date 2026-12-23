@@ -106,7 +106,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Nuno Alexandre Couceiro Pimenta;
 
-Data de Nascimento: 02 de junho de 1972;
+Data de Nascimento: [data];
 
 Naturalidade: Coimbra.
 

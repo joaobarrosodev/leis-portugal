@@ -85,7 +85,7 @@ Relator: Conselheiro Monteiro Diniz
 
 Acordam no Tribunal Constitucional:
 
-Nos presentes autos de recurso, vindos do Tribunal Tributário de 1ª instância de Lisboa, em que figuraram, como recorrente, o Ministério Público e recorridos, A., responsável solidária da firma B., Ldª, residente na Rua …, …, em Lisboa, e outros, tendo em atenção os fundamentos e o conteúdo decisório do acórdão n.º 331/92, do Tribunal Constitucional, publicado no Diário da República, II série, de 14 de Novembro de 1992, tirado pelo plenário do Tribunal Constitucional, em conformidade com o disposto no artigo 79.º-A, da Lei n.º 28/82, de 15 de Novembro, aditado pela Lei n.º 85/89, de 7 de Setembro decide-se:
+Nos presentes autos de recurso, vindos do Tribunal Tributário de 1ª instância de Lisboa, em que figuraram, como recorrente, o Ministério Público e recorridos, A., responsável solidária da firma B., Ldª, residente na [morada], e outros, tendo em atenção os fundamentos e o conteúdo decisório do acórdão n.º 331/92, do Tribunal Constitucional, publicado no Diário da República, II série, de 14 de Novembro de 1992, tirado pelo plenário do Tribunal Constitucional, em conformidade com o disposto no artigo 79.º-A, da Lei n.º 28/82, de 15 de Novembro, aditado pela Lei n.º 85/89, de 7 de Setembro decide-se:
 
 a) Não julgar inconstitucional a norma constante do n.º 1 ao artigo 9.º do Decreto-Lei n.º 154/91, de 23 de Abril (por si ou conjugado com o n.º 2 do mesmo artigo);
 

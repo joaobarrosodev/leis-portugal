@@ -87,7 +87,7 @@ Acordam em Plenário no Tribunal Constitucional
 
 1. O Partido Social Democrata – PPD/PSD, interpôs, ao abrigo do artigo 61º, nº 1, da Lei nº 13/99, de 22 de Março, recurso para o Tribunal Judicial da Comarca de Mangualde da decisão do Presidente da Comissão Recenseadora da Junta de Freguesia de Cunha Alta, pedindo o seguinte:
 
-A - Deverão ser inscritos no caderno de recenseamento da freguesia de Cunha Alta os eleitores Maria Fernanda Cabral, Joaquim Martins Cabral, e esposa, Maria Ernestina Ferreira, e Manuel Martins, cujos B.I. haverão de ser ainda actualizados pois que tal operação foi mandada suspender na sequência da recusa da Comissão de Recenseamento em fazer inscrições no dia 09 de Agosto. Aliás, foi isso que foi permitido fazer pela mesma Comissão à eleitora n.º 330, residente em Vila de Rei, a qual, às 1,30 horas da madrugada, seguramente, ainda não dispunha de B.I. com a indispensável alteração da morada.
+A - Deverão ser inscritos no caderno de recenseamento da freguesia de Cunha Alta os eleitores Maria Fernanda Cabral, Joaquim Martins Cabral, e esposa, Maria Ernestina Ferreira, e Manuel Martins, cujos B.I. haverão de ser ainda actualizados pois que tal operação foi mandada suspender na sequência da recusa da Comissão de Recenseamento em fazer inscrições no dia 09 de Agosto. Aliás, foi isso que foi permitido fazer pela mesma Comissão à eleitora n.º 330, residente em [morada] com a indispensável alteração da morada.
 
 B - Deverão ser eliminados do mesmo caderno os eleitores compreendidos entre os números 312 e 318, inclusive, já que sustentados em documentos intelectualmente falsos.
 

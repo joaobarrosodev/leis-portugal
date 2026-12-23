@@ -115,7 +115,7 @@ Dados Biográficos:
 
 Paula Cristina Ricardo Ferreira
 
-Natural de Santarém, nascimento a 27 de setembro de 1971 Habilitações literárias:
+Natural de Santarém, nascimento a [data] Habilitações literárias:
 
 2014 - Licenciada em Ciências Sociais - Minor de Psicologia pela Universidade Aberta
 

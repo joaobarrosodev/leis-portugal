@@ -106,7 +106,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Manuel João Oliveira da Silva;
 
-Data de nascimento: 09 de março de 1979.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

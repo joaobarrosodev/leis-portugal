@@ -159,7 +159,7 @@ Por sua vez, Vítor Ramos (Fernando Vítor Ramos da Silva Serra), era o segundo 
 
 Como se pode ler no referido ofício/carta, do coordenador do PS, no Rio de Janeiro, para estas eleições (cfr. fls. 149 dos autos), por cada programa seria paga a quantia de quatrocentos reais, pagamento esse que deveria ser agendado com a “Srª. Linda”, pelo telefone nº 2495-9163.
 
-5. Ora, após diligências efectuadas pela Polícia Judiciária (PJ), através de pesquisas livres na Internet, (cfr. fls 101), apurou-se que esse número de telefone pertence, de facto, ao Partido Socialista no Rio de Janeiro, Brasil, com morada na R. Gildásio Amado, 55 Salas 1501 a 1504, Edifício Centro da Barra, Barra da Tijuca, Rio de Janeiro.
+5. Ora, após diligências efectuadas pela Polícia Judiciária (PJ), através de pesquisas livres na Internet, (cfr. fls 101), apurou-se que esse número de telefone pertence, de facto, ao Partido Socialista no Rio de Janeiro, Brasil, com morada na [morada].
 
 Esta é, pois, a morada da sede do PS no Rio de Janeiro (fls.103), sendo que o edifício, em que a mesma se situa, pertence a Licínio Soares Bastos, filho de Desidério Bastos, Presidente de Honra da Secção PS do Brasil (ver fls. 105), entretanto falecido.
 

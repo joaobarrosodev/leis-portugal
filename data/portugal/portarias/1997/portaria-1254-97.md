@@ -145,11 +145,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade da Favaqueira», sito na freguesia de São Facundo, município de Abrantes, com uma área de 788,12 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 16 anos, a Abel Matias Grosso, entidade equiparada a pessoa colectiva com o n.º 813545358 e sede na Rua do General Humberto Delgado, São Vicente, Abrantes, a zona de caça turística da Herdade da Favaqueira (processo n.º 2020 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 16 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Favaqueira (processo n.º 2020 da Direcção-Geral das Florestas).
 
-3.º Abel Matias Grosso, como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Abel Matias Grosso fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado condicionado à aprovação por parte da Direcção-Geral do Turismo do projecto de arquitectura do pavilhão de caça e à conclusão da obra, no prazo de 12 meses após a publicação da presente portaria.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado condicionado à aprovação por parte da Direcção-Geral do Turismo do projecto de arquitectura do pavilhão de caça e à conclusão da obra, no prazo de 12 meses após a publicação da presente portaria.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

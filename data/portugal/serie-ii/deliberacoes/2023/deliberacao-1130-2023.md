@@ -115,7 +115,7 @@ Dados pessoais:
 
 Nome: Ana Filipa dos Santos Cação Luz;
 
-Data de nascimento: 01 de junho de 1972;
+Data de nascimento: [data];
 
 Nacionalidade: Portuguesa.
 

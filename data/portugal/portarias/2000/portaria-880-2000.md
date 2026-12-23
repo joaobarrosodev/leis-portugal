@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Póvoa e Meadas, município de Castelo de Vide, com uma área de 401,3250 ha, e na freguesia de Espírito Santo, município de Nisa, com uma área de 29,15 ha, perfazendo uma área total de 430,4750 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Marques Dias, empresário em nome individual com o número de identificação 816763097 e domicílio na Rua de Tomás da Fonseca, 4, 1.º, esquerdo, Lisboa, a zona de caça turística de Mato Póvoa (processo n.º 2475 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], empresário em nome individual com o número de identificação 816763097 e domicílio na [morada], a zona de caça turística de Mato Póvoa (processo n.º 2475 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação de aprovação do referido projecto e à verificação da conformidade da obra com o projecto aprovado.
 

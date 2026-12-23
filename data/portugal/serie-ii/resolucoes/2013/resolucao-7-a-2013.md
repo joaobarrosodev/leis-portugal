@@ -156,7 +156,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Carlos José Cadavez. nascido em 1 de janeiro de 1953.
+Carlos José Cadavez. nascido em [data].
 
 Licenciado em Economia e Gestão de Empresas pela Escola Superior de Estudos Sociais e Económicos de Évora em 22 de julho de 1978. Pós-graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública em 18 de maio de 1981. Participou na formação "HealthCare Management" no Charlton Memorial Hospital, RiverFall, E.U.A. em 1983.
 
@@ -164,7 +164,7 @@ Administrador de 3ª classe colocado por concurso público no Hospital Distrital
 
 Fernando Miguel Pinto Oliveira Pereira
 
-Nascido a 29 de março de 1972
+Nascido a [data]
 
 Natural do Porto e residente em Matosinhos
 
@@ -194,7 +194,7 @@ Desde 2010 Assistente Convidado na Universidade Lusófona, lecionando disciplina
 
 Entre 1998-2009 Atividade docente em diversas Instituições de Ensino Superior, nomeadamente na Universidade do Minho e Universidade Católica Portuguesa - Centro Regional de Braga.
 
-José Joaquim Costa, natural do Porto, nasceu a 11 de setembro de 1959, casado, residente em Vila Real.
+José Joaquim Costa, natural do Porto, nasceu a [data], casado, residente em [morada].
 
 Concluiu a Licenciatura em Medicina no Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, em 1985.
 
@@ -212,7 +212,7 @@ Desde 2009 que exerce funções docentes na Escola Superior de Saúde do Institu
 
 Ao longo da carreira apresentou em Congressos e Reuniões Científicas diversos trabalhos e publicou 3 em revistas científicas.
 
-José João Fonseca dos Santos Lameirão, nascido em Vila Real a 25-03-1967, de nacionalidade Portuguesa e Estado Civil Casado.
+José João Fonseca dos Santos Lameirão, nascido em Vila Real a [data], de nacionalidade Portuguesa e Estado Civil Casado.
 
 Habilitações académicas: Licenciado em Estudos Superiores Especializados em Enfermagem de Saúde Mental e Psiquiátrica, desde julho de 1995.
 

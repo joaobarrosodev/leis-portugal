@@ -92,7 +92,7 @@ Declaração n.º 33-A/2002 (2.ª série) - AP. - Torna-se público que, no âmb
 
 Área de 171,45 m2 a destacar do artigo 345 da freguesia de Paço de Arcos, descrito na 1.ª Conservatória do Registo Predial de Oeiras sob a ficha n.º 1740.
 
-Na presente expropriação figuram também como interessados António Francisco Santa Rita, residente na Rua de João Rosado, 42-A, em Porto Salvo, e Armando de Almeida Ferreira Cabeço, residente na Pedreira n.º 1, porta 114, Caminho do Mocho, em Paço de Arcos, na qualidade de titulares de benfeitorias implantadas em terreno alheio, mais concretamente no prédio correspondente à ficha n.º 3254, sendo que a zona de implantação de tais benfeitorias se situa na área de ocupação temporária.
+Na presente expropriação figuram também como interessados [nome], residente na [morada], e [nome], residente na Pedreira n.º 1, porta 114, Caminho do Mocho, em Paço de Arcos, na qualidade de titulares de benfeitorias implantadas em terreno alheio, mais concretamente no prédio correspondente à ficha n.º 3254, sendo que a zona de implantação de tais benfeitorias se situa na área de ocupação temporária.
 
 14 de Outubro de 2002. - O Presidente, Luís Manuel Gonçalves Marques Mendes.
 

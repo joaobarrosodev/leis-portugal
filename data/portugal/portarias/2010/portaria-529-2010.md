@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:334307:por
 title: Portaria n.º 529/2010
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a zona de caça turística da Herdade do Zambujal a António Manuel de Torres
-  Alfacinha, constituída por vários prédios rústicos sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo
-  (processo n.º 5476-AFN)
+summary: Concessiona, pelo período de 12 anos, a zona de caça turística da Herdade do Zambujal a [nome], constituída por vários
+  prédios rústicos sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo (processo n.º 5476-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +114,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto na alínea a) do art
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Herdade do Zambujal (processo n.º 5476-AFN), pelo período de 12 anos, renovável automaticamente por um único e igual período, a António Manuel de Torres Alfacinha, com o número de identificação fiscal 102265194 e sede no Largo do Colégio, 17, 7000-803 Évora, constituída por vários prédios rústicos, sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo, com a área de 405 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade do Zambujal (processo n.º 5476-AFN), pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede no [morada], constituída por vários prédios rústicos, sitos na freguesia de Nossa Senhora do Bispo, município de Montemor-o-Novo, com a área de 405 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

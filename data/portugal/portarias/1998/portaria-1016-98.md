@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Paço de Sanfrins» e «Herdade do Outeiro», sitos na freguesia e município de Ferreira do Alentejo, com uma área de 857,8145 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 20 anos, a Fernando Leovigildo Vasconcelos de Gouveia, entidade equiparada a pessoa colectiva com o n.º 803880693 e com sede no Monte do Paço, Ferreira do Alentejo, a zona de caça turística do Paço de Sanfrins (processo n.º 2107 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede no [morada], a zona de caça turística do Paço de Sanfrins (processo n.º 2107 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à apresentação do projecto de arquitectura do pavilhão de caça no prazo de 2 meses contados a partir da data da publicação da presente portaria e à conclusão da obra no prazo de 12 meses contados da data de aprovação do projecto pela Direcção-Geral do Turismo.
 

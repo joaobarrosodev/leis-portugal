@@ -95,7 +95,7 @@ O presente recurso foi enviado a este Tribunal, por correio eletrónico, às 16h
 
 2. O requerimento de recurso tem o seguinte teor:
 
-“José Lino Tranquada Gomes, casado, NIF 12054241.2, residente à Rua Mãe dos Homens, n.º 35, 9060-185 no Funchal, na qualidade de candidato eleito pelo PSD/Madeira às eleições Legislativas Regionais, titular do Cartão de Cidadão n.º 05413514.1243 de cédula profissional de advogado n.º 15M, emitida pelo Conselho Distrital da Madeira da Ordem dos Advogados e Rui Emanuel de Sousa Abreu, casado, residente na Rua João de Deus, n.º2 A, no Funchal, na qualidade de mandatário do PSD, veem nos termos do art.º 24 da Lei Orgânica para a Assembleia Legislativa da Região Autónoma da Madeira (Lei Orgânica n.º 1/2006, de 13 de Fevereiro, com as alterações introduzidas pela Lei Orgânica n 1/2009, de 19 de janeiro, que a republicou,
+“José Lino Tranquada Gomes, casado, NIF [número], residente à [morada], na qualidade de candidato eleito pelo PSD/Madeira às eleições Legislativas Regionais, titular do Cartão de Cidadão n.º [número] de cédula profissional de advogado n.º 15M, emitida pelo Conselho Distrital da Madeira da Ordem dos Advogados e Rui Emanuel de Sousa Abreu, casado, residente na [morada], na qualidade de mandatário do PSD, veem nos termos do art.º 24 da Lei Orgânica para a Assembleia Legislativa da Região Autónoma da Madeira (Lei Orgânica n.º 1/2006, de 13 de Fevereiro, com as alterações introduzidas pela Lei Orgânica n 1/2009, de 19 de janeiro, que a republicou,
 
 Apresentar RECURSO CONTENCIOSO, o que fazem nos termos e com os fundamentos seguintes:
 

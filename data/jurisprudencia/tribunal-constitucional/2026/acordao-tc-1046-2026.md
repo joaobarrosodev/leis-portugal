@@ -157,7 +157,7 @@ O fundamento dessa invalidade centra-se na circunstância de a notificação, fo
 
 Em crise, portanto, a notificação de 1 de junho de 2026, indicada supra no ponto 4.8..
 
-Com a consequência de aquela Decisão Sumária se não ter por validamente comunicada e dessa maneira, por fazer corroer os trâmites subsequentes da instância do recurso, exigindo a sua repetição sob forma idónea, quer dizer, por registo postal, mas para o escritório com morada na Avenida …...
+Com a consequência de aquela Decisão Sumária se não ter por validamente comunicada e dessa maneira, por fazer corroer os trâmites subsequentes da instância do recurso, exigindo a sua repetição sob forma idónea, quer dizer, por registo postal, mas para o escritório com morada na [morada]
 
 7. O quadro da invalidade normativa eleito pelo requerente centra-se nos artigos 157.º, n.º 6, e 195.º, n.º 1, os dois do Código de Processo Civil.
 

@@ -150,7 +150,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-José Miguel Dias Paiva e Costa, nasceu em 18 de abril de 1971, é natural e residente em Vila do Conde. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto. Concluiu a componente letiva do Mestrado de Gestão de Serviços de Saúde no ISCTE e a Pós-Graduação em Gestão e Administração Hospitalar na Universidade Portucalense.
+José Miguel Dias Paiva e Costa, nasceu em [data], é natural e residente em [morada]. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto. Concluiu a componente letiva do Mestrado de Gestão de Serviços de Saúde no ISCTE e a Pós-Graduação em Gestão e Administração Hospitalar na Universidade Portucalense.
 
 Frequentou abundante formação complementar na área da economia e gestão (especialmente na área da saúde), com destaque para o Programa Avançado em Gestão Empresarial pelo INDEG/ISCTE, o programa para gestores de saúde sobre Políticas de Saúde intitulado "Your Future in Health Care: Matching Costs and Benefits", na Universidade de Lausanne, Suiça, organizado pela Universidade de Lausanne e pela Harvard Medical International e o curso sobre Parcerias Público-Privadas, organizado pela ADETI/ISCTE, entre outros.
 
@@ -162,13 +162,13 @@ Entre junho de 2002 e maio de 2005 foi Vogal do Conselho de Administração da A
 
 Entre janeiro de 1995 e abril de 2002 foi Diretor Comercial e Financeiro de J. Costa, Lda., tendo responsabilidades na angariação e gestão de uma carteira de clientes de exportação, na conceção, implementação e supervisão dos projetos de participação da empresa em feiras internacional, na preparação de novas coleções, na negociação de apoios financeiros com a banca e na definição de contratos de fornecimento com os principais fornecedores.
 
-Norberto da Conceição Nunes nasceu a 14 de janeiro de 1960 no Porto.
+Norberto da Conceição Nunes nasceu a [data] no Porto.
 
 Habilitações Académicas e Profissionais: Licenciatura em Medicina pela Faculdade de Medicina da Universidade do Porto (1984). Realizou o Internato Complementar de Ortopedia no Hospital de São Marcos - Braga, obtendo o grau de Assistente de Ortopedia da carreira médica hospitalar (fevereiro, 1996). Obteve o grau de Consultor de Ortopedia da carreira médica hospital em concurso público (agosto, 2005).
 
 Atividade Profissional: Médico especialista de Ortopedia do quadro do Hospital de Braga (dezembro de 1996 até presente data). Diretor do Serviço de Ortopedia do Hospital de São Marcos - Braga (dezembro de 2009 a outubro de 2010). Diretor do Serviço de Urgência do Hospital de São Marcos - Braga (dezembro de 2005 a agosto de 2009). Chefe de Equipa de Urgência do Hospital de São Marcos - Braga (novembro de 2006 a dezembro de 2009). Desempenhou a função de elemento Coordenador da Unidade de Gestão de Inscritos para a Cirurgia do Hospital de São Marcos - Braga (março de 2005 a dezembro de 2009). Orientador de Formação de Internos de Especialidade de Ortopedia. Formador/monitor em cursos teórico-práticos da área de Ortopedia.
 
-Olindina Celeste Machado de Sá, nascida na Póvoa de Lanhoso a 01 de setembro de 1959.
+Olindina Celeste Machado de Sá, nascida na Póvoa de Lanhoso a [data].
 
 Habilitações Académicas e Profissionais: Curso FORGEP - Programa de Formação em Gestão Pública, pelo INA, I. P. (2009); Curso de Estudos Superiores Especializados em Administração dos Serviços de Enfermagem (1998); Curso de Especialização em Enfermagem Médico-Cirúrgica (1992); Curso Geral de Enfermagem (1980).
 

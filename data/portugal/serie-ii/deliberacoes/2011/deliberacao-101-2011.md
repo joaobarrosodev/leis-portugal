@@ -101,7 +101,7 @@ Nome: Nelson Rodrigues de Oliveira.
 
 Filiação: Octávio Henriques de Oliveira e Ortelina Avelar Rodrigues de Oliveira.
 
-Data de nascimento: 29 de Janeiro de 1973.
+Data de nascimento: [data].
 
 Naturalidade: Caldas da Rainha.
 

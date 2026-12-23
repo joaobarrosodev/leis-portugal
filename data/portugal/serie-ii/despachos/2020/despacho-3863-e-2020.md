@@ -123,7 +123,7 @@ Nota curricular
 
 Nome: Nuno Alexandre Baltazar de Sousa Moreira
 
-Data de nascimento: 1 de janeiro de 1961
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

@@ -128,17 +128,17 @@ I - Identificação
 
 Nome: Francisco Jaime Batista do Paço Quesado.
 
-Morada: Rua do Capitão Henrique Galvão, 130, 3.º, direito, T, 4000 Porto, Portugal.
+Morada: [morada].
 
-Telefones: 228320207/917535488.
+Telefones: [número].
 
-e-mail: j.quesadoganportugal.com
+e-mail: [número]
 
-Data de nascimento: 4 de Fevereiro de 1967.
+Data de nascimento: [data].
 
 Estado civil: solteiro.
 
-Bilhete de identidade n.º 7435188.
+Bilhete de identidade n.º [número].
 
 II - Habilitações académicas
 

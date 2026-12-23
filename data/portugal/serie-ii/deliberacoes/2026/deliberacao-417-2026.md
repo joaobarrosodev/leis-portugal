@@ -112,7 +112,7 @@ Nota curricular
 
 Nome: Dora Alexandra Cuincas Filipe.
 
-Data de nascimento: 21/03/1974.
+Data de nascimento: [data].
 
 Formação académica:
 

@@ -534,7 +534,7 @@ Prevenção da Corrupção, que funciona junto do Tribunal de Contas.
 Para confirmação do procedimento descrito para a pesquisa de acessos no sistema
 Splunk, foi determinada uma busca nos logs de acesso com os seguintes parâmetros:
 período entre 16/3/2014 e 16/3/2015 para os NIFs dos contribuintes Pedro Manuel
-Mamede Passos Coelho (NIF:177142430) e Aníbal António Cavaco Silva (NIF: 125507410) (DOC6). O resultado desta pesquisas indicou 137 acessos aos dados fiscais do Primeiro-Ministro, efetuados por 41 utilizadores distintos, e 9 acessos aos
+Mamede Passos Coelho (NIF:[número]) e Aníbal António Cavaco Silva (NIF: [número]) (DOC6). O resultado desta pesquisas indicou 137 acessos aos dados fiscais do Primeiro-Ministro, efetuados por 41 utilizadores distintos, e 9 acessos aos
 • O sistema Splunk agrega os logs de pesquisas, consultas e modificações produzidos pelas aplicações da
 AT. Isto significa que uma operação de alteração pode ter múltiplos registos associados (atendendo a que uma modificação terá subjacentes uma pesquisa e uma consulta). Assim, o volume de resultados deve ser analisado atendendo à data do acesso e ao utilizador em questão.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -644,8 +644,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS qual eles chegariam à DSAI e a partir de que data a remessa de alertas através de correio eletrónico se iniciaria (DOC 8c).
 • Ainda no dia 24 de outubro de 2014, respondeu JMO, clarificando que os alertas seriam enviados para a ASI, onde seriam tratados antes de serem remetidos para a DSAI, e que o início do processo está apenas dependente da indicação à ASI dos NIFS que serão objeto de alerta, salientando que [q]uando refiro ASI quero dizer apenas os funcionários que têm como tarefa obter este tipo de informação (neste momento sou apenas eu) (IDEM).
 • No dia 24 de outubro de 2014, AP emite Ordem de Serviço a abrir processo de auditoria- a DSAI abriu um processo geral para a alarmística com a referência 457/DARPAT/2014 (DOC 9c);
-• No dia 6 de novembro de 2014, às 17:18, JMO remeteu ao Diretor da DSAI um e-mail a comunicar o resultado dos alertas de segurança que temos implementados para as operações de consulta/alterações relativamente ao NIF 177142430 (NIF do Primeiro-Ministro, Pedro Passos Coelho). Neste e-mail está identificada uma consulta efetuada pelas 15:51 desse dia, discriminando o nome do funcionário e da repartição de finanças a que pertence. Este e-mail foi em cópia para GMD (DOC 8d).
-• No dia 28 de novembro de 2014, às 12:31, JMO remeteu ao Diretor da DSAI um e-mail a comunicar o resultado dos alertas de segurança que temos implementados para as operações de consulta/alterações relativamente ao NIF 125507410 (NIF do Presidente da República, Aníbal Cavaco Silva). Neste e-mail está identificada uma consulta efetuada pelas 12:34 do dia 24 de novembro de 2014, discriminando o nome do funcionário e da repartição de finanças a que pertence. Este e-mail foi em cópia para GMD (DOC 8e).
+• No dia 6 de novembro de 2014, às 17:18, JMO remeteu ao Diretor da DSAI um e-mail a comunicar o resultado dos alertas de segurança que temos implementados para as operações de consulta/alterações relativamente ao NIF [número] (NIF do Primeiro-Ministro, Pedro Passos Coelho). Neste e-mail está identificada uma consulta efetuada pelas 15:51 desse dia, discriminando o nome do funcionário e da repartição de finanças a que pertence. Este e-mail foi em cópia para GMD (DOC 8d).
+• No dia 28 de novembro de 2014, às 12:31, JMO remeteu ao Diretor da DSAI um e-mail a comunicar o resultado dos alertas de segurança que temos implementados para as operações de consulta/alterações relativamente ao NIF [número] (NIF do Presidente da República, Aníbal Cavaco Silva). Neste e-mail está identificada uma consulta efetuada pelas 12:34 do dia 24 de novembro de 2014, discriminando o nome do funcionário e da repartição de finanças a que pertence. Este e-mail foi em cópia para GMD (DOC 8e).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt.
@@ -686,10 +686,10 @@ Cc:
 Graciosa Martins Delgado
 Bom dia.
 Conforme solicitado informo que o universo sujeito a alerta "VIP"é o seguinte:
-Passos Coelho NIF 177142430
-Cavaco Silva: NIF 125507410
-Paulo Portas: NIF 132239264
-Paulo Núncio: NIF 181982730.
+Passos Coelho NIF [número]
+Cavaco Silva: NIF [número]
+Paulo Portas: NIF [número]
+Paulo Núncio: NIF [número].
 Os 3 primeiros NIFs foram obtidos de pesquisa na Internet e foram inseridos de inicio. O último NIF foi inserido na sequência do processo de auditoria sobre consultas efetuadas aos dados fiscais do senhor
 SEAF.
 Tal como referido no ponto 9 da informação ASI-238/2014, aguardo Indicação sobre qual o universo a abranger.
@@ -755,7 +755,7 @@ DE PROTECÇAO DE DADOS
 Explicou que no dia 23 de fevereiro de 2015, foi chamado ao Diretor-Geral levando consigo o documento, tendo por isso o Diretor-Geral inscrito o despacho de revogação no documento original, o qual ficou com JMO.
 Nessa medida, é incompreensível que, sendo conhecedor em primeira mão do despacho que ordena o cancelamento do procedimento de alarmística, JMO no dia seguinte não só não informe a DSAI desta revogação, como ainda forneça informações e justificações sobre a composição da lista VIP (DOC 9b).
 No âmbito das diligências realizadas, foram recolhidos dois e-mails (DOC 10)
-remetidos por JMO, com marca de "confidencial", tendo como assunto o NIF 177142430 (NIF do Primeiro-Ministro, Pedro Passos Coelho), datados de 24 de fevereiro de 2015 e dirigidos a GMD.
+remetidos por JMO, com marca de "confidencial", tendo como assunto o NIF [número] (NIF do Primeiro-Ministro, Pedro Passos Coelho), datados de 24 de fevereiro de 2015 e dirigidos a GMD.
 Num primeiro e-mail, das 12:45, JMO informa GMD dos utilizadores (através do user/D) que acederam a dados do contribuinte acima indicado, através da aplicação
 SEFWeb, entre o período de 1 de outubro de 2013 e 26 de setembro de 2014 (DOC 10).
 Num segundo e-mail, das 15:46, JMO remete a GMD «a identificação dos utilizadores assinalados nos logs», fazendo corresponder o nome e local de trabalho dos funcionários aos respetivos user/D, à exceção de um (vp10366) ainda «a identificar»

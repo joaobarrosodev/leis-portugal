@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I. A questão.
 
-1 - O Banco Espírito Santo e Comercial de Lisboa, E.P., com sede na Avenida da Liberdade, 195, em Lisboa, instaurou no 14.º Juízo Cível da comarca de Lisboa, contra A. e B., ambos residentes na Praceta …, .., .., Paço d´Arcos, Oeiras, execução para pagamento de quantia certa, com processo ordinário, titulada por uma livrança emitida e pagável em território português, a fim de lhe ser paga a quantia de 382.000$00 em dívida, acrescida dos juros vencidos calculados de harmonia com o disposto no artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho.
+1 - O Banco Espírito Santo e Comercial de Lisboa, E.P., com sede na Avenida da Liberdade, 195, em Lisboa, instaurou no 14.º Juízo Cível da comarca de Lisboa, contra A. e B., ambos residentes na [morada] para pagamento de quantia certa, com processo ordinário, titulada por uma livrança emitida e pagável em território português, a fim de lhe ser paga a quantia de 382.000$00 em dívida, acrescida dos juros vencidos calculados de harmonia com o disposto no artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho.
 
 Foi o requerimento inicial, na sua totalidade, indeferido liminarmente com base na consideração de que os juros moratórios apenas são exigíveis à taxa de 6%, consoante se encontra estabelecido pelo artigo 48.º da Lei Uniforme sobre Letras e Livranças (LULL), recusando-se a aplicação da norma que, neste plano, suportava a pretensão do exequente, por vício de ilegalidade.
 

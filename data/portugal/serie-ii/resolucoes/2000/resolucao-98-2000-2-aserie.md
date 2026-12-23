@@ -112,13 +112,13 @@ Dados pessoais:
 
 Nome - Alfredo Manuel Antas Teles;
 
-Data de nascimento - 1 de Julho de 1957;
+Data de nascimento - [data];
 
 Nacionalidade - portuguesa;
 
 Estado civil - solteiro;
 
-Morada - Avenida de D. João II, 159, 4.º, 4200 Porto, e ou Rua de Borges Carneiro, 28, 3.º, 1200 Lisboa, telemóvel: 965801098.
+Morada - [morada], e ou Rua de Borges Carneiro, 28, 3.º, 1200 Lisboa, telemóvel: [número].
 
 Habilitações académicas - licenciatura em Economia pela Faculdade de Economia do Porto em 1980.
 

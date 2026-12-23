@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Maria de Lurdes Fernandes Bernardo
 
-Data de nascimento: 20 de Fevereiro de 1967
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

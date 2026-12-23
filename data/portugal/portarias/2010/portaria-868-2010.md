@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:344208:por
 title: Portaria n.º 868/2010
 short_title: null
-summary: Concessiona a zona de caça turística do Covão, por um período de seis anos, a Frederico Gonçalves Rosa, constituída
-  pelo prédio rústico denominado «Herdade do Covão», sito na freguesia de Sousel, município de Sousel (processo n.º 5574-AFN)
+summary: Concessiona a zona de caça turística do Covão, por um período de seis anos, a [nome], constituída pelo prédio rústico
+  denominado «Herdade do Covão», sito na freguesia de Sousel, município de Sousel (processo n.º 5574-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Manda o Governo, pelo Secretário de Estado das Florestas e Desenvolvimento Rura
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística do Covão (processo n.º 5574-AFN), por um período de seis anos, renovável automaticamente, a Frederico Gonçalves Rosa, com o número de identificação fiscal 211391204, e sede na Rua do Monte Branco, caixa postal n.º 54, Santo Estêvão, 7100-580 Estremoz, constituída pelo prédio rústico denominado «Herdade do Covão», sito na freguesia de Sousel, município de Sousel, com a área total de 88 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística do Covão (processo n.º 5574-AFN), por um período de seis anos, renovável automaticamente, a [nome], com o número de identificação fiscal [número], e sede na [morada], constituída pelo prédio rústico denominado «Herdade do Covão», sito na freguesia de Sousel, município de Sousel, com a área total de 88 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

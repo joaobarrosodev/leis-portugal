@@ -104,7 +104,7 @@ Dados pessoais:
 
 Nome completo - Mónica Rita da Piedade Henriques de Matos;
 
-Data de nascimento - 22 de Dezembro de 1973;
+Data de nascimento - [data];
 
 Nacionalidade - portuguesa;
 

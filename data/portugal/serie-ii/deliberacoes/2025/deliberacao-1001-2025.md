@@ -131,7 +131,7 @@ Dados pessoais:
 
 Nome: Maria Teresa de Carvalhal Soares Ponce Álvares Vieira
 
-Data de Nascimento: 25 de fevereiro de 1965
+Data de Nascimento: [data]
 
 Habilitações académicas:
 

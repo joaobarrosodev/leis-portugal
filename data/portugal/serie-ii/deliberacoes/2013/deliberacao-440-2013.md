@@ -99,7 +99,7 @@ Nota Curricular
 
 Maria Eugénia Simões Vieira Duarte
 
-Nascida em Lisboa a 10 de setembro de 1949, possui a licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lourenço Marques - Moçambique, concluída em 1974, com 14 valores;
+Nascida em Lisboa a [data], possui a licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lourenço Marques - Moçambique, concluída em 1974, com 14 valores;
 
 Iniciou a sua atividade profissional em 1975 como técnica de serviço social, sendo atualmente técnica superior do quadro de pessoal da Direção-Geral de Segurança Social;
 

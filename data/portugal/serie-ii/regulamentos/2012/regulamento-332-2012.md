@@ -291,7 +291,7 @@ Entre:
 
 Município de Mértola, pessoa coletiva n.º 503279765, com sede na Praça Luís de Camões, em Mértola, representado neste ato pelo Dr. Jorge Paulo Colaço Rosa, na qualidade de presidente da Câmara Municipal, e doravante designado por Município;
 
-Gerharda Zwanikken Luschen, cidadã holandesa, número de identificação fiscal 166107638, residente no Convento de S. Francisco, em Mértola, neste ato na qualidade de proprietária do prédio denominado Convento de S. Francisco, e doravante designada de proprietária;
+Gerharda Zwanikken Luschen, cidadã holandesa, número de identificação fiscal [número], residente no Convento de S. Francisco, em Mértola, neste ato na qualidade de proprietária do prédio denominado Convento de S. Francisco, e doravante designada de proprietária;
 
 Entre Dois Rios - Convento de S. Francisco de Mértola, Associação Cultural, pessoa coletiva n.º 506248437, com sede no convento de S. Francisco de Mértola, neste ato representada pela Presidente da Direção, Gerharda Zwanikken Luschen e pela Tesoureira, Isabel Campos, e doravante designada por Associação;
 

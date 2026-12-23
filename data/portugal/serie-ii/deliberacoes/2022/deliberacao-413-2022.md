@@ -115,7 +115,7 @@ I - Dados pessoais
 
 Nome: Margarida Maria Santos Soares da Rocha Gariso
 
-Data de nascimento: 21.08.1961
+Data de nascimento: [data]
 
 II - Formação Académica
 

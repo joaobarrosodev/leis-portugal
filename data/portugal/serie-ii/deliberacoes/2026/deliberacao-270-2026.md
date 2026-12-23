@@ -116,7 +116,7 @@ Visto e aprovado em 25 de fevereiro de 2026.
 
 Nome: Teresa Paula Mota Raimundo.
 
-Data de nascimento: 11 de outubro de 1972.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

@@ -143,11 +143,11 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Monte de São João», «Monte do Coelho» e outros, sitos na freguesia de São João de Negrilhos, município de Aljustrel, com uma área de 1529,3375 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a Manuel Salvador Canijo de Quadros e Costa, entidade equiparada a pessoa colectiva com o n.º 807089478 e sede em Montes Velhos, Aljustrel, a zona de caça turística do Monte de São João (processo n.º 1948 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística do Monte de São João (processo n.º 1948 do Instituto Florestal).
 
-3.º Manuel Salvador Canijo de Quadros e Costa, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Manuel Salvador Canijo de Quadros e Costa fica obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, nomeadamente a concluir o pavilhão de caça até 31 de Maio de 1997.
+4.º [nome] fica obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, nomeadamente a concluir o pavilhão de caça até 31 de Maio de 1997.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

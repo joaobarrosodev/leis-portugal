@@ -105,7 +105,7 @@ Dados biográficos
 
 Nome: Ana Catarina Marques Guerreiro
 
-Data de Nascimento/Naturalidade: 6 de janeiro de 1978, Lisboa
+Data de Nascimento/Naturalidade: [data], Lisboa
 
 Formação académica:
 

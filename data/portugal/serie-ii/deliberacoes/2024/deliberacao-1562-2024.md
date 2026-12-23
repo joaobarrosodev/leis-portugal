@@ -114,7 +114,7 @@ Dados Biográficos:
 
 Nome: Lubélia Maria de Melo Figueiredo Chaves.
 
-Data de Nascimento: 26/09/1973.
+Data de Nascimento: [data].
 
 Habilitações: Licenciada em Organização e Gestão de Empresas, Universidade dos Açores;
 

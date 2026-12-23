@@ -125,7 +125,7 @@ Nome: Ana Cristina de Matos Azinheiro Inácio
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 16 de outubro de 1970
+Data de nascimento: [data]
 
 II - Habilitações académicas e profissionais:
 

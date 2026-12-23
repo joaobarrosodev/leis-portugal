@@ -121,7 +121,7 @@ Dados pessoais:
 
 Nome: Susana Cristina Gamito Fernandes Baptista.
 
-Data de nascimento: 6 de julho de 1977.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

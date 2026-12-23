@@ -117,7 +117,7 @@ O Conselho Diretivo designou, em regime de substituição, a licenciada Ana Rita
 
 Dados Pessoais:
 
-Ana Rita Silva Guiomar Ribeiro de Oliveira Data de Nascimento: 29 de agosto de 1981 Habilitações académicas:
+Ana Rita Silva Guiomar Ribeiro de Oliveira Data de Nascimento: [data] Habilitações académicas:
 
 Pós-Graduação em Gestão Autárquica Avançada, Universidade Independente - Centro de Estudos Superiores Autárquicos, 2004
 

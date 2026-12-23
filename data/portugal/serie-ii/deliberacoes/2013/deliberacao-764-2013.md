@@ -111,7 +111,7 @@ Nota Curricular
 
 Nome: José António Ferreira;
 
-Data de Nascimento: 20 de julho de 1975.
+Data de Nascimento: [data].
 
 2 - Habilitações Literárias:
 

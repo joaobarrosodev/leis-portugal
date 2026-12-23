@@ -237,7 +237,7 @@ Presidência do Conselho de Ministros, 8 de Junho de 2005. - O Primeiro-Ministro
 
 ## ANEXO — Sínteses curriculares
 
-Elza Maria Henriques Deus Pais, nascida em 22 de Novembro de 1958:
+Elza Maria Henriques Deus Pais, nascida em [data]:
 
 A) Habilitações literárias - mestre em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, com a tese Homicídio Conjugal em Portugal. É ainda doutoranda na mesma Faculdade na área da violência doméstica e licenciada em Sociologia pelo Instituto Superior de Ciências do Trabalho e da Empresa e em Serviço Social pelo Instituto Superior Miguel Torga;
 
@@ -255,7 +255,7 @@ Foi convidada no corrente ano de 2005 pelo Centro de Estudos Judiciários a inte
 
 Tem realizado várias conferências nacionais e internacionais e cursos de formação na área da violência doméstica e é autora de livros e artigos publicados em diversas revistas nacionais e estrangeiras, de onde se destaca: Rupturas Violentas da Conjugalidade: Os Contextos do Homicídio Conjugal em Portugal, publicado pela Hugin, em 1998; «Violência doméstica - Perfil da prevenção e da intervenção em Portugal», revista Polícia e Justiça, 2005; e em co-autoria o livro Violência contra as Mulheres, publicado pela CIDM, em 1997.
 
-Ana Luzia Gomes Ferreira Reis, nascida em 5 de Outubro de 1966 no concelho de Peso da Régua, distrito de Vila Real, residente em Lisboa:
+Ana Luzia Gomes Ferreira Reis, nascida em [data] no concelho de Peso da Régua, distrito de Vila Real, residente em Lisboa:
 
 A) Habilitações literárias - licenciatura em Sociologia pela Faculdade de Letras da Universidade do Porto (1990); pós-graduação em Sociologia no âmbito do curso de mestrado em Sociologia: Poder Local, Desenvolvimento e Mudança Social da Faculdade de Letras da Universidade do Porto (1997); mestrado em Planeamento e Avaliação de Processos de Desenvolvimento, do Departamento de Sociologia do ISCTE, sob o tema «Modelo social europeu e políticas sociais em Portugal» (em fase de conclusão, 2005);
 

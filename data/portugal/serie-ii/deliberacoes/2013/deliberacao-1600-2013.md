@@ -135,7 +135,7 @@ Departamento de Planeamento e Assuntos Internacionais
 
 Nota curricular - Luísa Maria Figueiredo Pinheiro Zuzarte Reis
 
-Data de nascimento: 17 de maio de 1964
+Data de nascimento: [data]
 
 Habilitações académicas:
 

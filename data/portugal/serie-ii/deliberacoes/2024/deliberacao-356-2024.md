@@ -151,13 +151,13 @@ Nota Curricular
 
 Nome: José Domingos Negreiros Velez
 
-Data de nascimento: 23/01/1963
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
 CC: 6087238
 
-Morada: Rua frei António de Beja, n.º 16 2.ª O, 7800-183 Beja
+Morada: [morada]
 
 2 - Habilitações literárias
 

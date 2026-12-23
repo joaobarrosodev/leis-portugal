@@ -138,7 +138,7 @@ Presidência do Conselho de Ministros, 14 de fevereiro de 2019. - O Primeiro-Min
 
 ## ANEXO — Nota curricular
 
-Joana Carmona Nicolau Chêdas Fernandes, nascida a 23 de novembro de 1974 em Lisboa.
+Joana Carmona Nicolau Chêdas Fernandes, nascida a [data] em Lisboa.
 
 Licenciou-se em Administração e Gestão de Empresas na Universidade Católica Portuguesa em 1998.
 

@@ -620,7 +620,7 @@ Nota curricular de Rui Manuel Vinhas da Silva
 
 Nome: Rui Manuel Vinhas da Silva
 
-Data de nascimento: 25 de março de 1964
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -666,7 +666,7 @@ Nota curricular de Francisco Maria Burguete de Sousa Soares
 
 Nome: Francisco Maria Burguete de Sousa Soares
 
-Data de nascimento: 29 de fevereiro de 1956
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -714,7 +714,7 @@ Nota curricular de Jaime Serrão Andrez
 
 Nome: Jaime Serrão Andrez
 
-Data de nascimento: 29 de novembro de 1953
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -778,7 +778,7 @@ Nota curricular de Domingos Jorge Ferreira Lopes
 
 Nome: Domingos Jorge Ferreira Lopes
 
-Data de nascimento: 25 de maio 1966
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -818,7 +818,7 @@ Nota curricular de Ana Isabel Machado Lopes Sampaio de Pinho
 
 Nome: Ana Isabel Machado Lopes Sampaio de Pinho
 
-Data de nascimento: 5 de novembro de 1978
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -868,7 +868,7 @@ Nota curricular de Maria Manuela Félix Florêncio Bessone Mauritti
 
 Nome: Maria Manuela Félix Florêncio Bessone Mauritti
 
-Data de nascimento: 8 de setembro de 1971
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -908,7 +908,7 @@ Nota curricular de Pedro Miguel Valentim Taborda
 
 Nome: Pedro Miguel Valentim Taborda
 
-Data de nascimento: 5 de fevereiro de 1973
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -940,7 +940,7 @@ Nota curricular de Maria Alexandra dos Santos Vilela
 
 Nome: Maria Alexandra dos Santos Vilela
 
-Data de nascimento: 09 de maio de 1967
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -972,7 +972,7 @@ Nota curricular de Félix Reinaldo Ramalho de Sousa Esménio
 
 Nome: Félix Reinaldo Ramalho de Sousa Esménio
 
-Data de nascimento: 2 de outubro de 1961
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1036,7 +1036,7 @@ Nota curricular de Helena da Conceição Pinheiro Lourenço de Azevedo
 
 Nome: Helena da Conceição Pinheiro Lourenço de Azevedo
 
-Data de nascimento: 7 de outubro de 1957
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1074,7 +1074,7 @@ Nota curricular de José Roque de Pinho Marques Guedes
 
 Nome: José Roque de Pinho Marques Guedes
 
-Data de nascimento: 1 de janeiro de 1957
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1104,7 +1104,7 @@ Nota curricular de Cristina Alexandra Rodrigues da Cruz Vaz Tomé
 
 Nome: Cristina Alexandra Rodrigues da Cruz Vaz Tomé
 
-Data de nascimento: 24 de janeiro de 1968
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1140,7 +1140,7 @@ Nota curricular de António Henrique Machado Capelas
 
 Nome: António Henrique Machado Capelas
 
-Data de nascimento: 20 de abril de 1956
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1184,7 +1184,7 @@ Nota curricular de Jorge Manuel Bastos Brandão
 
 Nome: Jorge Manuel Bastos Brandão
 
-Data de nascimento: 16 de fevereiro de 1965
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1226,7 +1226,7 @@ Nota curricular de Isabel Damasceno Vieira de Campos Costa
 
 Nome: Isabel Damasceno Vieira de Campos Costa
 
-Data de nascimento: 12 de abril de 1956
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1270,7 +1270,7 @@ Nota curricular de Fernando Sousa Ferreira
 
 Nome: Fernando Sousa Ferreira
 
-Data de nascimento: 8 de outubro de 1963
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1320,7 +1320,7 @@ Nota curricular de Maria Teresa Mourão de Almeida
 
 Nome: Maria Teresa Mourão de Almeida
 
-Data de nascimento: 15 de janeiro de 1954
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1348,7 +1348,7 @@ Nota curricular de António Francisco Costa da Silva
 
 Nome: António Francisco Costa da Silva
 
-Data de nascimento: 23 de novembro de 1968
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1398,7 +1398,7 @@ Nota curricular de Filipe José Guerreiro Palma
 
 Nome: Filipe José Guerreiro Palma
 
-Data de nascimento: 9 de setembro de 1950
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1436,7 +1436,7 @@ Nota curricular de Efigénio da Luz Rebelo
 
 Nome: Efigénio da Luz Rebelo
 
-Data de nascimento: 3 de julho de 1954
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -1460,7 +1460,7 @@ Nota curricular de Jorge Manuel do Nascimento Botelho
 
 Nome: Jorge Manuel do Nascimento Botelho
 
-Data de nascimento: 17 de julho de 1967
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
