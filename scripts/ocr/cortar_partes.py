@@ -37,7 +37,11 @@ from leis_portugal.sources.dre import corte  # noqa: E402
 
 
 # «Paços do Govêrno da República, 9 de Dezembro de 1919. — António …»: a assinatura vai até ao fim do parágrafo.
-_SIGNATURE = re.compile(r"(?:Pa[çc]os?\s+d[oa]|Dad[oa]\s+n[oa]s?\s+Pa[çc]o)[^\n]*(?:\n\n[^\n]{0,60}[—–-][^\n]*)?")
+# Cinco palavras seguidas em minúsculas, ou cinco num segundo parágrafo, já não são a assinatura: é o OCR a colar-lhe o diploma seguinte, que pode ter nomes.
+_PROSE = r"(?!(?:[a-zà-ÿ]+\W{1,2}){5})"
+_SIGNATURE = re.compile(
+    rf"(?:Pa[çc]os?\s+d[oa]|Dad[oa]\s+n[oa]s?\s+Pa[çc]o)(?:{_PROSE}[^\n])*(?:\n\n(?=[^\n]{{0,60}}[—–-])(?!(?:[^\n]*?(?<![\w-])[a-zà-ÿ]{{4,}}){{5}})[^\n]*)?"
+)
 # Um OCR de 1910 tem muitas palavras fora do dicionário de hoje («Govêrno», «sôbre»): o limite dos Açores (0,06) não serve.
 MAX_NOISE = 0.15
 COMMON_ACTS = 25
