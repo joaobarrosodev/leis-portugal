@@ -98,7 +98,7 @@ def test_o_apelido_sozinho_mais_abaixo_tambem_sai():
         ("Número: 36199\n\nNOME: Lucinda Xarepe\n\nN.º Ordem: 413/2022", "Número: [número]\n\nNOME: [nome]\n\nN.º Ordem: [número]"),
         ("Lucinda Xarepe, Agente Coordenadora M/137999 da PSP.", "[nome], Agente Coordenadora M/[número] da PSP."),
         ("Substitui a Dr.ª Zulmirana Braga, diretora clínica.", "Substitui a Dr.ª [nome], diretora clínica."),
-        ("Presidente: Doutor Salvirino Vila Verde Lopes Trigo, reitor.", "Presidente: Doutor [nome], reitor."),
+        ("Presidente: Doutor Salvirino Vila Verde Lopes Trigo, professor.", "Presidente: Doutor [nome], professor."),
         # Uma terra colada ao nome é apelido.
         ("10 - Lucinda Xarepe Barcelos - 15,05 valores.", "10 - [nome] - 15,05 valores."),
         # O número de um registo profissional.
@@ -231,3 +231,39 @@ def test_um_formulario_por_preencher_fica():
 def test_limpar_duas_vezes_da_o_mesmo():
     cleaned, _ = atos_com_pessoas.clean(_body("Louvo o 12345678, Major Rui Xarepe, residente na Rua das Flores, n.º 12, 1000-001 Lisboa."))
     assert atos_com_pessoas.clean(cleaned) == (cleaned, [])
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Limpeza das freguesias de Arrentela e Aldeia de Paio Pires.",
+        "O concelho de S. Pedro do Sul e a freguesia de Olival Basto.",
+        "| NÃO URBANOS-ESPAÇOS FLORESTAIS-PRODUÇÃO | 2 |",
+        "Princípio da Não Discriminação e abono de Família e Menores.",
+        "Frequência de Francês II e de Alemão IV.",
+        "Os doentes da USF Gago Coutinho e da Escola Almeida Garrett.",
+        "Edital n.º 3/2003 (2.ª série) - AP. - Ana Xarepe Costa, presidente da Câmara Municipal de Faro: Faz público o seguinte.",
+        "Regulamento do Município de Faro\nAna Xarepe Costa, Presidente da Câmara Municipal de Faro, aprova o regulamento.",
+        "Fica revogado o anterior. 6 de maio de 2004. - O Primeiro-Ministro, Rui Xarepe Costa.",
+        "Fica revogado o anterior. 6 de maio de 2004. - A Vereadora, Ana Xarepe Costa, Dr.ª",
+        "6 de maio de 2004. - O Conselho de Administração: Ana Xarepe Costa, presidente - Rui Faria Lopes, vogal.",
+    ],
+)
+def test_lugares_expressoes_e_titulares_de_cargos_ficam(text):
+    assert atos_com_pessoas.clean(text) == (text, [])
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Nomeio Rui Paio Pires para o lugar.", "Nomeio [nome] para o lugar."),
+        ("Promoção do MAJ INF 12345678, Rui Xarepe Costa.", "Promoção do MAJ INF [número], [nome]."),
+        ("Reside na freguesia de Olival Basto, Ana Xarepe Costa.", "Reside na freguesia de Olival Basto, [nome]."),
+        (
+            "Requerimento ao Presidente da Câmara Municipal de Faro, Ana Xarepe Costa, residente em Faro.",
+            "Requerimento ao Presidente da Câmara Municipal de Faro, [nome], residente em Faro.",
+        ),
+    ],
+)
+def test_quem_nao_exerce_o_cargo_sai(text, expected):
+    assert atos_com_pessoas.clean(text)[0] == expected
