@@ -60,3 +60,15 @@ def test_the_neighbour_with_a_similar_number_is_not_taken():
 def test_without_a_number_the_summary_decides():
     result, _ = corte.cut(_page("DECLARAÇÃO"), None, SUMMARY)
     assert result and result.how == "sumário" and "Góis" not in result.text
+
+
+def test_the_same_number_of_another_kind_is_another_act():
+    result, _ = corte.cut(_page("Lei n.º 568"), "568", "Nomeando o delegado técnico aos trabalhos de Madrid", "portaria")
+    assert result is None
+
+
+def test_the_paragraph_sign():
+    assert (
+        corte._text(corte.ocr.parse(_tsv([(0.07, 0.48, "$ único. Custa 20$50 e 10$ 2.º lugar.")])))
+        == "§ único. Custa 20$50 e 10$ 2.º lugar."
+    )

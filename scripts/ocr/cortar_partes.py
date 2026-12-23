@@ -50,11 +50,32 @@ def _start() -> None:
     _nlp = _load_nlp(False)
 
 
+def _signers(text: str) -> set[str]:
+    """Quem assina a seguir a «Paços do Governo»: o Presidente e os ministros."""
+    pieces = (piece.strip(" .,;*'") for match in _SIGNATURE.finditer(text) for piece in re.split(r"\s*[—–=]+\s*|\.-", match.group(0))[1:])
+    return {nomes._key(piece) for piece in pieces if 2 <= len(piece.split()) <= 7 and not re.search(r"\d", piece)}
+
+
+_OFFICE = re.compile(r"Ministr|Presidente|Direc?tor|Governador|Secret[áa]rio|Comiss[áa]rio|Reitor|General|Coronel|Almirante")
+
+
+def _after_comma(text: str, entities: list) -> list[nomes.Finding]:
+    """Os nomes a seguir a uma vírgula, sem cargo atrás: `scan` toma-os às vezes pelo nome de um lugar («… do Hospital de
+    S. José e Anexos, Fulano de Tal, …»)."""
+    found = []
+    for name in nomes._full_names(text, entities):
+        for match in re.finditer(re.escape(name), text):
+            before = text[max(0, match.start() - 120) : match.start()].rstrip()
+            if len(name.split()) >= 3 and before.endswith(",") and not _OFFICE.search(before):
+                found.append(nomes.Finding("nome", name, match.start(), match.end()))
+    return found
+
+
 def _cut(record: dict, read: dict[str, str]) -> tuple[corte.Cut | None, str]:
     reason = "PDF não lido"
     for mode in ("pag", "col"):
         if mode in read:
-            result, reason = corte.cut(read[mode], record["num"], record["sumario"])
+            result, reason = corte.cut(read[mode], record["num"], record["sumario"], record["tipo"])
             if result:
                 return result, ""
     return None, reason
@@ -68,8 +89,10 @@ def _one(job: tuple[dict, dict[str, str]]) -> tuple[dict, list, set[str]]:
         return out | {"motivo": reason}, [], set()
     out |= {"texto": result.text, "corte": result.how, "parecido": result.similar, "paginas": read["paginas"]}
     text = nomes.joined(_SIGNATURE.sub(" ", result.text))
-    findings, holders = nomes.scan(text, anon.person_entities(_nlp, text))
-    return out | {"ruido": round(anon.ocr_noise(_nlp.vocab, result.text), 3)}, findings, holders
+    entities = list(anon.person_entities(_nlp, text))
+    findings, holders = nomes.scan(text, entities)
+    findings += _after_comma(text, entities)
+    return out | {"ruido": round(anon.ocr_noise(_nlp.vocab, result.text), 3)}, findings, holders | _signers(result.text)
 
 
 def _jobs(folder: Path, only: set[str] | None):

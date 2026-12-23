@@ -78,6 +78,15 @@ def distance(a: str, b: str) -> int:
     return row[-1]
 
 
+def other_kind(text: str, document_type: str | None) -> bool:
+    """O título é claramente de outro tipo («Lei n.º 5» para a Portaria n.º 5)? A 1.ª letra chega para os três principais."""
+    match = _LOOSE.match(ocr._plain(text))
+    if not match or not document_type:
+        return False
+    title, record = match.group("kind")[0], document_type[0]
+    return title != record and title in "ldp" and record in "ldp"
+
+
 def loose_title(text: str) -> str | None:
     """Os algarismos do número, se a linha parecer o título de um diploma, mesmo mal lido."""
     match = _LOOSE.match(ocr._plain(text))
@@ -204,11 +213,13 @@ def _body(lines: list[Line], start: int, bounds: dict[tuple[int, str], tuple[flo
 
 def _text(lines: list[Line]) -> str:
     text = ocr.fix_escudos("\n\n".join(ocr.paragraphs(lines)))
+    # O «§» lê-se quase sempre «$»; o cifrão dos escudos vem depois de um algarismo.
+    text = re.sub(r"(?<![\d$])\$ ?(?=único\b|\d{1,2}\.º)", "§ ", text)
     # A fórmula final é um parágrafo; o OCR cola-a às vezes ao último artigo.
     return re.sub(r"(?<=contrário\.) (?=Os? (?:Ministro|Presidente))", "\n\n", text)
 
 
-def cut(tsv: str, number: str | None, summary: str) -> tuple[Cut | None, str]:
+def cut(tsv: str, number: str | None, summary: str, document_type: str | None = None) -> tuple[Cut | None, str]:
     """O corte e o motivo quando não há corte."""
     lines = ocr.reading_order(_without_masthead(ocr.parse(tsv)))
     if not lines:
@@ -224,7 +235,7 @@ def cut(tsv: str, number: str | None, summary: str) -> tuple[Cut | None, str]:
             continue
         digits = loose_title(line.text)
         if digits is not None:
-            starts.append((index, distance(digits, wanted) if wanted else 99))
+            starts.append((index, distance(digits, wanted) if wanted and not other_kind(line.text, document_type) else 99))
         elif (
             _BARE.match(ocr._plain(line.text))
             or _OFFICE.match(ocr._plain(line.text))
