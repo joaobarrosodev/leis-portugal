@@ -419,7 +419,7 @@ Artigo 12.º
 Desistência
 1. Para o aluno que pretender desistir do uso de transportes escolares solicitado no início do ano letivo,
 deverá o encarregado de educação ou o próprio aluno quando seja maior de idade, comunicar essa intenção
-solicitando presencialmente formulário próprio no BUA au através do email: isalas.nazario(vcm-mesaofrio.pt.
+solicitando presencialmente formulário próprio no BUA au através do email: [nome](vcm-mesaofrio.pt.
 2. O pedido deverá ser escrito, dirigido ao Presidente da Câmara, e entregue até ao dia 26 do mês vigente,
 
 para produzir efeitos no mês subsequente,

@@ -129,9 +129,7 @@ Rua Rangel de Lima
 
 TEL. 235590320 — FAX 235590329
 
-Nascente Arruame Lote 11 Lote 12 José Mº
-nto Cardoso e
-[nome] EN.344/Lot| Lote8 | Arruamento Lote 10 Lote 11
+Nascente Arruame Lote 11 Lote 12 [nome] EN.344/Lot| Lote8 | Arruamento Lote 10 Lote 11
 e7
 AREA DE 834 M2 | 1050M2 | 1100 M2 1400 M2 1596 M2 | 1500 M2
 IMPLANTAÇ

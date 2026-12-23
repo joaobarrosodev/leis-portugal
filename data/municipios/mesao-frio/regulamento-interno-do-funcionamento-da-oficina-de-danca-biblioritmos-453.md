@@ -314,7 +314,7 @@ Regulamento Interno do Funcionamento do Oficina de Donço — “BiblioRitmos”
 2. A desistência é formalizada mediante o preenchimento de impresso próprio, disponível no Balcão
 Único de Atendimento, ou através de comunicação dirigido ao Presidente da Câmara Municipal de
 
-Mesão Frio para o email barbara .teixeira(Dem-mesaofrio.pt.
+Mesão Frio para o email [nome](Dem-mesaofrio.pt.
 
 Artigo 15º
 Equipamento
