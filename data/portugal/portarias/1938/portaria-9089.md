@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9089-1938-352299
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9089-1938-352299
+  content_url: https://files.diariodarepublica.pt/1s/1938/10/24500/14241424.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59627bd2fa621e3d8c61cfe9f114e7a929d7cd3c5e17946c5f3261f0f8bad89e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:58Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/24500/14241424.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/24500/14241424.pdf)
+
+Consignava o decreto n.º 26:859 o prazo de dois anos para a execução dos trabalhos de abastecimento de águas às povoações de Ribeirinha, Ribeira Sêca, R... é L... S... B....
+
+Não sendo, porém, possível à Câmara Municipal de Ribeira Grande concluir êsses trabalhos dentro do prazo fixado, devido às demoras com as indispensáveis formalidades legais para a aprovação de cadernos de encargos, realização de concursos e adjudicação de empreitadas, agravadas pelas dificuldades de comunicação com a Ilha de S. Miguel: ,
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que seja ampliado até 2 de Agosto de 1940, com isenção do disposto no despacho de 7 de Julho de 1938, o prazo concedido à Câmara Municipal de Ribeira Grande pelo decreto-lei n.º 26:859 para execução dos trabalhos de abastecimento de águas às povoações de Ribeirinha, Ribeira Sêca, R... L... S... B....
+
+M... das Obras Públicas e Comunicações, 21 de Ontubro de 1938. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

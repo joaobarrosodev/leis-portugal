@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8606-1923-326082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8606-1923-326082
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/02200/01180118.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a7583bb23d8b77921585b48e722fb1a2d589ea570765cf36d898ff25db7aeb9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:03Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8606
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02200/01180118.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02200/01180118.pdf)
+
+Tendo a experiência demonstrado a conveniência de especializar e concentrar os serviços relativos à construção, reparação, conservação e melhoramento dos hospitais, por forma a harmonizar quanto possível tais serviços com as necessidades e exigências da boa direcção e administração hospitalares ;
+
+Atendondo à especial importância dos Hospitais da
+
+Universidade de Coimbra, a quem incumbe a dupla missão social de realizár a assistência médica no centro do pais e de constituir simultineamente o mais poderoso instrumento da Faculdade de Medicina da mesma Universidade na educação dos futuros médicos;
+
+E atendendo às disposiçõos do artigo 25.º do decreto n.º 7:038, de 17 de Outubro de 1920:
+
+Hei por bem decretar:
+
+- Artigo 1.º Uma comissão administrativa antônoma, composta do director dos Hospitais da Universidade de
+
+Coimbra ou do sub-director nos impedimentos do primeirov, que será o presidente, de um engenheiro civil ou ' arquitecto dos quadros do pessoal técnico do Ministerio do Comércio e Comunicações, como director técnico das obras, e de um funcionário, com prática dos serviços do contabilidade, dos quadros privativos das administrações gerais de obras públicas do mesmo Ministério, que servirá de secretário o desempenhárá os serviços de contabilidade, superintenderá nos serviços relativos às obras dos Hospitais da Universidade de Coimbra.
+
+Art. 2.º Esta comissão fará elaborar e submeterá àaprovação competente, por intermédio da Administração Geral dos Edifícios e Monumentos Nacionais, os, projectos o orçamentos de todas as obras a executar e bem assim proporá da mesma forma o sistema mais conveniente para & execução dos trabalhos.
+
+Art. 3.º Todas as obras a executar nos Hospitais da
+
+Universidade de Coimbra, e bem assim todas as restan:
+
+GINCANA PRA
+
+IMPRENSA NAOIONAL DE L... tes despesas desta comissão, com excepção dos vencimentos do pessoal, a que se refere o artigo 6.º, serão custeadas pelas verbas inscritas anualmente para estas obras no orçamento do Ministério do Comércio e Comunicações.
+
+Art. 4.º A comissão adoptará quanto possível as disposições do regulamento para execução e contabilidade das obras públicas, aprovado: por decreto de 14 de Julho de 1918, mas o Govêrno, pelo Ministro do Comércio e Comunicações, poderá dispensar, sob proposta fundamentada da mesma comissão e parecer favorável da Administração Geral dos Edifícios e Monumentos Nacionais, os preceitos regulamentares relativamente a concursos, adjudicações, contratos e fornecimentos de material ou trabalho.
+
+§ único. A comissão organizará os processos de dospesa para pagamento aos fornecedores e remetê-los há directamente à 8.º Repartição da Direcção Geral da Contabilidade Pública, de forma que em cada mês possam ser satisfeitos os fornecimentos relativos ao mês anterior.
+
+As fôlhas de jornais e tarefas serão remetidas ao pagador que superiormente fôr indicado para ter êste seorviço a seu cargo, que as satisfará nos termos legais, e para o que deverá ser foita a competente requisição de fundos à mesma Repartição.
+
+Art. 5.º No fim do cada ano económico a comissão justificará a sua gerência em relatório ao Ministério do do Comércio e Comanicações, por intermédio da Administração Geral dos Edifícios e Monumentos Nacionais.
+
+Art. 6.º O pessoal para os serviços desta comissão será requisitado à Administração Geral dos Edifícios o Monumentos Nacionais, sendo os seus vencimentos abonados pelas verbas dos respectivos quadros.
+
+Art. 7.º Ao presidente da comissão, director técnico das obras e vogal encarregado da contabilidade serão abonadas mensalmente, e sem prejuizo dos cargos públicos quo desempenhem, as gratificações, respectivamente, de 1003, 1508 e 604. .
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Fevereiro de 1923. — AntTóNIO JosÉ DE ALMEIDA — João Teixeira de Queiroz Vaz Guedes.

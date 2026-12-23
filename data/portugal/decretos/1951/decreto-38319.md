@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38319-1951-583225
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38319-1951-583225
+  content_url: https://files.diariodarepublica.pt/1s/1951/06/13000/04690469.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:22:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3fda7d63c2b4463b710267fe7eaa40d5a347604eeb7497b8487345d6224d11f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:22:08Z'
+  checked_at: '2026-12-23T19:05:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/13000/04690469.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/13000/04690469.pdf)
+
+Considerando que foi adjudicada à firma Lourenço, S... &... R..., L.!º, a empreitada de construção do edifício para a-Estação Agrária de Viseu ;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos e sessenta e cinco dias, que abrange parte do ano económico de 1951 e do de 1952;
+
+Tendo em vista o disposto no § único do artigo d.º do Decreto n.º 27:563, de 13 de Março de 1937;
+
+“Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edifi- cios é Monumentos Nacionais a celebrar contrato com a firma L..., S... &... R..., L.“2, para a execução da empreitada de construção do edifício para a Estação Agrária de Viseu, pela importância de 925.000$.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 365.000$ no corrente ano e 560.000, ou o que se apurar como saldo, no ano de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Junho de 1951. — ANTÓNIO DE OLIVEIRA SALAZAR — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

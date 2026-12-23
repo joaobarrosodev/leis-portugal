@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40030-1955-538851
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40030-1955-538851
+  content_url: https://files.diariodarepublica.pt/1s/1955/01/01100/00290030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:30:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d434d0848d35adaeb5d9d85c5e76e79b8b58ee02d5d5c823979354d540891a1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:30:28Z'
+  checked_at: '2026-12-23T19:05:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40030
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/01100/00290030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/01100/00290030.pdf)
+
+A Câmara Municipal da Praia, da província de Cabo Verde, pretende contrair no Banco Nacional Ultramarino um empréstimo de 2:000.000$, destinado às obras de captação e condução de água àquela cidade.
+
+Para a realização do referido empréstimo está prevista a garantia especial do Governo da província.
+
+Nestes termos, o tendo em atenção a urgente necossidade de a Câmara Municipal se habilitar com os meios indispensáveis à execução da obra.
+
+Ouvido o Conselho Ultramarino, nos termos do n.º tv da base x da Lei Orgânica do Ultramar Português, aprovada pela Lei n.º 2066, de 27 de Junho de 1953;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º ] autorizado o Governo da província de Cabo Verde a prestar ao Banco Nacional Ultramarino a garantia do reembolso do empréstimo a contrair pela Camara Municipal da Praia, até ao limite do 2:000.000$, com as cláusulas e condições que forem ajustadas entre si e aprovadas pelo governador da província.
+
+Art. 2.º O produto do empréstimo a que se refere o artigo precedente destina-se a custear as despesas com as obras de captacão e condução de água àquela cidade.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, It de Janeiro de 1955. — Fraxcisco Ilrsnxo Craveiro Lorks — António de Oliveira Salazar — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial de Cabo
+
+Verde. — JZ. M. S... J....

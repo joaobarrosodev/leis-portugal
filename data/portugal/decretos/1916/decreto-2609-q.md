@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-q-1916-626015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2609-q-1916-626015
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/17904/848HHH848HHH.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:24:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06b23cda02c08a00c8b77c8366fd1f827841fb0bbc599b156cc2af0a6a2b98f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:24:09Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2609-Q
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17904/848HHH848HHH.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17904/848HHH848HHH.pdf)
+
+O decreto de 29 de Agosto de 1851, que restabelecen o pôsto de quartel-mestre nos corpos do exército, permitia pelo seu artigo 7.º aos tenentes quartéis-mestres, que satisfizessem a determinadas condições, o regressarem como alferes ao serviço da fileira, regalia esta que vigorando no ultramar foi abolida pelo decreto de 9 de Setembro de 1904 deixando, assim, os oficiais quartéis-mestres das fôrças militares do ultramar de poderem regressar ao quadro donde haviam saído.
+
+Existe actualmente no ultramar um único vficial quartel-mestre, o capitão A... J... F..., para cujo quadro foi promovido por decreto de 30 de Novembro de 1893, o qual, havendo-lhe sido coartado o direito de regrossar ao quadro oeidental das fôrças ultramarinas, a que pertencia, pelo citado decreto de 9 de Setembro de 1904, se encontra presentemente prejudicado em relação aos seus antigos camaradas, não só em acesso mas ainda nas vantagens que a estes últimos são concedidas para efeito de reforma.
+
+Havendo aquele oficial requerido o regresso ao quadro ocidental;
+
+Tendo ouvido o Conselho Colonial e o Conselho de Ministros:
+
+Usando da autorização concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa, hei por bem, sob proposta do Ministro das Colónias, decretar O seguinte: "
+
+Artigo 1.º TF concedido ao capitão quartel-mestre, A... J... F..., o regresso ao quadro ocidental das fórças ultramarinas, onde entrará com a antiguidade do seu pôsto, sendo considerado supranumerário no mesmo quadro até o pôsto de coronel inclusive e tendo a promoção a par do que lhe ficar imediatamente à sua esquerda na escala de acesso, desde que satisfaça às condições de promoção exigidas.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Setembro de 1916. — BeRNARDINO MAcHADO — António José de Almeida. '
+
+L... SDS LS DSL L DDD P... PO LA

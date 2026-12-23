@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8586-1923-326886
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8586-1923-326886
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/01300/00870087.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 967bdcc4ba7d4219d8d09a9ab1111382613668ce77d2847a670cc2b9579dfc98
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:53Z'
+  checked_at: '2026-12-23T19:04:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8586
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01300/00870087.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01300/00870087.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e do Ministro da Agricultura, com fundamento no & 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920: hei por bem, tendo ouvido o Conselho de Ministros, decretar o soguinte:
+
+São transferidas das verbas inscritas no capítulo 2.º, artigo 6-º, e no capítulo 16.º, artigo 40.º, do orçamento do Ministério da Agricultura, aprovado para o ano económico de 1922-1923, as quantias de 8408 e 5.507$46, respectivamente, para o orçamento do Ministério da Justiça e dos Cultos, aprovado para o aludido ano económico, devendo a importância de 840% ser inscrita no capítulo 6.º «Serviços Prisionais» Administração e Inspecção Geral das Prisões, artigo 15.º-A (artigo novo), .pessoal transferido do Ministério da Agricultura, e a de 5.507$46 reforçar .aº verba inserita no capítulo 1.º da despesa extraordinária actualmente destinada à satisfação da melhoria de vencimentos.
+
+As referidas importâncias transferidas do orçamento do Ministério da Agricultura para o da Justiça e dos Cultos respeitam aos vencimentos e melhorias respectivas a que têm direito nos meses do Dezembro a Junho futuro os terceiros oficiais do quadro especial ,R... H... '... P... N... T..., transferidos para o Ministério da Justiça e dos Cultos, por decreto de 31 de Outubro, publicado no Diário do Govêrno de 24 de Novembro último.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 9 de Janeiro de 1923. — AnTÓNIO JOSÉ DE ALMEIDA— António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Ereiria — Vitor Hugo de Azevedo Coutinho— Domingos Leite Pereira— Fernando Brederode — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva— Abel Fontoura da Costa.

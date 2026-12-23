@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11214-1925-202636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11214-1925-202636
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24000/14111411.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d147a248e6851402fe2c9a066d592fcc4ccf7e99dc998479cd4a5ba3a214f89c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:24Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14111411.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14111411.pdf)
+
+Considerando qne, devido à actual paralisação nas promoções dos diferentes quadros do exército, os oficiais que se encontram na situação de adidos, de licenga ilimitada, terão de se consorvar durante longqs anos nessa. situação sem possibilidade -de dar entrada nos quadros ; '
+
+" Considerando o grave prejnízo que de um tal estado de cousas resulta para estes oficiais, muitos dos quais podem talvez considerar a sua carreira militar destruída, por poucas ou nenhumas probabilidades terom de poder regressar ao serviço efeetivo;
+
+Considerando que muitos dósses oficiais virão assim a ser de futuro atingidos pelo limite de idade na 'sua actual situação; |
+
+Considerando que os oficiais adidos, fazendo serviço cm Ministérios diferentes do da Guerra, quando regrossem a êsto último, ficam na situação de disponibilidado, aguardando vaga para entrarem nos seus respectivos quadros;
+
+Considerando que é de justiça e equidade aplicar a mesma doutrina aos oficiais, adidos também, mas de Ii cença ilimitada ;
+
+Considerando que os oficiais na siwação de adidos, de licença ilimitada, tem prestado e prestam ainda serviço. em Ministérios diferentes do da Guerra, sem que tal serviço lhes seja levado em conta para nenhum efeito;
+
+Considerando que, exageradamente excedidos como actualmente estão todos os quadros das diferentes armas e serviços, há toda a conveniência para o Estado em tacilitar a saida de oficiais dos mesmos quadros; é
+
+Considerando que ste descongestionamento de quadros só será possível desde que aos oficiais que passam, à situação de licença ilimitada sejam concedidas vantagens análogas às do restante funcionalismo em idênticas condições e às que já em anterior legislação lhes eram reconhecidas :
+
+Hei por bem decretar, sob proposta do Ministro da Guerra e onvido o Conselho de Ministros, o seguinto:
+
+Artigo 1.º Aos oficiais na situação de adidos, de li cença ilimitada, é pormitido o transitar.dessa situação para a de disponibilidade desde que assim o requeiram e tenham, pelo menos, seis meses de permanência naquela situação.
+
+Art. 2.º Aos oficiais de licenca ilimitada será contado como de serviço militar, para todos os efeitos, o tempo de serviço que tenham prestado ou venham a prestar nessa situação nos diferentes Ministérios.
+
+Art. 3.º Aos oficiais no gôzo de licença ilimitada é contado, para efeito de reforma, como de serviço militar todo o tempo que permanecerem nessa situação desde que contribuam mensalmente com a cota correspondente ao seu pósto para compensação para a reforma:
+
+Art. 4.º Fica revogada a legislação em contrário. O Presidento do Ministério e Ministro do Interior e interino das Colônias e os Ministros das demais Repartições assim o tenham entendido 6 façam executar. Pagos do Govêrno da República, 30 de Outubro de 1925. — MaxveL Teixeira Gomes — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — António Alberto Torres Garcia — Ernesto Muria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vusco Borges —Nuno Simões —Jodo José da Conceição Camoesas — F... A... da-Costa Cabral—Manuel Gaspar de Lemos.

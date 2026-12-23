@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35012-1945-468217
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35012-1945-468217
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/22800/08210821.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1798e1d0471d772e3be98bf993922b3021fa9f1315072c602a92cd929faef4d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:12Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35012
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22800/08210821.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22800/08210821.pdf)
+
+Com [undamento nas disposições do artigo 35.º e suas alíneas b) é d) do decreto n.º 18:381, de 24 de Maio. de 1930, e nas do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo 2.º dêste decreto e nos do n.º 1.º do artigo 9.º do decreto-Jei n.º 22:470, de 11 de Abril de 1933; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promaulgo o seguinte:
+
+Artigo 1.º |) aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, um crédito ospecial da quantia de 13.000$, destinado a reforçar as seguintes dotações do orçamento do segundo dos mencionados Ministérios para 0 corrente ano, econômico :
+
+CAPÍTULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Universidade do Pôrto
+
+Faculdade de Engenharia
+
+Artigo 410.º — Despesas de higiene, saúde e confôrto :
+
+2) Luz, aquecimento, água, lavagem e limpeza 2.000$.0 Artigo 414.º — Outros encargos:
+
+1) Pôrçamotriz. clic 2.000$00
+
+CAPÍTULO 5.º
+
+Direcção Geral do Ensino Técnico Elementar é Médio
+
+Escola Comercial V... B...
+
+Artigo 770.º — Despesas de conservação e aproveitamento do material:
+
+1) De imóveis:
+
+a) Prédios urbanos. . ........ 6.500$00 Artigo T71,º — Material de consumo corrente:
+
+2) Impressos Cecrrcarr cas 2,500800
+
+13.000$00 Art. 2.º São anuladas as seguintes importâncias nos capítulos 3.º e 5.º do orçamento do Ministério da Educação Nacional para o ano económico corrente :.
+
+Noartigo 4079, n.º) ...ccc ll. 4.000$00. No artigo 775.º, n.º 1) — Escola Comercial V... B... . +... cc... PP 9.000$00
+
+. "* 13.000$00 Éste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal do Contas, como preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930..
+
+Publique-se e cumpra-se como nêle se contém.
+
+, Pagos do Góvêrno da República, 13 de Outubro de 1945. — Anrónio Óscar DE FRAGOsO CARMONA — A... O... Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — J... P... C... Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luz S... R... P....

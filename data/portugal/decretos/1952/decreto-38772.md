@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38772-1952-566216
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38772-1952-566216
+  content_url: https://files.diariodarepublica.pt/1s/1952/06/12300/06230623.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:06:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbcd6668791754cc2f297a86202c4e359ce8941fb87743ce4f3dc45bf76c74ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:06:14Z'
+  checked_at: '2026-12-23T19:05:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38772
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/06/12300/06230623.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/06/12300/06230623.pdf)
+
+Suscitaram-se dúvidas acerca da delimitação das freguesias de Portela, concelho de Monção, e Extremo, do concelho de Arcos. de Valdevez, designadamente sobre a qual delas pertencem os lugares de P..., C..., C... C... C... B....
+
+Às dúvidas resultam, especialmente, de terem sido mandados incluir na matriz da freguesia do Extremo prédios situados nos referidos lugares e que se encontravam inscritos na freguesia de Portela.
+
+Impõe-se pôr termo a tal situação, não só pelos incon- venientes resultantes da duplicidade de inserições matriciais, mas ainda para obviar a conflitos de atribuições no que respeita à administração municipal e paroquial.
+
+Nestas condições, e tendo em vista o meticuloso estudo a que procedeu o vice-presidente da Junta de Província do Minho ;
+
+Considerando que a Junta de Província e o governador civil do distrito de Viana do Castelo, ouvidos nos termos do artigo 12.º do Código Administrativo, concordaram com as conclusões do referido parecer ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. O limite entre as freguesias de Portela, do concelho de Monção, e do Extremo, do concelho de Arcos de Valdevez, é constituído por uma linha que, | partindo do marco de Teixugueira, situado a poente da estrada nacional n.º 101-1.2, vai ao ribeiro de Pontão e segue este curso de água até ao marco de Tolas de V..., conforme consta da planta junta ao respectivo processo. Os lugares de P..., C..., C... C... C... B..., por se encontrarem situados a sul da referida linha-limite, consideram-se integrados na área da freguesia do-Extremo, do concelho de Arcos de Valdevez.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Junho de 1952.— Fraxcisco Higino Craveiro LoPEs — Antônio de Oliveira Salazar — Joaquim Trigo de Negreiros.

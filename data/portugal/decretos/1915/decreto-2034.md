@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2034-1915-417445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2034-1915-417445
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/22900/12371238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ad3d8f7302b7fd30ccd78efbfaf7fb0c9023fb22d8a8c56f360690d4d51ac2cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:06Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2034
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22900/12371238.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22900/12371238.pdf)
+
+Atendendo a que as agremiações constantes da lista junta se propõem auxiliar o Estado na extinção do analfabetismo, comprometendo-se não só a promover a fre-* quência escolar, como tambêm a manter um curso nocturno “para adultos analfabetos, por um espaço de tempo não inferior a sete meses nc anó lectivo corrente:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, que pela verba consignada no capítulo 3.º, “artigo 19.º, da lei orçamental de 31 de Agosto, sejam concedidos a essas agremiações os subsídios nela designados para pagamento aos professores que regerem os referidos cursos. Cc “O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República em 30 de Outubro, e'publicada em 9 de Novembro de 1915. — B... l...— João Lopes de. Silva Martins Júnior. . o ea A aa a te et eee —————— e ———
+
+Lista à que se refore o. decreto supra
+
+Importincia Corporações quo requoreram do
+
+* ' subsidio Sociedade Instrução Militar Preparatória n.º 9 — 80800
+
+Lisboa.
+
+Sociedade Instrução Militar Preparatória n.º 4— 80500
+
+Lisboa. .
+
+Sociedade Instrução Militar Preparatória n.º 2—| 80300
+
+Lisboa. ' o Sociedade Instrução Militar Prepáratória n.º 8— 80300
+
+Lisboa- . . ' o Núcleo de: Instrução Luz — Lisboa . . +... «. 80800 Associação Escolar Liberal —Lisboa : . ..... . 80400 Centro Escolar Republicano de, Santos — Lisboa. . 80800 Centro Escolar Republicano de Belêm — Lisboa . .|' 80800 Grémio da Educação do Povo — Lisboa . . .... 80800 Sociedade Instrução Beneficência de J... E..., 80800
+
+Lumiar — Lisboa. ' : .
+
+Centro Escolar Dr. Afonso Costa— Lisboa. . « .. 80800 “Escola Cantina Dr. Manuel de Arriaga — Lisboa . . 30300 Caixa de Socorros a Estudantes Pobres — Lisboa .-. 80500 Centro Eleitoral Defensores da República — Lisboa 80800 Centro Escular Dr. Alexandre Braga — Lisboa . ... 80800 Escola Filhos do Povo Trabalhador — Caldas da 80300
+
+R.... o
+
+Associação dos Corticeiros de Castelo Branco . .. 80500 Centro Escolar Democrático Andreense — Sardoal| 80800 Centro Republicano Eleitoral Democrático — Santa- 80800 rêm. : Liga Nacional da Marinha Grande . «. 2... 80500 Centro Republicano Escolar de Ponte do-Lima . . 80300 “Centro P... C... — Gondomar — Valbom . ... 80400 Centro Republicano Democrático — Monchique .. 80800 Centro Republicano Democrático — Santo Tirso . 80300 Centro Escolar Republicano — Lavradio . +... 80300 G... Republicano Português do Barreiro .. . . 80300 Centro Republicano Democrático de Setúbal . . . 80500 Associação de Classe dos Mineiros de Aljustrel. . . 80500 Centro Escolar Eleitoral E... V... — 80800 "* Barreiro. , .
+
+Centro Republicano Democrático de V... . . 80800 Centro L... T... A..., de ... . . 80800 Associação do Classe dos Canteiros e Cabouqueiros — 80300
+
+Montelavar. .
+
+Centro Republicano Democrático de Rio Tinto. . . 80,500, Universidade Infantil — Oeiras. .. cc... .0s 80300 Centro Escolar Pátria Nova— Algés '. + «cc e... 80800 Associação de Instrução Popular — Figueira da Foz 30500
+
+. | 880400, Transporte . .. cc 2.000$00 Verba orçada . . .'. 0. «| 2950800 Sociedade Promotora da Educação Popular . ... 70509 * F... E... M..., em.30 de Outubro de 1915. O Inspector, J. .B. Gomes.

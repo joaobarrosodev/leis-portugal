@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1950-1919-360884
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1950-1919-360884
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/16200/18861886.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54fd23db2dcae3ee84e7ef878ab7ab1792f2e867485b1417951628cd169366ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:45Z'
+  checked_at: '2026-12-23T19:04:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1950
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18861886.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16200/18861886.pdf)
+
+Tendo um grupo de seis indivíduos da freguesia do S. Brás de Alportel, concelho da mesma denominação, ou sejam J... G... B..., J... F... S..., J... S... S..., J... G... R..., F... B... J... M... F... A..., solicitado autorização para reconstruir, sem encargo algum para o Estado, uma capela em ruinas situada no lugar doe Alportel, da mesma freguesia e concelho: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, conformando-se com o parecer favorácer vel da Comissão Central do Execução da Lei da Separação, que ós mencionados peticionários sejam autorizados a fazer a reconstrução do edifício da dita capela, na certeza de que nenhuns direitos lhes ficarão pertencendo pelas obras e beneficios a realizar, continuando o Estado à ser vu único senhor e proprietário do edifício, embora afecto ano culto católico, emquanto se verificarem as condições legais. . |
+
+Às obras deverão estar concluídas no prazo de um ano, e serão fiscalizadas pela junta da respectiva fregue-' sia, a cargo de quem estão a guarda e conservação do edifício, em confórmidade com a portaria n.º 1:244, de 4 de Março de 1918, e artigo 106.º, com referência ao artigo 89.º da lei do 20 de Abril de 1911.
+
+Paços do Govêrno da República, 15 de Agosto de 1919.— O Ministro da Justiça e dos Cultos, Artur Alberto Camacho Lopes Cardoso.

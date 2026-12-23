@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2640-1916-269467
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2640-1916-269467
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/19200/08960896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13a00ff9fbcb1f68ed9bac26a22e6450c23ffcdcaa986e63102e890bdc66b985
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:39Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2640
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19200/08960896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/19200/08960896.pdf)
+
+Tendo-se reconhecido que a correspondência estabelecida pelo decreto n.º 2:333, deçl4 de Abril de 1910, entre a escala dé valores adoptada pelo axtigo 1.º do decreto n.º 1:060, de 1 do Maio de 1915, e as que tem sido adoptadas vos vários regimes de instrução primária e normal, pode prestar-se a interpretações equívocas e iniquas; ,
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa: hei por bem, sob proposta do Ministro de lastrucão Pública, deeretar o seguinte:
+
+Artigo 1.º A equivalência entre as escalas de valores dos vários regimes de instrução primária enormal far-se há pela seguinte forma:
+
+esã| S... S... long sê | igês | Gêlo [és Classificações ER E...) ES I... .
+
+bos | bots | B... | 8808 . . go Eos ger qren
+
+0 0 9) Ad) Mau ...... o 1 1-2 ló 1-2
+
+2 3-4 3-4 si , 3 5-6 5-6 5-6 Mediocre “0... 4 7-8-9 7-2-9 18º ag: 5 10-11 10-11 101 Suficiente. - ....... | 6 l|12-33-44 |12-43-44| 42-33 Bom T | 15 , 1516 | 14-15
+
+“o... si. o E ER | 17-383-19 lê . 1 1
+
+Muito bom ......, | 10 | %» |) 20 90
+
+Art. 2.º Fica revogado o decreto n.º 2:238, de 14 de Abril de 1915.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Setembro de 1916.- BernarDINO MACHADO — Joaquim Pedro Martina.
+
+P... LL D... E

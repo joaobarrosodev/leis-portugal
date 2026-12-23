@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28434-1938-230692
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28434-1938-230692
+  content_url: https://files.diariodarepublica.pt/1s/1938/01/01900/00800080.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1fdb54f3d1e20631c43d99237cf38012e14c075982853f5704151509dafd1da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:10Z'
+  checked_at: '2026-12-23T19:05:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28434
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01900/00800080.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01900/00800080.pdf)
+
+Tendo-se reconhecido que o decreto n.º 27:508$, de 30 de Janeiro de 1937, apenas autorizou a transferôncia para o Govêrno de Sua Majestade Britânica da concessão feita a H... H... H... t... n.º 18 do quarteirão v da planta da cidade do Lobito, quando devia ter englobado tanbém o talhão n.º 14, que hoje corresponde ao talhão n:º 38 e adjacente àquele n.º 18, formando os dois talhões um único bloco, no qual se acha edificado um prédio completamente vedado com muros e passeios;
+
+Usando da faculdade conferida pelo artigo 10.º e nos termos do artigo 91.º, § 4.º, da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo único. É autorizada a transferência para o Govêrno de Sua Majestade Britânica da concessão feita a H... H... H... pelo govêrno geral de Angola do talhão n.º 14, hoje talhão n.º 38, da cidade do Lobito, tornando-se assim extensivas ao referido talhão n.º 14 as disposições do decreto n.º 27:503, já referido.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Angola.
+
+Paços do Govêrno da República, 24 de Janeiro de 1988. — Axrôóxio Óscar DE Fragoso CARMONA — . Intónio de Oliveira Sulazar — Francisco José Vieira Machado.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31624-1941-368805
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31624-1941-368805
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/26100/09790980.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:35:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 49f1f19907b5e8ded4102472c81ef31e1a998f0068046418e4009855ddb6713d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:35:19Z'
+  checked_at: '2026-12-23T19:05:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26100/09790980.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26100/09790980.pdf)
+
+Considerando que o prazo de execução da empreitada de construção do edifício destinado à Direcção dos Serviços Marítimos da Estação Naval do Alfeite, a adjudicar a C... E... R... pela quantia de 2375.0008, vai além do corrente ano económico e que o seu final cumprimento deverá verificar-se no ano económico de 1942;
+
+Com fundamento no disposto no § único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministério das Obras Públicas e Comunicações, por intermédio da Comissão de Obras da Base Naval de L..., a contratar tom C... E... R... a empreitada de construção do edifício destinado à Direcção dos Serviços Maritimos da Estação Naval do Alfeite pela quantia de 375.000$.
+
+Art. 2.º O oncargo total dêste contrato será pago da seguinte forma: até à quantia de 200.000$ no ano econômico corrente e o restante no ano económico de 1942.
+
+Publique-sê e cumpra-so com nêle se contém.
+
+Paços do Govêrno da República, 8 de Novembro de 1941. — AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco.
+
+9OCO0000020000000000C0009900099900090060:54:000<< ><

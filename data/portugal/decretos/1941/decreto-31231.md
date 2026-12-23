@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31231-1941-413262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31231-1941-413262
+  content_url: https://files.diariodarepublica.pt/1s/1941/04/09600/03790379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0805baca8f209f3aee15a5178c802dc809b8ec57cfcd06675a03c4cf19b6fc5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:16Z'
+  checked_at: '2026-12-23T19:05:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31231
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/04/09600/03790379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/04/09600/03790379.pdf)
+
+Com fundamento nas disposições do artigo 33.º e sua alínea c) do decreto n.º 18:381, dr 24 de Maio de 1930, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do mesmo Ministório, um crédito especial de 10.000$, destinado a indemnização a pagar a M... A..., devendo a mesma importância constituir o n.º 5) do artigo 179.º, do capítulo 11.º, do orçamento respeitante ao corrente ano económico do mencionado Ministório, sob a rubrica: «Indemnização a M... Á... arbitrada pelo acórdão de 8 de Fevereiro de 1935 do Tribunal Judicial da comarca de Figueiró dos Vinhos».
+
+Art. 2.º É anulada a importância de 10.000$ na verba de 2:600.000$ do n.º 1) do artigo 169.º, capítulo 10.º, do mesmo orçamento.
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nôle se contém.
+
+Paços do Govêrno da República, 26 de Abril de 1941.— AxTÓxIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite. D... D...

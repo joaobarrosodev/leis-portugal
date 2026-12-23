@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16993-1959-515657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16993-1959-515657
+  content_url: https://files.diariodarepublica.pt/1s/1959/01/00900/00230024.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:05:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 640e8445580c9e6481b1599893ccac868b75058beb36834cbbf580f29dec4733
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +87,110 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:05:38Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/00900/00230024.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/00900/00230024.pdf)
+
+Convindo dar cumprimento, no respeitante a designações e localização, ao estabelecido na primeira parte do artigo 44.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, de harmonia com o disposto no Decreto-Lei n.º 42 074, de 31 de Dezembro de 1958:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que se observe o seguinte: - As designações e a localização do centro de recrutamento da 1.º região aérea e das unidades referidas nos artigos 32.º, 33.º, 34.º, 35.º, 36.º, 37.º e 38.º do mesmo decreto-lei são as seguintes:
+
+Designação Finalidade Localização a) Na dependência do director do Serviço de Recrutamento e Instrução
+
+Centro de recrata- | Para recrutamento de pessoal | Lisboa.
+
+mento n.º 1. na 1.º região aérea.
+
+Base aérea n.º 1 | Para enquadramento normal de Sintra.
+
+' uma esquadra de instrução básica de pilotagem e para integração da escola militar geral e superior da Força
+
+Aérea.
+
+Base aérea n.º 3| Para enquadramento normal de Tancos.
+
+uma esquadra de instrução complementar de pilotagem de aviões de caça e de uma esquadra de instrução complementar de pilotagem e navegação de aviões pesados e para integração da escola de técnicos de operações e especialistas operadores.
+
+Base aérea n.º 7 | Para enquadramento normal de 8. Jacinto.
+
+uma esquadra de instrução elementar de pilotagem e para integração da escola de técnicos de manutenção e de abastecimento e de especialistas mecânicos e de abastecimento.
+
+à) Na dependência do director do Serviço de Material Depósito Geral de | Para requisição, recepção, ar- | Alverca.
+
+Material da mazenagem, distribuição e
+
+Força Aérea. inventário de todo o material da Força Aérea,
+
+Oficinas Gerais de | Para a grande manutenção do Alverca.
+
+Material Aero- material aeronáutico da Força náutico. Aérea.
+
+c) Na dependência do director do Serviço de Infra-estruturas
+
+Parque de equipa- | Para enquadramento do equi- | Lisboa.
+
+mento de obras. | pamento laboratorial, oficinal e de estaleiro necessário à execução de obras e do respectivo pessoal operador e de manutenção.
+
+O SD S... D... F... L... d) Na dependência do comandante da 4.º região aérea
+
+Para a defesa aérea de Portugal | Portugal con-Grupo de detecção, g alerta e conduta continental. tinental. de intercepção n.º 1.
+
+Base aérea n.º 2 | Para enquadramento normal de | Ota.
+
+unidades de caça e de caças-
+
+“bombardeiros.
+
+Base aérea n.º 5 | Para enquadramento normal de | Monte Real.
+
+unidades de caça e de caças-
+
+“bombardeiros.
+
+Base aérea n.º 6 | Para enquadramento normal de | Montijo.
+
+unidades anti-submarinas.
+
+Base. aérea n.º 8 | Para enquadramento normal de | Alverca.
+
+unidades de transporte aéreo.
+
+Aeródromo-base Lisboa.
+
+Para enquadramento normal de n.º 1. unidades de ligação e socorro, de uma unidade de comunicações e tráfego aéreo de interesse geral, de um centro de medicina e psicotecnia e de uma banda.
+
+e) Na dependência do comandante da zona aérea dos Açores
+
+Grupo dedetecção, | Para a defesa atrea dos Açores | A....
+
+alerta e conduta de intercepção n.º 2.
+
+Base aérea n.º 4 | Para enquadramento normal de | Ilha Terceira.
+
+unidades de caça, de caças-
+
+“bombardeiros, anti-submarinas e de busca e salvamento.
+
+£f) Na zona aérea de Cabo Verde e Guiné
+
+Aeródromo-base | Normalmente para apoio de | Ilha do Sal.
+
+n.º 4, aviões em trânsito.
+
+Aeródromo-base | Normalmente para apoio de | Bissau, n.º 5. aviões em trânsito.
+
+Presidência do Conselho, 12 de Janeiro de 1959. — O Subsecretário de Estado da Aeronáutica, K... O... A....

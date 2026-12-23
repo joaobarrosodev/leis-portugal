@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3860-1924-236306
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3860-1924-236306
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00100/00020002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 117df902313735b566683d58b4d84b15d95013660fe49244d1511027871a08ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:13Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00100/00020002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00100/00020002.pdf)
+
+Tendo as associações de socorros mútuos Paz e Lealdade, Beneficência do Norte, F... G... o Montepio Guerra Junqueiro, todas com sede no Pôrto é existência legal, representado no sentido de lhes ser homologada a sua fusão, deliberada pelas stas respectivas assembleas gerais, de 6 de Agosto, 22 de Julho, 19 de Agosto e 7 de Setembro do ano corrente, pela qual os sócios, bem como todo o activo e passivo das associações Paz e Lealdade, Beneficência do N... F... Q... passam para o Montepio Guerra J..., que continuará regulando-se pelos estatutos aprovados por alvará de 7 de Junho de 1923: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que seja homologada a fusão das associações de socorros mútuos Paz e Lealdade, Beneficência do Norte, Faria - Guimarães o Montepio Guerra Junqueiro.
+
+Paços do Governo da República, 31 de Dezembro de 1923. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque eee OG mammos
+
+Dixecção dos" Serviços “do Seguro na Doença
+
+T... a Direcção da Mutualidade de Seguro Social Obrigatório na Doença do Concelho de Aljustrel, de harmonia com a deliberação tomada em reinião da assemblea geral realizada em 28 de Outubro do corrente ano, pedido autorização para aumentar as cotizações dos seus associados ;

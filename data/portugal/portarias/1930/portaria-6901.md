@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6901-1930-659077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6901-1930-659077
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/19700/17281728.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 619958bf570a7fb8af1fb6156d9ad6b457379ee1360ad4384cfa9990b2d2aae1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:33Z'
+  checked_at: '2026-12-23T19:04:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6901
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19700/17281728.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19700/17281728.pdf)
+
+“Tendo sido fixado em dois, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 1 de Abril de 1928), o número de escrivães do 3.º juízo criminal da . comarea de Lisboa, tendo ficado suprimido um dos três ofícios do mesmo juízo, cm virtude da aposentação concedida ao escrivão do primeiro ofício, J... F... M..., por decreto de 2 do corrente mês, publicado em 12, e achando se ausente do serviço do seu cartório o escrivão do segundo ofício, A... P... G...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do 8 único do artigo 284.º do Estatuto Judiciário e artigo 4.º das rospectivas disposições transitórias, que o ofício do escri-. vão do 3.º juízo criminal de Lisboa que fica extinto seja o primeiro, devendo o respectivo cartório ser distribuído pelos dois ofícios restantos; que o antigo terceiro ofício passe a denominar-se primeiro, conservando o segundo a mesma denominação; que, emquanto existirem três oficiais de diligências na efectividade, seja o serviço por: tencente aos oficiais de diligências distribuído igualmente pelos três, conformo determinação do respectivo juiz do direito, e que, até ulterior resolução, o ajudanto do escrivão do- extinto primeiro ofício, M... V... S..., passe a prestar serviço como ajudante do eserivão do segundo ofício do mesmo juízo.
+
+Paços do Govêrno da República, 26 de Agosto de 1930. — O Ministro da Justiça e dos Cultos, Luis Maria Lopes da Fonseca.

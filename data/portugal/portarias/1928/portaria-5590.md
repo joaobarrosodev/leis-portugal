@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5590-1928-606889
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5590-1928-606889
+  content_url: https://files.diariodarepublica.pt/1s/1928/09/21500/18891889.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:23:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5aba29143f2a0fcdd1882a7d82e0b0e048bbf431bf3ecde48e5ff3970d5ef3df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:23:36Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5590
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/21500/18891889.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/21500/18891889.pdf)
+
+Não tendo sido ainda feita a classificação dos hotéis da Madeira para os efeitos da cobrança da taxa anual e hoteleira, criada pela lei n.º 1:238, de 18 de Novembro de 1921, e tornando-se essa classificação necossária: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a taxa anual a cobrar nos seguintes hotéis da Madeira seja: Reid's Palace Hotel e Hotel Belmonte, 5008; J... H... S... H..., 3504; Atlantic Hotel, New English Hotel, Sea View Hotel, Monte Palace Hotel o Hotel Golden G..., 2508; Hotel Universal, 1008; Hotel Quinta das Cruzes, 508, e que a taxa hoteleira seja nos dois primeiros hotéis de 850 e nos restantes de 430.
+
+Paços do Govêrno da República, 11 de Setembro de 1928.— O Ministro do Interior, José Vicente de Freitas.

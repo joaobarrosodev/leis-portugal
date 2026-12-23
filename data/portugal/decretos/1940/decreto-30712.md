@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30712-1940-194023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30712-1940-194023
+  content_url: https://files.diariodarepublica.pt/1s/1940/08/20100/10041005.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 477fdc6d7525568f4763d933ae69def0829dbee6e8cadfc2e209fc42aeb1f6bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:15Z'
+  checked_at: '2026-12-23T19:05:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/20100/10041005.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/20100/10041005.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea a) do decreto n.º 18:381, de 24 de Maio de 1930, TO 96 7 >>—>—>——— e do artigo 6.º do decreto-lei n.º 30:545, de 97 de Junho de 1940, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 100.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Justiça, um crédito especial da quantia de 65.000, destinado a ocorrer aus encargos a F... com a publicação do boletim a que se refere o artigo 1.º do citado decreto-lei n.º 30:545, devendo a mesma importância constituir o novo n.º 2) do artigo 19.º, capítulo 2.º, do orçamento respeitante ao corrente ano económico do segundo duos mencionados Ministérios, sob a rubrica de «Subsídio destinado às despesas a satisfazer com a publicação do boletim, nos termos do artigo 4.º do decreto-lei n.º 30:514$, de 27 de Junho de 1940, e correspondente às receitas que derem entrada nos cofres do Estado provenientes das assinaturas é da venda a que se refere o artigo 3.º do mesmo decreto-. lei». o
+
+Art. 2.º É inscrita no capítulo 8.º, grupo «Despesas com os serviços de justiça», do orçamento das receitas para o actual ano económico a verba de 65.000$, que constituirá o novo artigo 229.º-A, sob a rubrica de «Receita proveniente da publicação do Buletim do Ministério da Justica». .
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra se como nôle se contém.
+
+Pagos do Govêrno da República, 29 de Agosto de 19140. — Axróxro Óscar DE FRAGoso CARMONA — A... O... Salazar — Manuel Rodrigues Júnior.

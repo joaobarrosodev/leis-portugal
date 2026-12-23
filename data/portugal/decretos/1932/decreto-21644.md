@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21644-1932-600879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21644-1932-600879
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/20800/18291830.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:56:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a26ac6f460aa97b6cf64d59e962bad68d1efe90e48afe63c1179ca45bac1bdd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:56:36Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21644
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/20800/18291830.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/20800/18291830.pdf)
+
+Considerando que se torna necessário satisfazer vários débitos da secretaria do Congresso da República apurados posteriormente ao inquérito a que procedeu o meritissimo juiz Dr. V... L... G..., e cujo relatório foi publicado no Diário do Govêrno n.º 13, 2.º série, de 17 de Janeiro de 1927;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril do 1928, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º & a 2.º Repartição da Direcção Goral da Contabilidade Pública autorizada a satisfazer em conta da vorba de 5:500.000$ inscrita no orçamento decretado para o actual ano econômico de 1932-1933, no capítulo 25.º, artigo 380.º, sob a rubrica de «Despesas de anos econômicos findoso, n.º 1) «Para pagamento do diversus desposas, nos termos do artigo 15.º do decreto com fórça de lei n.º 16:670, de 27 de Março de 1929», a quantia de 27.997$03 correspondente aos créditos dos fornecedores da secretaria do Congresso da República a soguir discriminados :
+
+Junta Administrativa do Congresso —
+
+Companhia do Gás . .. cc... 13580 Junta Administrativa do Congresso —
+
+Conta da Companhia das Aguas. 536857 Livraria S... C... + . cc... 926584 Electrigia, Limitada. 1.563$52 Parque Automóvel Militar .. 560500 Sociedade Portuguesa de Automóveis,
+
+Limitada. cc cc. 4268570 Papelaria Viúva M.... 338550 Goarmon & C.?. .... 210800 A... A..., Filhos . 1.0686550 Pio A. Gonçalvos, Limitada 1625060" Gugrin, Limitada . A - 1.240$00 Herdeiros de I... S... D.... . 17.110$00
+
+27.997$03 § único. Fica igualmento a mesma Repartição autorizadu a satisfazor em conta da mesma verba a quantia do 4.725$, já liquidada e não paga em conta do crédito ospocial aberto nos termos do decreto n.º 13:592, de 12 do Muio de 1927, aos hordeiros de H... S... D....
+
+Art. 2.º Para pagamento das quantias a que so reforo o artigo antorior devorão sor procossadas pela secretaria do Congrosso da República as folhas necessárias a favor da Junta Administrativa do mesmo Congresso ou directamente a favor dos intoressados, conforme melhor couvenha à boa oxecução dos serviços.
+
+& único. As importâncias de 17.110$ e 4.725$, om di vida aos herdeiros de I... S... D..., só serão pagas depois de devidamente organizado o completudo o respectivo processo do habilitação, não so considerando compreendidas nas disposições do decreto n.º 19:304, do 30 de Janeiro de 1931.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-sa portanto a todas as autoridades a quem o conhecimento e execução do presento decreto com fôrça do lei pertencer 0 cumpram e façam cumprir e guardar tam inteiramento como nôlo se contém.
+
+Os Miuistros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 5 de Setembro do 1932. AxtTóxiO Oscar DE Fragoso Carmona — antónio de O... Salazar — Albino Soares Pinto dos Reis Júnior - - Manuel Rodriques Junior- - Iuntel Rodrigues de Sousa — Antbal de Mesquita Geutmardia César de Sousa Mendes do Amarule Abranches Deoaste Pacheco -- Gustaro Cordeiro amos Sebasttão Gurcta Rainires.

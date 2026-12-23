@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/546-1914-665561
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/546-1914-665561
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/09100/03420342.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:10:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d074c3947649372a4d5869f54a954f361d94ff0219f1a28d5546e25e83c525d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:10:10Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 546
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09100/03420342.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09100/03420342.pdf)
+
+Tornando-se necessário proceder à aquisição do terrenv destinado à construção do edifício para o Liceu de Alexandre Herculano, no Porto, nos termos da carta de lei de 18 de Abril de 1912.
+
+Ao abrigo das disposições da carta de lei de 26 de Julho do mesmo ano, especialmente no n.º 6.º do seu artigo .2.º.-e artigo 5.º
+
+Usando das atribuições que me confere o n.º 4.º do artigo 47.º da Constituição Política da República Pôrtuguesa: )
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, decretar as seguintes expropriações por utilidade pública, com destino ao mencionado fim: 38:982 metros quadrados de terreno da quinta de Sacais, pertencente a J... F... C..., “ao preço de $15(3) por cada metro; 5 metros quadrados de casa térrea pertencente a J... M... R..., ao preço de $70 cada metro; 1:069 metros quadrados de quintal.na casa da ...,a 352, propriedade de A... C... M..., ao preço de 470 cada metro; imrortando as citadas expropriações na quantia total. de 8.116$74(6).
+
+O Ministro de Iristrução Pública assim o tenha entendido c o faça executar. Dado nes Paços do Govêrno da República, e publicado-em 5 de Junhu de 1914. = Manuel de Arriaga==José de Matos Sobral Cid.
+
+amena ago Mom

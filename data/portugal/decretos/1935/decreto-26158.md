@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26158-1935-550240
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26158-1935-550240
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/30000/19261926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:42:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec67916cc010029bbaf2279169a796f63c8fb09c4bda9d7ef1a789626b8719a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:42:06Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26158
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/30000/19261926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/30000/19261926.pdf)
+
+Considerando que, por despacho de 7 de Dezembro de 1935, foram adjudicadas aos empreiteiros A... C... A... J... P... R... as obras de conclusão do quartel da guarda nacional republicana em Braço de Prata;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de quatrocentos dias, que abrange parte do ano económico de 1934-1935, todo o ano econômico de 1936 e parte do de 1937;
+
+Tendo em vista o disposto nos artigos 30.º e 31.º do decreto-lei n.º 22:257, de 25 de Fevereiro de 1933, o artigo 4.º do decreto lei n.º 24:914, de 10 de Janeiro de 1935; ?
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu pro- mulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Edificios e Monumentos Nacionais a celebrar contrato com A... C... A... para a execução das obras de conclusão do quartel da guarda nacional republicana em Braço de Prata, pela importância de 1:958.000$.
+
+Art. 2.º Seja qual fôr o valor das obras realizadas, não poderá a Direcção Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas por virtude do contrato mais. de 489.500$ no corrente ano económico, mais de 9979.0008 no ano econômico de 1936 e de 489.500$, ou o que se apurar como saldo, no ano económico de 1937.
+
+Publique-se e cumpra-se como nêle se contém:
+
+Paços do Govêrno da República, 26 de Dezembro de 1935. — António ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Duarte Pacheco.

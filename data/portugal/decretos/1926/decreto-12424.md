@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12424-1926-159729
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12424-1926-159729
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/22000/14571457.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0412290a05cac7cb1f1c9f9bf4198203722ed53650ded8cf3c422452b57d543d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:24Z'
+  checked_at: '2026-12-23T19:04:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12424
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22000/14571457.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22000/14571457.pdf)
+
+Tendo sido decretada a concessão de provimento no recurso interposto para o Supremo Tribunal Administrativo por D. H... J... R... S..., bispo de Trajanopolis e resignatário da diocese de S. Tomé de “Meliapor, acêrca do pagamento dos seus vencimentos ; * Considerando que nos termos da respectiva consulta êsses vencimentos devem sair dos rendimentos dos bens da mitra da referida diocese;
+
+Considerando que não possuindo a mitra de S. Tonié de Meliapor quaisquer bens não pode ser dado enmprimento em parte à aludida consulta: .
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Ao actual bispo de Trajanopolis e resignatário da diocese de S. Tomé de Meliapor, D. H... J... R... S..., será abonada a partir de 1 de Julho de 1926 a côngrua mensal de 1508, acrescida da melhoria que estiver .em vigor para os funcionários da metrópole.
+
+Art. 2.º O abono a que se refere o artigo antecedente: será feito pela Repartição da Contabilidade Colonial, por conta da verba inscrita no orçamento do Ministério das Colônias, sob a rubrica «Padroado do Oriente».
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com fórça -de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado no «Boletim Oficial» do Estado da Índia.
+
+Dado nos Paços do Govêrno da República, em 30 de Setembro de 1926. — Antônio Óscar de Fragoso Carmona -— Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abílio Augusto Valdês de Passos e Sousa — veda B... — Artur Ricardo Jorge — Felisberto Alves Pe-«drosa.

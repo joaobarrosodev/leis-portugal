@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11345-1925-203266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11345-1925-203266
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26500/18251825.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d45d5f03760c79208198c153543d227d3c2ad2ca2a9b079c628bc101fda4107
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:50Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11345
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26500/18251825.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26500/18251825.pdf)
+
+De harmonia com o acórdão da 1.º Comissão de Verificação de Poderes do Senado, que deliberou que fôóssem repetidas as eleições nas assembleas eleitorais de Pedrógão Grande e Ortigosa, do distrito de Leiria, para os candidatos a S... J... D... D... A... J... D...: hei por bem, nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa e conforme o disposto no artigo 45.º da lei eleitoral, designar o dia 24 de Janeiro de 1926 para a repetição das referidas eleições, seguindo-se em tudo, na parte aplicável, o preceituado no decreto n.º 11:094, de 22 de Setembro último.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Dezembro de 1925. — MAntEL Terxeira Comes — Domingos Leite Pereira.

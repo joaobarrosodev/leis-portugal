@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7157-1931-529598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7157-1931-529598
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/17000/17291729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fdb79e558c46a8cef877d9523fbe5ecd9bbf5b3d5ea4a397050ff3da021c495d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:16Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17000/17291729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17000/17291729.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que o contra-torpedeiro Tâmega passe ao estado de completo armamento, com a lotação estabelecida pela portaria n.º 7:079, de 16 de Abril último. -- Pagos do Govêrno da República, 24 de Julho de 1931. — O Ministro. da Marinha, L... A... de Maga- tháis C....
+
+Direcção Gerái da Marinha
+
+Direcção da Marinha Mercante à,* Repartição .
+
+e
+
+Rectificação ao regulamento do decreto n.º 19:989, sôbre as imposições maritimas
+
+O § 5.º do artigo 14.º do regulamento aprovado por decreto n.º 19:989, de 1: de Julho de 1981, deve ler-se como segue. -
+
+S§ 5.º Às taxas a aplicar no caso de passagens de qualquer classe, nas zonas de navegação reservada à bandeira nacional, em navios nacionais, são” as seguintes: 505, 308, 17850, 103, conforme são respectivamente de luxo, 1.º, 2.º, 3.º ou inferior classe, devendo as classes intermediárias ser tributadas como as imediatamente superiores. Serão fei- . tas reduções análogas às indicadas no $'3.º em função de distância, e não haverá qualquer imposto no caso de passagens entre portos de um mesmo grupo de ilhas. | 3.º Repartição da Direcção da Marinha Mercante, 23 de Julho de 1931. —Pelo Director Geral, Artur de Sales . H..., capitão de mar e guerra.

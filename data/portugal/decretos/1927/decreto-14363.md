@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14363-1927-677223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14363-1927-677223
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/21700/19271927.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:17:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7b92cf83cf43462d23c41710f81f875647c72aa99b8f681442ce8cb2347e811
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:17:40Z'
+  checked_at: '2026-12-23T19:04:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14363
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/21700/19271927.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/21700/19271927.pdf)
+
+Considerando que se torna urgente proceder à ampliacão das dependências do quartel do regimento de sapadores de caminhos de ferro, em Lisboa, para 0 que é necessário adquirir o prédio urbano situado na Raa de Infantaria n.º 16, n.º 30, para a conveniente instalação dalguns serviços da referida unidade e para o aproveita- mento do terreno anexo a 8sse prédio e a êle pertencente para ser utilizado na construção do parque de viaturas de material técnico, cuja falta muito se faz sentir e acarreta manifesto prejuízo ao serviço militar da unidade citada; '
+
+Considerando que é da maior inconveniência para à execução do serviço e para a própria segurança do regimento a existência de um prédio urbano dentro da área ocupada pelo seu aquartelamento, não estando tal prédio na posso de um organismo militar;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Guerra:
+
+Hei por bem decretar que seja considerado de utilidade pública, em harmonia com o disposto na carta de lei de 11 de Setembro de 1890 e nos n.º 1.º e 9.º do artigo 2.º da lei de 26 de Julho de 1912, a expropriação do prédio urbano, incluindo o quintal anexo, situado na ..., n.º 30, na freguesia de Santa Isabel, do 4.º bairro administrativo e 6.º bairro fiscal da cidade de Lisboa, e pertencente a H... A... G..., sendo composto por um edifício com résdo-chão e dois andares, tendo um quintal adjacente. As confrontações são: ao sul a ..., a norte a parada do quartel do regimento de sapadores de caminhos de ferro, a oeste um prédio pertencente a êste quartel e a leste uma serventia do dito quartel, denominada terreno de Baixo dos Quartéis.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Outubro de 1927. — ANTÓNIO ÓsCaR DE FRAGOSO CARMONA — . Abilio Augusto Valdês de Passos e Sousa.
+
+ED C... > DT

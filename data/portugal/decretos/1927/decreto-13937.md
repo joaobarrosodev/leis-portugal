@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13937-1927-688274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13937-1927-688274
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14700/13471348.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:32:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da3866237cf5df768320cfbc6a5fd0e9d9a078b89b918aff492865b9f6f427a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:32:43Z'
+  checked_at: '2026-12-23T19:04:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13937
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14700/13471348.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14700/13471348.pdf)
+
+Considerando que, a bem do ensino, convém estabelecer a assistência privativa da cadeira de patologia vegetal do Instituto Superior de Agronomia, conforme o parecer do respectivo Conselho Escolar ;
+
+Considerando que as circunstâncias do Tesouro não permitem o alargamento de despesas, e que portanto não é lícito onerar os encargos do Ministério ;
+
+Considerando que a limitação à actividade do L... P... V... V... A..., ' dos naturalistas assistentes pertencentes ao quadro dêste estabelecimento, não obsta a que tais funcionários pos-.sam ser providos no lugar de assistento do Instituto Superior de Agronomia, em regime de acumulação.
+
+Usando da faculdade que me confere o artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º A cadeira de patologia vegetal do Instituto Superior de Agronomia terá uma assistência especial e privativa. . |
+
+Art. 2.º A nomeação do assistente far-se há nos termos prescritos pela lei vigente para a nomeação dos outros assistentes do mesmo Instituto; mas a escolha, que ao Conselho da Escola compete, só poderá recair em funcionários já especializados em trabalhos desta natureza e com vencimentos iguais, de modo a não resultarem da nomeação novos encargos para o Estado.
+
+Art. 3.º Ao assistente da cadeira de patologia pertence também o exercício das funções de naturalista assistente do L... V... A..., nos termos em que o respectivo director e professor da cadeira o determinar, mas sem que de ai resulto aumento de despesa.
+
+& único. Se o nomeado estiver recebendo, ao tempo da sua nomeação para assistente, por funçõos que desempenhe no Laboratório, vencimentos superiores aos que competem a um assistente, ser-lhe hão mantidos êsses vencimentos, que serão inscritos na respectiva tabela orçamental sob a rmbrica cAssistente privativo da cadeira de Patologia vegetal do Instituto Superior de Agronomia». .
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a-todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da
+
+República, em 11 de Julho de 1927. — AntTÓNIO ÓSCAR
+
+DE F... Carmona — Adriano da Costa Macedo —
+
+Manuel Rodrigues Júnior — Jodo José Sinel de Cordes —
+
+Abilio Augusto Valdês de Passos e Sousa — J...
+
+Afreixo — António Maria de Bettencourt Rodrigues —
+
+Júlio Cêsar de Carvalho Teixeira — João Belo — J...
+
+A... M... M... — Felisberto Alves Pedrosa.
+
+Rectificação
+
+Por ter saído inexacto o decreto n.º 13:896, publicado no Diário do Govêrno n.º 139, 1.º série, de 4 do corrente, faz-se a seguinte
+
+“rectificação : ,
+
+No artigo 1.º, onde se lê: «engenheiros agrónomos diplomados pelas nossas escolas agrícolas», deve ler-se:
+
+«engenheiros agrônomos diplomados pelo nosso Instituto
+
+Superior de Agronomia». .
+
+Direcção Geral do Ensino e: Fomento, 11 de Julho de 1927. — O Director Geral, Acrísio Canas. ,
+
+Impransa NACIONAL DE LISBOA

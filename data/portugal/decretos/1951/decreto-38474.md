@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38474-1951-592287
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38474-1951-592287
+  content_url: https://files.diariodarepublica.pt/1s/1951/10/21800/09170917.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:39:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2d6bf547be8ad02d823553bc884b34278a8b6df8e6b4d18c0f444aece753195
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:39:26Z'
+  checked_at: '2026-12-23T19:05:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38474
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21800/09170917.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21800/09170917.pdf)
+
+Considerando que na empreitada de remodelação e ampliação do Sanatório Maritimo Dr. José de Almeida, em Carcavelos, se torna conveniente realizar mais alguns trabalhos além dos previstos inicialmente, cujo valor excede o limite fixado no Decreto n.º 37:848, de 5 de Junho de 1950;
+
+| Considerando que a execução de tais trabalhos está relacionada com a empreitada adjudicada à firma O... L..., L.º2, pelo contrato celebrado em 6 de Outubro te 1950, pela quantia de 865.000$;
+
+Considerando que aqueles trabalhos deverão ficar concluídos até ao fim do ano de 1951;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decteta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edificios e Monumentos Nacionais a celebrar com a firma scar L..., L.ºº, pela importância de 85.500$ e para a execução de trabalhos imprevistos na empreitada de remodelação e ampliação do Sanatório Marítimo Dr. José de Almeida, em Carcavelos, um adicional ao contrato celebrado em 6 de Outubro de 1950.
+
+Art. 2.º A Direcção-Geral dos Edifícios e Monumentos Nacionais não poderá despender com pagamentos por força deste adicional ao contrato mais de 85.500$ no corrente ano de 1951.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Outubro de 1951. — Francisco Hrerso CraveIRO Lopes — António de Oliveira Salazar — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

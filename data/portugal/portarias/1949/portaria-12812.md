@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12812-1949-372588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12812-1949-372588
+  content_url: https://files.diariodarepublica.pt/1s/1949/05/09800/03190319.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53300863b2d4e7d32da99a3a41fc1f9f60db74a06800f1a4c3b60d38cef4821f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:42Z'
+  checked_at: '2026-12-23T19:05:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12812
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09800/03190319.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09800/03190319.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar, a partir de 1 de Fevereiro de 1949, ao Consulado de Portugal em Cantão, pela verba do n.º 2) do artigo 1.º, capitalo 4.º, do orçamento em vigor, a importância mensal de 2.500$, para ogorrer ao pagamento de despesas com material e expediente do Consulado, ficando assim alterada a Portaria n.º 12:712, de 10 de Janeiro de 1949, na parte respeitante àquele Consulado.
+
+Ministério dos Negócios Estrangeiros, 10 de Maio de 1949.— O Ministro dos Negócios Estrangeiros, José Caeiro da Matta. o
+
+(Não carece de visto ou anotação do Tribunal de
+
+Contas).
+
+mei mm
+
+Direcção-Geral dos Negócios Econômicos e Consulares
+
+Aviso
+
+Por ordem superior se faz público que, segundo informa o Secretariado-Geral das Nações Unidas, o Governo das Honduras depositou em 8 de Abril de 1949 o instrumento de ratificação da Constituição da Organização Mundial da Saúde.
+
+Direcção-Geral dos Negócios Econômicos e Consulares, 5 de Maio de 1949, — O Director-Geral, Luis Esteves Fernandes.

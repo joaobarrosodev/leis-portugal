@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11284-1925-203622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11284-1925-203622
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/25700/16571657.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd466ba8422e2389a7048baccf48c018c29c9a9272e25e123cbc709dced21198
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:51Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11284
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/25700/16571657.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/25700/16571657.pdf)
+
+Sob proposta dos Ministros das Finangas e da Agricultura,” com fundamento no § 4.º do artigo 59.º- do deereto n.º 7:027, de 15 de Outubro de 1920: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+São transferidas das verbas inseritas, respectivamente, nos capítulos 2.º e 14.º, artigos 5.º e 56.º, da proposta orçamental do Ministério da Agricultura em vigor no actual ano económico de 1925-1926 para a do Ministério das Finanças do mesmo ano económico, devendo a importância de 9905 reforçar a verba de 65.940$ inscrita no capítulo 8.º, artigo 31.º-C, sob a rubrica «Pessoal transferido do Ministério da Agricultura» e a de 10.449$ a verba de 100:000.000$ descrita no capitulo 22.º, artigo 94.º, sob a rubrica «Melhorias de vencimentos, ajudas do custo do vida e quaisquer outros abonos extraordinários», a fim de ocorrer ao pagamento dos vencimentos e respectivas melhorias do agente de fiscalização J... C... B... M... e da terceiro oficial E... D... V..., de 1 de Outubro a 30 de Junho de 1925.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim 0 tenham entendido o façam executar. Paços do Govêrno da República, 27 de Novembro do 1025.— ManxvEL TEIXEIRA Gomes — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — António Alherto Tórres Garcia — José Esteves du Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — Ernesto Maria Vieira da Rocha — João José da Conceição Camoesas — Francisco Alberto da Costa Cabral — Manuel Gaspar de Lemos.
+
+C... DS O... COI ADO MESES

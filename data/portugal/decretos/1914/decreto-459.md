@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/459-1914-664945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/459-1914-664945
+  content_url: https://files.diariodarepublica.pt/1s/1914/04/06600/02490250.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:08:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d350f607243f67f911d80c5979fbb15d13e36ebecbdb653084df5bc8eba5a7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:08:48Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 459
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06600/02490250.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/04/06600/02490250.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo acêrca do recurso n.º 14:805, em que é recorrente L... S... P..., segundo oficial da Secretária da Junta do Crédito Público, recorrido o bacharel J... E... V... C..., primeiro oficial da mesma Secretaria, o relator, o vogal extraordinário, Dr. Manuel Pais de Vilas Boas:
+
+L... S... P..., segundo oficial da Secretaria da Junta do Crédito Público recorre para êste Tribunal do despacho do Ministro das Finanças, de 14 de Fevereiro do corrente ano, publicado no Diário do Govêrno, de 18 do mesmo mês, que proveu no lugar de primeiro oficial do quadro da Secretaria da mesma Junta, o segundo oficial do dito quadro, J... E... V... C..., alegando:
+
+— que tal despacho foi arbitrário, ilegal e iníquo, e, assim, ofensivo dos direitos do recorrente, porquanto, dada a vaga de primeiro oficial pela nomeação do empregado. J... A... N... F..., para chefe de repartição, e sendo aberto concurso para o preenchimento da respectiva vaga, nos termos do ertigo 70.º do regulamento de 8 de Outubro de 1900, e tendo concorrido, alêm doutros segundos oficiais, o recorrento e o recorrido, tendo todos os concorrentes sido classificados como bons em mérito absoluto, e, em primeiro lugar, em , mérito relativo, O recorrente, porque o júri teve em consideração, como lhe cumpria, de conformidade com o dis-, posto no § 4.º do artigo 70.º do citado decreto, o bom serviço por êle, recorrente, prestado na Secretaria, sendo a nomeação do recorrido ilegal, devia ser anulada;
+
+— que à Junta, classificando os concorrentes pelo conhecimento do seu mérito e demérito, propondo q recorrente para o preenchimento dá vaga de primeiro oficial, por o considerar o melhor entre os concorrentes, apenas cumpriu com o seu dever, observando o preceito consignado no artigo 74.º do citado regulamento.
+
+Quvido o Ministro recorrido, responde com a informacão de fl. ..., fundada nos elementos de prova juntos.
+
+Mostra-se na minuta final o recorrido, contestando a petição do recurso, alega que, não se mostrando a mesma petição assinada por advogado , constituído, faltando-lhe assim um dos requisitos essenciais determinados no artigo 11.º do regulamento de 25 de Novembro de 1886, não era o recurso de receber. R
+
+O que visto, o mais que dos autos consta, ouvido o Ministério Público, sendo as partes legítimas e o recurso. interposto em tempo:
+
+Considerando que, quando não procedesse a nulidade alegada da arguida falta da assinatura de advogado constituído, não procedia o alegado pelo recorrente, porquanto :
+
+Considerando que se não trata do preenchimento duma vaga por antiguidade, mas por concurso;
+
+Considerando que dos documentos juntos, se mostra à superioridade do habilitações do recorrido ;
+
+"Considerando que o recorrido prestou tambêm bons serviços no lugar de segundo oficial, como do processo apenso se mostra, é como a própria Junta reconhece ;
+
+Considerando que se à Junta, nos termos do regulamento citado, artigo 74.º, cumpre fazer acompanhar de consulta as provas e os documentos do coneurso, é ao Ministro que compete fazer o despacho de nomeação ;
+
+Considerando que no despacho recorrido não houve infracção dos preceitos do regulamento citado;
+
+Considerando que o requerimento de fl. 21, e assim o que foi apenso por linha, não podiam ser deferidos sem infracção do disposto no artigo 21.º do regulamento dêsto tribunal, de 29 de Julho de 1880:
+
+Hoi por bem, sob proposta do Ministro das Finanças, e conformando-me com a mesma consulta, negar provimento nq recurso.
+
+O Ministro das Finanças assim o faça imprimir, pu- . blicar e correr. Dado nos Paços do Govêrno da República, e publicado em 29 de Abril de 1914, == Manuel de Arriaga == Tomás Cabreira.

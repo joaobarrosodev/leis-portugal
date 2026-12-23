@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/699-1914-487110
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/699-1914-487110
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/12800/05900590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c84e61fbddaf90f7a184cf9736c34c92824cd7c4269612f2e3b21b3e1604240
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:07Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12800/05900590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12800/05900590.pdf)
+
+Com fundamento nas disposições do § 1.º do artigo 2.º da base 14.º da organização e funcionamento da, Secção
+
+Secundária do extinto Instituto Industrial e Comercial dé L..., aprovada pelo decreto n.º 121, de 8 de Setembro de 1913, e no que preceitua q n.º 3.º do decreto n.º 350 de 4 de Março do corrente ano;
+
+Sob proposta do Ministro de Instrução Pública, e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar que sejam transferidas as verbas constantes do mapa junto a este decreto e que dêle faz parte.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois de registado na Direcção
+
+Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, cm 27 de Junho, e publicado em 29 de Ju:
+
+lho de 1914.== Manuel de Arriaga = Bernardino Machado ==.Intónio dos S... L...= A... J... da
+
+C... P... E... A... E... N... =
+
+-L. F... de .Indrade== J... M... A... L... a... A... L... L...==J... de M... S...
+
+APDO A A PD NAN ANA N... AAA DO O e A Mapa das transferências de verbas efectuadas no desenvolvimento da despesa do Ministério de Instrução Pública, autorizada pela lei de 80 de Junho de 1913 para a ano económico de 4918-4944, a que se refera o decreto desta data.
+
+E ci CEU
+
+Designação das verbas a transferir Aplicação das verbas transferidas
+
+Despesa ordinária Despesa ordinária na me À e
+
+Capitulos | Artigos | Importâncias Capitulos Artigos Importâncias
+
+6.º 61.º 9.200$00 6.º 70.º 9.200$00 6.º 84.0 3.000$00 6.º ti. 3.000$00 í 12.200$00 12.200$00 Paços do Govêrno da República, em 27 de Junho de 1914.==0 Ministro de Instrução Pública, J... de M... S... Cid. — tem

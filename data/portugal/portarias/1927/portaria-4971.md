@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4971-1927-691052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4971-1927-691052
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16400/15421543.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86608a9f53db7e61e4b2ece2bb733f4691e89660fa3c64cdea9e16d47d90a725
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:12Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4971
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16400/15421543.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16400/15421543.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que ao abrigo do disposto no n.º 4.º do artigo 31.º da orga.iização dos setviços postais, telegráficos, telcfónicos e da fiscaliZação das indústrias eléctricas em vigor, seja aberta no serviço público a cabine telefônica em Vila Real de Santo. Antó-“Alo, distrito du. Faro, e que às suas conversações, por pe-1a ríodos indivisíveis de trôs minutos, sejám aplicadas as taxas seguintes:
+
+Entre Vila Real de Santo António e, ou vice-versa:
+
+Tavira, C... L.... +... ... 2500 Paços do Govêrno da República, 2 de Agosto de 1927. — O Ministro do Comércio e Comunicações, Júlio César de Curvaho Teixerra.
+
+(Para o engenheiro administrador geral dos correios e telégrafos).
+
+L... OCO XMS Tua

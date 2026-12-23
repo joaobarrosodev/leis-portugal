@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42438-1959-431591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42438-1959-431591
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/17900/09360937.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 813feebe680828f5545b68acdabfca89b7577e470d28ef95fd3a4c344e9b7ea1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +85,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:26Z'
+  checked_at: '2026-12-23T19:04:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42438
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/17900/09360937.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/17900/09360937.pdf)
+
+Usando da faculdade conferida pela 1.º parte do. n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os vencimentos e gratificações do pessoal respeitantes aos lugares criados pelo Decreto-Lei n.º 42 368, de 4 de Julho de 1959, serão satisfeitos no corrente ano económico pelas disponibilidades da dotação inscrita no artigo 770.º, n.º 1), do orçamento do Ministério da Educação Nacional para o referido ano.
+
+Art. 2.º É adicionada à verba descrita no orçamento do Ministério da Educação Nacional para o corrente ano económico no capítulo 5.º « Direcção-Geral do Ensino Técnico Profissional — Escolas técnicas elementares, industriais, comerciais e industriais-comerciais», artigo 779.º «Encargos administrativos», n.º 3), que ' passará a designar-se « Despesas com a instalação e funcionamento de escolas», a quantia de 320.000$, a qual será distribuída em parcelas de 80.000$ por cada uma das escolas industriais e comerciais de Fafe, Montemor-o-Novo e Sintra e técnica elementar D. A... C..., em A..., criadas pelo Decreto-Lei n.º 42368,
+
+Art. 3.º É anulada no capítulo 5.º, artigo 778.º, n.º 2), na parte correspondente a despesas comuns, do orçamento do Ministério da Educação Nacional, a importância de 320.000$.
+
+Art. 4.º Enquanto não forem nomeados os directores das escolas de que trata este decreto e não estiverem constituídos os respectivos conselhos administrativos, as funções que são atribuídas a essas entidades pelo Decreto n.º 37 029, de 25 de Agosto de 1948, serão exer-“ cidas por pessoa designada por despacho do Ministro da Educação Nacional, a qual perceberá a gratificação atribuída aos directores. "
+
+Art. 5.º Enquanto as escolas de que trata este decreto-lei não tiverem o número de professores que permita a constituição normal do conselho administrativo, este funcionará apenas com dois membros, ou, se o Ministro da Educação Nacional assim o entender, poderá, transitóriamente, fazer parte dele outro funcionário docente de exercício permanente ou o oficial da secretaria.
+
+Publique-se e cumpra-se como nele se contém.
+
+. Paços do Governo da República, 6 de Agosto de
+
+1959. — AmÉérICo Deus RopriGUES TmoMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça -Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

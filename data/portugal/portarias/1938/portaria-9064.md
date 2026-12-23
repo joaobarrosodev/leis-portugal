@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9064-1938-352937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9064-1938-352937
+  content_url: https://files.diariodarepublica.pt/1s/1938/09/21300/13071308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a3458eaa9c35e3ee30667fb68e799d4e762988815435adf3d5f8e9267a760c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:55Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/21300/13071308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/09/21300/13071308.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, de harmonia com o disposto no artigo 5.º do decreto-lei n.º 28:326, de 27 de Dezembro de 1937, abrir um crédito especial da importância de 13.373$40 para reforçar a seguinte verba inscrita no orcamento da Agência Geral das Colônias para o corrente ano econômico, aprovado pela portaria n.º 8:896, de 28 de Dezembro de 1937:
+
+CAPÍTULO 3.º
+
+Casa da Metrópole em Lourenço Marques
+
+Artigo 25.º— Pagamento de serviços — Despesas de comunicações:
+
+N.º 4) Transportes a pagar na metrópole. 13.8735840 tendo como contrapartida as disponibilidades existentes nas seguintes verbas dos mesmos orçamento e capítulo: Artigo 21.º — Despesas com o pessoal — Remunerações certas ao pessoal em exercício:
+
+N.º 1) Pessoal contratado. . . ....c... 8.849$80 Artigo 22.º — Despesas com o pessoal — Outras despesas com o pessoal:
+
+N.º 1) Ajudas decusto. ....cccc.. 190328 Artigo 26.º — Pagamento de serviços — Diversos serviços: .
+
+N.º 1) Publicidade e propaganda:
+
+Alinea a) Organização de conferências, peuenas feiras, anúncios e outras despesas e propaganda. +... cc... 4.833$32
+
+13.373$40 Ministério das Colónias, 13 de Setembro de 1938. — O Ministro das Colónias, interino, Manuel Rodrigues Ji-

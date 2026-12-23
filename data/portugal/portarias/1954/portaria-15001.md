@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15001-1954-638773
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15001-1954-638773
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/18500/08880890.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42d903264d6f9f6851dedd4f6abb2406628ecbbc4ccd948b7d1c17b8b98edeb9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:58Z'
+  checked_at: '2026-12-23T19:05:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15001
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18500/08880890.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18500/08880890.pdf)
+
+Pelo Decreto-Lei n.º 37 732, de 13 de Janeiro de 1950, foi tornado extensivo ao ultramar, com as modificações impostas pelas suas condições específicas, o Decreto-Lei n.º 37 447, de 13 de Junho de 1949, que coordenou e definiu as atribuições das autoridades de segurança pública e adoptou as providências consideradas necessárias para a defesa do Estado contra as actividades subversivas.
+
+Com o Decreto-Lei n.º 39 749, de 9 de Agosto de 1954, que tornou extensiva ao ultramar a competência dos órgãos que privativamente têm a seu cargo a prevenção e repressão de tais actividades, desenvolveram-se as providências então tomadas, tendo em conta as circunstâncias do meio e a coordenação das orgânicas locais e metropolitanas das jurisdições.
+
+A presente portaria destina-se a fazer vigorar nas províncias ultramarinas certos preceitos legais, pressupostos por este último diploma, convindo acentuar que aos efeitos deste é restrita a extensão agora determinada.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar:
+
+1.º Apenas para execução do Decreto-Lei n.º 39 749, de 9 de Agosto de 1954, são tornadas extensivas ao ultramar as disposições dos artigos 12.º (sem prejuízo da competência atribuída pelo Decreto-Lei n.º 39 749 o — José Soares da Fonseca.
+
+a outras entidades), 18.º, 50.º, 51.º e 52.º do Decreto-Lei n.º 35 007, de 13 de Outubro de 1945, e dos artigos 6.º, 7.º, 9.º, 12.º, 18.º, 17.º, 18.º, 19.º e 20.º do Decreto-Lei n.º 35 042, de 20 de Outubro de 1945, cujo teor é o seguinte:

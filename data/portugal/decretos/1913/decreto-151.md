@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/151-1913-622837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/151-1913-622837
+  content_url: https://files.diariodarepublica.pt/1s/1913/09/22500/36173617.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:18:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 29c424b27d9c04b22c2ebc8a4b5bef59a6ee803fa6819bf1d94dc65272c37050
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:18:13Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 151
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/22500/36173617.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/22500/36173617.pdf)
+
+Atendendo ao que representou o Governador Civil do distrito do Pôrto: hei'por bem, sob proposta do Ministro do Interior, aprovar o novo quadro do pessoal das Casas Hospícios do Pórto e Penafiel, que faz parte dêste decreto e com êle baixa assinado pelo mesmo Ministro do Interior, que assim o tenha: êntendido e faça executar.
+
+Dado nos Paços do Govêrno da República, e publicado em 25 de Setembro de 1913.== Manuel de Arriaga== Rodrigo José Rodrigues.
+
+Quadro do pessoal das Casas-Hospícios do Pôrto Penafiol a que se refere o decreto desta data
+
+CET
+
+Pôrto Penafiel aee em, e mm,
+
+, o de 123800 na de Penafiel. .
+
+(b) É fixado o vencimento máximo por que podem ser cuntratadas.
+
+Paços do Govêmo da República, em 25 de Setembro de 1913.==0 Ministro do Interior, Rodrigo -José Rodriques. o —
+
+Tendo a benemérita bemfeitora, D. C... A... P... A..., constituído, em testamento, a Misericórdia de Lisboa herdeira da sua avultada fortuna, na qual se acha compreendida uma propriedade rústica e urbana situada no Monte Agudo, freguesia de S. Jorge de Arroios, da mesma cidade; «

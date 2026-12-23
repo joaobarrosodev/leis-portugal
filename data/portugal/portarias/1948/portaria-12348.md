@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12348-1948-152089
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12348-1948-152089
+  content_url: https://files.diariodarepublica.pt/1s/1948/04/08100/02780278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:45:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 28ec7bfbdf138f1ba79bc8867ee4cc044df0a4718c08844902a2ad8b57d3f562
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:45:13Z'
+  checked_at: '2026-12-23T19:05:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/08100/02780278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/04/08100/02780278.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, tendo em vista o disposto no n.º 10.º do artigo 1.º e no n:º 2.º do artigo 26.º do decreto n.º 84:076, de 2 de Novembro de 1944, que sejam emitidos e postos à venda no Estado da Índia os seguintes selos de franquia postal:
+
+D..J... C...:
+
+2.000:000 da taxa de 3 réis, cor azul.
+
+S. Francisco Xavier:
+
+400:000 da taxa de 1 tanga, cor verde.
+
+P... J... V...:
+
+2.000:000 da taxa de 1 4/2 tangas, cor roxa.
+
+D. L... A...:
+
+300:000 da taxa de 2 4/a tangas, cor vermelhão.
+
+D... P... P...:
+
+300:000 da taxa de 7 4/2 tangas, cor sépia.
+
+Para ser publicada no «Boletim Oficial» do Estado da India.
+
+Ministério das Colónias; 8 de Abril de 1948.— O Ministro das Colónias, Teófilo Duarte.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37193-1948-369385
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37193-1948-369385
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/27600/13111311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:36:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2f3f2a883e0dd937ed2e753bfc56a8624d6225d8917d8323fc0b0b8a70c42df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:36:37Z'
+  checked_at: '2026-12-23T19:05:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37193
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27600/13111311.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27600/13111311.pdf)
+
+A Câmara Municipal de Aljezur requereu ao Governo o reconhecimento da utilidade pública e urgência da expropriação de um terreno destinado à construção de um cemitério numa das freguesias do seu concelho.
+
+Organizou-se, nos termos legais, o respectivo processo e este obteve os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça, em face dos quais o Conselho de Ministros, por seu despacho de 17 do corrente, deferiu a pretensão.
+
+E assim:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Câmara Municipal de AIjezur a expropriar, por utilidade pública urgente, ao abrigo do disposto no Decreto com força de lei n.º 17:508, de 22 de Outubro de 1929, uma parcela de terreno com a superfície de 1:645 metros quadrados, a destacar de um prédio rústico de terras de mato e de semeadura situado nos Selõdes, freguesia "de Bordeira, do referido concelho, com a área de cerca de 100:000 metros quadrados, inscrito na matriz predial respectiva sob os n.º 704 e 735 o de que são proprietários V... "... D..., viúvo, e os herdeiros, por morte de sua mulher, M... F... e... M... F..., residentes, como o primeiro, em Bordeira, J... A..., residente em ..., e S... P... D..., moradora em .... Do terreno a expropriar, que fica a confrontar por todos os lados com o prédio de que é destacado, 1:480 metros quadrados destinam-se à construção de um cemitério e 165 metros quadrados pará o caminho de ligação daquele com a estrada nacional que lhe passa próximo.
+
+Art. 2.º As obras serão iniciadas no prazo de trinta dias, a contar da data em que a Câmara Municipal entrar na posse efectiva do terreno, e deverão estar concluídas dentro do prazo fixado na portaria do Ministério -das Obras Públicas, publicada no Diário do Governo n.º 88, 2.º série, de 16 de Abril do ano corrente, que concedeu a comparticipação do Estado para a referida construção.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Novembro de 1948. Axvóxio Óscar DE Fragoso CARMONA — Antómio de Oliveira Salgzar.

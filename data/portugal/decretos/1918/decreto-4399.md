@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4399-1918-172126
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4399-1918-172126
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7db7a3156a2f13f7cceb0f20f7ee97cc307baece1902a919f586a5d773aa0410
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,94 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:32Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4399
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09000900.pdf)
+
+Considerando que a distribuição das freguesias da cidade de Lisboa pelas seis Conservatórias do Registo Civil, nos termos do mapa n.º 1 anexo ao decreto com forca de lei de 6 de Abril de 1918, traria como conseqtência a necessidade de se deslocarem algumas das sedes das quatro Conservatórias existentes à data da mesma lei; '
+
+Considerando que a mudança dessas Conservatórias e suas novas instalações não só seria gravosa para Os Tespectivos funcionários, como redundaria em inconveniente para o regular funcionamento dos serviços do Registo Civil;
+
+Considerando que na distribuição dos concelhos do distrito de Lisboa pelas Conservatórias desta cidade se deve atender à menor alteração da distribnição anterior ao decreto n.º 4:079, de 6 de Abril de 1918:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º O mapa sob o n.º 1, anexo ao decreto n.º 4:079, de 5 de Abril de 1918, é substituído pelo seguinte:
+
+1.º Conservatória :
+
+Freguesias — Monte Pedral, Santa Cruz do Castelo,
+
+Santo André, Santo Estêvão, Santiago, S. Cristóvão, S. Miguel. S. Vicente, Sé, S. João da Praça g Socorro.
+
+8.º Conservatória :
+
+Freguesias — Anjos, Beato, Penha de ' França, Olivais e S. Jorge de Arroios.
+
+3.º Conservatória:
+
+Freguesias — Ameixoeira, Bemfica, Camões, Campo
+
+Grande, Carnide, Charneca, Lumiar, Pena, S. Mamede e 8. Sebastião da Pedreira.
+
+4.º Conservatória:
+
+Freguesias — Ajuda, Alcântara, B... S...-o-Ve-
+
+5.º Conservatória:
+
+Freguesias —Lapa, Santa Catarina e Santa Isabel.
+
+6.º Conservatória:
+
+Freguesias — C... N..., E..., Madalena,
+
+Marquês de Pombal, Mártires, Mercês, Restauradores, Sacramento, S. José, S. Julião e S. Nicolau. Art. 2.º O mapa sob o n.º 2, anexo ao mesmo decreto, é substituído pelo seguinte:
+
+1.º Conservatória:
+
+Concelhos — Alenquer, Azambuja, Cadaval e Loures.
+
+2.º Conservatória :
+
+Concelhos — Alcácer do Sal, Alcochete, Aldeia Galega do Ribatejo e Moita do Ribatejo.
+
+8.º Conservatória :
+
+Concelhos — Almada, Barreiro, Cezimbra e Seixal.
+
+4.º Conservatória:
+
+Concelhos — Lourinhã, Mafra, Oeiras e Tôrres Vedras.
+
+5.º Conservatória :
+
+Concelhos — Cascais, Setúbal, S... S... de Cacêm.
+
+6.º Conservatória :
+
+Concelhos — Arruda dos Vinhos, Grândola, Sines, Sobral de Monte Agraço e Vila Franca de Xira.
+
+Art. 8.º As novas Conservatórias começam a funcionar no dia 16 de Junho de 1918. '
+
+8 único. Os antigos conservadores terão competência para lavrar todos os registos de nascimentos que lhes forem participados até aquele dia 16, e bem assim para celebrar qs easamentos cujos processos tiverem iniciado até o mesmo dia.
+
+Art. 4.º Fica assim substituído o decreto n.º 4:175. de 27 de Abril de 1918, e revogada a legislação cm contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteirameúte como nele se contêm.
+
+O Secretário de Estado da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 12 de Junho de 1918. — Srpónio Pais — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar Castro de Abreu e Mota — .José Carlos da Maia -— Joaquim do Espírito Santo Lima -— Joaguim Mendes do .tmaral — Alexandre José Botelho de Vasconcelos e Sá-—-.José Alfredo Mendes de Magalhies — Henrique Forbes de Bessa —— liduardo Fernandes de Oliveira. CORES De C... CD >

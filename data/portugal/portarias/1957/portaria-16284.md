@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16284-1957-282289
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16284-1957-282289
+  content_url: https://files.diariodarepublica.pt/1s/1957/05/10700/04990500.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa786eedb123653674354535472f266ca5e2d46f795632c3a877cdadef91d9d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:58Z'
+  checked_at: '2026-12-23T19:05:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16284
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/10700/04990500.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/10700/04990500.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos da alínea b) do artigo 11.º e artigo 16.º do Decreto n.º 35 770, de 29 de Julho de 1946, abrir em Angola um crédito especial de 31.186$94 para pagamento de uma diferença de vencimentos a que tem direito o inspector do ensino do ultramar M... F... R..., relativamente ao período de 3 de Setembro de 1954 a 22 de Agosto de 1956, de harmonia com o Acórdio do Supremo Tribunal Administrativo de 13 de Maio de 1955, publicado no Diário do Governo n.º 24, 2.º série, de 28 de Janeiro de 1956, tomando como contrapartida as disponibilidades existentes na verba do capítulo 10.º, artigo 1282.º «Encargos gerais — Saldo orçamental», da tabela de despesa ordinária do orçamento geral em vigor naquela província ultramarina.
+
+Ministério do Ultramar, 9 de Maio de 1957. — Pelo Ministro do Ultramar, Cnrlos Krus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Angola. — Carlos Abecasis.

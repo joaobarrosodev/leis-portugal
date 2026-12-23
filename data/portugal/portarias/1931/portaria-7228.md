@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7228-1931-505466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7228-1931-505466
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/27800/26492650.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:59:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2d2f5530b9bb5bd55b102b5a881ea32d8d966baabae46ef69b382b826f369af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:59:32Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7228
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/27800/26492650.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/27800/26492650.pdf)
+
+Tendo sido fixado em dois, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de escrivãis do 2.º juízo criminal da comarca de Lisboa, e tendo ficado suprimido um dos três ofícios em virtude da transferência do escrivão do terceiro ofício, A... A... C... C..., por . decreto de 18 de Novembro último, publicado em 21 do mesmo mês, e achando-se providos os respectivos lugares de ajudante e de oficial de diligências: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º do Estatuto Judiciário e artigo 4.º das respectivas disposi- ções transitórias, que o ofício de escrivão do 2.º juizo criminal da comarca de Lisboa que fica extinto seja o 3.º, devendo o respectivo cartório ser distribuído pelos dois ofícios restantes; que, emquanto existirem três oficiais de diligências na efectividade, seja o serviço per. tencente aos oficiais de diligências distribuído igualmente pelos três, conforme detorminação do respectivo juiz de direito, o que, até ulterior resolução, o ajudante do escrivão do extinto terceiro ofício, J... N... S... -..., continue a prestar serviço no mesmo juízo, conforme pelo respectivo juiz fôr determinado. -
+
+Paços do Govêrno da República, 3 de Dezembro de 1931.— O Ministro da Justiça e dos Cultos, José de-Almeida Eusébio.

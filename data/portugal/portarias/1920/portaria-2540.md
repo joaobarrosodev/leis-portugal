@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2540-1920-396085
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2540-1920-396085
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/25700/17251726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bb788ff4596faeff2afb03d9accb1fa469bd9f8ef98024623324359148be61c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:56Z'
+  checked_at: '2026-12-23T19:05:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2540
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25700/17251726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25700/17251726.pdf)
+
+Atendendo ao quo representou a mesa administrativa da Irmandade do Santíssimo Sacramento e Nossa Senhora da Caridade, da freguesia de S. Nicolau de Lisboa, pedindo antorização para converter em inscrições da Junta de Crédito Público, quando achar conveniente aos seus interêsses, quinze acções da Companhia das L... T... S..., com os n.º 2:550, 2:5b1, 2:731, 858, 859, 2:393, 1:697, 167, 235, 256, 496, 497, 498, 499 o 500, provenientes de três legados com que toi contemplada; '
+
+Vistas a informações oficiais :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, conceder-lhe a autorização solieitada, ficando ipso facto autorizada a aceitar os mencionados legados, com os encargos a que estão sujeitos pelas respectivas disposições testamontárias.
+
+Paços do Govêrno da República, 17 de Dezembro de 1920. — O Ministro do Trabalho, José Domingues dos * Santos.

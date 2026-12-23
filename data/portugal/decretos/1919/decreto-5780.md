@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5780-1919-275219
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5780-1919-275219
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09816/12821283.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81fed5afa1a186dd4b2a87803fbb35fd5a0cf04f8c9fbdbc2091bd51e7041de9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:59Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12821283.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12821283.pdf)
+
+Tendo sido restabelecida polo decreto n.º 5:779, de 10 do corrente a Carta Orgânica da Província da Guiné, que havia sido revogada pelo decreto n.º 4:627, de 1 de Julho de 1918, e convindo reorganizar a Secretaria dos Negócios Indígenas da mesma Província, criada pelo mencionado diploma orgânico; o
+
+Considerando que para o bom funcionamento dêstes serviços, fundamentais para uma boa administração, necessário se torna dotá-los com pessoal conveniente é fixar a éste os respectivos vencimentos, bem como determinar as despesas de material e expediente; ,
+
+Usando da faculdade concedida 20 Govêrno pelo artigo 87.º da Constituição Política da República Portuei por bem, sob proposta do Ministro das Colónias, decretar o seguinte: .
+
+Artigo 1.º O quadro o vencimentos o as despesas de expediente e mnterial da Secretaria dos Negócios Indígenas da Província da Guiné, crisda pela Carta Orgânica, aprovada pelo decreto n.º 3:168, de 31 de Maio do corrente ano, são os constantes da tabela que faz parte integrante desto decreto e baixa assinada pelo Ministro das Colônias.
+
+Art. 2.º O Secretário dos Negócios Indígenas, quando em serviço fora da sede, perceberá a ajuda do custo diária de 38 durante o prazo máximo de 120 dias em cada ano. .
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+- O Ministro das Colônias assim o tenha entendido é faça executar. Paces do Govêrno da República, ão de Maio de 1919. — J... p... C... E C... A... A...— João Lopes Soures.
+
+Tabola a que se roro 0 decreto desta data
+
+SECÇÃO 1
+
+Fessoal
+
+1 Secretário dos Negócios Indígenas:
+
+Vencimento de categoria . +... +. 080800
+
+Vencimento de exercício . . - ...- 2.520$00 3.600$00 Ajudas de custo, quando em visita fora ds. sede
+
+Mussoto 120 dias à 8400 diários. . +... 360800 1 Primeiro gíicial: tegari :
+
+rencimento de categoria. . . - ..
+
+Vencimento de exercício . . . ... 480800 + 200800 1 Segundo oficial arquivista:
+
+Vencimento de entegoria . « .. +.
+
+Vencimento de exercício +. . . . .. 200500 800500 2 Amanuenses:
+
+Vencimento de categoria a 380300 20,800
+
+. Vencimento de exercício a 120809." . 240800 250300 1 Porteiro contínuo:
+
+Vencimento de categoria . . . - .. 121300
+
+Vencimento de exercício . . . ... 603800 180300 9 Serventuários:
+
+Vencimento de exercício a 108800. . . .... 216800
+
+7316300 SECÇÃO H .
+
+Material
+
+A visi ão de livros, artigos de escritório, impressos e
+
+. Spas miúdas de secretaria. . . .. Pol. 850300
+
+. 7:5608500 Paços do Governo da República, 10 de Maio de 1919. — . O Ministro das Colônias, João Lopes Soares.
+
+L... C... TT >

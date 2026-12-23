@@ -37,7 +37,11 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:409551:por'
     detail: Revogada, a partir de 01.11.1976, pelo(a) Portaria n.º 611/76 - Diário da República n.º 242/1976, Série I de 1976-10-15
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -56,13 +60,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13705-1951-592103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13705-1951-592103
+  content_url: https://files.diariodarepublica.pt/1s/1951/10/21100/08950896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c93ab3cf60c60bf2e4f8d597ae76d7b82ab459b824eaf4decd96a99a013f98b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +90,104 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:04Z'
+  checked_at: '2026-12-23T19:05:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13705
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21100/08950896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21100/08950896.pdf)
+
+e
+
+Manda o Governo da República Portuguesa, pelo Mi. nistro das Comunicações, nos termos dos artigos 3.º e 5.º do Decreto-Lei n.º 38:292, de 8 de Junho de 1951, fixar as taxas e o prazo do seu pagamento pela ocupação dos terrenos e instalações no Aeroporto do Porto:
+
+Tabela
+
+A) Ocupação de terrenos
+
+(Taxa mensal)
+
+1) Por edificações:
+
+Por metro quadrado :
+
+Por pavimento 10300 aro... a... .
+
+Nota. — Pelas edificações que se destinam às actividades de fomento e propaganda aeronáutica dos aeroclubes e escolas civis de pilotagem a taxa é reduzida a 80 por cento.
+
+II) Por depósitos de combustíveis ou lubrificantes :
+
+Por metro quadrado :
+
+Superfície ocupada pela sua projecção horizontal 1825
+
+Por metro cúbico :
+
+Capacidade de armazenagem . ......... 1300 HI) Por aparelhagem de enchimento ou de trasfega de produtos combustiveis ou lubrificantes :
+
+Por metro quadrado :
+
+Superficie ocupada pela sua projecção horizontal 19825 . IV) Por tubagem dé produtos combustíveis ou lubrificantes :
+
+Por metro linear:
+
+Cada conduta :
+
+a) Em túnel. . ... ecc -- 1300 b) Fora detúnel. . . .... cc... 25 V) Por armazenagem ao ar livre:
+
+Por metro quadrado . .......c... . $25 VT) Por reclamos:
+
+Por metro quadrado :
+
+Superfície do reclamo ........ so - 25800
+
+Por metro cúbico :
+
+Volume ocupado. . .....ccccccl.. - 15800 Nota-— Para avaliação do volume considera-se área a do menor rectângulo circunscrito à projecção horizontal do reclamo, seu suporte e acessórios e altura a do ponto mais alto do reclamo, suporte ou acessórios.
+
+B) Ocupação de instalações
+
+| (Taxa mensal)
+
+VII) Na aerogare:
+
+q) Por gabinetes ou escritórios para serviços públicos e para companhias de navegação aérea e abastecedoras de combustiveis ou lubrificantes para aeronaves:
+
+Por metro quadrado :
+
+De la 2O.....ccccc a. 30800 D... 60........ccclccc. 15300 De6lal00. .....c.clccc. lc... THD Além de 100 cerca 8800
+
+6) Por estabelecimentos comerciais ou industriais e de outras actividades: .
+
+Por metro quadrado:
+
+De la 20.......cclcccr. 50800 De2Zla 60.......cclcccs. 20800 De612a100..... .iccccccc 103800 Alémdel00. ....lclclc cc. 4800 c) Por montras de exposição de produtos e de publicidade:
+
+Por metro cúbico .. ...cccc.c... 150300 VIII) Nos hangares :
+
+Por metro quadrado . . ... M... 11825
+
+Prazos
+
+As taxas serão pagas dentro do prazo de dez dias, a contar da data da entrega da respectiva guia de pagamento.
+
+Ministério das Comunicações, 13 de Outubro de 1951. — O Ministro das Comunicações, Manuel Gomes de Araújo.
+
+Administração dos Portos do Douro e Leixões Por deliberação de hoje, tomada nos termos do n.º 9.º do artigo 8.º do Decreto-Lei n.º 36:977, de 20 de Julho de 1948, e em harmonia com o disposto no artigo 24.º do mesmo decreto-lei, foi autorizada a seguinte alteração no orçamento de despesa privativo desta Administração em vigor:
+
+Despesas com o material : Reforço Dedução Artigo 7.º «Despesas de conservação e aproveitamento do material marítimo e terrestre»:
+
+2) De semoventes: a) Veículos com motor. . . 250.000$00 , -8b) Embarcações com motor -3- 250.000$00
+
+250. 000800 250.000$00 Administração dos Portos do Douro e Leixões, 9 de Outubro de 1951. — O Presidente do Conselho de Administração, A... S... C...,

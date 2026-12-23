@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9083-1938-350772
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9083-1938-350772
+  content_url: https://files.diariodarepublica.pt/1s/1938/10/23300/13811381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3da579397dc8259c8cf1d19d77fdf7471ced8fd191593f0b27ce3afd5c49cfd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:22Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9083
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/23300/13811381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/23300/13811381.pdf)
+
+Por portarias publicadas no Diário do Govêrno de 13 de Junho de 1936 e 5 de Março de 1937 foi a Maternidade A... B... autorizada a vender uns terrenos que lhe pertenciam. Como porém verificasse que o preço oferecido em praça pelos referidos terrenos era muito inferior ao seu valor real, deliberou, embora preterindo involuntâriamente disposições legais, conceder certas facilidades aos compradores para assim conseguir obter um melhor preço.
+
+Os terrenos foram pois vendidos, mas a importância correspondente ao preço da arrematação não deu entrada no' cofre da Maternidade dentro do prazo estipulado nos artigos 2.º e 3.º da lei n.º 1:408, de 14 de Fevereiro de 1923, e por tal motivô o conservador ic Cera [7 y >
+
+DÊSTE NÚMERO --$30, O preço dos, anúncios (pagamento adiantado) Bemostre » . «cc. « 1303 :
+
+) Cercas 4Bf 6 do 2850 a linha, acroscido do respectivo im-» 1. coa. 435 posto do shlo. Os anúncios a que so referem os » cc... 438 8$ 1.º 6 2.º do artigo 2.º do decreto n.º 10:112, do 24-11-1924, têm 40 por cento de abatimento. do registo predial recusou-se a fazer o registo de tais terrenos em nome do novo possuidor. ” ,
+
+Deduz-se do processo respectivo que a direcção da Maternidade A... B... procedeu de inteira boa fé e que da operação realizada resultou de facto para a instituição um apreciável benefício, conseguindo obter 150.000$ por terrenos que na ....000$.
+
+Ao presente caso, evidentemente, tem de dar-se uma solução; de contrário ir-se-ia prejudicar os legítimos interêsses dos adquirentes, que nos terrenos comprados realizaram importantes obras de construção, em que despenderam avultados capitais, e da própria Maternidade, que continuaria impossibilitada de receber dos adquirentes a importância da venda, e de que necessàriamente carece para a realização dos seus fins.
+
+Considerando finalmente que, em face do disposto no § 2.º do artigo 859.º do Código do Processo Civil, subsiste a arrematação desde que o arrematante possa depositar o respectivo preço e que o § 7.º do mesmo artigo manda cessar a prisão do arrematante remisso desde que satisfaça a quantia em que estiver liquidada a sua responsabilidade, o que parece colocar o interêsse dá manutenção das arrematações em plano superior ao “da observância de formalismos rígidos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que sejam autorizados os arrematantes dos terrenos pertencentes à Maternidade A... B..., a que se referem as portarias publicadas no Diário do Govêrno de 13 de Junho de 1936 e 5 de Março de 1937, a depositar, dentro do prazo de três dias a contar da data da publicação da presente portaria, no cofre da mesma Maternidade a importância respeitante ao preço da arrematação.
+
+Ministério do Interior, 7 de Outubro de 1938. — O Ministro do Interior, Mário Pais de Sousa.

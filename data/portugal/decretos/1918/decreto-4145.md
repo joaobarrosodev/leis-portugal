@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4145-1918-404338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4145-1918-404338
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08800/04660466.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b03cc44feff23295fdb84b80fb3d70734e11ad3bbc93266c63679ec338632d62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:10Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4145
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08800/04660466.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08800/04660466.pdf)
+
+Hei por bem decretar, sob proposta do Ministro das Finanças, com fundamento no n.º 3.º do artigo 34.º da terceira das cartas de-lei de 9 de Setembro de 1908 e de harmonia com o § único do artigo 4.º da lei de 29 de A...! de 1913, e tendo ouvido o Conselho de Ministros, o seguinte: E aberto no Ministério das Financas, a favor do mesmo Ministério, um crédito especial da quantia de 676.295$20, destinado a reforçar a verba de 306.567$86 descrita no capítulo 1.º, artigo 4.º, para «Diferenças de câmbios dos cneargos dos empréstimos de 44/a por cento de 1891 e 1896», do orçamento aprovado para o ano ceonômico de 1917-1918.
+
+ste crédito toi registado na Direcção Geral da Contabilidade Pública nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior da Administração Financcira do Estado nos da alinea a) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915.
+
+Os Ministros de todas as Repartições o façam publicar. Pagos do Govêrno da República, 13 de Abril de 1918. — S... Pais-— Henrique Forbes de Bessu — Martinho Nobre de Melo— Francisco Xavier Esteves — J... C... da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhies — José Feliciano da Costa Júnior — Ednardo Fernandes de Oliveira — A... M... A... M... mantos.
+
+GC 7 1 A a O A a qa ca a a £
+
+P... D... (Ss

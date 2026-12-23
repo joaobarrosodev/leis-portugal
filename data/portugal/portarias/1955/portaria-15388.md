@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15388-1955-235726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15388-1955-235726
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/11100/04080408.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 900d2cfe6abab59bdac7520d68a25f134f659ca9350bf1b704373a43575b6598
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:33Z'
+  checked_at: '2026-12-23T19:05:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15388
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/11100/04080408.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/11100/04080408.pdf)
+
+Tendo sido aumentada a lotação do navio hidrográfico C... A..., ao serviço da missão hidrográfica de Angola e 8. Tomé, pela Portaria n.º 15 284, do Ministério da Marinha, de 7 de Março de 1955: manda o Governo da República Portuguesa, pelo Ministro do Ultramar, sob proposta da Junta das Missões Geográticas e de Investigações do Ultramar, ao abrigo do disposto nos artigos 23.º e 32.º e no n.º 7.º do artigo 11.º do Decreto-Lei n.º 35 395, de 26 de Dezembro de 1945, aumentar a constituição da missão hidrográfica de Angola e S. Tomé, enquanto houver necessidade de manter brigadas de estudo de portos, com mais o seguinte pessoal:
+
+Primeiro-tenente de marinha . . ... . 1 Primeiro-sargento de qualquer classe . ... 1 Marinheiros artilheiros, escriturários, de manobra ou sinaleiros . .. . . cc cce.
+
+5 Ministério do Ultramar, 20 de, Maio de 1955. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.

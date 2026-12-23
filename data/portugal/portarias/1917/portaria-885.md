@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/885-1917-262999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/885-1917-262999
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/02800/01130114.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 988cc6aa06915c2a6054b8cce70577b1d15be25fa4f39f9b6de61ae992f87f77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,100 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:37Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 885
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02800/01130114.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02800/01130114.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação do cruzador Almirante Feis, emquanto durarem os fabricos que o mesmo cruzâdor vai sofrer, lotação que faz parte desta portaria c baixa assinada "pelo contra-almirante major general da armada. |
+
+Paços do: Govêrno da República, 23 de Fevereiro do 17.— O Ministro da Marinha, Vitor Ilugo de Azevedo mutinho.
+
+Lotação reduzida para o:cruzador «Almirante Reis»
+
+'a que se refere à portaria de 23 de Fevereiro de 1917
+
+Capitão de-fragata (comandante) . :....o.
+
+Capitãotenente. . cc. lcccccc
+
+Primeiro tenente +... ...llclcllt cc.
+
+Primeiros ou segundos tenentes. . . ......
+
+Médico naval. . ecc ccclll a
+
+Primeiro tenente maquinista. . .. tcc...
+
+Segundos tenentes maquinistas ou guardas marinhas pá pot put pos pet bd GO U... EG IS Oficiais da administração naval. +... cc cs Primeiro sargento artilheiro . ....ccco...
+
+Segundos sargentos artilheiros . .:.....
+
+Cabos artilheiros . +... . cc...
+
+Primeiros artilheiros.
+
+Segundos artilheiros. : . ..... e. des O TO Sargentos condutores de máquinas. . . .....
+
+C... .....i..
+
+Primeiros fogueiros . . ...
+
+Chegadores .....cccccccc o. sr N... Sargento ajudanto de manobra . +... ...
+
+Primeiro sargento de manobra
+
+Segundos sargentos de manobra.
+
+Cabos marinheiros . . a) ae ee e rent mm rt
+
+Cabo marinheiro T. S. ..ccccc cr.
+
+Primeiros mariahieiros..
+
+Primeiros marinheiros TP. S. +...
+
+Segundos marinheiros . . ... ...
+
+Crumetos T.S. ..
+
+Grumetes +... cc. da Artifices torpedeiros clectricistas .
+
+Cabo torpedeiro . .. cc co
+
+Primeiros torpedeiros . ...
+
+Segundos torpeduiros . CID GO CU C... fo het GIN C... fd fá E O a a 9 a Sargentos de serviço geral.
+
+Sargentos carpinteiros .
+
+Sargentos serralheiros . . . ... 0.
+
+Sargento enfermeiro. . . . cc cc
+
+Corncteiros ..cs cc.
+
+Despenseiros. . . cc
+
+Criados de câmara . +...
+
+Cozinheiros + cc.
+
+P... +... cc cclcc cce
+
+G... telegrafista . . cc cc
+
+Total... cc... 250 M... General da Armada, 23 de Feverciro do 1917. — Pelo Major General da Armada, A... A... S...“ veira Moreno, capitão de mar e guerra.

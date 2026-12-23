@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35093-1945-465802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35093-1945-465802
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/24200/08870887.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:13:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa595d3a9ac2caa00ee595433852b35e0f723e88b91164718b44d3a07878d569
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:13:45Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35093
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24200/08870887.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24200/08870887.pdf)
+
+Considerando que foram adjudicadas ao empreiteiro E... V... B... as obras de acabamentos - do hospital;
+
+Considerando que para a execução de tais obras, coma se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos dias, que abrange o actual ano económico e parte do ano económico de 1946;
+
+Tendo em vista o disposto no & único do artigo 4.º do desreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição. o Govêrno decreta e cu promulgo o seguinte:
+
+,- Artigo 1.º | autorizada a Comissão de Obras da Leprosaria. Nacional Rovisco Pais a celebrar contrato com o empreiteiro E... V... B... para a execução da empreitada dos acabamentos do hospital pela quantia de 1.250.000$.
+
+Art. 2.º No ano económico corrente não pude ser despendida para pagamento dos encargos provenientes da execução das obras referidas no artigo anterior quantia superior a €00.000$, satisfazendo-se no ano económico de 1946 a quantia de 450.000$ on o saldo que se apurar.
+
+Publique-se e cumpra-se como nêle «e contém.
+
+Paços do Govêrno da República, 1 de Novembro de 1945. — Antônio Oscar DE FRAgoso CARMONA — Antónto de Oliveira Salazar — João Pinto du Costa Leite Augusto Cancela de Abreu. o meio] O Mrerrememe

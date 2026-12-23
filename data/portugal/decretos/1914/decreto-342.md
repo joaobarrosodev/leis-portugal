@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/342-1914-663680
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/342-1914-663680
+  content_url: https://files.diariodarepublica.pt/1s/1914/03/03300/01290130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1806756bc4d17df3c791709b8bcb40246810dc0a615df1f1689ca601e5a1a807
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:29Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 342
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03300/01290130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03300/01290130.pdf)
+
+. Sendo-mc presente a consulta do Supremo Tribunal Administrativo, acêrca du recurso n.º 14:434, em que é recorrente o capitão de fragata J... J... L... S... J..., recorrido o Ministro da Marinha, e relator o vo-. gal efectivo Dr. Joio M... V...:
+
+= +.—— — a q ira ne nin om
+
+O capitão de fragata, J... J... L... S... J..., no seu requerimento de fl. 4, dirigido a S. Ex.º o Ministro da Marinha, empregou as expressões: vem respeitosamente protestar perante V. Ex.* ... e requerer que êste protesto. ..; o que determinou por parte da M... General da Armada, a devolução da referida petição, que não podia ter seguimento por conter expressões que as regras disciplnares não permitem que sejam empregadas;
+
+Alega o recorrente que, no requerimento em questão, se protestava contra o facto de, no processa de revisão daquele de que resultou a sua reforma, pendente no Tribunal Superior de Disciplina da Armada, se terem formulado quesitos, contendo matéria. já julgada pelos tribunais de guerra e marinha, o que deveria torná-los irritos e nulos;
+
+Conclui por pedir que, recorrendo do despacho que lhe mandou devolver a referida petição, o qual foi proferido . contra-direito, se mande admitir e juntar ao processo de revisão e seu protesto.
+
+Justifica, na sua resposta de fl. 67 o Ministro recorrido, a devolução do requerimento do recorrente, que os regulamentos disciplinares 'só permitem que respeitosamente se reclame, mas em caso algum se proteste contra os actos dos superiores.
+
+E ouvido o Ministério Público :
+
+Considerando que o presente recurso não se mostra instruído com o despacho recorrido e, dêste modo, não é possível apreciar da sua oportunidade, competência e objecto: o
+
+Hei por bem, sob proposta do Ministro da Marinha, e conformando-me com a presente consulta, decretar a re-Jeição do recurso. .
+
+O Ministro da Marinha assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da Republica, o publicado em 3 de Março de 1914. == Manuel de Arriaga == Augusto Eduardo Neuparth. '

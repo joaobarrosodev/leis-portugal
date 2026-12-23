@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42579-1959-430233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42579-1959-430233
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/23500/13171318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:29:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88c4fd08fc5f03a19b3446db277df0e75ec39f1a14617097f5f09a4fd90b56a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:29:42Z'
+  checked_at: '2026-12-23T19:05:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42579
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/23500/13171318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/23500/13171318.pdf)
+
+Tornando-se necessário continuar o reconhecimento e - pesquisas, por meio de sondagens, para a avaliação das . reservas carboníferas do P..., trabalhos esses que têm sido executados pela Empresa de Sondagens e Fundações T... D..., L.º;
+
+' Repartindo-se o encargo por mais de um ano económico ; o
+
+Tendo emi vista o disposto no artigo 22.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109:º da Constituição, o Governo decreta e eu promulgo o seguinte: -
+
+Artigo 1.º Fica autorizada a Direcção-Geral de Minas e Serviços Geológicos, nos termos do artigo 22.º do Decreto-Lei n.º 41 3875; de 19 de Novembro de 1957, a celebrar contrato com a Empresa de Sondagens e Fundações T... D..., L.“º, para continuação dos trabalhos de reconhecimento e pesquisas, por meio de 1318 sondagens, destinadas a avaliar as reservas carboníferas do jazigo do P... (3.º compartimento). .
+
+- Art. 2.º As verbas para ocorrer ao encargo com este contrato, no total de 1:377.300$, serão repartidas por cada um dos anos económicos de 1959 e 1960, na seguinte proporção:
+
+1959... 800.000$00 1960 . 577.300$00 ou o que se apurar como saldo.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 13 de Outubro de 1959. — Américo Deus Roprigues Tomaz — Antónão de Oliveira Salazar — António Manuel Pinto Barbosa — José do Nascimento Ferreira Dias Júmor.

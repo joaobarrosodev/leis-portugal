@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1430-1915-286134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1430-1915-286134
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/05800/02670267.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcdc429f56e778039f0cfc8794436921c3e5bf714ceb9c3040b2300613df7834
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:50Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1430
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05800/02670267.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05800/02670267.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo acêrca do recurso n.º 15:114, em que é recorrente o bacharel A... F..., c recorrido o Conselho da Direcção Geral das Contribuições c Impóstos, mostra-se dos autos que:
+
+O recorrente recorrera ocxtraordináriamente para o Conselho recorrido da sua inscrição na matriz industrial do 2.º- bairro de Lisboa c respeitante a 1913, pelo exercício da advocacia, quando é certo que tal se não dera, pois foi nomeado governador civil do distrito de Faro, por decreto de 1& de Janeiro do mesmo ano, e neste cargo se conservou até o mês de Abril de 1914, ficando impossibilitado' de exercer essa profissão na capital.
+
+O Conselho recorrido, visto que o recorrente a exerceu, com efeito, durante parte do primeiro trimestro de 1913, pelo que devia presumir à sua inscrição na matriz, resolveu que êle fôra colectado com fundamento, e não tomou conhecimento do recurso cm seu acórdão do 28 de Abril de 1914.
+
+Perante o mesmo Conselho recorrido interpôs o recorrente novo recurso, pedindo a anulação da colecta referente aos três restantes trimestres do ano referido, no que foi desatendido com os fundamentos de que daquelo acórdão só cabia recurso para o Supremo Tribunal Adininistrativo e de que se tratava de um caso julgado.
+
+Dêsses dois acórdãos vem o presente recurso interposto em tempo.
+
+O que tudo visto e ponderado, depois de ouvido o Ministério Público:
+
+Considerando que o próprio recorrente, confessando tor exercido a indústria colectada cm parte do mês de respectiva contribuição por todo o primeiro trimestre dêste ano, conforme se deduz do artigo 7.º. do regulamento de 16 de Julho de 1896, não devia deixar de presumir a sua inscrição na matriz industrial;
+
+Considerando que, assim, restava-lhce o direito, com o fundamento no mencionado artigo, de reclamar perante a Junta dos Repartidores a anulação da colecta relativa aos trimestres em que não excreéu'a indústria do harmonia com o n.º 3.º do artigo 201.º do citado regulamento;
+
+Considerando, portanto, que não tinha cabimento o recurso extraordinário, nos termos do n.º 3.º do artigo 219.º do mesmo regulamento, e só podia recorrer-se para o Supremo Tribunal Administrativo do acórdão do Conselho recorrido :
+
+Hei por bem, sob proposta do Ministro das Finanças, e conformando-me com a presente Consulta, dencgar provimento no recurso, confirmando para todos os efeitos os acórdãos recorridos.
+
+O Ministro das Finanças assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da Repúbica, c publicado em 24 de Março de 1915. — Manuel de Arriaga — José Jerónimo Rodrigues Monteiro.

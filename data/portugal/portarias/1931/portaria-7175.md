@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7175-1931-528657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7175-1931-528657
+  content_url: https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:12:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7081875b70d8d5638c379a98d72dbfeef2469781244c93da9bf12fc5839d338
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:12:53Z'
+  checked_at: '2026-12-23T19:05:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7175
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/19100/18971897.pdf)
+
+Atendendo ao que foi representado pelo Govêrno Civil de Setúbal, bem como pelo conselho escolar da Escola Industrial 'e Comercial de Gil Vicente, dy mesma cidade, para que a esta Escola fôsse dado o nome de J... V..., atendendo aos seus reconhecidos méritos como professor e pintor notável;
+
+Atendendo também ao que foi soliéitado pelo conselho. escolar da Escola Industrial de Afonso .Domingues, de Lisboa, para que tôsse dado o-nome de J... V... a uma oscola dêste ensino, atendendo às altas qualidades mani- . festadas. durante quarenta e seis anos como professor é director da mesma Escola; = Cr
+
+Atendendo áinda.a que o nome de Gil Vicente já foi conferido a outro estabelecimênto de ensino de natureza máis apropriada: 4 o
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que a Escola Industrial. e Co-. mercial de -Gil Vicente, dy Setúbal, passe a: denominar-se-de J... V..., como pública homenagem prestada à memória de-um.dos mais ilustres filhos daquela cidade, que, além de um mestre na pintura, foi também um .distinto: professor: do ensino técnico. profissional.
+
+Paços do Govêrno da República, 15 de Agosto de 1931. — O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.' o .

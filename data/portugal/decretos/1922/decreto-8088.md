@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8088-1922-542434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8088-1922-542434
+  content_url: https://files.diariodarepublica.pt/1s/1922/04/06600/03830384.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:32:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 648010aec0bf07119e7d2777bff052f7970343adbec9eb8ed1fa63502142286f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:32:29Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8088
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/06600/03830384.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/06600/03830384.pdf)
+
+Atendendo ao exposto pela Direcção do Hospital dé J... U..., do ..., acêrea dá hectessidade de serem inodificadas algumas das disposições que regulam à hospitalização dos pensionistas dêôsso Hospital:
+
+Hei por beim, sob proposta dó Ministro do Trabalho, aprovar às altérações abaixo indicadas, propostas pela referida Direcção, à tabela, apróvada por decreto n.º 7:294, do 3 de Fevereiro de 1921, que fixoú às cotas diárias dos doentes pensionistas adiiitidos à tratamento no sobredito Hospital:
+
+- “Quartos particulãrés
+
+Pavilhão Dr. Ricardo Jorge e Dr. A... M... «... c... c.... cs. 10500
+
+Enfórmaria particular
+
+Pavilhão Dr. Ricardo Jorge e Dr. A... M...- ="
+
+Jjardiho ..ccclaclc cc. 6500 O doente que se destine a quarto particular ou à ehfermaria particular, além do depósito de dez dias de pensão, pagará mais a quantia de 1008 ou 608, cohforme for om quarto oa ónferinaíiã, que servirá do garaútia ao pagamento dós extraordinários déêsse doente: o
+
+E permitido aos doentes dos quartos particulares fazerem-se acompanhar de uma ou mais pessoas de família, quando autorizados pelo clínico, pagindo uma taxa súplementar de 28 quando seja sômente perhoitar, ou 84 por dia quando as pessoas que acompanham o doente permanecerem durante o: dia, tendo nesse caso direito à alimentação fornecida pelo Hospital. Se essas pessoas quiserem ocupar um quarto particular separado do doente, será a cota elevada a 103 diários, fazendo-sé em ambos os casos o depósito prévio correspondente a dez dias.
+
+Se O clínico assistente considerar indispensável que um empregado de enfermagem acompanhe e vigie permanentemente ou àssim o requisito o doente ou fainília, terá êste de pagar a taxa diária de 4$, fazendo também o depósito da quantia correspondente a dez dias.
+
+“Se o doente houver de sofrer qualquer intervenção operatória, deve o médico operador fazer-so ajudar, peló menos, por um dos clínicos do hospital, preferindo, se isso possível fôr, o assistento do doente, obrigando-se o operador a concorrer com 10 por cento do apuro bruto da operação para o cofre do hospital. .
+
+À cargo dos doentes dos quartos o enfermarias particulares fica também o págamento: de dez dias de pensão, embora a pêrmanência seja por prazo inferior; des honorários provenientes do assistência médica, que só DDD >>>—>———>—>>—— E poderá ser dispensada por clínico do hospital, e bem assim das despesas resultantes de quaisquer exigências extraordinárias, não previstas nas tabelas e formulários gerais do hospital.
+
+Paços do Govêrno da República, 3 de Abril de 1922. — António JOSÉ DE ALMEIDA — Vasco Borges.

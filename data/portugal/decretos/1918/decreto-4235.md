@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4235-1918-168007
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4235-1918-168007
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10100/06820682.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d74bfa0b337915cf6d289bc10c2cb95ebc60a93ae57d66988c4d1a1eb683cdb8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:58Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4235
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06820682.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06820682.pdf)
+
+Tendo em consideração a urgente necessidade de regulamentar a distribuição dos emolumentos policiais de Lisboa, a que se referem os artigos 147.º e seguintes do decreto n.º 4:166,, de 27 de Abril último: hei por bem decretar que essa distribuição se faça conforme as percentagens indicadas na tabela seguinte, sujeitas a dedução por contribuição industrial:
+
+Ao comissário geral. . 2... cc... 0.0. 14,5 Aoadjunto, . ...ccpccccccc ts. 12 Aos + comissários de divisão, para serem divididos em partes iguais . ........0.. 22 Ão director da polícia administrativa. cc. ltd Aos dois adjuntos, para serem divididos em partesiguais . cc cccrcc o NB Ao director da investigação. +... .... .. 5 Aos dois ajudantes, para serem dividos em partes iguais. . ... cr. 18 Aos dois amanuenses do extinto comissariado de polícia L... H... P... M..., para serem divididos em partes iguais . ..... 52 O Ministro do Interior o faça publicar. Paços do Govêrno da República, £ de Maio de 1918. — Sipóxio Pais — Henrique Forbes de Bessa.

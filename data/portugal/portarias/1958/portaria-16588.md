@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16588-1958-304347
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16588-1958-304347
+  content_url: https://files.diariodarepublica.pt/1s/1958/02/03100/00750076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a22a7679cea55f92dd43dc55078fb1f4762c170cd74e909a2165a2cf8d5ebcc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:06Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16588
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03100/00750076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/03100/00750076.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos dos artigos 4.º e 6.º do Decreto n.º 37 879, de 8 de Julho de 1950, reforçar com as importâncias que se indicam as seguintes verbas da tabela de despesa ordinária do orçamento geral de 1957 da província de Angola:
+
+CAPÍTULO 8.º
+
+Serviços militares, -
+
+Encargos gerais
+
+Artigo 1206.º, n.º 1) «Despesas de comunicações fora da província — Transporte de material, cargas, fretes, seguros, portes de correio e telégrafo e outras despesas conexas» . . ..... . 50.000$00 Artigo 1207.º, n.º 4), alínea 5), 2.º «Deslocações do essoal — Passagens de ou para o exterior — or quaisquer outros motivos — À pagar na província». ...cccrcclccrcccc ra 250.000$00
+
+800.000$00 tomando como contrapartida igual importância da verba do capítulo 8.º, artigo 1195.º, n.º 1) «Serviços militares — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da mesma tabela de despesa.
+
+2.º Nos termos do artigo 8.º do Decreto n.º 37 879, de 8 de Julho de 1950, abrir um crédito especial de 1.600$ para dotação da rubrica do capítulo 8.º, artigo 232.º, n.º 1) «Serviços militares — Despesas com o pessoal — Outras despesas com o pessoal — Subsídio para renda de casa», da tabela de despesa ordinária do orçamento geral da província de S. Tomé e Príncipe para o corrente ano, tomando como contrapartida igual importância da verba do capítulo 8.º, artigo 230.º, n.º 1) «Serviços militares — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da mesma tabela de despesa.
+
+Ministério do Ultramar, 17 de Fevereiro de 1958.— Pelo Ministro do Ultramar, Carlos Arus Ábecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de 8. Tomé e Príncipe e Angola.—- Carlos Abecasis.

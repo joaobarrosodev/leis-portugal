@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1910-1915-414989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1910-1915-414989
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/19300/10321033.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:12:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e2f5a88f7999248b9cba2420d8e4498f2cb982467c0abba6df4d59d861b180e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:12:39Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1910
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/19300/10321033.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/19300/10321033.pdf)
+
+Atendendo à exposição do direttor do Museu Bocage, da Faculdade de Sciências da Universidade de Lisboa;
+
+Tomando em consideração os pareceres dos directores dos museus análogos das Faculdades de Sciências das Universidades de Lisboa e Porto;
+
+—— e e. —— — — = en
+
+Tendo em vista a consulta do Conselho de Instrução
+
+Pública;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuuesa:
+
+6 Hei por bem, sob proposta do Ministro de Instrução
+
+Pública, decretar 0 seguinte :
+
+Artigo 1.º Os lugares de éonservadores dos musous de sciôncias naturais das faculdades de sciências das três universidades da República serão sempre providos por concurso, que compreenda provas de naturalistas. -
+
+Art. 2.º Os conservadores que assim venham a ser providos, tem direito à promoção a naturalistas.
+
+Art. 3.º Poderão ser promovidos a naturalistas os actuais conservadores que para êsse efeito sejam propostos pelo director do respectivo museu, com voto favorável do Conselho da Faculdade.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da
+
+República em 20, e publicado em 23 de Setembro de
+
+1915. — Joaguim Teófilo Braga — J... L... S...
+
+M... J....
+
+A... LE D... DRA DA N... PIAPIA P... pr pp - — a ie do 2 et e e — —õ—. —ca
+
+Repartição de Instrução Industrial e Comercial

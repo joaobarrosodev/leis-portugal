@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4352-1925-436788
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4352-1925-436788
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03700/01840184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6535c28d12cf3bdee306b4f9d42607cc36e02c72bbe88cbe1dd6e21b6fdfd8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:24Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4352
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03700/01840184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03700/01840184.pdf)
+
+Para execução do disposto na lei n.º 1:708, de 24 de Dezembro de 1924, que criou 'dois selos postais, um de franguia e outro de multa, cujo produto da venda reverterá a favor da subscrição nacional promovida pela Comissão Executiva do Monumento ao Marquês de Pombal:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros do Comércio e Comunicações e das Colónias, oseguinte:
+
+1.º Os selos de franquia, aplicáveis tanto à corresponcia postal como telegráfica e oncomendas postais, terão, no continente, Madeira, Açõres, Cabo Verde, Guiné, 8. Tomé e Príncipe, Angola, Moçambique, Índia, Macau e Timor, respectivamente, as côres azul, cinzenta, verde, violeta, vermelha, amarela, lilaz, sépia, rosa, laranja e carmim.
+
+2.º a) Os selos de franquia destinados aos Açóres, à Índia, a Macau e Timor sorão, respectivamente, das taxas de 820, de 6 réis e de 2 avos.
+
+b) Os selos de multa eu do porteado, com os mesmos destinos, serão de taxas de 940, de 1 tanga o de 4 avos.
+
+8.º Cada uma das taxas dos selos, tanto de franquia como de multa, indicados nos números que antecedem, serão de três desenhos diferentes : efígie do Marquês de Pombal; plano da Reconstrução de L... (de M... A... L...); fotografia da maguette do monumento a edificar; sendo facultativa a aplicação de qualquer dêstes desenhos nas correspondências.
+
+4.º Findo o prazo de obrigatoriedade da afixação dês” tes selos de franquia ou da aplicação dos de multa, poderão êles ser vendidos nas estações postais, para fins filatélicos ce ao preço facial, durante os quatro dias seseguintes ao do terminus daquele prazo.
+
+Findos estes últimos quatro dias serão todos os sêlos devolvidos, com as formalidades legais, à Casa da Moeda é Valores Selados, onde poderio continuar a ser adquiridos pelo público, pelo valor facial, ficando o produto da sua venda à disposição da Comissão Executiva do Monumento ao Marquês de Pombal.
+
+5.º Para comodidade do público e simplificação do serviço, em cada uma das estações postais serão pastas à venda, durante os dias 8 a 13 de Maio de 1925, colecções completas de sessenta e seis sêlos de todos os desenhos e taxas, ao preço de 343 cada colecção.
+
+6.º A Administração Geral dos Correios e Telégrafos e os govêrnos coloniais tomarão as providências necessúrias para a boa e fácil execução do que na referida lei n.º 1:708, de 24 de Dezembro de 1924, o nesta portaria se contém e para o apuramento das respectivas contas, bem como para que a remessa do produto dos sêlos vendidos e a devolução dos excedentes se façuno mais curto prazo possivel.
+
+Paços do Govêrno da República, 14 de Fevoreiro de 1925.— O Ministro do Comércio e Comunicações, Plínio Octávio de Sun" Ana e Silva. — O Ministro das Coulónias, Carlos Augusto de Vasconcelos. É

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12829-1926-142904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12829-1926-142904
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28200/22032203.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 483722d9b512569754c2c7a7cbc26a320d8fcfa3d3607e010c02d27b5d2ac549
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:45Z'
+  checked_at: '2026-12-23T19:04:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12829
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28200/22032203.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28200/22032203.pdf)
+
+Reconhecendo-se que podem ser dispensados do serviço do Ministério do Interior dois correios pertencentes ao quadro do pessoal menor;
+
+Havendo necessidado de serem utilizados os seus serviços na Presidência da República :
+
+Em nome da Nação, o Gorêrno da República Portagaesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º São transferidos do Ministério do Interior para o das Finanças os correios J... S... S... S... C..., que ficam prestando serviço na Presidência da República.
+
+Art. 2.º Serão transferidas do orçamento do Ministério do Interior para o corrente ano económico, para idêntico orçamento do Ministério das Finanças, as verbas necessárias para fazer face ao pagamento dos vencimentos e respectivas melhorias aos funcionários a que ge refere o presente decreto.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Dezembro de 1926. A... Ôs-CAR DE F... CARMONA — José Ribeiro Castanho — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Abilio Augusto Valdes de Passos e Sousa — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

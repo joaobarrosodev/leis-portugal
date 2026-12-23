@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9410-1939-192069
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9410-1939-192069
+  content_url: https://files.diariodarepublica.pt/1s/1939/12/29600/15961596.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 39705e12a758152142d34a910802897b6eabb72c6d548bf7c36f22ae14164732
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:58Z'
+  checked_at: '2026-12-23T19:05:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9410
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/29600/15961596.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/29600/15961596.pdf)
+
+Podendo suscitar-se dúvidas sôbre a forma de cumprimento, na Caixa Geral de Depósitos e nos processos Judiciais respectivos, do disposto no artigo 6.º e seu § único do decreto-lei n.º 29:950, de 30 de Setembro de 1989, quanto à parte nas multas atribuída nessas disposições legais à Ordem dos Advogados:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e das Finanças, esclarecer:
+
+1.º Que os depósitos a que se refere o artigo 6.º e parágrafo do decreto-lei n.º 29:950, de 30 de Setembro de 1989, no que é destinado à Ordem dos Advogados, devem ser escriturados na Caixa Geral de Depósitos numa conta sob a rubrica de «Conselho Geral da Ordem dos Advogados», diversa da conta já aberta à mesma Ordem, a que são destinadas outras receitas, sob a Tubrica de «Cofre de Previdência da Ordem dos Advogaos».
+
+2.º Que as contas nos processos judiciais respectivos devem ser organizadas e as guias dos depósitos passadas, designando-se nelas essas duas rubricas, com a indicação das importâncias que à cada uma corresponderem.
+
+Ministérios da Justiça e das Finanças, 20 de Dezembro de 1939. — Manuel Rodrigues Júnior — A... O... Salazar.

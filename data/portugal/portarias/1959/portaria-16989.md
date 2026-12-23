@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16989-1959-515627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16989-1959-515627
+  content_url: https://files.diariodarepublica.pt/1s/1959/01/00400/00100010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:05:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d36d0e8c54c60f66c1947a067e7b3d041c29c65671f25a8a9877057ae2ccf55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:05:36Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16989
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/00400/00100010.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/00400/00100010.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, nos termos do artigo 8.º do Decreto-Lei n.º 38 801, de 25 de Junho de 1952, aprovar como norma definitiva, com a redacção proposta no respectivo parecer do Conselho de Normalização e com o n.º NP-173, a seguinte norma provisória:
+
+P-113 — Metais. Ensaio de dobragem.
+
+Ministério da Economia, 6 de Janeiro de 1959. — Pelo Ministro da Economia, João Ubach Chaves, Subsecretário de Estado da Indústria.
+
+creme mm
+
+Direcção-Geral dos Combustíveis
+
+Para os devidos efeitos se publica que, -por despacho de 29 de Dezembro de 1958 de S. Ex.” o Secretário de Estado do Comércio, ficou estabelecido:
+
+1) Que, com início em 1 de Janeiro de 1959, os preços dos combustíveis líquidos sejam os que a seguir se indicam:
+
+Gasolina I. 0.91 RM:
+
+5$ por litro, fornecida nas bombas especiaimente autorizadas para o efeito.
+
+Gasolina I. O. 79 RM:
+
+4830 por litro, fornecida nas bombas do continente e ilhas adjacentes.
+
+Petróleo:
+
+1885 por litro, fornecido aos revendedores em
+
+Lisboa.
+
+Gasóleo para fins rodoviários (gasóleo auto):
+
+2850 por litro, fornecido tanto nas bombas como a granel no continente e ilhas adjacentes,
+
+Gasóleo para fins industriais, incluindo aquecimento, tráfego costeiro, pesca e, bem assim, a lavoura (gasóleo industrial):
+
+1890 por litro, passando a ser vendido a peso, cotando-se, para o efeito, a 2820 o quilograma no continente e ilhas adjacentes. Fuel-oil:
+
+$90 por quilograma, fornecido a gránel nas instalações de Lisboa, excepto para a Companhia dos Caminhos de Ferro Portugueses, que é de $55 também por quilograma, sendo a diferença suportada pelo Fundo de Abastecimento.
+
+2) Que os diferenciais de transporte do gasóleo estabelecidos na alínea a) do n.º 2.º da Portaria n.º 12748, de 28 de Fevereiro de 1949, publicada no Diário do Governo-n.º 40, 1.º série, da mesma data, e também os diferenciais em vigor para as ilhas adjacentes sejam substituídos pelos presentemente em-vigor para a gasolina. .
+
+Direcção-Geral dos Combustíveis, 31 de Dezembro de 1958. — O Director-Geral, interino, Francisco Goncalves Cavaleiro de Ferreira.
+
+Imprensa NacronaL DE LISBOA

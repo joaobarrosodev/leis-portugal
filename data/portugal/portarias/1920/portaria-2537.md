@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2537-1920-395954
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2537-1920-395954
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/25400/17151716.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94d24c2ddc5600d2efa216006f7505195e92811054dfb103fc14edb0e30ade10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,132 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:53Z'
+  checked_at: '2026-12-23T19:05:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2537
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25400/17151716.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25400/17151716.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação em estado de completo armamento do cruzador Adamastor, que faz parto desta portaria o baixa assinada pelo contra-almirante, major general da armada.
+
+Paços do Govêrno da República, 14 de Dezembro de 1920. — O Ministro da Marinha, Júlio do Patrocínio Martins.
+
+Lotação para o cruzador «Adamastor» em estado de completo armamento, a que se refere .
+
+a portaria desta data
+
+Comandante, capitão de mar e guerra ou capitão de ,, fragata .. . ...
+
+Imediato, capitão de fragata ou o capitão. tenente n
+
+Primeiros ou segundos tenentes. . . . ...
+
+Primeiro ou segundo tenente médico . ta, tada oa Capitão- -tenento ou primeiro tenente engenheiro ma- n quinista . . . ..
+
+Segundo tenente engenheiro maquinista ou maquinista condutor . . . ..
+
+Segundos '“tenentes ou guar rdas- “marinhas engenheir os.
+
+maquinistas ou maquinistas condutores ou aspirantes de 1.º classo a maquinistas navais . . ...
+
+Primeiro ou segundo tenente da administração naval... cce cera...
+
+1.2 Brigada -
+
+Primeiros sargentosartilheiros . .'. . 0... ss
+
+Segundos sargentos artilheiros . . .. 4...
+
+Cabos artilheiros .". . . cc cerco.
+
+Primeiros artilheiros. . .. Ce ca 0 e, to did Gs a SO el a A Segundos artilheiros ou grumetes . Cr
+
+2.: Brigada
+
+Sargento ajudante condutor de máquinas . ..
+
+Primeiros sargentos condutores dê máquinas .
+
+Segundos sargentos condutores de máquinas. ..,. .
+
+Cabos fogueiros. . ..cvcccrraro.
+
+Primeiros fogueiros . . . cc cc cc cv. Ba] doido 68 [o Segundos fogueiros cerco. 0. pod fd Chegadores . . cite cercar.
+
+34'Brigada
+
+Sargonto ajudante de manobra . . .......
+
+Primeiro sargento de manobra . .... cc...
+
+Segundos sargentos de manobras: +... ....
+
+Sargento S. T. F. C... C... marinheiro T. S.. . .. cc cc cc. tHhnHp ty nr Primeiro marinheiro T.S +... . cc. 0.0.
+
+Segundo marinheiro T.S +... cc...
+
+Cabo telegrafista ce porco rn a.
+
+Tclegrafistas . . cc cc cc cc
+
+Cabos marinheiros ..
+
+Primeiros marinheiros .
+
+Segundos marinheiros . .. Sp do Grumetes . .....
+
+4 Brigada
+
+Cabo torpedeiro :...
+
+Primeiros torpedeiros .
+
+“ Segundos torpedeiros.
+
+5 Brigada
+
+' Sargento artífico artilheiro . +...
+
+-- Sargento artífice serralheiro . .
+
+Sargento artífice carpinteiro . .
+
+Sargento artífico torpedeiro electrici
+
+Primeiro sargento enfermeiro e
+
+Clarins... 2... pd pé pai fi hd CO CS DD P... O O o Despensciros. . ...
+
+Primeiros cozinheiros .
+
+Segundos cozinheiros .
+
+Criados de câmara ..
+
+P.... +... ..:
+
+Total. a | e | M... General da Armada, 14 de Dezembro do 1920. — O Major .G... A..., J... G..., contra- almirante.
+
+COOL TDT - MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS
+
+Direcção Geral dos Negócios Comerciais
+
+. e Consulares o 4.º Repartição
+
+Do ordem superior se faz público que, segundo comunica a Legação da B... em Lisboa, a P... aderiu à Convenção internacional para a publicação das pautas aduaneiras, assinada em Bruxelas em 5 de Julho de 1890.
+
+Direcção Geral dos Negócios Comerciais e Consulares, 11 de Dezembro de 1920.— Pelo Director Geral, A. de O... S....
+
+A... LSD DIS DDD O 0 470

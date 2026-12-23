@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2007-1915-417460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2007-1915-417460
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/22300/11971197.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d7ba4c9b5027881d5289b91eaecaa6a0fc0f3f072ff2db951364d4ce65a6e37
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:13Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2007
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11971197.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11971197.pdf)
+
+-Atendendo ao que me representou a Câmara Munieipal do concelho de Oliveira do Hospital, pedindo que fôsse decretada a urgência da expropriação por utilidade pública duma parcela de terreno de semeadura de milho e de seca pertencente a C... A... S... C..., de ..., com a superfície de 240 metros quadrados, no sítio denominado As Vinhas, que se torna necessário expropriar para a construção da estrada municipal de 2.º classe de Galizes a Vilela, ligando com a es-“trada distrital n.º 99; . .
+
+Considerando que o processo respectivo foi iniciado antes da publicação da lei de 26 de Julho de 1912, tendo sido competentemente aprovado o-projecto da dita estrada; “e
+
+Considerando que esta expropriação se acha compreendida nas disposições da lei de 17 de Setembro de 1857:
+
+Hei por bem, conformando-me com o parecer do Conselho Superior de Obras Públicas e Minas, declarar de utilidade pública e urgente, nos termos: da lei de 23 de - Julho de 1850, a expropriação da mencionada parcela de terreno, que está marcada com o n.º 11 na planta parcelar, que baixa com o presente 'decreto, assinada pelo Ministro do Fomento, e dele faz. parte integrante.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Dado nos Paços do CGtavêrno da República em 23 de Outubro, e publicado em 2 de Novembro de 1915. — Bernardino Machado — Manuel Monteiro.

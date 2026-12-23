@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/845-1914-490750
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/845-1914-490750
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16300/08150815.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: deefd74905a8b50d9313d755d9226c109cf55b4189676ae6e54c5033732d49ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:00Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 845
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16300/08150815.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16300/08150815.pdf)
+
+(Publicado em suplemento ào Diário n.º 162, do 8 de Setembro)
+
+| Atendendo aque é da maior conveniência facilitar o ingresso no país de capitais estrangeiros;
+
+Atendendo a que acêrca do sêlo dos documentos rospeitantes "a: sociedades constituídas em país estrangeiro. que no território da República Portúguesa estabeleçam lei — artigo 249.º do regulamento de 9 de Agosto de 1902 e verba 146.º da tabela aprovada por lei de 24 de Maio do mesmo ano—por forma diversa, entendendo-se ori que tal sêlo não é devido, ora que o é por todo o capital social;
+
+Atendendo que, se a primeira interpretação tem, alêm doutros inconvenientes, o de colocar as aludidas sociedades numa injustificada situação de favor em relação às nacionais, «segunda nio-menos inconvenientes traz, salientando-se o de obrigar a um pagamento tam injusto e lesivo que bem pode afastar do país os capitais estrangeiros, o que é indispensável cvitar ;
+
+Atendendo a que por isso se impõe que o mencionado selo corresponda ao capital que as referidas sociedades apliquem em território português, de harmonia com os princípios de justiça e com os interêsses nacionais :
+
+'Hei por bem, sob propostã do Ministro das Finanças, ouvido o Conselho de Ministros e ao Abrigo da lei de 8 de Agosto passado, decretar o seguinte:
+
+Artigo 1.º Deverão considerar-se documentos originais para todos os efeitos do imposto do sêlo, as cópias ou. trâslados dos documentos passados ou expedidos em paisestrangeiro, devidamente autenticados, e que tenham de 'ser apresentados em: qualquer tribunal ou repartição da República.
+
+Art. 2.º O selo destes documentos será o que lhes corresponder segundo as taxas que vigorarem para os: documentos nacionais, observando-se, porêm, que as sociedides constituídas em pais estrangeiro que estabelecerem “no território da República qualquer espécic de representação social, ou que só mediante autorização do Govêrnoou outras formalidades legais possam exercer o seu objecto, pagarão o sêlo da sua contribuição em relação aó capital social que: nos respectivos estatutos se destinar às operações cm Portugal, ilhas adjacentes é colónias, ou, sendo omissos a, tal xespeito, em relação ao capital que 'as mesmas sociedades, pela sua assemblea ge” ral, declarem ter êsse destino. os
+
+Art. 3.º Fica revogada a legislação em contráxio. Os Ministros de todas as Repartições assim 9 tenham” entendido e façam executar. Dado-nos Paços'do Governo da República, .e publicado em 8.de Setembro de 1914, = Manuel de Arriaga= Bernardino Machado == E... A...: de S... M... =dútómio dos-Santos Lucas == António Júho da Costa Pereira de Eça == A... E... Neuparth== À. F... A... == J... M... dê A... L... A... A... L..., de ...-. ina==.José de Matos Sobral Cid.. o

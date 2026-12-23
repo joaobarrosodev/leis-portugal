@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11781-1947-415064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11781-1947-415064
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/07600/02620262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b069b01d712891f7244835a360d6db909f53aff2538e8db8af0c9dadcd946207
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:08Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11781
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07600/02620262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07600/02620262.pdf)
+
+Manda o Governo da República Portugucsa, pelo Ministro das Colónias, nos termos do artigo 13.º do decreto n.º 35:T70, de 29 de Julho de 19495, abrir na colónia de Angola um crédito especial de 9.000,00, destinado ao da tua ars er tato mta natas pagamento do terço do vencimento de categoria a que tem direito o Dr. M... G... M... G..., Procurador da República junto do Tribunal da Re'ação de Luanda, nos termos do artigo 201.º da Organização Judiciária das Colônias, aprovada pelo decreto n.º 14:453, de 20 de Outubro de 1927, e artigo 1.º da portaria ministerial n.º 21, de 23 de Outubro de 1945, saindo a contrapartida das disponibilidades da verba do capítulo 6.º, artigo 733.º, n.º 1), alinea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da tabela de despesa ordinária do orçamento geral da mesma colónia em vigor.
+
+Para ser publicada no « Boletim Oficial» da colónia de Angola.
+
+Ministério das Colónias, 3 de Abril de 1947. — O Ministro das Colônias, Teófilo Duarte.

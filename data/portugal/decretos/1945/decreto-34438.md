@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34438-1945-613951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34438-1945-613951
+  content_url: https://files.diariodarepublica.pt/1s/1945/03/05200/01500150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:11:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 738992a2ebb0860a7a69b59972641edde7f7adc92c808d84af5b7e973107642e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:11:52Z'
+  checked_at: '2026-12-23T19:05:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34438
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05200/01500150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05200/01500150.pdf)
+
+Com fundamento no disposto zo artigo 3.º do decreto-Jei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+“Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Fica a 11.º Repartição da Direecão Geral da Contabilidade Pública autorizada a mandar satisfazer, em conta da verba de 200.000$ destinada ao pagamento de «Despesas por anos económicos findos» e descrita no capítulo 19.º, artigo 320.º, do orçamento. do Ministério da Economia em vigor no corrente ano económico de 1945, a importância de 36.181$92 respeitante às despesas abuixo indicadas, a procéssar pelos seguintes organismos:
+
+Secretaria Geral
+
+Ao Dr. A... C... M...:
+
+Importância em dívida, segundo acórdão do Supremo Tribunal Administrativo de 5 de Maio deIMA. ...ccscca. cc 14.839$15 À Companhia dos Caminhos de Ferro:
+
+Importância dos transportes fornecidos a requis quisição do extinto Ministério da Agricultura de 1923 a 1935 15.048$82
+
+Instituto Português de.Combustíveis
+
+Às Companhias Reúnidas Gás e Electricidade:
+
+Importância em dívida por consumo de energia eléctrica e gás nos meses de Abril e Outubro a Dezembro de 1943 . . .. cc. cce. 4,5144870 À The Anglo-Portuguese and Telephone:
+
+Importância da factura de 1943, não satisfeita 1.253$45
+
+“Direcção Geral dos Serviços Eléctricos
+
+À Comissão Reguladora do Comércio de Metais.:
+
+Importância respeitante a um telegrama para a
+
+“América do Norte, expedido em Janeiro de 1943 445480
+
+36.131$92 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Março de 1945. — AntóNIO Oscar DE Fragoso CARMONA — An tónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Fer-: reira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves. Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

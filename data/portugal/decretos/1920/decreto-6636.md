@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6636-1920-348173
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6636-1920-348173
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10800/07270727.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fdbd52be7b75cfc7eb3cdb393069c428be8b6fd6bd8f72cf4f7d7c25e4f42810
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:17Z'
+  checked_at: '2026-12-23T19:04:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6636
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07270727.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07270727.pdf)
+
+' Sendo insuficientes algumas das dotações previstas no orçamento do Ministério do Comércio e Comunicações em vigor para o actual ano económico: hei por bem decretar, sob proposta do Ministro do Comércio e Comunieações, com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro do 1908, tendo ouvido o Conselho de Ministros, que no orçamento do Ministério do Comércio e Comunicações, em vigor para o actual ano económico, sejam feitas as seguintes transferências de varbas:
+
+CAPÍTULO II
+
+ARTIGO 13.º
+
+Ajudas de ensto o dospesas de transporte. . 8.000$00
+
+(Transferir da verba do artigo 6.º—
+
+Pessoal do quadro»).
+
+ARTIGO 12.0
+
+Pessoal reformada depois de 30 de Junho de
+
+88 300800
+
+(Transferir da mesma verba).
+
+ARTIGO 19.º
+
+Rondas de casa. . . 2. 1... . 1.000$00
+
+(Transferir da verba do artigo 20.º— .
+
+«Serviço de transportes entro a B... e Torreirar).
+
+ARTIGO 22.º
+
+Aquisição de IMPpressos. . ....a 0... 900500
+
+(A transferir da mesma verba).
+
+CAPÍTULO IIT
+
+. ARTIGO 283.0
+
+Conservação, reparação o polícia de estradas 830.000$00
+
+(Transferir da verba do artigo 26.º—
+
+«Construção do estradas de 1.º 9 9.º ordom»).
+
+CAPÍTULO VIII
+
+ARTIGO 193.º
+
+Operários o serventes . . 1... 1.000... 723840
+
+(Transferir da verba do artigo 192.º—
+
+«Pessoal do quadro», ambos da Escola Industrial do Infante D. Henrique). .
+
+Total... .. .40.923540 O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços de Govêrno da República, 25 de Maio do 1920.— ANTÓNIO JOSE DE ÁLMEIDA— António Maria Baptista — J... R... Preto — Francísco de Pina Esteves Lopes — João Estêvão Águas — Joaquim Pedro Vietra Júdice Bicker — Aníbal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado-— V...- B... — Bartolomeu de Sousa Severino — João Luts Ricardo.

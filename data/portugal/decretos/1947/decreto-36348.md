@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36348-1947-184259
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36348-1947-184259
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/13500/05300530.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4237308809192233432adabbaee3ecd1f88de944a536b90d3cfada8d62f0d5ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:29Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13500/05300530.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13500/05300530.pdf)
+
+Reconhecida a necessidade de alterar o disposto no. artigo 61.º do decreto n.º 29:844, de 21 de Agosto de 1939 (regulamento dos concursos de admissão e promoção do pessoal dos CTT);
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o (Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Enquanto a Administração Geral dos Correios, Telégrafos e Telefones não tiver regularizado as dotações dos seus quadros de pessoal, poderá o Ministro das Comunicações autorizar a dispensa dos tirocínios referidos no artigo 42.º do decreto n.º 29:844, de 21 de Agosto de 1939, ou que a sua duração, fixada no artigo 61.º do mesmo decreto, seja reduzida.
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 14 de Junho de 1947. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Manuel Gomes de Araújo.
+
+2 mea cacem e
+
+Administração dos Portos do Douro e Leixões Por despacho do conselho de administração dos portos do Douro e Leixões de 6 de Junho de 1947, de harmonia com o disposto no § 2.º do artigo 27.º do decreto n.º 20:842, de 23 de Janeiro de 1982:
+
+Transferido da rubrica:
+
+Despesas com o material:
+
+Artigo 5.º — Construções e obras novas:
+
+1) Obras novas:
+
+e) Outras construções e obras novas. . . 165.000$00 Para reforço da rubrica:
+
+Despesas com o material:
+
+Artigo 6.º — Aquisições de utilização permanente :
+
+1) Semoventes:
+
+a) Viaturas com motores. . 65.000$00
+
+2) Móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios 100.000$00 165.000$00 Administração dos Portos do Douro e Leixões, 9 de Junho de 1947. — Pelo Presidente do Conselho de Administração, H... S..., vogal director da exploração.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16967-1929-295414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16967-1929-295414
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/13400/13641364.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73267c28e10b90f91822f93f9d3a9506efa657a10309f587c09a912b62e7f261
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:55Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16967
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13400/13641364.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13400/13641364.pdf)
+
+Considerando que a Comissão do Viticultura da Região do Douro, romeada pelo decreto n.º 16:194, de 30 de Novembro de 1928, rectificado no Diário do Govêrno: n.º 15, 1.º serio, de 18 de Janeiro último, pediu a sua exoneração ;
+
+Considerando que se torna da maior urgência fazê-la substituir para atender aos legítimos interêsses de tam importante região vinícola e ainda aos do comércio dos vinhos generosos da região demarcada do Douro;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Agricultura :
+
+Hei por bem decretar :
+
+Artigo 1.º É concedida a exoneração pedida pela Comissão de Viticultara da Região do Douro, nomeada pelo decreto n.º 16:194, de 30 de Novembro de 1928, a qual serviu com inteligência e zêlo.
+
+Art. 2.º É nomeada uma nova Comissão de Viticultura da. Região do Douro, constituída pelos seguintes ciadãos :
+
+Dr. A... P... A..., médico e viticultor (presidente).
+
+Dr. A... C... B... A... L..., advogado e viticultor. .
+
+Dr. A... M..., advogado e viticultor ;
+
+Dr. J... C... N..., médico e viticultor.. M... A... S... S..., viticultor. L... A... C... S... P..., viticultor.
+
+M... M... C..., viticultor.
+
+Art. 3.º Competem a esta Comissão todas as atribuições e funções que, pela legislação em vigor, cabem à Comissão de Viticultura da Região do Douro, bem'como todas as demais obrigações consignadas no decreto n.º 11:883, de 12 de Julho de 1926, que não tenham sido ou sejam alteradas por diplomas posteriores.
+
+O Ministro da Agricultura assim o tenha entendido o faça executar. Paços do Govêrno da República, 14 de - Junho de 1929. — AxrôniIO Scar DE Fragoso CaRmoxa— Pedro de Castro Pinto Bravo
+
+O id e a rd iai 4
+
+Tupeansa NACIONAL DE L...

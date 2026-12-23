@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8280-1935-537376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8280-1935-537376
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26900/16991699.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffecc3f5a669e307d7824aca49e6fa3ededeed72e3da6356179421ffb17496b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:30Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8280
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26900/16991699.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26900/16991699.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Ferreira do Zêzere, distrito de Santarém, e tendo em consideração o parecer da secção de heráldica da Associação dos Arqueólogos Portugueses : manda o Govêrno. da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica das armas, bandeira e sêlo do reforido Município seja a seguinte:
+
+Armas: de prata, com uma faixa de negro carregada de três espigas de trigo de ouro folhadas do mesmo. Em chefe, as cruzes do Templo e de C... de vermelho, e em contrachefo uma fuixa ondada de azul. Coroa mural! de prata de quatro tórres. Listel branco com os dizeres «Vila de Ferreira do Zézere», a preto.
+
+Bandeira: esquartelada de amarelo e de vermelho. Cordões e borlas de ouro e de vermelho. Lança e haste douradas.
+
+Selo: circular, tendo ao centro as peças das armas sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizores «Câmara Manicipal de Ferreira do Zêzere».
+
+Ministério do Interior, 20 de Novembro de 1935. — O Ministro do Interior, Ienrique Linhares de Lima.

@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2891-1916-261680
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2891-1916-261680
+  content_url: https://files.diariodarepublica.pt/1s/1916/12/24700/11421142.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fbbe8a00c6a068fc334108c1405f2fbe3daf63eaf71165d6a0f5cddc64a20594
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:08Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2891
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/24700/11421142.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/12/24700/11421142.pdf)
+
+Atendendo ao que representou o governador geral da província de Moçambique;
+
+Tendo ouvido o Conselho Colonial o o Conselho de
+
+Ministros: .
+
+Hei por bem, nos termos do n.º 2.º do artigo 109.º do decreto de 23 de Maio de 1907, decretar o seguinte:
+
+Artigo 1.º E aprovado o contrato para fornecimento na cidade de Moçambique de luz eléctrica para a iluminação pública e particular, celebrado por escritura de 20 de
+
+Dezembro de 1915 entre a respectiva Comissão Muniei-
+
+C... L... LE Par io PDD + pal e V... M... H... H... A... B..., funcionários públicos, residentes na roferida cidade.
+
+Art, 2.º Os dois funcionários mencionados no artigo antecedente ficam, pela execução que derem ão referido contrato. sujeitos às penas disciplinares aplicáveis, nos termos da legislação em vigor, aos funcionários públicos do ultramar pelo exercício do comércio ou indústria.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Dezembro de 1916. — BerxARDIXO MACHADO — Antônio José de Almeida. — tgp

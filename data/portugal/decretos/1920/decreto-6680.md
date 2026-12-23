@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6680-1920-347548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6680-1920-347548
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/12300/08240824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1bb0f300ea04a25577e9701f676950a97baf2dcc5d7fdcb357cf2dee3f703233
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:47Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12300/08240824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12300/08240824.pdf)
+
+Tendo-se verificado que, devido às grandes existências de coiros e cabedais em Lisboa e Pórto, é insuficiente o prazo marcado no decreto n.º 6:066, de 5 de Junho corrente, para a apresentação de todos os manifestos das referidas mercadorias naquelas duas cidades, e convindo esclarecer algumas dúvidas que se levantaram sôbre a forma «de execnção do referido decreto: .
+
+Usando da autorização conferica ao Goxvêrno pela lei n.º 933, de 9 de Fevereiro último, e sob proposta dos Ministros do Comércio e Comunicações e la Agricultura :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Para os efeitos do disposto no artigo 1.º do deereto n.º 6:666, de à de Junho de 1920, consideram-se abrangidas na denominação de cabedais as seguintes mercadorias: vacas calf do cor e preto, carneiras pardas, cordovões, chagrin preto o de côr e carneiras pretas o do côr para forros.
+
+Art. 2.º As existências mínimas, a que se refere o artigo 1.º do decreto n.º 6:066, cujo manifesto é dispensável, são: para os coiros e atanados; dO quilogramas; para os cubedais e carneiras, 15 quilogranias.
+
+Art. 3.º Os manifestos de coiros, atauados e carnoiras deverão ser feitos indicando, por categorias, o número de peles e o seu pêso; os das restantes pelarias deverão indicar, tambêm por categorias, O sen número e paso on supertício, expressa nas unidades do sistema métrico decimal.
+
+Art. 4.º As mercadorias que ainda não estejam em armazém, quer de proveniência estrangeira, quer pelo facto de se acharem em circulação, poderão ser manijestadas nas quantidades e nas unidades expressas nas re-" feridas facturas. -
+
+Art. 5.º Os coiros quo à data da publicação do de- ereto n.º 6:666 so encontravam em preparo noé taniques de eurtimenta deverão ser manifestados indicando o sea número e piso com que deram entrada nesses tanques.
+
+Art. 6.º É prorrogado até 2) do corrente mês o prazo para o manifesto em Lisboa c Pôrto das existências de coiros e cabedais. , o
+
+Art. 7.º Às participações de consumo pelos industriais, alôm do habitual, e da saída dos armazêns dos comerciantes, a que so refere o artigo 6.º do decreto n.º 6:666, deverão ser feitas semanalmente, devendo, porêm, os interessados ter a sua eserita organizada para se poder proceder à respectiva fiscalização em qualquer ocasião. -
+
+Art. 8.º Ficam revogadas as disposições em contrário.
+
+Os Ministros do Comércio e Comunicações e da Agricultara assim q tenham entendido e façam executar. Pagos do Govêrno da República, 15 de Junho de 1920. — AxTÓNIO JOSÉ DE ALMEIDA — Anibal Lúrio de Azevedo — «João Luis Ricardo. DEC —
+
+Administração Geral dos Correios e Telégrafos

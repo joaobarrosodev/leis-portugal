@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5505-1919-203988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5505-1919-203988
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09300/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:54:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7aa3788209db620bf3464931ece21aa204143008723df6aaa07538932bb2be47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:54:11Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5505
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07420742.pdf)
+
+Considerando que para as grandes acumulações de população que são Lisboa e Pórto é insuficiente uma única Escola Primária Superior, o que aliás foi reconhecido no decreto com fôrça de lei de 29 de Março de 1911, que determina a existência em cada uma destas cidades de tantas escolas quantos os seus bairros;
+
+Considerando que pelo decreto com força de lei n;º 5:504, de 5 de Maio de 1919, devem nos aglomerados referidos existir ao menos duas Escolas Primárias Superiores para cada um dêles;
+
+onsiderando que todas as sedes de distritos, com excepção do de Santarêm, possuem Escolas de Ensino Normal a transformar em Escolas Primárias Superiores, não se justificando tal excepção, a que convenientemente obviou o & 1.º do artigo 8.º do citado decreto com força de lei n.º 5:504:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Alêm das Escolas Primárias Superiores resultantes da transformação determinada pelo artigo 1.º do decreto com fôrça “de lei n.º 5:504, de 5 de Maio de 1919, são criadas três Escolas Primárias Superiores com sedes, respectivamente, em Lisboa, Pôrto e Santarêm.
+
+Art. 2.º Estas escolas começarão a funcionar no ano lectivo de 1919-1920. -
+
+Art. 3.º A fim de ocorrer ao pagamento dos encargos " resultantes das disposições do presente decreto, é autorizado o Govêrno. a abrir, sem dependência da lei de 29 de Abril de 1913, os cróditos especiais necessários, devendo oportunamente deserever-se no Orçamento Geral do Estado a receita correspondente ao valor dos encargos respeitantes às escolas dé Lisboa e Porto, que, nos termos do decreto com Ífôrça de lei de 29 de Março de 1911, deverão ser subsidiados pelos respectivos munici-Pplos. . .
+
+Art. 4.º Esto decreto entra imediatamente em vigor 6 revoga a legislação em contrário.
+
+Detórmina-se portanto que todas és autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o façam cumprir e guardar tam inteiramente como nele se contêm:
+
+Os Ministros de todas as Repartições o façam publicar. Pagos do CGovêrno da República, 5 de Maio de 1919. — J... po Canto B C... S... A... — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curtó— António Maria Popiio. ta— Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lopes Soares — L.... J... C... — Augusto Dias da Silva — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.
+
+ADSL SPP a a 0

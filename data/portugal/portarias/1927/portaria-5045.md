@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5045-1927-677217
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5045-1927-677217
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/21700/19291930.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b38f5e918381de4541d3967f6bd9f3bf56c89abea648ece241567e676764a3b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:23Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5045
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/21700/19291930.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/21700/19291930.pdf)
+
+Manda c Govêrno da República Portuguesa, pelo Ministro do Comércio a Comunicações, que, ao abrigo do disposto no n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefônicos, semafóricos e da fiscalização das indústrias eléctricas em vigor, sejam abertas ao serviço público cabines telefónicas em Viseu, Tondela, Santa Comba Dão e Mortágua, e que às suas conversações, por cada periodo indivisível de três minutos, sejam aplicadas as seguintes taxas:
+
+Viseu, Tondela, Santa Comba Dão e Mortágua, entre si, 2
+
+Entre Viseu, Tondela, Santa Comba Dão, Mortágua e, ou vice versa:
+
+Coimbra, Buarcos, Coundeixa, Curia, Figueira da
+
+Foz, Góis, Lousã, Luso, Quiaios, Mealhada, Poiares e Tábua, 2950.
+
+N Entre Viseu, Tondela, Santa Comba Dão, Mortágua e, ou vice versa,
+
+Restantes rêdes ou cabines telefônicas, as mesmas taxas aplicáveis às chamadas da rêde de Coimbra.
+
+Paços do Govêrno da República, 28 de Setembro de 1927. O Ministro do Comércio e Comunicações, Artur Tvens Ferraz. :
+
+Para o engenheiro administrador gexal dos correis o telégrafos.

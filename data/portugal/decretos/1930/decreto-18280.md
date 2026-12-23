@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18280-1930-224843
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18280-1930-224843
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/10200/08040804.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec175e357aa064b205656bbdc6820c334255d97a2ea7ccc16631a762c089b81d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:53Z'
+  checked_at: '2026-12-23T19:04:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18280
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10200/08040804.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10200/08040804.pdf)
+
+Convindo não incluir nas determinações do artigo 10.º do decreto n.º 16:012, de 9 de Outubro de 1928, oficiais da patente de capitão de mar 6 guerra e sendo portanto necessário alterar a sua redacção, bem como à dos seus parágrafos ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+M... por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 10.º e seus parágrafos do decreto n.º 16:012, de 9 de Outubro de 1928, passa a ter, por força dêste decreto, a seguinte redacção:
+
+Artigo 10.º Adstritos ao serviço de inspecção haverá quatro oficiais superiores de marinha, de pôsto não superior a capitão de fragata, e três oficiais subalternos da mesma classe, ticando estes sob as ordens do oficial superior de inspecção, como adjuntos.
+
+§ 1.º Quando excepcionalmente o número de ofieinis superiores aulstritos ao serviço de inspecção seja inferior a três, os que faltarem serão substituídos, em cada dia, por um nomeado, por escala de entre os oficiais superiores de pôsto inferior a capitão de mar o guorra prestando serviço na Admiuistráção Central de Marinha, sem prejuízo do disposto no artigo 48.º do decreto n.º 9:720, de 23 de Maio do 1924,
+
+§ 2.º Os oficiais subalternos de marinha podem ser substituídos por oficiais do secretariado naval, quando não haja oficiais disponíveis da classe de marinha. .
+
+Art. 2.º Tica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento s oxecução do presenta decreto com fôrça de lei pertencor o cumpram e façam cumprir e guardar tam inteiramente como nêle so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Maio de 1930. — Axtóxio Ós-CAR DE F... Carmona — Domingos Augusto Alves da Costa Oliveira — Antônio Lopes Mateus — Luts Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luís António de Magalhães Correia— Fernando Augusto Branco — João Antunes Qui. mardes — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+Rectificação
+
+Rectifica-se que na portaria n.º 6:828, publicada no Diário do Govêrno n.º 98, 1.º série, do 29 de Abril de 1930, que aprovou a lotação do transporte G... Eanes, onde se lê: «primeiro ou segundo sargento torpedeiro electricista 1», deve ler-se: «primeiro ou segundo sargento artifice torpedeiro electricista 1o.
+
+Repartição do Pessoal do Comando Geral da Armada, 2 de Maio de 1930. —0O Chefe da Repartição, A... C... S..., capitão-tenente.

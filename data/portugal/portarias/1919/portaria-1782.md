@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1782-1919-271600
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1782-1919-271600
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6fa05e727ec5cc5c28484a4b63eebaaa752b0c141128e9a51face1ea7021c27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:46Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1782
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+
+Considerando quam saúdosos e ilustres são para a cidade do Porto, em particular, e para o país em geral, os nomes do poeta A... N... e do romancista J... D...;
+
+Considerando que os nomes ilustres do grande pedagogo co filólogo A... C... e do notável eteritor D. A... C... são igualmente queridos em todo o país, e especialmenta em Lisboa, onde viveram o exercoram a sua actividade intelectual:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, quo soja dado à Escola Primária Superior do Pôrto, criada por decreto n.º 5:505, de à de Maio de 1919, a denominação de Escola Primária Superior de Antônio Nobre;
+
+A Escola Primária Superior do Porto, resultanto da transformação da Escola de Ensino Normal em Escola Primária Superior, a designação do Escola Primária Superior de Júlio Dinis;
+
+- «a Escola Primária Superior de Lisboa, resultante da transformação da Escola do Ensino Normal em Escola Primária Superior, a denominação de Escola Primária Superior de Adolfo Coelho; «
+
+«à Escola Primária Suporior do Lisboa, criada pelo citado decreto n.º-5:505, de 5 de Maio de 1919, a denominação de Escola Primária Suporior do D. A... da osta,
+
+Paços do Governo da República, 10 de Maio de 1919. — O Ministro da Instrução Pública, Leonardo José Coimbra.

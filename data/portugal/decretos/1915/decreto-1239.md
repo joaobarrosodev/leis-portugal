@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1239-1915-215323
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1239-1915-215323
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/00200/00110012.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:28:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7ea2694a7ad7bafcc8223ea0b522f242dd1e0254cc0f30297b2bcb388c16031
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:28:49Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/00200/00110012.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/00200/00110012.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo, acêrca do recurso n.º 14:541, em que é recorrente S... R... M..., recorrido o Conselho da Direcção Geral das Contribuições e Impostos e de que foi relator o vogal extraordinário, Dr. Manuel Pais de Vilas Boas :
+
+Em 9 de Setembro de 1913, no concelho de S. Pedro do Sul, distrito de Viseu, o fiscal de 2.º classe dos impostos em serviço no mesmo concelho, levantou o auto de investigação de fl. , contra S... R... M..., menor, empregado do comércio, por aliciamento de emigrantes, a0 serviço da agência, com escritório na dita vila, de A... C... P..., sem para isso estar legalmente habilitado, e portanto incurso nas disposições da verba 34.º do artigo 101.º da tabela geral do imposto do sêlo da lei de 24 de Maio de 1902, como na pena do artigo 210.º do decreto de 9 de Agosto do mesmo ano,

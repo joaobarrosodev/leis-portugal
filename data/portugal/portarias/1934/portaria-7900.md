@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7900-1934-448757
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7900-1934-448757
+  content_url: https://files.diariodarepublica.pt/1s/1934/10/24600/18901890.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:39:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af61a7abcaa10e9fd52ba08c66ff089b23626983fefb34f1cf3e1cbbfae125a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:16Z'
+  checked_at: '2026-12-23T19:05:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7900
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24600/18901890.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24600/18901890.pdf)
+
+têm-se suscitado dúvidas, em alguns tribanais, quanto à aplicação do recente decreto de indulto.
+
+ais dávidas incidem principalmente sôbre a interpretação das disposições que estabelecem suspensão, comutação gu expiação dé penas, entendendo alguns juízes que nelas se não contém a suspensão ou indulto do respestivo imposto de justiça.
+
+Ora o Conselho Superior dos Serviços Crimiriais entôndeu sempre, ao fazer as suas propostas, que essas disposições implicavam a restituição imediata à liberdade dos beneficiários, sem qualquer pagamento que nas mesmas não fôsse imposto. .
+
+É conveniente esclarecer tais dúvidas e fixar a dou: trina conveniente.
+
+E pata tanto:
+
+Manda d Govêrnô da República Portuguesa, polo Ministro da Justiça, que as disposições do decreto do inulto de 5 do cotreité mês, que estabelecem suspensão, cônihtação bu ôxpidção de pôdas, sé entendam do sebtido de que os beneficiários devem ser imedintamente restituidos à liberdade, campridas aponas as condições exprotsamente contidas em tais disposições & não ottras.
+
+Ministério da Justiça, 19 de Outubro dé 21934.-=0 Ministro da Justiça, Manuel Rodrigues Júnior.
+
+— Doce ——
+
+Direcção Geral dos Serviçõé Jurisdicionais de Menores
+
+Portaria rnisº 7:901
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, esclarecor que não é aplicável às oficinas de tipografia dos estabclotimentos dos serviços prisionais e dos serviços jurisdicionais de menores o disposto no decreto-lei n.º 24:437, de 29 de Agosto de 1934, porque não se trata de estabelocimentos industriajs, mas sim de ensino profissional, estando em vigor as disposições legais que autorizam o fornecimento de impressos pelas referidas oficinas aos serviços do Ministério da Justiçã é suas dependências, designadamente os impressos do bilhete de identidade, eujo exclusivo de rodução pertence aos R... C... L... P... A... O... é de Vilã do C....
+
+Ministério da Justiça, 19 de Outubro de 1934. — Ô Ministro da Justiça, Manuel Rodrigues Júnior.

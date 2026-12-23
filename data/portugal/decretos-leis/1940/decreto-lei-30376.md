@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30376-1940-194232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30376-1940-194232
+  content_url: https://files.diariodarepublica.pt/1s/1940/04/08400/04830483.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53a2dd45d745220e0e9215c650085276c77b75082a6c3e83c87050f7a1402e25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:43Z'
+  checked_at: '2026-12-23T19:04:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30376
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08400/04830483.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08400/04830483.pdf)
+
+O artigo 5.º do decreto-lei n.º 24:437, de 29 de Agosto de 1934, estabelece que não é permitido à Imprensa Nacional de Lisboa admitir pessoal, a qualquer título, emquanto se não efectuar a reorganização dos respectivos quadros e serviços; mas desta proibição está excluído o pessoal proveniente das extintas imprensas do Estado. Ássim, parece de equidade que o pessoal da Imprensa da Armada, cuja laboração cessou em 31 de Dezembro de 1939, goze da mesma regalia por aquele decreto concedida ao pessoal das outras imprensas extintas.
+
+Dá-se ainda o caso de nessas extintas imprensas não haver certas profissões indispensáveis ao regular funcio-
+
+4 falta de preenchimento dêsses lugares está causando séria perturbação nos serviços.
+
+Entende o Govêrno que, sem alterar na sua essência o decreto-lei n.º 24:437, pode obviar ao apontado inconveniente, permitindo a admissão do pessoal que supra algumas dessas faltas, mas só a título precário, até à reorganização dos serviços e apenas nos casos em que o Ministro do Interior julgue indispensável fazê-lo.
+
+Importa igualmente dar destino aos bens que pertenciam à extinta Imprensa da Armada, providenciar quanto à conclusão das obras de impressão em curso naquela Imprensa e regular o provimento do cargo de secretário da Imprensa Nacional, cujos serviços requerem especiais conhecimentos.
+
+Tendo em vista o exposto:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal da Imprensa da Armada, cuja laboração cessou em 31 de Dezembro de 1939, poderá ser assalariado na Imprensa Nacional conforme as necessidades dêste estabelecimento, de harmonia com o disposto no decreto-lei n.º 24:437, de 29 de Agosto de 1934. '
+
+Art. 2.º Os maquinismos, ferramentas, utensílios, tipos e demais material existente na Imprensa da Armada passam a constituir propriedade da Imprensa Nacional.
+
+Art. 3.º Às obras tipográficas em curso na extinta Imprensa da Armada poderão ser concluídas na Imprensa Nacional, mediante autorização do Ministro do Interior.
+
+Art. 4.º Sempre que se torne indispensável para boa regularidade dos serviços prover quaisquer vagas existentes nos quadros do pessoal das oficinas da Imprensa Nacional aprovados por lei, e para as quais não haja pessoal habilitado pertencente às extintas imprensas do Estado, pode o Ministro do Interior, sob proposta do administrador da mesma Imprensa, autorizar o assalariamento de quem tenha competência para o exercício do cargo e satisfaça às exigências legais.
+
+Art. 5.º O lugar de secretário da Imprensa Nacional será provido em funcionário da mesma Imprensa, com mais de dez anos de bom e efectivo serviço e com prática do exercício das respectivas funções.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Abril de 1940. — AnTÓNIO Óscar DE FraGoso CarMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

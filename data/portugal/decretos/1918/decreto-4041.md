@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4041-1918-403916
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4041-1918-403916
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06900/03460346.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9674776fdc1be005b78ae8ac3d20e15aafd628d58828746aef3fb34dac1900ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:20Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4041
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06900/03460346.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06900/03460346.pdf)
+
+Tendo-se reconhecido que as promoções por antiguidade não correspondem, por vezes, às necessidades do serviço por os promovidos não terem a competência necessária para O desempenho dos cargos para que são nomeados ; . = .
+
+Sendo conveniente que os funcionários, quando nomeacare, dos pela primeira vez, sejam considerados como provisórios durante algum tempo, a fim de se julgar da sua competência para o desempenho dos cargos para que são nomeados; 6
+
+Sendo necessário aclarar o artigo 54.º do decreto n.º 2:354, de 21 de Abril de 1916, cuja redacção é pouco clara:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, o ou promulgo, para valer como lei, o seguinte: ,
+
+Artigo 1.º São revogados .os artigos 52.º, 54.º, 55.º, 56.º e 59.º do decreto n.º 2:354, de 21 de Abril de 1916.
+
+Art. 2.º Os lugares de primeiros e segundos oficiais o do dactilógraias de 1.º classe do quadro privativo da Secretaria do Ministério do Trabalho serão providos por concurso de provas públicas a que poderão concorrer funcionários de categoria imediatamente inferior do mesmo quadro.
+
+Art. 3.º As dactilógrafas de 2.º classe serão nomeadas precedendo concurso de provas públicas a que poderão concorrer as diplomadas com o curso de empregadas de escritório da Escola Industrial de'M... C... ou com o curso de comércio do Instituto Feminino de Educação e Trabalho. a
+
+§ único. Quando-não se apresentem concorrentes suficientes nas condições deste artigo, abrir-se há concurso por provas públicas, ao qual poderão concorrer quaisquer individuos do sexo feminino, devendo ser preferidas, quando em igualdade de circunstâncias, as dactilógrafas que, com competência e zêlo, estejam prestando ou tenham prestado serviço em qualquer estabelecimento ou serviço dependente do Ministério do Trabalho.
+
+Art. 4.º Os lugares de sub-inspectores de trabalho serão providos, mediante coneurso por provas públicas, ao qual poderão concorrer escriturários de 1.º classe do quadro do pessonl das Inspecções do Trabalho das Circunscrições Industrinis o indivíduos que possuam um curso completo do alguma escola industrial.
+
+Art. 5.º O lugar de inspector de previdência social será provido, medianto-concurso documental, entro individuos diplomados com um curso superior.
+
+Art. 6:º..0s lugares de sub-inspectores de previdência social do 1.º classe serão providos .por concurso de provas públicas; ao qual poderão concorrer sub-inspectores de 2.º classe.' o
+
+Art. 7.º Os lugares de escriturários de 1.º classe do quadro do pessoal das Inspecções de Trabalho das Circunscrições Industriais. serão providos por concurso de provas públicas, a que poderão concorrer escriturários de 2.º classe do mesmo quadro.
+
+Art. 8.º As primbiras nomeações para os lugares dos diferentes quadros, do. Ministério, do Trabalho serão provisórias por um ano, findo o qual se tornarão efectivas, se os nomeados mostrarem: competência, zêlo-e aptidão. profissional para o desempenho do lugar para que hajam sido nomeados. ,
+
+Art. 9.º Nenhum funcionário poderá concorrer a lugares de cafegoria superior sem ter um ano de bons servicos na categoria a tue pertencer.
+
+Art. 10.º Fiea revogada a legislação em contrário. Determina-se portanto.que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Trabalho o faça publicar. Paços do Govêrno da República, 3 de Abril de 1918.— S... Pais— Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — Munuel José Pinto Osório— João Tamagnini de Sousa Barbosa—-José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Hernandes de Oliveira António Maria de Azevedo Machado Santos.

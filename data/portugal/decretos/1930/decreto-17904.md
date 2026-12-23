@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17904-1930-531977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17904-1930-531977
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/02500/02010202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:20:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96318b77cab90b01ad9febb6f69777fc0fe1f6982dfb00863564e11bf07f7bda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:20:59Z'
+  checked_at: '2026-12-23T19:04:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17904
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02500/02010202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02500/02010202.pdf)
+
+Atendendo aos altos o relevantíssimos serviços prestados ao. exército o à Pátria, durante uma longa carreira na metrópolo, no ultramar português e em França, darante a Grande Guerra, pelo marechal M... O... G... C...;
+
+Incumbindo ao Estado o dever de premiar os feitos de “alto valor e afirmar o reconhecimento da Nação à memória dos sous grandes homens;
+
+Considerando quo pelo. decreto n.º 17:768, de 18 de Dezembro de 1929, o Govêrno mandou que ao marechal M... O... G... C... fôssem feitos funorais nacionais;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros do todas as Repartições :
+
+Hei por bom decretar, para valer como lei, o seguinte: ,
+
+Axtigo 1.º E concodida à viúva do marechal M... O... G... C... a pensão mensal vitalicia do 3.000$.
+
+Art. 2.º E inscrita no orçamonto do Ministério da Guerra para o ano cconómico de 1929-1930, onde constituirá a alinea f) do artigo 18.º, capítulo 2.º, a importância de 100.000$, sob a seguinte rubrica «para ocorrer ao pagamento de desposas com o tratamento, funoral, etc., do marechal M... O... G... C...», anulando-so concorrente quantia no mesmo orcamento no n.º 2.º do artigo 88.º do capítulo 6.º «Pes. soal de nomeição vitalícia além dos quadros».
+
+Art. 3.º Fica revogada a legislação em contrário, Detormina-se portanto a todas as autoridades a quem o conhecimento e execução do presento docreto com fôrça de lei pertencer o cumpram q façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de tódas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 30 do Janciro do 1930. — ANTÓNIO ÓsCAR DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Numorado de Aguiar — Luis António de Magalhães Cor-—m—m-—m"——m"——""—"—""""""——"""""—"""—"mÕ—meí""—"—————"—eo ema reia— Fernando Augusto Branco — João Antunes Guimardes — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,
+
+MINISTÉRIO BO COMÉRCIO E COMUNICAÇÕES

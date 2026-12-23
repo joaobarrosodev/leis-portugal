@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6629-1920-347962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6629-1920-347962
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10600/07100710.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:55:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f9979d8081bc74a473cf83a2a1ec54b095cbec645a80414eadf85fe1c0a92e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:55:42Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6629
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10600/07100710.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10600/07100710.pdf)
+
+Considerando que é indispensável proceder à expropriação judicial dos terrenos Becessários para a instalação da Escola Militar de Aviação; .
+
+Considerando que a utilidade pública é justificada pelos n.º 1.º e 9.º do artigo 2.º da lei de 26 de Julho de 1912, bem como pelo disposto na carta de lei de 11 de Setembro de 1890; .
+
+Considerando que no Orçamento para o presente ano económico foi inserita verba para a instalação da Aviação:
+
+Hei por bem decretar, sob proposta do Ministro da Guerra, que seja considerada de utilidade pública para efeitos de expropriação, em harmonia com o disposto na carta de lei de 11 de Setembro de 1890 e nos n.º 1.º é 9.º de artigo 2.º da lei de 26 de Julho de 1912, uma parte dos terrenos da G... M..., na comarca de Sintra, e que consta especialmente das terras chamadas da Barrosa é da C... G..., e de três barracões, cavalariças ou potris, bem como os terrenos ' adjacentes a estes com os seguintes limites: a norte o aqueduto, à. leste confronta com os terrenos actualmente pertencentes a M... M..., M... Á... F... S..., e uma linha que partindo desta confinacão vai encontrar a estrada do Algueirão a uma distâneia de 1.000 metros do cruzamento desta estrada com a estrada Sintra-Mafra; a sul a estrada do Algueirão; a oeste a estrada Sintra-Maíra; a noroeste o caminho que conduz dos potris à estrada Sintra-Mafra, junto ao chafariz, e um muro que separa os potris do resto do casal da G..., todo êste terreno perteicente a D. M... A... P....
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 21 de Maio de 1920. — AnTÓNIO José DE ALMEIDA — Jodo Estêvão Aguas.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/928-1914-488366
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/928-1914-488366
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18000/09120912.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5d187b7c05713f4c03aa12aac3dc4fac18d6f47658a4296f575a0ba79b09c1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:40Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18000/09120912.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18000/09120912.pdf)
+
+Atendendo à: urgente necessidade de adquirir solipedes para o serviço .do exército em boas condições; de preço e qualidade, e não produzindo a remonta no pais: o número indispensável nas circunstâncias actuais ;
+
+“Considerando que a importância dos direitos aduaneiros J... sensivelmente o custo das solipedes adquiridós: no estrangeiro, sobrecarregando a verba decretada, - em 26 de Março do corrente ano, com destino à sua aqui-
+
+SIÇÃO ;
+
+Usando das faculdades que são conferidas «so Poder Executivo pela lei n.º 275 do Congresso da República, de 8 de Agosto do corrente ano: hei por bem; sob proposta dos Ministros das Finanças e da Guerra, decretar que os solípedes importados do estrangeiro, com destino ao serviço do exército, sejam isentos de direitos adua- . neiros.
+
+- Os Ministros de todas as Repartições assim o. tenham entendido e façam executar. Dado.nos Paços. do. Govêrno da República, em 19 de Setembro, e publicado. em. 3 de Outubro de 1914.=- Manuel de Arriaga == Bernardino Machado == Eduardo Augusto de Sousa Monteiro =— António dos Santos Lucas= António Júlio da Costa Pereira de Eça== A... E... N... A. F... A... M... A... L... A... A... L... de L...== José de Matos Sobral Cid.
+
+aim
+
+Por.ter sido publicado edm inexactidões, novamente se publica o seguinte decreto :

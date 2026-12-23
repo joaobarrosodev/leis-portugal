@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16535-1929-358553
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16535-1929-358553
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/04500/05710571.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:15:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ea24178b5bbfad8b0fe44fde6e38d816f5ae9d641339f0a831be5e9fc5e7b97b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:15:55Z'
+  checked_at: '2026-12-23T19:04:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16535
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04500/05710571.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04500/05710571.pdf)
+
+Com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920, sob proposta dos Ministrós da Instrução Pública e da Agricultura, tendo ouvido o Conselho de Ministros:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 192€, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril do 1928:
+
+Hei por bem decretar o seguinte:
+
+E transferida da verba de 247.359$, inscrita no artigo 69.º «Secretaria geral e direcções gerais do Ministério», capítulo 10.º «Pessoal adido», do orçamento do Ministério da Instrução Pública para o corrente ano económico de 1928-1929, a quantia de 7.123$, para refórço da do 2:405.422$50, inscrita no artigo 61.º «Pessoal adido em serviço», capítulo 11.º «Pessoal adido o além - dos quadros», do orçamento do Ministério da Agricultura, do referido ano económico, a fim de ocorrer ao pagamento, até o fim do mesmo ano, dos vencimentos do fiol pesador R... C... R... L... e do fiel de armazém S... B..., transferidos do primeiro para 9 segundo dos aludidos Ministérios, por decretos de 5 de Janeiro de 1929, publicados no Diário do Govêrno n.º 9, 2.º série, de 11 do mêsmo mês. .
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Fevereiro de 1929. — ANTÓNIO ÓsCAR DE Fragoso CaRMONA— José Vicente de Freitas— Mário de Figueiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimardes — Manuel Carlos Quintão Meireles — José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.

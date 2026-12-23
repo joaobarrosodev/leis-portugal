@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27035-1936-322138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27035-1936-322138
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/22700/11291129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:25:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04a98a687e0b36bb9e3107fed2ffeff623ee51e3e06acdb46b7ef1f5cf016bbc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:25:10Z'
+  checked_at: '2026-12-23T19:05:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/22700/11291129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/22700/11291129.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Misericórdia de Vila Viçosa e do Asilo António Reixa Liôbo, e bem assim os respectivos vencimentos anuais, O qual fica constituído da maneira seguinte:
+
+Misericórdia
+
+2 facultativos, a 2.700$ +. .. .. . 5.400$00 1 secretário +. ..cc cc... . 2.880$00 Íí enfermeiro. ......c.c.... 4.680$00 À enfermeira . ... cc... cc... 8.000$00 1 cozinheira . ....cc.l.... 720500 leriada.. cc... 600300 leriado. cc... 2:400$00 llavandeira +... cc. 720500
+
+Asilo António Reixa Lôbo
+
+2 irmãs religiosas, a 1.200$ . .... 2.400$00 lcriada. ..cccc cc... 8200500 N. B.— O secretário da Misericórdia é também o secretário do Asilo António -Reixa Lôbo, tendo como ordenado anual 1.680 pelos serviços da Misericórdia e pelos serviços do Asilo 1.200$.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Setembro de 1936. — Axtónio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.
+
+EDS C...

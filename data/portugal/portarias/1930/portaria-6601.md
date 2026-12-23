@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6601-1930-531257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6601-1930-531257
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/01300/00930094.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a1af446d01e05b78ed70c9599222237896eb1c2e2fadc608ee1c433551a4a0e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:22Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6601
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01300/00930094.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01300/00930094.pdf)
+
+Manda :u Govêrno da República Portuguesa, polo Ministro da Justiça e dos Cultos, nos termos dos artigos: 10:º o 11.º do decreto n.º 11:887,' de 6 de Julho do 1926, que à corporação encarregada de promovor é sustentar o culto católico na fréguesia de Águas Santas, concelho da Maia, distrito do Porto, sejam entregues. em uso é administração, a igreja paroquial e as capelas da Senhora de Guadalupe e do Senhor dos Aflitos, com seus adros, dependências e objectos do culto, o C... com z . . a . as, suas cruzes e a residência paroquial com o seu quintal, bens estes oportunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita, mediante inventário, pelo administrador do concelho e com intervenção das entidades a quem a sua guarda ou administração está actualmente confiada.
+
+A corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas dospesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e
+
+«dos Cultos um duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará .caso-se dê a hipótese do artigo
+
+18.º do decreto-n.º 11:887, ou se deixarem de ser cum-.
+
+pridas as obrigações aqui consiguadas; nos prazos marcados, que começam a decorrer desde a publicação dêste.
+
+diploma.
+
+Paços do' Govêrno da República, 11 de Janeiro de
+
+1930. — O. Ministro da Justiça e dos Cultos, L... M...
+
+L... F....

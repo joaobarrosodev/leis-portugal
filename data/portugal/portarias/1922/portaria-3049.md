@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3049-1922-222827
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3049-1922-222827
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/00900/00330033.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 690b588fd04c400e77c0a451df417484b21c0605f7033c0ce6aac6a6312717ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:15Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3049
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00900/00330033.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00900/00330033.pdf)
+
+Tendo a mesa administrativa da Confraria do Senhor da Agonia, da freguesia e concelho de Vila do Condo, distrito do Porto, pedido autorização para aceitar o legado do duas inscrições de assentamento da Junta do Crédito Público, do valor úominal de 1008 cada uma,
+
+O Aa a e meme que lhe foi deixado pelo falecido padre J... G..., com o encargo a que está sujeito pela respectiva disposição tostamentária ;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da P... P... mala MU o a nistro do Trabalho, conceder à referida corporação a autorização solicitada, nos termos e para os efeitos acima designados. -
+
+Paços do Govêrno da República, 14 de Janeiro de 1922. — O Ministro do Trabalho, Augusto Joaquim Alves dos Santos.

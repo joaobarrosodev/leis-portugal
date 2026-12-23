@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14036-1927-691066
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14036-1927-691066
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16500/15461547.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:40:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 95ca756ed14d501926491aa3bf090358f48a144bd57f85545f49f68694939cdf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:40:17Z'
+  checked_at: '2026-12-23T19:04:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14036
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16500/15461547.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16500/15461547.pdf)
+
+Considerando que a Comissão Exeentiva do Monumento no M... P..., nomeada pelas portarias do Ministério do Interior de 2 de Junho de 1923 e 16 . de Abril de 1924, possui, na Casa da Moeda e Valores Selados, 41:900 colecções, empacotadas, de selos postais da emissão M... P..., do continente, ilhas adjacentes o colónias, e mais 17 colecções na Administração Geral dos Correios o Telégrafos, das 50:000 que destinava ao moneado filatélico, as quais retiron da venda por ter provocado reclamações a imperfeição do corto do alguns dos seus selos;
+
+Considerando que a quantidade dos selos criados pela lei n.º 1:708, de 44 de Dezembro de 1924 foi calculada tondo em vista apurar, com o produto líquido da sua venda, a quantia julgada necessária à execução do Monumento ao Grande M... P...;
+
+Considerando que a Comissão Exccutiva do Monumento ao M... P... representou superiormente no sentido de as colecções imperfeitas serem destruídas e substituídas por selos de 8L5 do eontinente com a ofígie do 1.º M... P...; .
+
+Usando da faculdade quo me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Comércio e Comunicações:
+
+Hei por bem decretar:
+
+Artigo 1.º Deverão ser destruídas pelo fogo 41:917 colece:.es, cada uma com 66 selos postais diferentes, da emissão M... P..., do continente, ilhas adjacentes o colónias, existentes empucotadas na Casa da
+
+Moda o Valores Selados.
+
+Art. 2.º A comissão executiva do monumento ao Marques de Pombal mandará fabricar e remeter à Casa da
+
+Mocda e Valores Selados, sem dispêndio para a Fazenda
+
+Nacional, para circulação no continente, nas condições da lei n.º 1:862, de 19 do Abril do 196, 4.140:783 solos da taxa de 515, com a efígie do primeiro M... P... e as caracteristicas fixadas pela portaria n.º 4:352, de 17 do Feverviro de 1925,
+
+Art. 3.º À contagem « verificação das colecções e a gua cremação realizar-se hão ua Cusa da Moeda e Valores Selados em dias fixados pelo administrador geral deste estabelecimento, perante uma comissão coustituída por duis representantes da Casa da Moeda e Valores Selados, servindo um de secretário, um representante da
+
+Administração Geral dos Correios o Telégrafos, ontro da comissão executiva do monumento ao M... P... e outro da casa fabricanto.
+
+1547, g 1.º Os nomes o moradas dos representantes deverão ser comunicados ao administrador geral da Casa da Moeda e Valores Selados nos primeiros cinco dias seguintes à publicação deste decreto.
+
+§ 2.º O administrador geral da Casa da Moeda o Valores Selados determinará os trabalhos necessários à cremação, que será executada por pessoal seu subordinado. - '
+
+§ 3.º A primeira convocação e a instalação da eomissão que há-de presidir aos trabalhos serão fritas pelo administrador geral da Casa da Moeda e Valores Sela-08.
+
+Art. 4.º Será lavrado auto da contagem, verificação e cremação das colecções, que deverá ser assinado pelos representantes que constitaem a comissão dv que trata o artigo 3.º e ficará arquivado na Casa da Mocda e Valores Selados.
+
+8 único. O administrador geral da Casa da Moeda e Valores Selados fornecerá uma-cópia autêntica do auto a cada uma das outras cutidades representadas na co missão.
+
+O Ministro do Comércio e Comunicações o o das Finanças assim o tenham entendido o façam executar. Paços do Govêrno da República, 28 de Julho de 1927. — AntóxiO Óscar DE FRaguso CARMONA — João José Sinel de Cordes — Júlio César de Curvulho Teixeira.
+
+CC" B... OS C... DID DEDO DDD DO LS DE
+
+MIBISTÉRIO DOS M... E...
+
+Direcção Geral dos Negócios Comerciais

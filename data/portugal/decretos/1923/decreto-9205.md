@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9205-1923-373033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9205-1923-373033
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23300/12731273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d455505e5e92a44a61f874bbcd98c20a4dbce9dea0e78cff061e26b7aea6577
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:36Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9205
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12731273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23300/12731273.pdf)
+
+Em virtude da faculdade concedida ao Governo pelas J... n.º 1:355 e 1:356, de 15 de Setembro de 1922, respeetivamente nos: seus artigos 43.º e 9.º;,.
+
+Atendendo ao disposto nas leis n.ºº 1:452 e 1:456, respectivamente de 20 de Julho.e 6 de Agosto do corrente uno;
+
+T... da faculdade que me confere o n.º. 3.º.do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, de conformidade com os despachos dos Ministros do Interior e das Finanças, exarados no parocor da Comissão Central de estudo e aplicação das leis de melhorias, decretar o seguinte:
+
+Artigo 1.º Os vencimentos melhorados líquidos do pestoal dos governos civis do continente e ilhas adjacentes são os que constam da seguinte tabela:
+
+| Vencimentos Designação Equiparados less Pos 1459
+
+. 6 1:456 Governador civil em distrito de 1.º = - 152agi4 ordem.
+
+Governador eivil em distrito de d2 |" Cc 1.480$95 vrdem. É
+
+Governador civil em distrito de 3.º . pa 1.8988517 ordem.
+
+Secretáriogeral de 1.º classe. .. E - 1.398$57 Secretário geral de 2.º classe . .. - A 1.336$78 Secretário geral de 3.º classe . . Chefe de reparti-, 1.275$00 Chefes de repartição em Lisboa e - 1.031$25
+
+Pôrto.
+
+Sun-chefes de repartição em Lisboa | Primeiro oficial 787350 e Pôrto e primeiro oficial no Fuachal. . ' -Oficiais em distrito de 2º ordeta. . | Segundo oficial | 630500 Oficiais em distrito de 3.º ordem e |. - 550594 segundo oficial no Funchal.
+
+Cartorário, amanvenses de 1.º clas- | Terceiro bficial' 489584 se e amanuenses do Pôrto e Funchal.
+
+Amanuenses de 2.º classe — porteiro | Sub-chefe do pes- 475570 do G... C... L.... soal menor.
+
+Armanuenses de 3.º classe — porteiro - vo 42 do Govêrno Civil do Pôrto. |
+
+Porteiro do Funchal e de outros dis- - vo 847815 tritos de 2.º ordem — contínuos | . |
+
+* do Govêrno Civil de Lisboa. |
+
+Contínuos de tudos os outros distri- - do BABET5 tos € correios.
+
+Art. 2.º Esta melhoria, para os efeitos do respectivo pagamento, deverá ser abonada aos funcionários constantes da mencionada tabela, a partir de 1 de Outubro findo.
+
+Art. 3.º Fica rovogada a legislação em contrário.
+
+O Presidente do Ministério e Ministros do Interior e das Finanças assim o tênham entendido e façam executar. Pagos do Govêrno da República, 3 de Novembro de 1928:— ManueL Teixerea Gomes — António Maria da Silva -— João Teixeira de Queiroz Vaê Quedes.

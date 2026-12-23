@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10774-1944-567233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10774-1944-567233
+  content_url: https://files.diariodarepublica.pt/1s/1944/11/25600/11181118.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b12221bb49fa0a9e23d024453a755133a281199757a4b4f24959bb9de88c343a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:08Z'
+  checked_at: '2026-12-23T19:05:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/25600/11181118.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/25600/11181118.pdf)
+
+Manda o Ctovêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que, ao abrigo das disposições do n.º 2.º do artigo 81.º do decreto com força de lei n.º 5:786, de 10 de Maio de 1919, e nos termos do artigo 4.º do decreto-lei n.º 23:440, de 4 de Janeiro de 1934:
+
+a) Seja criada e posta em circulação uma série de selos de franquia postal, comemorativos do nascimento de F... A... B..., com as dimensões de 3041 milímetros, das taxas, desenhos, côres e quantidades seguintes :
+
+910 — Busto — Castanho — 4.000:000.
+
+- 550 — Estátua — Verde — 10.000:000.
+
+1300 — Estátua — Vermelho — 1.500:000.
+
+1875 — Busto — Azul — 1.500:000.
+
+b) Sejam emitidos e postos em circulação 20:000 blocos de um sêlo de cada taxa, a vender ao público pelo preço unitário de 7850.
+
+Ministério das Obras Públicas e Comunicações, 20 de Novembro de 1944. — Pelo Ministro das Obras Públicas e Comunicações, Roberto de Espregueira Mendes, Sub-Secretário de Estado das Comunicações.
+
+G... O...

@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6965-1920-345705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6965-1920-345705
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/18900/12111211.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:49:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0f9e19b442c01fd13b3bc2327419aa395c353f4bba5773d0c4d7ed3689c2866c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:49:34Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6965
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18900/12111211.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18900/12111211.pdf)
+
+Convindo atenuar quanto possível as dificuldades criadas à agricultura pelo clovudo preço que têm atingido os - adubos agrícolas ;
+
+Usando da autorização concodida ao Ctovêrno pela lei n.º 1:009, de 7 de Agosto de 1920; e R
+
+Sob proposta do Presidonte do Ministério o Ministro da Agricultura e intorino das Finanças:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Ficam isentas de direitos e excluídos, por-"tanto, . da alínea a) do n.º 1.º do § 3.º do artigo 6.º dos preliminares da pauta das alfândegas do continento o “ilhas adjacentes, a que se refere o decreto do 17 de Junho de 1892, us .sacas e sacos, om qualquer estado, destinados ao acondicionamento dos adubos agrícolus importados pelos sindicatos agrícolas ou suas fedorações.
+
+Art. 2.º Fica rovogada a logislação em contrário.
+
+O ' Presidente do Ministério e Ministro da Agricultura e intorino das Finanças, o os Ministros das domais Reartições assim o tenham entendido e façam executar. aços do Govêrno da República, 23 de Setembro do 1920. — AnTÓNIO JOSÉ DE ALMEIDA — A... J... , G...— Felisberto AlueskPedrosa-— Artur Alberto Camacho Lopes Cardoso — Ilelder Armando dos Suntos Ribeiro—Ricardo Pais Gomes — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Ernesto de Lima Duque.
+
+sereçoo cn sanunannnna

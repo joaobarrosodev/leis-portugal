@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1731-1915-410338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1731-1915-410338
+  content_url: https://files.diariodarepublica.pt/1s/1915/07/13500/06200620.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:09:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 443bba6b473b979721d833a87a4e43f66561a350c31524cfb3ebae27558eb7ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:09:35Z'
+  checked_at: '2026-12-23T19:04:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1731
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/13500/06200620.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/13500/06200620.pdf)
+
+Sendo-me presente «- consulta do Supremo Tribunal Administrativo, acêrea do. recurso n.º 13:817, cm que é recorrente o administrador do concelho de Santa Cruz, Tha da Madeira, recorrido o governador civil do distrito do Funchal, .e de que foi relator o vogal efectivo, Dr. Alberto Cardoso de Meneses :
+
+Na petição de fl. 4 expõe o administrador do concelho de Santa Cruz que, em 9 de Janeiro de 1911, por motivo de aumento de serviço é ausência do secretário da administração, nomeara um amanuense interino, convertendo depois a nomeação em definitiva, no uso da autorização concedida por lei de 14 de Setembro do mesmo ano, e comunicando oportunamente a nomeação ao governador civil e à câmara municipal.
+
+Deliberou-esta não incluir em orçamento a respectiva dotação, e mandou o governador civil declarar sem efeito a conversão da nomeação interina em definitiva.
+
+Parecendo-lhe estes actos ofensivos da citada lei de 14 de Seteinbro, pede o administrador do concelho que se mantenha a nomeação feita, e se revoguem a deliberação da câmara e a resolução do governador civil (Código Administrativo de 1878, artigb 189.º e § único).
+
+Tudo visto:
+
+Considerando que o artigo 19.º do!regulamento do Supremo Tribunal Administrativo, de 25 de, Novembro de 1886, manda rejeitar, em seguida à distribuição, os recursos manifestamentoilegais ;
+
+Considerando que manifestamente ilegal é o recurso em suas duas partes: quanto à deliberação municipal, por não competir 20 Supremo Tribunal Administrativo conhecer directamente da sua matéria, que primeiro há-do sor apreciada na auditoria administrativa, onde o recorrente pode pedir a revogação, nos termos dos artigos 107.º, § único, o 207.º, n.º 7.º, do citado código de 1878: « quanto à resolução do governador civil, porque nenhuma, disposição legal inclui nas atribuições do adininistrador de concelho a de recorrer contenciosamente dos actos do seu superior hierárquico, antes o artigo 374." do Código subordinando as autoridades inferiores às superiores, € obrigando-as a cumprir as: decisões e ordens legais, salvo uv direito de respoitosa representação às mesmas autoridades, implicitamente lhe veda o recurso contencioso, sem prejuízo da acção do Ministério Público e dos cidadios interessados, quando para tle haja fundamento :
+
+Hei por bem, sob proposta do Ministro do Interior, o nos termos dos artigos 19.º, § 1.º, do regulamento de 25 de Novembro de 1886, e 355." do Código Administrativo de 1896, conformar-me com a referida consulta, em que foi ouvido o Ministério Público, e decretar a rejeição do recurso.
+
+O Ministro do Interior assim o faça imprimir, publicar o correr. Dado nos Paços do Govêrno da República, c publicado em 14 de Julho de 1915. — Joaquim Teófilo Braga — .José Augusto Ferreira da Silva. É

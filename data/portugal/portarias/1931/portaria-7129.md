@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7129-1931-524994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7129-1931-524994
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/13800/11651165.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:08:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5d811c97d9f9201757fde06d2570d73eda6f79ad6a0ad4e9eff1b0bff1bca25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:08:44Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13800/11651165.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13800/11651165.pdf)
+
+Tendo sido fixado em quatro, pelo mapa anexo ao Éstatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928) o àúmero de ofícios do juízo de direito da comarca de Viana do Castelo e tendo, de harmonia com o disposto no artigo 4.º das disposições transitórias do referido Estatuto, ficado suprimido um dos cinco ofícios do mesmo . juízo pelo falecimento do escrivão do quarto ofício, J... C... A... M...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º do Estatuto. Judiciário, que o ofício de juizo de direito da comarca de Viana do Castelo que fica desde já extinto seja o quarto, devendo o respectivo cartório ser distribuído pelos quatro ofícios que ficam sub- sistindo; que o antigo quinto ofício passe a denominar-se quarto; e que, emquanto existirem cihico oficiais de diligências, seja o respectivo serviço por eles distribuído igualmente, conforme determinação do juiz de direito.
+
+Paços do Govêrno da República, 17 de Junho de 1931. — O Ministro da Justiça e dos Cultos, José de Almeida Eusébio.

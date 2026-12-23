@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-bb-1919-274602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-bb-1919-274602
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a1fc29277984aa3f68745a6e074c3ec6d561b5433f184036ce8197df3b390e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:34Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-BB
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346VV1346VV.pdf)
+
+Considerando que a organização do Batalhão de Marinha Expedicionário a Moçambique, em 1918, depois da revolução de 5 de Dezembro de 1917, obedeceu a fins políticos, procurando afastar do continente elementos contrários é sendo de justiça atender a que algumas praças que faltaram à saída do navio onde o batalhão embarconu para seguir mostraram, pelo procedimento que depois tiveram, não pretender eximir-se a fazer parte do mesmo batalhão ; o
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: “o.
+
+Artigo único. São amnistiados os crimes previstos nos artigos 128.º e 153.º do Código de Justiça da Armada, cometidos por praças da armada, que, pertencendo ao Batalhão de Marinha Expedicionário a Moçambique e tendo faltado à saída do navio que devia transportá-los, expontâneamente se apresentaram e seguiram à encorporar-se no aludido Batalhão Expedicionário.
+
+Determina-se portanto que todas as antoridades, a quem 'o conhecimento e a execução do presente decietó com fôrça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Pagos do CGovêrno da República, 10 de Maio de 1919. — J... po C... É... C... S... A... — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do Patrocinio Martins — J... ' L... S... — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães. .

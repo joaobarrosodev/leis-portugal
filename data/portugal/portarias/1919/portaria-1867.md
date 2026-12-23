@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1867-1919-366859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1867-1919-366859
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/12700/17131713.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2eae875261c39a609956b111cbd81eb0c19377f54f9a61ee5eb109790c32370e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:28Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1867
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/12700/17131713.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/12700/17131713.pdf)
+
+Atendendo à urgente necessidade de proceder à construção de edifícios para a instalação dos Tastitutos Clinicos e outros estabelecimentos necessários ao ensino médico, sôbre o qual o Govêrno já providenciou no decreto n.º 5:T87-JJJJ: manda o Govêrno da Repú- blica Portuguesa pelo Ministro da Instrução Pública:
+
+1.º Que a direcção e administração dos trabalhos necessários para a execução do plano de edifícios a construir fique a cargo de uma comissão composta dos professores da faculdade de Medicina da Universidade de L..., F... S... B... G..., A... P... C... C..., e do primeiro assistente da mesma Faculdade, A... J... P... F....
+
+2.º Que à disposição desta comissão sejam postas as quantias destinadas à construção dos reforidos edifícios, à medida que se tornarem necessárias para pagamento das diferentes despesas de administração e construção das obras.
+
+3.º Que a referida comissão fique autorizada a adquirir por compra directa no mercado, quando preciso, o material necessário para a execução dos trabalhos, e bem assim a praticar todos os actos necessários para a melhor e mais rápida execução dos serviços a seu cargo.
+
+A esta comissão é conferida autonomia administrativa, devendo apresentar perante o Conselho Superior de Finanças a conta geral da sua gerência respeitante a cada ano económico em que decorrerem as suas funções. A referida conta deverá ser enviada até 30 de Setembro de cada ano; um duplicado desta conta será remetido na mesma ocasião à 10.º Repartição da Direcção Geral da Contabilidade Pública.
+
+Paços do Govêrno da República, 28 de Junho de 1919. — O Ministro da Instrução Pública, Leonardo José SESC CIDIDODIDODIDOD SOS ess

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11505-1926-208606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11505-1926-208606
+  content_url: https://files.diariodarepublica.pt/1s/1926/03/05300/02400240.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 132cb475c29a4e8f43e0ded3f431383dd2f1860e28dd52b468b7607cf9c271eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:17Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11505
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/05300/02400240.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/05300/02400240.pdf)
+
+Havendo actualmente oficiais nos diversos corpos da armada que, juntamente com os oficiais reformados exercendo funções no activo, são suficientes para o desempenho dos diversos serviços da armada: hei por bem, sob proposta do Ministro da Marinha, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar que se não façam novas nomeações de oficiais reformados para o exercício de funções do serviçojactivo da armada.
+
+Fica revogada a legislação em contrário.
+
+R O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Março de 1926. — BERNARDINO MAcHADO — F... A...
+
+P... S....
+
+I... N... DR L...
+
+. Comando Geral da Armada
+
+Intendência-do Pessoal * | | Rectificação
+
+No decreto n.º 11:485, de 8 do corrente, publicado a p. 197 do Diário do Govêrno n.º 48, 1.º sério, de 8 do corrente, onde no artigo 1.º se encontra exarado «ao . abrigo dos artigos 201.º e 203.º do regulamento de saúdo naval», deverá substituir-se o «203» por «205».
+
+Intendência do Pessoal, 11 de Março de 1926. — O Intendento do Pessoal, A... C... R..., capitão de mar e guerra.

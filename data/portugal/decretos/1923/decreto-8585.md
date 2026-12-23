@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8585-1923-326876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8585-1923-326876
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/01200/00830083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5987d8af3ea75b8c6d0a75fd1a56316cda0fa6719032c2788be9793fe7a5a386
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:52Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8585
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01200/00830083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01200/00830083.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 5.º do artigo 25.º da 3.º das cartas de lei de 9 de Setembro de 1908: . ,
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+«4 transferida da verba-de 198.436$, inscrita no capítulo 15.º, artigo 62.º, do orçamento do Ministério das Finanças, aprovado para o ano económico de 1922-1923, a quantia de 8008 para refôrço da verba de 372830, inscrita no artigo 64.º do citado capítulo do aludido orcamento, sob a rubrica «Serviço marítimo — Pessoal em. disponibilidade», a fim de ocorrer ao pagamento dos vencimentos do maquinista da fiscalização maritima das alfindegas R... S..., que, por decreto de 10 de Novembro de 1922, foi colocado na situação de disponibilidade. o
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam esecntar. Paços do Govêrno da República, 18 de Janeiro de 1923. — António José DE ALMEIDA — Antônio Maria da Silva — António Abranches Ferrão -— Vitorino Macimo de Carvalho Guimarães — Fernando Augusto Freiria— Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa. — ce

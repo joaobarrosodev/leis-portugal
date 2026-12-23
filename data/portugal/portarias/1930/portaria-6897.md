@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6897-1930-659101
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6897-1930-659101
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/19100/17031703.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8fb32c7b2858dbc312c0f6bd5ed1d313fda2c4d3175192cc1e99fd12ad15bee3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:38Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6897
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19100/17031703.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/19100/17031703.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefônicos, semafóricos e da fiscaliza-“ção das indústrias eléctricas, em vigor, seja criado e aberto à exploração o pósto telefônico público de Vila. Verde dos Francos, do distrito de Lisboa, e que às suas conversações sejam aplicadas as seguintes taxas:
+
+Para Alenquer, Cadaval, Dois Portos, Ma- | tacães, Merceana, Ramalhal, Ribaldeira,
+
+Runa e Tôrres Vedras. . .. ..... 1800 Para A... dos Vinhos, Carregado, P... N... S... M... A.... . .. 2800 . Para as outras estações do distrito de Lisboa 3500 Para Bombarral .. e. 1500 Para Obidos. «cc cc cc... 2800 Para Alcobaça, Alfeizerio; Amoreira (Óbidos), Atouguia da Baleia, Caldas da Rainha, Peniche, S. Martinho do Porto e Serra de ElRei . ca 8800 Para qualquer outra estação do distrito de
+
+— Leiria. era ca 4320
+
+Para Alcanhões, Almeirim, Cartaxo, Fonte
+
+Boa, Pernes, Santarém, Vale de F... V... S.... . +... .... 8500
+
+Para qualquer outra localidade do distrito de
+
+Santarém 52,0) Para qualquer estação do distrito de Setúbal 4820 Para Cabrela, Montemor-o-Novo e Vendas
+
+Novas. Ver 4820 Para qualquer outra estação do distrito de .
+
+Evora. Ceccrcce- 554O Para qualquer estação dos distritos do Coimbrae Portalegre . ....cc. cc. 5840 Para Albergaria-a-Velha, Oliveira de Azeméis e S. João da Madeira. Dc 6360 Para qualquer outra localidade do distrito de
+
+Aveiro ..cccccc cc 5540 Para Castelo Branco e Fundão . 5540 Para Covilhã e Teixoso Cc 6860 Para Mortágua, Santa Comba Dão, Santa
+
+Comba Dãio-Gare e Tondela . ... D... P... V..., 8. P... S... T... de
+
+8. Pedro do Sul . .. cc... 0... 6860 Para qualquer localidade dos distritos de
+
+Braga, Pôrto e para Vila Real . .... 6860 Para qualquer localidade do distrito de Viana 7880 Paços do Govêrno da República, 14 de Agosto de 1930. — O Ministro do Comércio e Comunicações, João Antunes Guimarães.
+
+(Para o engenheiro administrador geral dos corroios e telégrafos).

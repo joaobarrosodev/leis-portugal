@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26055-1935-537782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26055-1935-537782
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26500/16821683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:29:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eebd513085a9873b447e08423923abb036931895018f560b9f737ea97499d1f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,90 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:29:53Z'
+  checked_at: '2026-12-23T19:05:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26055
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26500/16821683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26500/16821683.pdf)
+
+Com fandamento no disposto no & 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, é no artigo 37.º do decreto n.º 18:381, do 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte : :
+
+Artigo único. É transferida dentro do capítulo 5.º «Direcção “Geral dos Serviços Florestais o Aqiuícolas» do orçamento do Ministério da Agricultura aprovado para o corrente ano económico de 1934-1985 a quantia de
+
+56.776$20, conforme o mapa junto, que faz parte integrante do presente decreto e baixa assinado pelos Ministros das Finanças e da Agricultura.
+
+e baixa assinado pelos Ministros das Finanças e da Ágricultara 2 E
+
+= 5) .
+
+= E Designação da despesa importâncias
+
+5. Direcção Geral dos Serviços
+
+Fiorestais e Aqiiícolas
+
+Despesas com o material:
+
+95.º | Construções e obras novas:
+
+2) Estradas e caminhos ..... 51.500$00
+
+Diversós encargos :
+
+102.º | Encargos das instalações :
+
+1) Foros +. ...ccccc.. 2763820
+
+Estação Aqiicola do Rio A... D... com o material :
+
+108.º | Aquisições de utilização permanente :
+
+1) De móveis:
+
+e) Outros móveis ..... 5.000$00
+
+56.776$20
+
+Esto decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Novembro de 1935. — Axróxio Oscar DE FRrAgoso (CARMONA — António de Oliveira Salazar — Rafael da Silva Neves -D....
+
+Mapa à que se referé"o decreto n.º 26:055, desta data, e que dêle faz parte integrante g 8 Importâncias =) a Designação da despesa que se É á transferem 5.º Direcção Geral dos Serviços
+
+Florestais e Aqiiícolas
+
+Despesas com o material: ”
+
+95.º | Construções e obras novas :
+
+3) Pontes. .....c..... 47.500$00 4) Outras construções ...... 4.000$00
+
+Diversos encargos :
+
+103.º | Encargos adwinistrativos :
+
+1) Outros encargos :
+
+a) Para satisfazer ao Tribunal de Contas por exame de contas de anos findos 276520 Estação Aqiicola do Rio A... D... com o material :
+
+107.º | Construções e obras novas :
+
+1) Edifícios. . «cc cc... 5.000$00
+
+56.776$20 Ministério da Agricultara, 15 de Novembro de 1935. — Os Ministros das Finanças e da Agricultura, António de Oliveira Salazar — Rafael da Silva Neves Duque.

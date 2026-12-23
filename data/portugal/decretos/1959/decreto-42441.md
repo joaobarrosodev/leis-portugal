@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42441-1959-432273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42441-1959-432273
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/18000/09390940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 027a36da0c2d6469a8b46be58736857b77c00f45b1bf6cc6aac24fbfddd93ad6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:47Z'
+  checked_at: '2026-12-23T19:05:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42441
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18000/09390940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18000/09390940.pdf)
+
+Tendo em vista assegurar o regular funcionamento . dos liceus de Angola, dotando-os com q suficiente pessoal docente, de secretaria e menor, de modo a ocorrer às necessidades derivadas da afluência escolar;
+
+Atendendo ao que expôs o governador-geral;
+
+Atendendo a que as providências se destinam a ter efeito no próximo ano lectivo, pelo que se verifica a urgência prevista na alínea a) do n.º Iv da base x da Lei Orgânica do Ultramar;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º São aumentados os seguintes lugares nos quadros comum e complementar de professores do ensino liceal do ultramar com destino aos liceus de Angola seguidamente designados: .
+
+a) Para o Liceu Salvador Correia:
+
+Um professor do 4.º grupo, um do 5.º, um do 7.º e um do 9.º;
+
+b) Para o Liceu D. Guiomar de Lencastre:
+
+- Uma professora do 2.º grupo, uma do 6.º, uma do
+
+7.º, uma do 8.º, uma de Educação Física, uma de Canto Coral e uma de Religião e Moral; c) Para o Liceu Diogo Cão:
+
+Um professor do 2.º grupo;
+
+d) Para o Liceu de Benguela:
+
+Uma professora do 3.º grupo, uma do 6.º e uma de Canto Coral.
+
+Art. 2.º É criado um lugar de aspirante com destino à secretaria do Liceu Diogo Cão e extinto o lugar de amanuense existente no quadro de secretaria do mesmo Liceu. . .
+
+Art. 3.º São criados nos quadros de pessoal menor | dos liceus adiante designados os seguintes lugares:
+
+a) Para o Liceu D. Guiomar de Lencastre:
+
+1 de contínua de 1.º classe;
+
+1 de contínua de 2.º classe; -
+
+- 3 de serventes de 1.º classe.
+
+b) Para o Liceu Diogo Cão:
+
+2 de serventes de 1.º classe.
+
+Art. 4.º Passam ao quadro de contratados os actuais contínuos assalariados da Direcção dos Serviços de Instrução de Angola e dos, Liceus Salvador Correia, D. G... L... D... C....
+
+Art. 5.º É autorizado o governador-geral de Angola a abrir, observadas as disposições legais, o crédito especial necessário para suprir os encargos resultantes do presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Agosto de 1959. — Américo Deus Ronricues THomaz — Antómio de Oliveira Salazar — Vasco Lopes Alves. .
+
+Para ser publicado no Boletim Oficial de Angola. — Vasco Lopes Alves.

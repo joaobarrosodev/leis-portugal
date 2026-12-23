@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8940-1923-319162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8940-1923-319162
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/13200/06910692.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b77ebee3ff40285817da7521466737682a8606a4407e0e37d8799b632f0d0b22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:09Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8940
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13200/06910692.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13200/06910692.pdf)
+
+Para cumprimento do disposto no artigo 9.º da lei n.º 1:424, de 15 de Maio -de 1923, e reconhecendo que as necessidades de trocos justificam que a cunhagem da nova moeda à emitir seja no quantitativo máximo fixado na alínca «) do referido artigo 9.º: hei por bem, sob proposta do Ministro das Finanças, e usando da autorização concedida ao Govêrno pela mesma lei n.º 1:424, decretar o seguinte:
+
+Artigo 1.º A Casa da Moeda e Valores Selados procederá à cunhagem de moedas subsidiárias de uma liga de bronze de alumínio dos valores legais de 550 e 16, tendo por características, quanto às dimensões, pesos, o liga, tolerâncias nos posos e: Do titulo, as fixadas no, quadro seguinto:.
+
+a,
+
+Liga
+
+Designa. | Diâmetros | Pesos Tolerância em wi- em “ DOF pero» ção das movdoS jpnotros gramas ) Maximo por I... M... por 100 por 100
+
+50 centavos 22,8 4 - Cobre 90 91,5
+
+Alumínio 8,5 9
+
+1 escudo 268 | 8 [Metais estra-l Até l nhos e iam rem
+
+Art. 2.º A cunhagem e emissão -das moedas bronze de alumínio, exclusivamente- reservadas -pora o . Esta
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

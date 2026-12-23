@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36222-1947-414820
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36222-1947-414820
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/08200/02820282.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:12:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce5794e0690aa7910610e60646e4d7b86432ab59dc4fed404a8c8c75069658ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:12:23Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36222
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08200/02820282.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08200/02820282.pdf)
+
+Sendo necessário assegurar a eficiente exploração e conservação das centrais telefónicas automáticas já adquiridas para as cidades de Luanda, L... M... B..., e dotar, para esse efeito, os serviços dos correios, telégrafos e telefones das colónias de Angola é Moçambique com pessoal técnico especializado nesse ramo de serviço;
+
+Havendo a maior urgência na admissão desse pessoal, por forma a que ele possa efectuar um estágio no estrangeiro, em fábricas da especialidade, antes de concluída a instalação das estações;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu $& 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aumentado com oito mecânicos, sendo cinco de 1.º classe e três de 2.º, o quadro privativo do pessoal técnico, grupo vi, dos serviços dos correios, telégrafos e telefones da colónia de Moçambique.
+
+Art. 2.º Para provimento dos lugares a que se refere o artigo anterior, e ainda para o de quatro lugares de mecânicos de 1.º classe do quadro privativo do pessoal técnico, grupo vi, dos serviços dos correios, telégrafos e telefones da colónia de Angola actualmente vagos, será imediatamente aberto no Ministério das Colónias concurso de provas práticas e escritas pelo prazo de trinta dias, devendo os candidatos obedecer às condições exigidas nos artigos 221.º a 223.º do decreto n.º 34:076, de 2 de Novembro de 1944.
+
+8 único. Para os lugares de mecânicos de 1.º classe serão nomeados os nove candidatos que no concurso obtiverem melhor classificação.
+
+Art. 3.º Todo o pessoal admitido ao abrigo deste deereto será nomeado pelo Ministro das Colónias e poderá ser autorizado, logo a seguir à sua nomeação, a fazer no estrangeiro um estágio de aperfeiçoamento por período não superior a seis meses. ,
+
+§ único. Igual estágio poderá ser feito por dois condutores de máquinas e electricidade de cada um dos quadros técnicos dos serviços dos correios, telégrafos e telefones das colónias de Angola e Moçambique.
+
+Art. 4.º Os governadores gerais de Angola e Moçambique proporão a abertura dos créditos necessários à execução do presente decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» das colónias de Angola e Moçambique.
+
+Pagos do Coverno da República, 11 de Abril de 1947. — António Oscar DE FRAGgoso CARMONA — Á... O... Salazar — Teófilo Duarte.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10678-1925-437790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10678-1925-437790
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/07500/03810381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3178a65a8af2eded7531b71aadda4246d0b49041e0f293eee3f2e3210da4c9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,70 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:08Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10678
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07500/03810381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07500/03810381.pdf)
+
+Considerando que muito convém ao ensino a ligação das duas Escolas, a Industrial e a Comercial, da Figueira da Foz, o que, além das vantagens pedagógicas, traz economia para o Estado;
+
+Considerando que essa medida foi já tomada pelo decreto n.º 10:341, de 24 de Novembro de 1924, que se encoutra suspenso pelo decreto n.º 10:361, de 4 de Dezembro do mesmo ano;
+
+Considerando que o citado decreto n.º 10:341 não estabelecia o quadro do pessoal docente da nova Escola, o que é indispensável fazer;
+
+De acôrdo com o parecer do Conselho Superior do Ensino Comercial e Industrial e tendo em vista o disposto nos artigos 162.º e 234.º do decreto com força de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me confere o n.º 4.º do artigo 47.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º São convertidas num só estabelecimento de ensino, que se denominará Escola Industrial e Comercial de B... M..., a Escola Comercial da Figueira da Foz e a Escola Industrial de Bernardino Machado, da mesma cidade.
+
+Art. 2.º O quadro do pessoal docente da Escola Iadustrial e Comercial de B... M... será o seguinte:
+
+* 1 Director.
+
+1 Professor de desenho geral e ornamental.
+
+1 Professor de desenho de construção e desenho mecânico.
+
+1 Professor de língua pátria.
+
+1 Professor de língua francesa.
+
+1 Professor de lingua inglesa.
+
+1 Professor de escrituração e contabilidade comercial.
+
+1 Professor de elementos de teoria do comércio, direito comercial e economia política, geografia comercial, vias de comunicação e transportes. 1 Professor de aritmética comercial e de aritmética e geometria.
+
+1 Professor de princípios do fisica e noções do tecnologia e mercadorias.
+
+1 Mestre de caligrafia, dactilografia e estenografia. 1 Mestre de carpintaria o marcenaria.
+
+1 Mestre de serralharia.
+
+1 Mestre de trabalhos femininos.
+
+Art. 3.º Transita para o quadro da Escola Indusdustrial e Comercial de Bernardino Machado, passando a fazer parto do seu quadro, o pessoal administrativo e menor das extintas escolas Industrial de Bernardino Machado e da Comercial.
+
+Art. 4.º (transitório). O pessoal docente das extintas Escolas Industrial de Bernardino Machado e Comercial que exceder o quadro fixado no artigo 2.º passa à situação de adido.
+
+Art. 5.º Ficam revogadas as disposições em contrário. '
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 6 de Abril de 1925, — Maxver Terxipa Go-Mes — Frederico António ferreira de S....
+
+EKDIO CAPACETES

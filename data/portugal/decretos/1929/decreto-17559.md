@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17559-1929-290417
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17559-1929-290417
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/25400/22872287.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0248ed54fccf5d5edb473d1ff16c89db3813aa045b7a77f42a843cc59b9adae0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:33Z'
+  checked_at: '2026-12-23T19:04:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17559
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22872287.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22872287.pdf)
+
+Tendo as associações de classe dos industriais de fiação e tecelagem do Pôrto ponderado a necessidade de se organizarem cursos especializados para a habilitação dos seus operários, e tendo em vista as disposições dos artigos 71º, 72.º e 126.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Considerando que a Escola, I... F... G...-. maries, do Póôrto, possui os necessários maquinismos àquele fim destinados;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É criado na Escola Industrial de Faria Guimarães, do Pórto, nos termos do disposto no artigo 162.º do decreto com fôrça de lei n,º 5:029, de 1 de Dezembro de 1918, um curso de fiação e tecelagem.
+
+Art. 2.º O pessoal docente dêsse curso será constituído por:
+
+À professor;
+
+1 mestre.
+
+Art. 3.º Os vencimentos do pessoal docente do referido curso serão abonados, no corrente ano económico, pela verba destinada aos professores e mestres provisórios. . -
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Novembro de 1929. — ANTÓNIO ÓsCAR DE Fragoso Carmona — Eduardo da Costa Ferreira,

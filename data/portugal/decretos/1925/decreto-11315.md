@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11315-1925-203387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11315-1925-203387
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26000/17991800.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e1f45e4eed9f85ce855ca4dffcc0cfed661ab24ec120c2663385d19bba7e0bdd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:05Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11315
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26000/17991800.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26000/17991800.pdf)
+
+Considerando que haverá melhor aproveitamento no ensino do 1.º e 2.º ano dos cursos especiais da Escola de Belas Artes de Lisboa se a matéria da 13." 6 14, cadeira, História da Arte, actualmente distribuída por quatro anos, fôr reiinida no 3.º e 4.º, visto que nos dois primeiros. anos os alunos se encontram sobrecarregados com a matéria de outras cadeiras mais necessárias ao ensino técnico ;
+
+Considerando que essa alteração na distribrição da referida matéria não implica a menor alteração nos respectivos programas ;
+
+Considerando ainda que, ministrado o ensino da História da Arteno 3.º e 4.º ano, os alunos já têm um maior desenvolvimento técnico, sendo-lhos portanto mais acessível e mais eficaz o ensino daquela matéria;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portaguesa:
+
+Hei por bem decretar, sob proposta do Ministro da Tostrução Pública, qne a matéria das 13.º e 14.º cadei. ra, História da Arte, da Escola de Belas Artes de Lisboa, seja reiinida no 3.º e 4.º ano dos cursos especiais, pela forma seguinte:
+
+Gursos especiais
+
+Terceiro ano
+
+História da A... A... M...,
+
+Quarto ano
+
+História da Arte Moderna e História da Arte em
+
+Portugal.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Dezembro de 1925. — ManvEL TEIXEIRA GOMES — João José da Conceição Camoesas.

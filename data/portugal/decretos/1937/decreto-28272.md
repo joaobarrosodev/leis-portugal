@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28272-1937-435864
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28272-1937-435864
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/29000/14621462.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:35:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8ddfd3e2c06ba45456ffde1266ef92aaf61fc2ed14f7fbb09511812b0c8efae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:35:54Z'
+  checked_at: '2026-12-23T19:05:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29000/14621462.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29000/14621462.pdf)
+
+Considerando que foi requerido por J... M... M... a aprovação do plano de lavra subterrânea da louseira denominada Rahila, situada na freguesia de Valongo (S. Mamede), concelho de Valongo, distrito do Porto;
+
+Considerando que tem aplicação o disposto no artigo 24.º do decreto-lei n.º 13:649, de 21 de Junho de 1927;
+
+Vista a informação da Circunscrição Mineira do Norte; Visto o parecer do Conselho Superior de Minas e Serviços Geológicos (Secção de Minas);
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Que seja aprovado o plano de lavra subterrânea da louseira denominada Rabila, situada na freguesia de Valongo (S. Mamede), concelho de Valongo, distrito do Porto, com as seguintes condições:
+
+1.º As pedreiras não poderio ter largura superior a 12 metros;
+
+2.º Os lanços de escadas de serviço nos poços das pedreiras serão de ferro, sendo as escadas solidamente fixadas às paredes dos poços nas suas extremidades, “bem como nos patamares;
+
+3.º Desde que a pedreira ultrapasse 25 metros de altura, será aberta no hasteal até esta profundidade uma caixa de secção igual à dos patamares das escadas, onde ficará instalada e resguardada a escada de serviço.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Dezembro de 1987. — Ax'rôxio Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — Pedro Teotóniv Pereira.
+
+T... DADO O D... DT TED DT T... CO

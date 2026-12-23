@@ -29,6 +29,10 @@ legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11723-1926-153739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11723-1926-153739
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/12400/05720573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b343e766b14f452da92884698a119e7c0e55d433f10ff12134ecc312aeb6a851
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:17Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11723
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12400/05720573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12400/05720573.pdf)
+
+Considerando que desde 1923 vem a Faculdade de Direito da Universidade de Coimbra insistindo pela reintegração do Dr. A... J... T... A... no seu antigo lugar de professor catedrático, a que corresponde a actual designação de professor ordinário ;
+
+Considerando que o decreto de 18 de Outubro de 1911, que o demitiu por abandono de lugar, assentou sôbre um êrro de facto, como pelo Govêrno já foi reconhecido no decreto de 16 de Julho de 1919, que anulou o decreto que, na mesma data e com igual fundamento, demitiu também de professor catedrático da referida Faculdade o Dr. J... M... J... T..., reintegran-, do-o em todas as regalias e com direito a perceber os vencimentos devidos pelo tempo em que injustamente esteve afastado do seu lugar ;
+
+Considerando que são absolutamente idênticas as condições e circunstâncias em que se deu a demissão do Dr. A... J... T... A..., pois foi afastado do serviço nos mesmos termos em que o foi o Dr. J... M... J... T..., o, como êle, demitido, sem ser prôviamente notificado para regressar ao exercício do cargo;
+
+Considerando que, durante todo o tempo em que viveu no Brasil, como informa o nosso embaixador, os intorôsses portugueses enconjraram néle sempre um defensor desinteressado, que sobrepunha os sentimentos patrióticos a convicções políticas, sendo a sua conduta constantemente inspirada num espírito de tolerância e conciliação ;
+
+Considerando que importantes vultos da política republicana, seus antigos discípulos, tôm solicitado a reintegração dêste professor:
+
+Em nome da Nação, o Govêrno da República decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É anulado o decreto de 18 de Outubro de 1911, que demitiu o Dr. A... J... T... A... do lugar de professor catedrático da Faculdade de Direito da Universidade de Coimbra, ficando desde já reintegrado, para todos os efeitos legais, em um dos lugaes de professor ordinário do quadro da mesma Faculade. )
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 12 de Junho de 1926. — José Mendes Cabeçadas Júnior — Manuel Rodrigues Júnior — Manuel de Oliveira Gomes da Costa — Jaime Afreixo — António Óscar Fragoso Carmona Joaquim Mendes dos Remédios — Felisberto Alves.
+
+edrosa.

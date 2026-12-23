@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13977-1927-691464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13977-1927-691464
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/15600/14211421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:41:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 743913330014bc7ae4f93eeab0eb702967cecdef90bf98f561009c5325756414
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:41:03Z'
+  checked_at: '2026-12-23T19:04:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13977
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15600/14211421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15600/14211421.pdf)
+
+Tendo em vista 0 disposto nos decretos n.º 7:314, de
+
+15 de Fevereiro de 1921, e n.º 8:291, de 27 de Julho de 1922, e no artigo 4.º do decreto n.º 12:678, de 17 de,
+
+Novembro de 1926;
+
+Usando da faculdade que me confere o n.º 3.º do arto 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926: .
+
+Hei por bem, sob proposta do Ministro da Instrução
+
+Pública, decretar que seja aprovado o modêlo do diploma universitário de engenheiro geógrafo pelas Faculdades de Sciências das três Universidades da República, que faz parte integrante dêste decreto e vai assinado pelo
+
+Ministro da Instrução Pública.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Pagos do Govyêrno da República,
+
+18 de Julho de 1927. — António Óscar DE FRAGOSO
+
+Carmona — José Alfredo Mendes .de M....
+
+Imprensa NacronaL DE LISBOA
+
+1421: Modêlo do diploma de engenheiro geógrafo
+
+Lagar do sêlo da Universidade
+
+..., reitor da Universidade de ..., faço saber que ...; filho de -.., natural de ..., concelho de ...; distrito de ...; tendo concluído em ... de ..., na Faculdade de Sciências desta Unive rsidade, o curso de engenheiro geógrafo, obteve as classificações seguintes :
+
+a) Na licenciatura em sciências matemáticas (média) ... valores ; .
+
+5) Nas disciplinas da especialidade :
+
+1) Astronomia e geodesia ... valores.
+
+2) Mecânica celeste e complementos de geodesia ... valores. 3) Curso geral de mineralogia e geologia ... valores.
+
+4) Geografia física ... valores
+
+5) Topografia ... valores.
+
+6) Curso de aperfeiçoamento de astronomia ... valores.
+
+Pelo que lhe conferimos o direito de usar 0 título académico de engenheiro geógrafo (U. L.) 4, pela Faculdade de Sciências da Universidade de ..., e lhe mandamos passar o presente diploma, que vai selado com o sêlo desta Universidade. .
+
+Universidade de ...,em ... de... de...
+
+O Director da Faculdade de Sciências,
+
+O Reitor,
+
+* (U. L.) — Universidade de Lisboa.
+
+(U. €.) — Universidade de Coimbra.
+
+1 (U. P.)— Universidade do Pôrto.

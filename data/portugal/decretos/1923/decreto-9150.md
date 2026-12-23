@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9150-1923-379688
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9150-1923-379688
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20500/10911091.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a0e80dba98bc9852169e45f53b54c6ab9d825f18150eaaf72bc06f56c7674f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:22Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9150
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20500/10911091.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20500/10911091.pdf)
+
+Determinando o artigo 8.º do decreto n.º 9:080, de
+
+16 de Agosto último, que a verificação da tapacidade de laboração das fábricas de moagem que pretendem ser consideradas coii direito ao rateio do trigo nacional manifestado e do exótico a importar seja efectuado por uma comissão inspectora; é
+
+Convindo regular as condições de serviço desempenhado por essa comissão ;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa: hei por bem, sob proposta do Ministro da Agricultura, decretar o seguinte:
+
+Artigo 1.º Os fabricantes de farinha que pretendam, para efeitos do artigo 3.º e § 2.º do artigo 4.º do deereto n.º 9:060, de 16 de Agosto último, que as suas fábricas sejam consideradas com direito ao rateio do trigo nacional manifestado e do exótico a importar, deverão requerer nesse sentido à Direcção Geral do Comércio Agrícola desde 15 de Janeiro até 31 de Maio de cada ano.
+
+gym 2 mes sam ema rat
+
+IXPRENSA NACIONAL DE L...
+
+Art. 2.º Nenhuma fábrica será inscrita Som despacho do Ministro da Agricultura é prévia inspecgão, ia qiial serio observádus os preceitos Estabulecidos las instrd: ções mandadas adoptar pelá portaria n.º 3:343, de 12 do Outubro de 1922.
+
+§ 1.º A inspecção será efectuada pela comissão inspectora a que se refere o artigo 3.º do citado decreto n.º 9:060, devendo os fabricantes pagar pelo serviço por ela desempenhado a importância de 1.000$ por cada fábrica a inscrever, com a qual entrarão nas tesourarias dos armazéns gerais agrícolas respectivos, na ocasião de requerer a inscrição. -
+
+8 2.º Perdem o direito à inscrição as fábricas que, quando visitadas pela referida comissão inspectora, não se encontrem em condições de plena laboração.
+
+Art. 3.º Da importância indicada no & 1.º do artigo anterior reverterão 75 por cento a favor do fundo do fomento agrícola e 25 por cento para 0s vogais da comissão inspectora. . .
+
+O Ministro da Agricultura assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Setembro de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — J0aquim António de Melo Castro Ribeiro.
+
+PURA PAI ISA P... rr tao am.

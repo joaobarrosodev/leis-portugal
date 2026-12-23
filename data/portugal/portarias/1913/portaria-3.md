@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1913-586584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1913-586584
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/15200/24372437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:57:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eae7a8b3605a00290a3c774f4150b841ef1cee593692cf49bff46d15e5822dff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:57:54Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15200/24372437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15200/24372437.pdf)
+
+" Tendo chegado ao conhecimento do Govêrno da República: Portuguesa que q cidadão A... C... C... cedeu gratuitamente, pelo espaço de “cinco anos, casa para aula é hábitação da professora, para instalatão da escola recentemente criada na freguesia de Chosendo, concelho de Sernancelhe, e bem assim qué os cidadãos L... B... C... A... N... ofereceram, pará a mesma escola, todo o mobiliário e material escolar: manda o mesmo Govêrno, pelo Ministro do Interior, que seja dado público testemunho de louvor aos referidos cidadãos A... C... C..., L... B... C... A... N..., pelo acto de benemerência quê praticaram a favor da instrução popular. '
+
+"Dada nos Paços do Gorvêrno da República, em-2 de Julho de 1913.==0 Ministro do Interior, Rodrigo José Rodrigues. . -

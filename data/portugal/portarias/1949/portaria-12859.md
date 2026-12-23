@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12859-1949-260646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12859-1949-260646
+  content_url: https://files.diariodarepublica.pt/1s/1949/06/13100/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c390a7dd8b574e2c5bff1af224f61e921a84f0cb3c786e81d9c52240727d265
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,104 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:32Z'
+  checked_at: '2026-12-23T19:05:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12859
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/13100/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/13100/04310432.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, que 0 aviso de 1.º classe B... D... passe à situação de armamento normal, de harmonia com o artigo 3.º do Decreto n.º 23: 276, de 30 de
+
+Oficiais
+
+Capitão-de-mar-e-guerra . . .....
+
+“Capitão-de-fragata ou capitão-tenente .
+
+Primeiros ou segundos-tenentes (q) .
+
+Primeiros ou segundos-tenentes engenheiros maquinistas ou maquinistas navais
+
+Primeiro ou segundo-tenente médico. ..
+
+Primeiro ou segundo-tenente de administração naval, . Lc. cce...
+
+Sargentos e praças do Corpo de Marinheiros da Armada
+
+|. brigada
+
+Primeiros ou segundos-sargentos artilhei-
+
+TOS... rr rca
+
+Cabos artilheiros Cc. . .
+
+Primeiros ou segundos- marinheiros arti- VOO tw lheiros ... PP
+
+Primeiros- grumetes artilheiros Cc.
+
+Primeiros, segundos-marinheiros ou primeiros-grumetes artilheiros apontadores
+
+Primeiro, segundo-marinheiro ou primeiro- | [cl L...
+
+-grumete artilheiro estereotelemetrista . 29
+
+2.º brigada
+
+Primeiros ou segundos-sargentos condutores de máquinas cercar va.
+
+Primeiro ou segundo- sargento artífice torpedeiro . cri cer. ..
+
+Primeiro ou segundo-sargento torpedeiro
+
+Primeiro ou segundo-sargento radiotelegrafista . ...clccccc cc.
+
+Primeiro ou segundo- sargento artífico carpinteiro ..ccccrcr
+
+Cabos fogueiros .... a
+
+Primeiros ou segundos- marinheiros foguei-. Im ma dota MAS VA
+
+TOS. cc cce J...,
+
+Primeiros-grumetes fogueiros . . +...
+
+Cabo torpedeiro crer aa a
+
+Primeiros ou segundos-marinheiros torpedeiros. . .. cc.
+
+Primeiros- grumetes torpedeiros o.
+
+Cabo ou primeiro-marinheiro radiotelegrasta ccrclcccc carr. .
+
+3.º brigada
+
+Primeiro ou segundo-sargento de manobra
+
+Primeiro ou segundo-sargento enfermeiro
+
+- Cabos de manobra Cla aa
+
+Primeiros ou segundos-marinheiros de manobra (b) Crer rn a a ra
+
+Primeiros-grumetes de manobra ou segundos-grumetes. . . ... ...
+
+Primeiro-despenseiro . ........ 1 Segundo-despenseiro .....cc... 1 Primeiro-cozinheiro ... . ....... 1 Segaundos-cozinheiros . ........ 2 Primeiros-criados. . +... +... 2 Segundo-criado. .
+
+(a) Um dos oficiais deve possuir o curso de aperfeiçoamento de electricidade, torpedos e minas e o outro o de radiotelegrafia e comunicações.
+
+(5) Duas das praças devem ser sinaleiros.
+
+Ministério da Marinha, 18 de Junho de 1949. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

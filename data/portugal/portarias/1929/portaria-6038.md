@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6038-1929-354934
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6038-1929-354934
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/07000/07100710.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:25:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fea61d78f3d1dd2b081f87c06f60c754e248fcf2831bce2b3a4ea08d9bae070
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:25:25Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6038
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07000/07100710.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07000/07100710.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi. nistro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de J... de 1926, que à corporação enearregada do culto católico na freguesia de Anta, concelho de Espinho, distrito de Aveiro, seja entregue, em uso e administração, o quintal da antiga residência paroquial, que parte de norte com a citada residência e com a escola do sexo fominino, sul com A... P... G... P..., nascente com V... S... D... e do poente com o caminho público. prédio êste oportunamente arrolado por efeito da lei de 20 de Abril de 1911, euja entrega será feita, mediante inven: tário, pelas entidades a quem está actualmente confiada a sua guarda ou administração, com intervenção do administrador do coneclho.
+
+-" A corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê a hipótese do ar-"tigo 13.º do deereto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação dôste diploma.
+
+Paços do Govêrno da República, 25 de Março de 1929 — O Ministro da Justiça e dos Cultos, Mário de Figueiredo. .

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27500-1937-422610
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27500-1937-422610
+  content_url: https://files.diariodarepublica.pt/1s/1937/01/02500/00790079.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 490f68910a612a0b0022069e582d717a0169ede2e2df997c522705fd9bee0d6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:41Z'
+  checked_at: '2026-12-23T19:05:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27500
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/02500/00790079.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/02500/00790079.pdf)
+
+Atendendo a que pelo decreto n.º 26:868, de 8 de Agosto de 1936, foi cedido definitivamente à Camara Municipal de Vila Franca de Xira o terreno ocupado na freguesia do Alhandra, do mesmo concelho, pela antiga capela de S. Francisco, hoje em ruínas, mediante a indemnização de 5008, ficando a cessionária obrigada a construir em tal terreno um lavadouro e a alargar uma avenida, revertendo o terreno cedido ao Estado se a cessionária lhe não desse a aplicação fixada ou não o fizesse no prazo de um ano, contado da publicação do decreto aludido;
+
+Tendo a Câmara Municipal de Vila Franca de Xira solicitado a prorrogacão do prazo por mais um ano para efectuar a construção das obras referidas, o em vista do parecer favorável da Comissão Jurisdicional dos Bens Cultuais;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta o eu promulgo o seguinte:
+
+Artigo único. É prorrogado por mais um ano, à contar de 8 de Agosto de 1937, o prazo a que se refere o decreto n.º 26:868, de 8 do Agosto de 1936, para a Camara Municipal de Vila Franca de Xira construir um lavadouro e alargar uma avenida no terreno que lhe foi cedido pelo referido decreto.
+
+Publique-se e campra-se como nêle se contém.
+
+Ministério da Justiça, 30 de Janeiro do 1957. — An-T... Ó... DE F... C... — A... O... Salazar — Manuel Rodrigues Jânior.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5255-1919-205447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5255-1919-205447
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05400/04180418.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d0b4ccf6f58a5f3e889a56ec499cb1f3070f0bc580a88b51941d951bb360e5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:17Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05400/04180418.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05400/04180418.pdf)
+
+“T... por bem decretar, sob proposta do Ministro da Guerra, nos termos do-n.º 1:º do artigo 2.º da lei de 26 de Julho de 1912, que sejam consideradas de utilidade pública. e urgente as-.expropriações das seguintes propriedades, para ampliação do quartel do 8.º grupo de companhias da administração militar. na Póvoa de Var-
+
+Uma .parcela de terrono com a superficie de 1:708 metros quadrados, contigua ao quartel do referido grupo, pertencente a. M... A... C.... |.
+
+Uma dita com 1:348 metros quadrados, tambêm contigua ao mesiho' quartel e pertencente a F... B... S... M.... .
+
+Os Ministros da Guerra, da Justiça e Finanças o facam publicar. Paços do Governo da República, 8 de Março -de 1919.— João. po Cinto E CasTRO SILVA ÂN-TUNES — Francisco Manuel Couceiro dm. Costa —-A.... de P... G... — António Maria de Freitas Saares Geral da Contabilidade Pública, um crédito especial da quantia de 3.000$, destinado a reforçar a verba consignada à aquisição de impressos no artigo 34.º do capítulo 2.º do orçamento do segundo dos mencionados Ministérios para o corrente ano económico de 1918-1919, devendo ser anulada igual quantia no artigo 10.º do. mesmo orçamento, de conformidade com o artigo 4.º dalei de 29 de Abril de 1913..
+
+O Conselho Superior da Administração Financeira do Estado visou a minuta dêste decreto em 19 de Fevereiro último. .
+
+Determina-se portanto a todas as autoridades; a quem o conhecimento e a execução do presente decreto perten-. cer, o cumpram e façam cumprir e guardar tum inteiramente como nele se contêm. , o
+
+Os Ministros das Finanças e do Comércio o façam publicar. Paços do Govêrno da República; 11 de-Março de 1919. — João Do Canto E CAsTRO SILVA ' A... — José Relvas — F...” Manuel Couceiro da Costa— -António de Paiva Gomes— António Maria de Freitas Soares — Júlio do Patrocínio Martins — Jósé Carlos da Maia— Domingos Leite Pereira — Augusto Dias da Sitva-— Jorge de Vasconcelos Nunes. - .

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35551-1946-339594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35551-1946-339594
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06300/01830183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:41:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ee2f769a2322443afd35019ec4ce585c784ac488100d46997e0556be6b81d3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:41:19Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35551
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06300/01830183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06300/01830183.pdf)
+
+Atendendo ao que requereu a Companhia das Roças P... M..., sociedade anónima de responsabilidade limitada, com sede em S. Tomé;
+
+Ouvido o governador da colónia de 8. Tomé e Príncipa ;
+
+“Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º, por motivo de urgência ;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. 1º autorizada a Companhia das Roças P... M..., nos termos e para os efeitos do 8 2.º do artigo 162.º do Código. Comercial, a conservar no seu domínio e posse, por mais de dez anos, os bens imobiliários que possui na colônia de S. Tomé e Príncipe, destinados à realização dos fins para que se constituiu.
+
+Publique-se e campra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de 8. Tomé e Principe.
+
+Paços do Governo da República, 25 de Março de 1946. — AntóNIO OsCAR DE FRAgoso CARMONA — António de Oliveira Salazar — Marcello José das Neves Alves Caetano.

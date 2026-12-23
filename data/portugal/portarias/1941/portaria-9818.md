@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9818-1941-329596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9818-1941-329596
+  content_url: https://files.diariodarepublica.pt/1s/1941/06/13800/05370538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6be8e11c43c2555fa121025ba718610de51a2e388c145214c0add44d85081bac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:39Z'
+  checked_at: '2026-12-23T19:05:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/13800/05370538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/13800/05370538.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que o navio hidrográfico C... A..., ao serviço da Missão Hidrográfica de Angola, tenha a seguinte lotação:
+
+Oficiais
+
+Comandante, chefe de missão — capitão de fragata ou capitão-tenente, de preferência engenheiro hidrógrafo. .....c..... 1 Chefes de brigada — capitãis-tenentes ou primeiros tenentes, de preferência engenheiros hidrógrafos . ...cccccccccc. 2 Imediato — primeiro tenento +... .....“1 Primeiros ou segundos tenentes. ...... 2 Segundo tenente engenheiro maquinista ... 1 q
+
+Sargentos e praças do corpo de marinheiros da armada
+
+1.º brigada
+
+Primeiro ou segundo sargento artilheiro . .. 1 1
+
+2.º brigada
+
+Primeiros sargentos condutores de máquinas 2 Cabos fogueiros .....cccccccc. 2 Marinheiros fogueiros . . . ........8 Cabo torpedeiro .....cccccsc.. 1 588 o
+
+Marinheiro torpedeiro. . . ........ 1 Cabo telegrafista . .....cccccc.. a Marinheiros telegrafistas. . ........ 2
+
+| 3.º brigada
+
+Primeiro ou segundo sargento de manobra . . 1 Cabo de manobra ,.....cc.cccc.ov a Marinheiros de manobra (a) . ....... 8 Primeiro ou segundo sargento enfermeiro .. 1 Primeiro despenseiro ........... 1

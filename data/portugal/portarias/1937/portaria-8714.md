@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8714-1937-426134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8714-1937-426134
+  content_url: https://files.diariodarepublica.pt/1s/1937/05/11400/04920492.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f9778631e55544e0a44beea0d311b736780270261e5fdddb2a552e87856fafc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:00Z'
+  checked_at: '2026-12-23T19:05:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/11400/04920492.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/11400/04920492.pdf)
+
+Atendendo a que a portaria n.º 8:708, de 6 de Maio de 1937, especifica indeferentemente os portos de Dover ou Downs para os navios que têm de embarcar oficiais observadores antes de prosseguir a sua rota para Espanba;
+
+* Atendendo porém a que o administrador local se estabeleceu definitivamente em Dover e que desde então foi resolvido pelo International Board for Non-Intervention in Spain fazer-se apenas neste pôrto o embarque de oficiais observadores ;
+
+Atendendo ao disposto no decreto-lei n.º 24 6147, de 9 de Abril de 1937:
+
+Manda o Govêrno da República Portoguesa, pelo Ministro da Marinha, que os navios portugueses procedentes do norte da Europa que, em rota para Espanha, tenham de atravessar o U... M... entrem em Dover, para aí embarcar os oficiais observadores designados pelo administrador local do Acôrdo de não-intervenção.
+
+Ministério da Marinha, 18 de Maio de 1937. -— O Ministro da Marinha, Manuel Ortins de Bettencourt.
+
+C... SS S... CSS SSD “MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS
+
+Direcção Geral dos Negócios Políticos e Econômicos
+
+De ordem superior se faz público que, segundo informa a Legação de Portugal em Paris, o Govêrno Britânico resolveu que a Convenção internacional relativa à circulação de automóveis, assinada naquela cidade em 24 de Abril de 1926, seja aplicada à Ilha Maurícia.
+
+A referida Convenção, de harmonia com o artigo 14.º, ontrará em vigor na Ilha Maurícia em 10 de Abril de
+
+Direcção Geral dos Negócios Políticos e Económicos, 13 de Maio de 1937. — Pelo Director Geral, Pedro Tovar de Lemos. '
+
+ADD me CEDIDAS

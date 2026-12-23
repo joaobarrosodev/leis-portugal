@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2850-1921-509449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2850-1921-509449
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15400/09950996.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 11ab862507323f8f471c61696df0c07add5d68582640732bd805f4180ab9cc82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:26Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15400/09950996.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15400/09950996.pdf)
+
+Tendo a Junta de Freguesia do Ameal, concelho de. Coimbra, sido subsidiada em 1917 com a quantia de 1.500$, para a construção de um edificio escolar no lugar . de V... Pouca, da mesma freguesia, como consta do: Diário do Govêrno n.º 132, 1.º série, de 11 de Agosto “do mesmo ano, e devendo êste subsídio exdncar a favor hr te re aerea e o E O e e e o e ra rt do Estado, nos termos do decreto n.º 6:653, de 1 de Junho de 1920, por aquela construção não ter sido iniciada; mas visto tratar-se de um edifício escolar a construir com o auxílio de um legado: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Páblica, que o subsídio de 1.500$ acima referido seja excoptuado das disposições do citado decreto n.º 6:653, e que a sua concessão seja mantida à Junta de Freguesia do Ameal, concelho de Coimbra.
+
+Paços do Govêrno da República, ,29 de Julho de 1921. —O Ministro da Instrução Pública, António Ginestal Machado.
+
+— idea — ——

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42036-1958-340454
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42036-1958-340454
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27500/14311432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ebc8f6e3d3db5991b144c647e4bee5107d5698e3ee6f9c16b3c54270dc49004
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:32Z'
+  checked_at: '2026-12-23T19:05:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42036
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27500/14311432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27500/14311432.pdf)
+
+Considerando que foi adjudicada ao empreiteiro J... M... E... a empreitada designada por «Construção dos armazéns 1 a 8 no Depósito Geral de Material de Engenharia — 3.º Secção — Automóvel»;
+
+Considerando que para a execução de tal obra está fixado um prazo que abrange parte dos anos económicos de 1958 e 1959;
+
+Tendo em vista o disposto no artigo-22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção da Arma de Engenharia do Ministério do Exército a celebrar contrato com o empreiteiro J... M... E... para a execução da empreitada designada por «Construção dos armazéns 1 a 8 no Depósito Geral de Material de Engenharia — 3.º Secção — Automóvel», pela importância de 1:421.000$, acrescidos de 71.050$ para despesas de expediente e administração.
+
+Art., 2.º Seja qual for o valor dos trabalhos a realizar, não poderá o conselho administrativo da Direcção da Arma de Engenharia do Ministério do Exército despender com pagamentos relativos aos trabalhos executados, por virtude deste contrato, e a despesas de expediente e administração mais do que as importâncias abaixo indicadas:
+
+Em 1958. 630.000$00 Em 1959 . 862.050$00 ou o que se apurar como saldo no ano de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Dezembro de 1958. — Américo Deus RonriguEs THomaz — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes.

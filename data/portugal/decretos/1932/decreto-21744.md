@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21744-1932-598939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21744-1932-598939
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/24300/20422043.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:54:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f83dc67854b1dc6feb88bb1c1f0f1717a3c702fb6fe752f253bb5d6a2251348
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:54:35Z'
+  checked_at: '2026-12-23T19:05:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21744
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24300/20422043.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24300/20422043.pdf)
+
+Tornando-se necessário promover a inscrição e refórço de dotações do Liceu de Rodrigues de Freitas, do Pôrto, no orçamento do Ministério da Instrução Pública para o ano econômico de 1932-1933, a fim de ocorrer às despesas de mudança e instalação no edifício que foi construído para aquele estabelecimento de ensino;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º São autorizadas no orçamento do Ministério da Instrução Pública para o ano económico de 1932-1933, em relação ao Liceu de Rodrigues de Freitas, do Porto, os reforços seguintes:
+
+Ao artigo 608.º — Despesas de conservação v aproveitamento do material:
+
+1) De imóveis:
+
+b) Prédios urbanos:
+
+Para obras de instalação no novo cdi.
+
+fício cc rasa 15.000$00 Ao artigo 611.º — Despesas de comunicações :
+
+3) Transportes:
+
+Para pagamento das despesas com o transporto de mobiliário e matorial didáctico 11.700$00
+
+Art. 2.º É autorizada no mesmo orcamonto cm relação ao mesmo Liccu à inscrição da dotação seguinto: Artigo 612.º-A — Abonos para pagamento de serviços não cspocificados:
+
+Para pagemento do trabalhos de desmontagem de estantes c ontros serviços .. cc. cc... 1.620$00 Art. 3.º É anulada no orçamonto roforido, no artigo 013.º «lôncargos das instalações», n.º 1) «Rendas do casa», à importância do 28.320$, parto da dotação quo se dostinava ao custeamento dôsto oncarro do Licou de R... F..., do ....
+
+Art. 4.º Fica rovogada a legislação em contrário. Dotermina-se portunto a todas as autoridades a quem o conhecimento é oxecução do presonte decreto com Íôrça de lei pertencer o cumpram o façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar co correr. Dado nos Paços do Govôrno da República, em 17 do Outubro de 1932. — AntónIO SCAR DE F... CARMONA — António de Oliveira Salazar — A..., Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Antbul de Mesquita Guimardis — César de Sousa Mendes do «Imural e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastido Garcia Ramires.

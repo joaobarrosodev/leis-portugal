@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2510-1916-270579
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2510-1916-270579
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/14100/07030704.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5b670b54ab1766933fc08f1bfc2ad1910fbaa688d152b3ba20bdf5b379c065b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:29Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2510
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14100/07030704.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14100/07030704.pdf)
+
+Tendo a Câmara Municipal do concelho de Felgueiras, por deliberação tomada em 19 de Julho de 1915, celebrado contrato, mediante concurso público, com B... F... M..., casado, proprietário, morador na ..., do mesmo 704 -
+
+Tm mm teta tre em e concelho, para a adjudicação da distribuição da energia eléctrica destinada a iluminação pública e particular é outros usos, no concelho de Felgueiras, com a declaração de utilidade pública, e tendo sido transferido o mesmo contrato pelo referido B... F... M..., para a Emprêsa de Eléctricidade Felgueirense, Limitada;
+
+Verificando-se que o contrato aludido foi organizado de harmonia com o preceituado no decreto de Í de Fevereiro de 1918 (caderno de: encargos-tipo);
+
+Atendendo a que, por intermédio da Administração
+
+Geral dos Correios e Telégrafos, se realizou o inquérito administrativo, prescrito no artigo 149.º da lei de 24 de
+
+Maio Jo 1911, tendo-se procedido, na sua organização, marcha e conclusão, nos termos dos artigos 20.º a 26.º do regulamento das concessões de licenças para o estabelecimento e exploração de instalações eléctricas, aprovado por decreto de 80 de Novembro de 1912;
+
+AAA AAA AAA ARA
+
+Atendendo ainda, a que pelo mesmo inquérito se reconheceu que os povos do concelho de Felgueiras são muit favorecidos com tão importante melhoramento:
+
+Hei por bem, sob proposta do Ministro do Trabalho e Previdência Social, ouvido o Concelho de Ministros, nos termos da alínea c) do artigo 26.º do regulamento das concessões, já citado, e nos dos artigos 149.º e 157.º da lei de 24 do Maio de 1911, já indicada, declarar de utilidade pública a instalação eléctrica para iluminação públiea e particular e ontros nsos, no concelho de Felgueiras, a estabelecer pela Emprêsa de Electricidade Felgueirense, Limitada, sob as cláusulas gerais impostas pelas leis e regulamentos em vigor.
+
+O Ministro do Trabalho e Previdência Social assim o faça imprimir, publicar e correr. Paços do CGovêrno da República, 14 de Julho de 1916:-— BeRrxaRDINO MAcravo — António Maria da Silva.

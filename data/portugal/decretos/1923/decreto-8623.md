@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8623-1923-326294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8623-1923-326294
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/02600/01300130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3188bf58c3616b12e33ac0a4c6a6368ad5b9eecee2551f81fef72681c57f1660
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:23Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8623
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02600/01300130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02600/01300130.pdf)
+
+Tendo sido mandada restituir, por decisão judicial transitada em julgado, ao padre D... J... S..., posteriormente substituído em causa pelo padre J... M... G..., a Q... de Montariol, sita na freguesia de S. Vitor, da cidade de Braga, que havia sido arrolada como pertencente à Congregação ou Ordem dos Franciscanos; é
+
+Tornando-se necessário ao Estado, para a instalação de Serviços de Protecção a Menores dependentes do M...-“tério da Justiça, proceder à expropriação imediata da referida Quinta de Montariol, ao abrigo e nos termos dos n.º 2.º 6 7.º do artigo 2.º da lei de 26 de Julho de 1912:
+
+Hei por bem, no uso das atribuições que me confere o n.º 3.º do artigo 47.º da Constituição Política da Repáblica Portuguesa, e sob proposta do Ministro da Justiça e dos Cultos, declarar de utilidade pública e urgente a expropriação da Quinta de Montariol, sita na freguesia de S. Vítor, da cidade de Braga, composta de diversos prédios urbanos, oficinas de lavoura, capela, cocheiras, quintas o diversas terras de lavradio, formando tado um prédio descrito na respectiva Conservatória do Registo Predial, sob os n.ºº 12:444 a fl. 140 v do livro B-40, 12:446 a fl. 141 v do livro B-40, e 20:408 a 8. 144% "do livro B-60, e que havia sido arrolada como pertencente à Congregação ou Ordem dos Franciscanos, a fim de nela se instalar uma dependência dos Serviços de Protecção a Menores dependentes do Ministério da Justiça.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça exeentar. Paços do Govêrno da República, 7 de Fevereiro de 1923. — AnTÓNIO JOSÉ DE ALMEIDA — António Abranches Ferrão.

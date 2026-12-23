@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33629-1944-299780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33629-1944-299780
+  content_url: https://files.diariodarepublica.pt/1s/1944/05/09300/04130414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:09:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76599099a2bbdfc92881b307546b7be46b96ce75ebef8096d6b9ca3910977f61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:09:03Z'
+  checked_at: '2026-12-23T19:05:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33629
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/05/09300/04130414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/05/09300/04130414.pdf)
+
+Com fundamento no disposto no artigo 3.º do decreto-“lei n.º 24:914, de 10 de Janeiro de 1935, mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo único. Em conta da verba de 200.000$ descrita no artigo 305.º, capítulo 18.º, do orçamento em vigor do Ministério da Economia, e destinada a «Despesas de anos económicos findos», fica a 11.º Repartição da Direcção Geral da Contabilidade Pública autorizada a mandar satisfazer as seguintes importâncias :.
+
+Ao tesoureiro da Direcção Geral dos Serviços
+
+Florestais e Agúícolas, para pagamento de abono de família aos assalariados que naquela
+
+Direcção Geral prestam serviço e que não roceberam aquele abono no mês de Dezembro do ano económico de 1943... lc... 6.563$00 Aos guardas florestais da Direcção Geral dos
+
+Serviços Florestais e Aqilícolas que no mês de Dezembro do ano findo não receberam abono de família:
+
+C... D.... +... .... 40800
+
+J... A... C... R... ....c.c... 30,300 70800 Aos servidores da Direcção Geral dos Serviços
+
+Pecuários abaixo indicados, que no mês de Dezembro do ano findo não receberam abono de família:
+
+F... J... G... . . 80300
+
+J... M... P.... . +... 80800
+
+J... N... +... .. 40800
+
+J... C... ....... 90400
+
+M... D... S.... . 40800
+
+M... M... M... P... 60800
+
+M... R... A... 8... E... J... . RE 60300
+
+F... B... M... 30300
+
+560300
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

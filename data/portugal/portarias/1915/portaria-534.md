@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/534-1915-420628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/534-1915-420628
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/25200/13371337.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a154c5795dbdbe5bbfdec53a7437f77bc64dc8baceba8380b12cdb73a0deb125
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:49Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 534
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25200/13371337.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25200/13371337.pdf)
+
+Atendendo ao que representou a Mesa Administrativa do Hospital e Miscricórdia de: Silves, com. assentimento da sua assemblea geral;
+
+Vistas as informações oficiais:
+
+Manda o,Govêrno da República Portuguesa que a reforida corporação séja autorizada a vender duas moradas de casas térreas, situadas nas ruas do Moinho da
+
+Porta e Amoreira, daquela cidade, e uma fazenda, com-
+
+NANA NADA a NS A a a Na A a a a NE NA a a a a NA
+
+DO GOVERNO no niéro A PAN, UUS A... RT UL GVU A alia, ALITCH-Semestre ce. so cido de &01 de sêlo por ada um, devendo vir . 5 : , : : : : 3550 acompanhados das respectivas importâncias. As l- n RR 2850 || publicações literárias de que se recebam 2 exera-:. a... 4 . Pa alamnne anmmalim.ca cndniiarm nada posta de terras de semeadura e arvoredo, situada em, Santo Estêvão, bens estes que lho foram legados por P... D... N..., sob a condição, porêm, de que a alúdida'-venda seja feita medianté o processo fixado nas leis especiais de desamortização, devendo aplicar parte do seu produto na reparação e modificação de que carecem as enfermarias do dito hospital, e o restante ser convertido em titulos da dívida pública fundada.
+
+Dada nos Paços do Govêrno da República e publicada” em 10 de Dezembro de 1915.— O Ministro do Interior, Artur K. de Almeida Ribeiro.

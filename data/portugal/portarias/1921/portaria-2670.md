@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2670-1921-360535
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2670-1921-360535
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/05200/03210321.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86ff5e9e4a3304d1e1b69e3d49aff8467407988b31b256eb1627703b9ffe7dfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:04Z'
+  checked_at: '2026-12-23T19:04:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2670
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05200/03210321.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05200/03210321.pdf)
+
+Sendo necessário proceder-se à construção do edifício escolar da freguesia de Santa Luzia, concelho de Ourique, para a qual foi legada a quantia de 3.000$ pelo falecido benemérito J... P... F..., de ..., e tendo sido autorizada, por despacho ministerial de 2 de Fevereiro de 1920, a concessão de um subsídio para reforçar aquela quantia legada: manda o Govêrno da República Portugnesa, pelo Ministro da Instrução Pública, que da verba proveniente da execução do decreto n.º 6:653, de 1 de Junho de 1920, seja concedido à Junta da Freguesia de Santa Luzia q subsídio de 3.000$, de acôrdo com o Gecreto n.º 6:700,. de 23 de Junho de 1920.
+
+Paços do Govêrno da República, 1 de Março de 1921. — O Ministro da Instrução Pública, Augusto Pereira Nobre.

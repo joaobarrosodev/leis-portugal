@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25465-1935-576099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25465-1935-576099
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/12800/08310831.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:14:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 03a94523180ef8cabcec350be4096905c57e3cfa023a5fd3886dae7f1b53ea30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:14:01Z'
+  checked_at: '2026-12-23T19:05:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25465
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12800/08310831.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12800/08310831.pdf)
+
+Com fundamento nas disposições do § 4.º do artigo 13.º do decreto-lei n.º 24:124, de 30 de Junho de 1984;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e en promulgo, para valer como lei, o seguinte:
+
+Artigo único. Podem ser aplicadas na sua totalidade as verbas do orçamento do Ministério da Agricultura para o ano económico de 1934-1935 abaixo designadas:
+
+. CAPÍTULO 5.º
+
+Direcção Geral dos Serviços Florestais e Aquicolas
+
+Despesus com o pessoal :
+
+Artigo 94.º — Outras despesas com o pessoal:
+
+1) Ajudas de custo. +. . cc... cc. 180.360$00 2) Despesas de deslocação +... ....... 91.140$00
+
+Despesas com o material :
+
+Artigo 97.º — Despesas de conservação e aproveitamento do material: .
+
+2) De semoventes :
+
+5) Viaturas com motor. . . .... 0. 120.000$00 Publique-se e cumpra-se como nêle se contém.
+
+Pagos do Govêrno da República, 5 de Junho de 1935. — Axrónio Oscar DE Fragoso CARMONA — A... O... Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Anibal de Mesquita Guimaráis — Armindo Rodrigues Monteiro — D... P... — J... S...-"vestre F... B... — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

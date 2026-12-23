@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10025-1924-548058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10025-1924-548058
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/18800/11161116.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:39:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7545ab41e144fe45d16ecbf3e062ffde4ced71f1ae0119fe91fa2b0f3f114c88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:39:55Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10025
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18800/11161116.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/18800/11161116.pdf)
+
+Considerando que Mirandela é um centro de produção agrícola dos mais importantes do país e que a 8le convém ligar e desenvolver as indústrias correlativas, o que justifica amplamente a colocação nessa localidade de uma escola de artes e ofícios em que essas indústrias estejam representadas ; :
+
+Tendo em consideração o disposto no artigo 162.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918, e no artigo 2.º do decreto n.º 7:868, de 5 de Dezembro de 1921;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Politica da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º É criada em Mirandela uma escola de artes e ofícios, que se denominará Escola de Artes e O... J... P....
+
+Art. 2.º Na Escola de Artes e O... J... P... professar-se hão os cursos de:
+
+a) Carpintaria rural;
+
+b) Serralharia agrícola;
+
+c) Tecelagem.
+
+“Art. 3.º-O pessoal da Escola de Artes o O... J... P... será constituído por:
+
+Um professor de desenho geral e especializado ; Dois mestres ;
+
+Uma mestra;
+
+Um servente jornaleiro.
+
+Art. 4.º (transitório). Emquanto não forem orçamentadas as verbas destinadas à Escola de Artes e O... J... P... serão as respectivas despesas custeadas pelo fundo de melhoramentos do ensino industrial e comercial, estabelecido pelo decreto n.º 7:868, de 6 de Dezembro de 1922, devendo ser contratado o seu pessoal.
+
+Art. 5.º Ficam revogadas as disposições em contrá-Tio. º
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do CGtovêrno da República, 21 de Agosto de 1924. — MAnvEL TEIXEIRA Gomes — Henrique Sátiro Lopes Pires Monteiro.
+
+ag per em empre

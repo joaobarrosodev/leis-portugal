@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9525-1924-651898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9525-1924-651898
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/06300/04210421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25b7f0f5cf83bfc372463372c495f45716a364ae26855a3580cfdab75846e1cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:20Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9525
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06300/04210421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06300/04210421.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setembro de 1908 a Superintendência de Marinha, pelas suas fábricas do Arsenal da Marinha, entregou no Banco de Portugal a quantia de 150.000$, proveniente de artigos de material cedido a diversas estações oficiais.
+
+Sendo, porém, indispensável para regularidade dos servigos de marinha que a sua substituição se faça com a possível urgência, carecendo-se, portanto, da referida importância, em conformidade com a alínea 9) do n.º 10.º do artigo 34.º da citada carta de lei:
+
+Hei por bem, tendo ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial de 150.000$, a fim de reforçar o capítulo 2.º, artigo 22.º, do orçamento da
+
+«Despesa ordirmária», dêste último Ministério para o ano económico de 1923-1924.
+
+Êste crédito foi registado na Direcção (S... da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros de todas as
+
+Repartições assim o tenham entendido e façam executar.
+
+Paços do Govêrno da República, 21 de Março de 1924. —
+
+ManvEL TerxEIRA GOMES — Alvaro Xavier de Castro —
+
+Alfredo Ernesto de Sá Cardoso — José Domingues dos
+
+Santos — Américo Olavo Correia de Azevedo — F...
+
+A... P... S... — Domingos Leite Pereira —
+
+Nuno Simões — Mariano Martins — H... A... S... R... — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro.
+
+dad VA rr! Pre nO a o es tao

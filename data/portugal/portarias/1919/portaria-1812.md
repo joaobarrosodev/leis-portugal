@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1812-1919-363163
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1812-1919-363163
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10200/13781378.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b99a26fa6abfca52267c4373bfe9a4d04143972a18e43d3c19e05256b7c8e40
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:47Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1812
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10200/13781378.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10200/13781378.pdf)
+
+Tendo-se suscitado dúvidas sôbre as relações que devem existir entre o Conselho de Administração da Marinha Mercante Nacional e a Direcção dos Transportes Marítimos do Estado, criados pelo decreto n.º 5:564, de -80 de: Abril último, e provindo essas dívidas da interpretação a dar ao n.º 5.º do artigo 1.º do citado decreto:
+
+'Manda o CGovêrno da República Portuguesa, pelo Ministro dos Abastecimentos: .
+
+1.º Que o mencionado n.º 5.º do artigo 1.º do referido decreto seja interpretado na sua significação literal, tendo o Conselho de Administração da Marinha Mercante Nacional sôbre a Direcção dos Transportes Marítimos do Estado a mesma acção que, pelo decreto n.º 5:605, de . 10 do corrente, exerçe sôbre os serviços dos Caminhos de Ferro do Estado o respectivo Conselho de Administração ;
+
+2 Que o director dos Transportes Marítimos do Estado exerça a sua acção como delegado do Conselho de Administração da Marinha Mercante Nacional, à aprova-“ção do qual submeterá todas as propostas relativas ao pessoal e os contratos de qualquer natureza que fôr necessário efectuar.
+
+Paços do Govêrno da República, 28 de Maio de 1919. —. O Ministro dos Abastecimentos, Luis de Brito Guimardes. es
+
+* Rectificação
+
+No decreto n.º 5:787-G (Organização do Ministério dos: Abastecimentos e Transportes), publicado no 18.º Suplemento ao Diário do Govêrno n.º 98, de 10 de Maio de 1919, a p. 1346-EE, 2.º col., artigo 87.º, onde se lê: «2 encarregados da distribuição e vendas, deve lei-se: «3 encarregados da distribuição e venda». .
+
+TO equuudoo * P... A... ANA D...

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7298-1921-362877
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7298-1921-362877
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b06b91936894647c5264d356f815e8e743d9aba6e3c625f2c81fd9a082ab9d5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:19Z'
+  checked_at: '2026-12-23T19:04:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02600/00860086.pdf)
+
+Considerando a necessidade urgente de modificar o 8 4.º do artigo 78.º do regulamento para o serviço de encomendas postais, aprovado por decreto de 22 de Agosto de 1911 em vigor;
+
+Considerando ser da maior justiça que se dê preferência e faça imediata entrega de uma encomenda que contenha medicamento que não haja no mercado e seja urgente ministrar a um doente; das encomendas dirigidas a destinatários que seguem para fora do país, como sejam os passageiros a bordo de navios que tocam nos nossos portos ou àqueles que sigam nesses paquetes ou por outra via; das encomendas cujo conteúdo seja de fácil deterioração, como frutos, ete.:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, no uso da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, de 22 de Dezembro de 1919, decretar o seguinte:
+
+O § 4.º do artigo 78.º do regulamento para o serviço das encomendas postais, aprovado por decreto de 22 de Agosto de 1911, em vigor, é substituído pelo seguinte:
+
+S 4.º O chefe dos serviços, por despacho exarado em requerimento do interessado, poderá, porém, excepcionalmente, alterar a ordem de entrega e determinar & imediata entrega à Alfândega de um ou outro volume, em casos verdadeiramente extraordinários e muito urgentes, por motivos absolutamente justificáveis, indicados no requerimento e justificados como o chefe dos serviços julgar conveniente. Desta resolução dará o mesmo chefe imediato conhecimento à Administração Geral, para onde enviará seguidamente 0 respectivo processo.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido o faça executar. Paços do Govêrno da República, 5 de Fevereiro de 1921. — António José DE ALMEIDA — António Joaquim Ferreira da Fonseca.
+
+DCD S... L... D...

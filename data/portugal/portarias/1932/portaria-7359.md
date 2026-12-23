@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7359-1932-555049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7359-1932-555049
+  content_url: https://files.diariodarepublica.pt/1s/1932/06/13400/10641064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:34:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f4fb187c70c57537daa71d8ce7b312718642653e72c9d100e1ebadb5d1b297a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:34:43Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/13400/10641064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/13400/10641064.pdf)
+
+Tendo sido fixado em dois, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de lugares de oficiais de diligências do 2.º juízo criminal da comarca do Pórto, e tendo sido recentemente aposentado o oficial de diligências do primeiro ofício do mesmo juízo, R... C... S... L...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º e artigo 4.º das disposições transitórias do Estatuto Judiciário, que passe para o primeiro ofício do 2.º juízo criminal da comarca do Pôrto o oficial de diligências do terceiro ofício do mesmo juízo, I... R... M...; que fique desde já extinto o lugar do oficial de diligências dôsse terceiro ofício, e que, emquanto ali existirem três escrivãis, seja o serviço de todos os cartórios pertencente aos oficiais de diligências distribuído igualmente pelos dois oficiais que ficam subsistindo, conforme determinação do juiz de direito.
+
+Paços do Govêrno da República, 9 de Junho de 1932. — O Ministro da Justiça o dos Cultos, José de Almeida Eusébio.

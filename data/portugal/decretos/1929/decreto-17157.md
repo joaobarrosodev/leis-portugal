@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17157-1929-293731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17157-1929-293731
+  content_url: https://files.diariodarepublica.pt/1s/1929/07/17000/17731774.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 401429769be77efdeeb8edc0f5ced8dd772a2c41a01fe4682692ead258f5b4ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:33Z'
+  checked_at: '2026-12-23T19:04:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/17000/17731774.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/17000/17731774.pdf)
+
+Continuando a verificar-se a necessidade absoluta de reforçar algumas verbas do orçamento do Ministério da DUE ]DD—>—>—>D>D>>——>—————————————— Guerra para 1928-1929 é havendo disponibilidades noutras, que por serem dispensáveis podem constituir aquele refôrço :
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do M... G... e tendo ouvido o Censelho de M...:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São transferidas pelo presonte decreto com força de lei, dentro do orçamento do Ministério da | Guerra para o ano cconómico de 1928-1929, as verbas a seguir indicadas:
+
+Do capítulo 4.º, artigo 9.º «Vencimentos de oficiais da arma. de infantariav, para o capítulo 18.º, artigo 58.º
+
+«RanchoD. «cc cc. 850.000$00
+
+Do capítulo 4.º, artigo 9.º «Vencimentos de praças da arma de infantaria», para o capítulo 19.º, artigo 65.º
+
+«Pensões a condecorados com a Ordem da T... E...». +... 100800
+
+Do capítulo 4.º, artigo 9.º «Vencimentos de praças da arma de infantaria», para o capítulo 19.º, artigo 65.º
+
+«Pensões a condecorados com a Cruz de Guerra». . cc cc... 1.560$00
+
+Do capitulo 4.º, artigo 9.º «Vencimentos de praças da arma de infantaria», para o capítulo 19.º, artigo 65.º
+
+"«Pensões a condecorados com a medalha de Valor Militar» a. 100800
+
+Do capítulo 4.º, artigo 11.º «Vencimentos de oficiais da arma de artilharia», para o capítulo 6.º, artigo 34.º
+
+«Fundo de tratamento hospitalar» . . 500.000$00 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goyêrno da República, em 27 de Julho de 1929. — AnTÓNIO OSCAR DE Fragoso CARMONA — Áriur Ivens Ferraz — Luts Maria Lopes da Fonseca — António de Oliveira Salazar — Hamilcar Barcínio Pinto — Luis António de Magalhães Correia — João Antunes Guimardes — Eduardo Augusto Marques — Francisco Xavier da Silva Teles — Henrique Linhares de Lima.

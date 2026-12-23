@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20498-1931-505870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20498-1931-505870
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26100/24932494.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18735d1df8e4fa1efc7decdac12afa017714571defaa839480834f449e26efca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:25Z'
+  checked_at: '2026-12-23T19:05:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20498
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26100/24932494.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26100/24932494.pdf)
+
+Achando-se cóncliso o procésso-crime instaurado ha colônia de Angola por motivo dás graves perturbações que ali se produziram no ano de 1930, e das quais resultou a morte do inspector da administração pública da referida colóriia; e
+
+Sendo reconhecida a conveniência, pelas circunstâncias especiais que revestiram tais acontecimentos, de que .o referido processo seja julgado por um tribunal: que funcionê fora da colónia, para que a justiça se possa exercer serenamente e livre das paixões políticas locais;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos-Ministros de todas as Repartições :
+
+Hei por bem decretar, pata valer como lei, o ses . guinte:
+
+. : , . . O DD 4 ao Artigo 1.º O processo-crime instaurado nã colónia de Angola por motivo das graves perturbações que ali se produziram no ano de 1930, e das quais resultou a morte do inspector da administração pública da referida colónia, A... M... S..., será julgado num dos tribunais do govêrno militar de Lisboa, o qual funcionará no local que o Govêrno oportunamente designará.
+
+Art. 2.º O govêrno geral de Angola enviará o processo ao governador militar de Lisboa, o qual procederá, nos termos do Código de Justiça Militar, como se o processo tivesse sido instaurado nesta cidade.
+
+Art. 3.º Fica revogada a legislação em contrário. '-Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é “guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado no «Boletim Oficial» da colómia de Angola.
+
+Dado nos Paços do Govêrno da República, em 6 de Novembro de 1931. ANTÓNIO ÓSCAR DE FRAGOSsO CAR-MONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — ' Luiz António de Magalhais Correia — Fernando Augusto Branco — João Antunes Guimaráis — Armindo KRodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8116-1935-576317
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8116-1935-576317
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/12100/07490749.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c02c27e855cd9b6871c97a26479435ac49effec28b9a1fcb61878111f62aa4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:05Z'
+  checked_at: '2026-12-23T19:05:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/12100/07490749.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/12100/07490749.pdf)
+
+Tendo-se verificado que o bilhete de identidade, pela aposição de vistos e carimbos, não comporta, pelo modêlo adoptado, todas estas formalidades, e sendo necessário regularizar êsse serviço de forma que se possam adicionar mais fôlhas nos termos já estabelecidos para a cédula pessoal: manda o Govêrao da República Portuguesa, pelo Ministro da Justiça, que sejam adicionadas aos bilhetes de identidade as fólhas necessárias, nos termos do artigo 416.º do Código do Registo Civil, sempre que estejam preenchidas as destinadas aos averbamentos e à aposição dos vistos, mediante o pagamento do emolumento fixado no n.º 54.º do artigo 1.º da tabela dos emolumentos do registo civil.
+
+Ministério da Justiça, 28 de Maio de 1935.
+
+nistro da Justiça, M... R... J....

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1773-1919-204013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1773-1919-204013
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09800/08130814.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3d6cccf53863a6148d29b1ef03d6ffc61f04b25a1726dbe528946696ee22d49f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:13Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09800/08130814.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09800/08130814.pdf)
+
+. Havendo-se sustitado dúvidas-na interpretação do artigo 8.º do decreto n.º 5:450, de 15 de Abril último, e seu § único: e.
+
+O Governo da República Portuguesa, pelo. Ministro dos Abastecimentos, esclarecê que a facnldade conferida ão Ministério para conceder prévia 'liconça To impóftação teve precisamente om vista habilitá-lo a regular as Condições .em que a importação se pode efectuar, aliás tornar-so ia desnecessária ossa licenças o não teria-sido indicia no'artigo 8.º, comó o-não: foi no artigo 7.º
+
+Assim pode ô Estado, por intermédio do -Ministério dos Abastócimentos; -reservár-se o direito de requisitar, so o julgar 'conveniente; uma parte da quantidade cuja importação autorizar, nos termos do artigo 8.º, que será determinada na ocasião em que os respectivos requerimentos forem deferidos.
+
+Quanto ao $ “único, desde que no respectivo artigo se taz roforência ao milho importado «com prévia licença» “e no sgu parágrafo se diz o milho «acidontalmento' chegado aos portos do continente da República», é ovidente que so entende aquolo que aqui tiver chegado, por-'qualquer motivo imprevisto, sem a prévia licença. - '
+
+Paços do Clovêrno da República, 10 de Maio de 1919. — O Ministro dos Abastecimentos, Luis de Brito Guimardes. o —
+
+Rectificação ao decreto n.º 5:513, publicado no «Diário do Goóvêrno» n.º 94, de 5 de Maio- de 1919 , Na 2.º linha do artigo 8.º, onde l8: «desta semente», deve ler-se: «da semente de purgueirã». '
+
+.Na 5.º linha; $.2.º do artigo 9.º onde se 18: «largando-os», dove ler-so: «alargiando-os» ; o na 11.º linha onde se 18: «de óleo de palma»; deve ler-se: «e óleo de palmas.
+
+: -Ministório dos Abastecimentos, 10 de Maio de 1919. — O Director Geral das Subsistências, António Francisco Pêreira Coelho:
+
+I SERIÉ — NOMERO. 98

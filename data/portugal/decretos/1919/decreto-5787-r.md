@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-r-1919-274594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-r-1919-274594
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09820/1346SS1346TT.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: afde642e0330857052fc6b0d1016588434cddc2aad7d152a569feec3f08acbd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:28Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-R
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346SS1346TT.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346SS1346TT.pdf)
+
+Não tendo correspondido, como a experiência tem demonstrado, à manifesta necessidade, a ligeira remodelação 1846-TT dos servigos da então Secretaria de Estado do Interior, efectuada por deereto n.º 4:608, de 12 de Julho de 1918, ligeira no dizer do próprio relatório deste decreto, e o apenas para com ela ter sido destituído dos seus I... um énico fancionário zetóso e lial no eserupaloso cumprimento dos seus deveres, como se apura do respectivo processo de sindicância, não se justificando; consequentemente, o prevalecimento de tal reforma, que, a ter de ser ferta, o deve ser em bases diversas de organização de serviços, que aquela inteiramente desorga-Bizou; .
+
+Mas tendo sido criada, por decreto n.º 4:166, de 27 de Abril de 1918, a Direcção Geral de Segurança Pública, cuja existência, por isso, não depende, em nada, daquele decreto :
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É anulado o decreto n.º 4:603, de 12 de Julho de 1918, e, conseghentemente, fes restabelecida a anterior organização dos serviços do Ministério do Enterior, da qual faz parte a: Direcção Geral de Segurança Pública, 'criada por decreto n.º 4:166, de 27 de Abril do mesmo ano. .
+
+Art, 2.º Por virtude do disposto no artigo 1.º ficam som efeito as nomeações feitas ao abrigo do referido decreto n.º 4:603 e é reconduzido aos seus anteriores lu-“gares de secretário goral e director geral de Administração Política e Civil o bacharel Ricardo Pais Gomes.
+
+Art. 8.º à Direcção Geral de Segurança Pública, alêm des serviços que lhe são atribuídos pelo decreto n.º 4:166, incumbem ainda os reforentes à guarda nacional republicana. . o
+
+-. & único. O aetmal director geral da Administração Pública é nomeado, por êste deereto, director geral de segurança pública. .
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir -e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições e façam publicar. -Paços do Govêrno da República, 10 de Maio de 1919. — "João Do Caxto E CastRO SILVA ÂANTUNES— Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus Macedo Pinto — Xavier da Silva Júnior— Júlio do Patrocínio Martins— João Lopes Soares—Leonardo José Coimbra ---Jorge de Vasconcelos Nunes — luis de Brito Guimarães.

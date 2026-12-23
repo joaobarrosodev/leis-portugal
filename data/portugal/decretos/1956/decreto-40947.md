@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40947-1956-293531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40947-1956-293531
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/28100/20392039.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2dd9e7fba0d074d54e59edfc90ac4b99eb4cb94c9d7a68f8c7dc6386c65144a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:53Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40947
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20392039.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20392039.pdf)
+
+Considerando que foi adjudicada à firma J... S... J..., Herdeiros, a execução da empreitada de «Remodelação da iluminação da Estrada de 28 de Maio», em Angra do Heroísmo;
+
+Considerando que para a execução de tal obra, como se verifica do respectivo caderno de encargos, está previsto o prazo de noventa dias, que abrange parte do ano económico de 1956 e do de 1957;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É autorizada a Secretaria-Geral do Ministério das Comunicações a celebrar contrato com a firma J... S... J..., Herdeiros, para a execução da empreitada de « Remodelação da iluminação da Estrada de 28 de Maio», obra esta que fica a cargo da Junta Autónoma dos Portos do Distrito de Angra do Heroismo, pela importância de 357.938$. .
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Junta Autónoma dos Portos do Distrito de Angra do Heroísmo despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 120.000$ no ano de 1956 e 237.938$, ou o que se apurar como saldo, no ano de 1957.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 27 de Dezembro de 1956. — Fraxcisco Higino Craveiro Lores — Antómio de Oliveira Salazar — António Manuel Pinto Barbosa — Manuel Gomes de Araújo.

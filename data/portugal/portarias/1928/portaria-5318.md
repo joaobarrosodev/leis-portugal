@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5318-1928-645921
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5318-1928-645921
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/08500/09210922.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:54:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b79637abafec9c5d3d33a77628eef9c4a028564d2c5512bd34acf3d33b92160f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:54:35Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5318
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09210922.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09210922.pdf)
+
+“Tendo a Sociedade Estoril, arrendatária da linhá férrea de Cais do Sodré a Cascais, apresentado para apreciação superior a tarifa especial n.º-2-A, grande velocidade: manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, ouvido o Conselho Superior de Caminhos de Ferro, aprovar a referida tarifa n.º 2-A, grande velocidade, de assinaturas por séries de viagens, para vigorar na linha férrea de Cais do Sodré a Cascais, com as seguintes alterações :
+
+1.º Substituir a condição 9.º pelo seguinte § único a acrescentar à condição 3.º
+
+§ único. Tratando-se duma assinatura válida inicialmente por doze meses, ou já ampliada até doze meses, poderá o seu titular adquirir quantas novas séries quiser, válidas dentro dôsse mesmo prazo, pagando-as pelo preço unitário fixado na tarifa para doze meses.
+
+2.º ser suprimida a alínea c) da cláusula 21.º
+
+3.º Ser mantida a actual redacção da cláusula que se refere ao limite de idade para os aprendizes e praticantes. -
+
+4.º Acrescentar ao segundo período da condição 13.º da nova tarifa o seguinte: «se pela mesma razão o assinante tiver de passar rara carruagem de classe supes perior não lhe serão aplicáveis as disposições constantes do primeiro período desta condição».
+
+Pagos do Govêrne da República, 13 de Abril de 1928. —- O Ministro do Comércio e Comunicações, Al: fredo A... O... M... C....

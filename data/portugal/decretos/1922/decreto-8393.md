@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8393-1922-209581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8393-1922-209581
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/20300/10621062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 941c99a87883a021d9a7a9508b2a412342d7640a1820c50a45ef49178012e662
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:13Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8393
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20300/10621062.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20300/10621062.pdf)
+
+Atendendo a que as instalações dos serviços do Economato des Hospitais Civis de Lisboa necessitam ser remodeladas, a fim de garantir uma segura defesa da fazenda hospitalar ;
+
+Atendendo a que à enfermaria do 8. J... B..., instalada no Hospital de S. José, não oferece condições de salubridade necessárias a uma boa hospitalização ;
+
+Atendendo a que essa sala poderá ser aproveitada para nela se estabelecer um dos armazéns necessários ao Economato, permitindo assim a organização dum sistema de armazéns fechados a cargo de fiéis responsáveis;
+
+Atendendo ainda a que o pavilhão existente na cêrca do Hospital de Arroios tem uma lotação superior à da enfermaria de 8. J... B..., o que permite; sem ser deminuída a capacidade actual de hospitalização, a transferência desta enfermaria para aquele pavilhão ;
+
+Atendendo ao que, neste sentido, me representou o Ministro do Trabalho, de harmonia com o parecer da Direcção Geral dos mesmos Hospitais ;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa: .
+
+Hei por bem, sob proposta do Ministro do Trabalho, deeretar o seguinte:
+
+Artigo 1.º A enfermaria n.º 3, de 8. J... B..., instalada no Hospital de 8. José, é transferida definitivamente para o Hospital de Arroios, onde ocupará 4 parte do pavilhão, situado na cérea do mesmo Hospital, destinada ao sexo masculíno, adaptando-se aquela enfermaria a armazém, com aplicação aos serviços a cargo do Economato.
+
+Art. 2.º Ficam revogadas as disposições regulamentares em contrário.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Agosto de 1922. António José DE ALMEIDA — Vasco Borges.
+
+PA N... R... : 0a

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/476-1915-415620
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/476-1915-415620
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/18500/09930994.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4bea1d6c91c8c7cc63645c06f6de441676b80a03e9ca67c23465f1190b218eb1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:56Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 476
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18500/09930994.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18500/09930994.pdf)
+
+Atendendo a que é de toda a conveniência prosseguir com a maior regularidade no estudo da meteorologia nas hossas colónias, e que para se realizar êste objectivo ó — eee it et et it et ia tt necessário que os respectivos postos meteorológicos sejam entregues a pessoal que, alêm de competência, tenha permanência na direcção das observações, das quais tantos resultados proveitosos há a retirar: manda o Govêrno da “República, pelo Ministro das Colónias, que sejam preferentemente encarregados da direcção dos postos meteorológicos e respectivas observações os médicos, agtónomos ou agricultores diplomados e outros funcionários de tompetência técnica para a execução de tais trabalhos que, com toda a regularidade, devem ser remetidos aos observatórios provinciais, seguindo-se nos proçessos de obsermario SL SD PD, vação as Instruções Meteorológicas, por J... C... B... C..., com as ampliações da nova edição mandada, elaborar pelo Ministério das Colónias, e que serão distribuídas por todas as províncias ultramarinas conforme as necessidades de serviço. ) .
+
+O que, pelo Ministério das Colónias, se comunica aos governadores das diferentes províncias ultramarinas, para seu conhecimento e devidos efeitos.
+
+Dada nos Paços do Govêrno da República, e publi. cada em 14 de Setembro de 1915.-- O Ministro das Colónias, Alfredo Rodrigues Gaspar. . ADA A... SSI A dr

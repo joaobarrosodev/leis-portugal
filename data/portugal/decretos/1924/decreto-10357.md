@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10357-1924-561260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10357-1924-561260
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/26800/18111812.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:59:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3b75b98c7aff9d14e0ec5d0ab229c13dd3d95f69c5698df96357801c380766b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:59:59Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10357
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/26800/18111812.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/26800/18111812.pdf)
+
+Considerando que as disciplinas do quadro geral da Escola Normal Superior a que se refere o artigo 16.º do decreto n.º 10:205, do 22 de Outubro de 1924, continuam a ser regidas por professores ordinários das Fa-' culdades de Letras ou de Sciências da Universidade de Lisboa, que, nos termos do decreto n.º 4:900, de 5 de Outubro de 1918, acumularão o ensino das suas cadeiras com a regência das disciplinas da Escola Normal Superior;
+
+Considerando que a eleição dêsses professores continua a ser feita pelos Conselhos das duas Faculdades, reiúnidos em sessão conjunta, sob a presidência do reitor da Universidade, que comunicará ao Governo o resultado da eleição;
+
+Considerando que os referidos professores não têm vencimento de categoria, mas apenas uma gratificação TT VT TT TTT————— MAM O NUMBER «05 - de exercício, correspondente à duração das cadeiras é cursos de que são titulares, o que pode trazer embaraços ao regular pagamento dessas gratificações ;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução
+
+Pública, decretar o seguinte:
+
+Artigo 1.º Até nova resolução, emquanto a' Escola
+
+Normal Superior não puder constituir um estabelecimento completamente autónomo, é suspenso o artigo 2.º do decreto n.º 10:205, de 22 de Outubro de 1924, eontinuando a referida Escola dependente da Universidade do minar A... A... mer AAA Lisboa, como estava anteriormente à publicação do mencionado decreto. ,
+
+Art. 2.º P... revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior é os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços: do Govêrno da República, 21 de Novembro de 1994, — MANUEL TrrxEIRA Goxes — Alfredo Rodrigues Gaspar — João Catanho de Meneses — D... J... Kodrigues — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — V..., H... G... — Henrique Sátiro Lopes Pjres Monteiro — Álvaro António de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silva — António Alberto Torres Garcia.

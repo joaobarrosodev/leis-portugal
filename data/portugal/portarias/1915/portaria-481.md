@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/481-1915-415605
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/481-1915-415605
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8038de2abffd67de118a114b00e173ba3d2253ab948a1c830521ef911aabaabc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:53Z'
+  checked_at: '2026-12-23T19:04:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 481
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf)
+
+Tendo sido autorizado, por despacho ministerial de 2 de Setembro de 1915, o arrendamento do primeiro pavimento e casa no rés-do-chão da propriedade sita na ..., desta cidade, para instalação' da Junta do Crédito Agrícola: manda o Governo da República Portuguesa que no respéctivo contrato de nrrendamento outorgue, por partê do mesmo CGlovêirno, na qualidade de presidente da mesma Junta, A... F... S..., celebrando-se o contrato nos termos seguintes:
+
+1.º O arrendamento será pelo prazo de dez meses, a começivr' no dia 1 de Setembro de 1915 e terminando no último dia do môs de Junho de 1916, supondo-se sucessivamente prorrogado por períodos anuais, à partir da última destus datas e nas mosmas condições dos teimos dd 3.º do artigo 1.º do docreto de 5 de Dezembro de
+
+2.º À renda será da quantia de 58533, paga mensalmente, por meio de fôlhas processadas .em época competente e nos termos leguis. '
+
+3.º Arrendatário e senhorio sujeitam-se : todas ns condições dos decretos de 12 de Novembro de 1910 e 5 de. Dezembro do mesmo ano, nas partes que lhes forem apli-Cáveis.
+
+4.º À eusa arrendada compõe-se de doze divisões no primeiro pavimento e uma no, rés-do-chão.
+
+Oo 'eheargo total dêste contrato é de 583033, que deve ' ser pago pelo capítulo 13.º e artigo 77.º do orçamento em vigor.
+
+Dada nos Paços do Crovêrno da República em 14, e publicada em 17 de Setembro de 1915.— O Ministro do Fomento, Manuel Monteiro.

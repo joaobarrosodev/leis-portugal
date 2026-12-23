@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10986-1925-212011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10986-1925-212011
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16900/08540854.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cda316a34b1599e0b3792d5dee9818d9b54f8669eeda8207b4200c8b9f3c8911
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:46Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10986
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16900/08540854.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16900/08540854.pdf)
+
+Tendo sido concedido pelo artigo 1.º da carta de lei de 10 de Abril de 1874 o edifício e igreja do convento. de Nossa Senhora da C... M... para nêle se estabelecer o Asilo de D. Laís I, com a cláusula porém, prevista no artigo 2.º, de que o edifício reverterá à Fazenda Pública quando deixe de ter a aplicação ao fim determinativo da concessão; e :
+
+Considerando que, criado aquele estabelecimento para. conformemente à expressa vontade do instituidor — o benemérito M... P... F... — nêle se educarem e instruírem crianças de ambos os sexos que se encontrarem abandonadas na capital, esta disposição se acha de há muito totalmente preterida, pois não só as admissões se não têm feito nas circunstâncias expostas, mas ainda se não tem. mantido em tais admissões a gratuidade devida, acontecendo, de contrário, e conforme se prova de uma sindicância há tempos realizada, que a maioria das crianças internadas o são mediante o pagamento de uma mensalidade, o que constitui uma contravenção manifesta, não só ao generoso pensamento do instituidor, mas ainda às intenções da lei que para instalação do Asilo concedeu o vasto edifício em que êle se encontra; .
+
+Considerando que a exigiidade de recursos de que o estabelecimento dispõe é causa quer dos factos apontados nos considerandos supra, quer do estagnamento em que o Ásilo se encontra, reduzida a sua população a não mais de trinta crianças, e estas, na generalidade, analfabetas, por carôncia de pessoal docente com a precisa competência ;
+
+Considerando ainda que, irritamente e transcendendo as suas faculdades legais, uma das administrações do Asilo deu de arrendamento, a longo prazo, uma parte da respectiva cêrca, onde o arrendatário realizou construções, o que constitui a ilegal aplicação da propriedade concedida a uso diverso daquele que, pelo título da concessão, fôra visado;
+
+Considerando, por outro lado, a conveniência de se manter, quanto possível, inalterado o subido pensamento do instituidor, somando os recursos por êste legados com os que o Estado possa prestar à sua bela obra, tomando êste sob o seu patrocínio a sua possível exigiuihilidade, patrocíhio aliis que o mesmo instituidor parece ter desejado sempre, o que se patenteia na forma como dispôs e que nos estatutos do estabelecimento iriequivocamente se manifesta ;
+
+. Considerando, por último, a urgência do se dar cumprimento à cláusula do valioso legado instituído pela benemérita D. F... B... A..., que obrigava à fundação em L... de uma casa de caridade, sob a denominação «D. M... L... B... C...», o que até hoje não pôde ser realizado por falta de edificação própria para tal efeito:
+
+Hei por bem, sob proposta dos Ministros das Finaaças e do Trabalho, decretar o seguinte:
+
+Artigo 1.º É declarada caduca a concessão, feita por lei de 10 de A... de 1874, da propriedade do antigo convento de Nossa Senhora da Conceição de Marvila para instalação do Asilo D. Luis I. .
+
+Art 2.º Os detentores do edifício e pertenças anexas abrirão mão das edificações ou terrenos que estejam disfrutando e deles farão imediata entrega ao delegado do Govêrno na Provedoria da Assistência, logo que por êste funcionário lhes sejam reclamados.
+
+Art. 3.º É desde já atribuída à Provedoria da Assistência a posse do edifício de M... e seus anexos, a fim não só de ali so manter o Ásilo de D. Luis I, que passará a denominar-se Asilo de Manuel Pinto da Fonseca, mas óutrossim aí so instalar a fundação mandada criar por testamento de D. F... B... A..., e que funcionará sob a designação de Instituto de Orientação Profissional de M... L... B... C....
+
+Art. 4.º Fica autorizado o delegado do Govêrno na Provedoria da Assistência a receber da administração do Ásilo todas as pertenças e valores dôsto estabelecimento e a propor ao Govêrno, por intermédio do Instituto de Seguros Sociais Obrigatórios e de Previdência: Geral, um projecto de reorganização do primeiro dos estabelecimentos referidos, no sentido antes expresso, e da fundação do outro, em harmonia com a intenção du testadora.
+
+Os Ministros das Finanças e do Trabalho assim o tenham entendido e façam executar. Paços do Govêrno da República, 81 de Julho de 1925. — MAanvEL TEIXEIRA Gones — Eduardo Alberto Lima Basto — A... .J...-: quim Machado do Lago Cerqueira.

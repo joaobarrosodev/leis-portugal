@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14087-1927-690613
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14087-1927-690613
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17300/16271628.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1e7c9531c8524b34751f1fd0497a7458f9d15e608cfd1519d6e5feea5bfbcaf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:56Z'
+  checked_at: '2026-12-23T19:04:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14087
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17300/16271628.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17300/16271628.pdf)
+
+Considerando que E... A... C... C... M... é filho do primeiro tenente de marinha A... H... M..., que morreu em naufrágio, comandando a canhoncira Furo, e que muito bons e relevantes serviços prestou ao País;
+
+Considerando que seus avós, A... H... M... F... C... C..., foram ambos distintos oficiais da marinha militar;
+
+Considerando ainda que E... A... C... C... M... é dos poucos candidatos a aspirantes de marinha que satisfaz a todas as condições exigidas por lei. excepto a idado, que excedo apeuas em dez meses;
+
+Usando da faculdade quo me confere 0 n.º 2.º do ar. tigo 2.º do decreto n.º 13:740, de 26 de Novembro de 1926:
+
+Ici por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É excopcionalmente admitido ao concurso que foi aberto de 1 a 15 do corrente mês na Escola Naval, para admissão de quinze aspirantes de marinha, o primeiro sargento cadete E... A... C... C... M..., filho do primeiro tenente de marinha A... I... M..., morto em naufrágio em 27 do Fevereiro de 1912. o 16348
+
+Art. 2.º Fica revogada a logislação em contrário. Determina-s6 portanto a todas as autoridudes a quem o conhecimento e oxetução db presente decreto com tórça dê lei pertenter o cumpra é façam cumprir e guardar tam intóiramente como néle so contém,
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 12 de Agosto de 1927. — AntÓxIO ÓSCAR DE FRAGOSO CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa-- Jaime Afreiro — António Muria de Beitencourt Rodrigues — Júlio César de Carvalho Teixera — João Belo — José Alfredo Mendes de Magaálhies — Felisberto Alves Pedrosa,

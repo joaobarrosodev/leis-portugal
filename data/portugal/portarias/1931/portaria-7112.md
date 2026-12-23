@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7112-1931-525781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7112-1931-525781
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/11900/09060906.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b2ecb56f9b12fb75d27233d8157aa9877cd60eda12f71fa86a6d7108add1b93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:14Z'
+  checked_at: '2026-12-23T19:05:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7112
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/11900/09060906.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/11900/09060906.pdf)
+
+Tendo sido fixado cm dois, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de ofícios do 1.º juízo criminal da comarca do Porto e tendô, de harmonia com o artigo 4.º das disposições transitórias do referido Estatuto, ficado suprimido um dos três ofícios do mesmo juízo pela aposentação do escrivão do primeiro ofício, C... A... P... V...: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do $& único do artigo 284.º do Estatuto Judiciário, que passem para 0 primeiro ofício do 1.º juízo criminal da . comarta do Pôrto o escrivão do terceiro ofício do mesmo juízo, A... C... J... C..., o seu - ajudante J... G... M... e o oficial de diligências A... D... M...; que fique desde já extinto êste terceiro ofício, sendo o respectivo cartório distri-buído pelos dois ofícios que ficam subsistindo; que emquanto existirem três oficiais de diligências seja o respectivo serviço por eles distribuído igualmente, conforme determinação do juiz de direito; e que, até ulterior resolução, o ajudante do antigo escrivão P... V...-“los, R... H... C..., continue prestando serviço no primeiro ofício do referido 1.º juízo.
+
+Paços do Govêrno da República, 23 de Maio de 1931, — O Ministro da Justiça e dos Cultos, José de Almeida Eusébio. Ú
+
+E... GC DDT
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+S8,* Repartição da Direcção Geral da Contabilldade Pública

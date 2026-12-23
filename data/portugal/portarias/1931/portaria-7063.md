@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7063-1931-212404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7063-1931-212404
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/07400/05370537.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3226796b32f127bcc696c3e8550118f26f2f7e7160354df09223a08ccb6f59d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:34Z'
+  checked_at: '2026-12-23T19:05:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7063
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07400/05370537.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07400/05370537.pdf)
+
+Tendo o cidadão A... S... C... oferecido ao Estado um edifício destinado à instalação das escolas de ensino primário elementar da freguesia de Palmeira, concelho de Santo Tirso, com habitação para os respectivos professores;
+
+Sendo de justiça prestar homenagem pública à generosidade do referido cidadão:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, quo às escolas de ensino primário da freguesia de Palmeira, concelho de Santo Tirso, que funcionam no edifício doado pelo cidadão A... S... C..., se dê a denominação oficial de Escolas de S... C....
+
+Paços do Govêrno da República, 25 de Março de 1931. — O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.

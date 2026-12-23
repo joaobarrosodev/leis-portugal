@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35632-1946-157822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35632-1946-157822
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/10000/03570357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 19324a071aed8823086d7b14e3c89258f11dba275410311e2ca06e3f22681978
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:18Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35632
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10000/03570357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/10000/03570357.pdf)
+
+A Câmara Municipal de Peso da Régua requereu ao Governo o reconhecimento da utilidade pública e urgência da expropriação, que pretende levar a efeito, do terreno e construções nele existentes que tem necessidade de adquirir para a construção de uma escola do Plano dos Centenários.
+
+Do respectivo processo, organizado e instruído com rigorosa observância das disposições legais aplicáveis, constam os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça.
+
+Assim, e considerando que o Conselho de Ministros Teconheceu a utilidade pública e urgência da expropriação de que se trata por seu despacho de 1 do corrente;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo - 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Câmara Municipal de Peso da Régua a expropriar, por utilidade pública urgente, ao abrigo do disposto no decreto com força de lei n.º 17:508, de 22 de Outubro de 1929, e com destino à construção de uma escola do Plano dos Centenários, uma parcela de terreno com a superfície de 2:46172,82, que foi designada pela Direcção Geral dos Edifícios é Monumentos Nacionais, a destacar de uma propriedade de vinha pertencente a M... M... V... J... e no interior da qual existem duas construções de carácter ligeiro, uma com a área de 119"2,85, que serve de habitação e taberna, e um barracão de madeira, que ocupa 2172,84, e são propriedade de J... L..., arrendatário de uma extensão de terreno incluído na parcela a expropriar. Esta fica situada marginalmente e a norte da Avenida Sebastião Ramirez, da vila de Peso da Régua, distando o seu limite norte 60 metros do alinhamento da referida Avenida, e confronta : do norte e poente, com terrenos camarários e da propriedade de que é destacada; do nascente, com esta mesma propriedade; e do sul, com a referida propriedade e a Avenida Sebastião Ramirez.
+
+Art. 2.º A fixação dos prazos para início e conclusão das obras será feita pela Direcção Geral dos Edifícios e Monumentos Nacionais, a quem incumbe a construção da referida escola.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Maio de 1946. — ANTÓNIO Óscar DE FRAGOSO CARMONA — António de Oli- . veira Salazar. .
+
+Declara-se, para os devidos efeitos, que no original, arquivado nesta Secretaria, do decreto n.º 35:628, publicado pela Presidência do Conselho, Secretaria, no Diário do Governo n.º 96, 1.º série, de 4 do corrente, está escrito no relatório que precede o articulado :

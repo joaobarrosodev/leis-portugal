@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16721-1958-353680
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16721-1958-353680
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/11800/04260426.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eacc35a03c5d0201f50827dbc4547af7fe5da99605e46ccb0f131288c495bd9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:59Z'
+  checked_at: '2026-12-23T19:05:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/11800/04260426.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/11800/04260426.pdf)
+
+Tornando-se necessário, de acordo com o estipulado no artigo 6.º do Decreto-Lei n.º 41 521, de 5 de Fevereiro de 1958, estabelecer os nomes por que devem ser designadas as instalações radioeléctricas do Ministério da Marinha de Angra do Heroísmo e das que nos Açores entraram recentemente ao serviço;
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, que as instalações radiceléctricas instaladas nos locais indicados passem a ter as denominações seguintes:
+
+J... A... H... — Estação Radionaval de
+
+Angra do Heroísmo.
+
+No Farol Gonçalo Velho, na ilha de Santa Maria —
+
+Posto R... F... G... V....
+
+No posto fiscal dos Anjos, na ilha de Santa Maria — Posto R... A....
+
+No posto fiscal da baía de S. Lourenço, na ilha de
+
+Santa Maria — Posto R... S. L....
+
+Na Delegação Marítima das Velas, na ilha de
+
+S. Jorge — Posto Radionaval da Delegação Marítima das Velas.
+
+No farol da Ponta dos Rosais, na ilha de 8. Jorge —
+
+Posto Radionaval do Farol da Ponta dos Rosais. No posto do cabo-de-mar da Madalena, na ilha do - Pico — Posto R... M....
+
+Na Delegação Marítima de S. Roque, na ilha do
+
+Pico — Posto Radionaval da Delegação Marítima de S. Roque.
+
+Na Delegação Marítima das Lajes, na ilha do
+
+Pico'— Posto Radionaval da Delegação Marítima das Lajes.
+
+No farol da Ponta do A..., na ilha das Flores — Posto R... F... A.... Na Delegação Marítima de Santa Cruz, na ilha das
+
+Flores — Posto Radionaval da Delegação Marítima de Santa Cruz das Flores.
+
+Ministério da Marinha, 2 de Junho de 1958. — O Mivistro da Marinha, interino, Raul Jorge Rodrigues Ventura.
+
+IEGESSGOSSSISSISSSSISSESESSs ssa ess seas
