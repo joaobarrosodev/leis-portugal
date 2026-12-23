@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import gzip
 import json
 from types import SimpleNamespace
 
@@ -57,6 +58,20 @@ def test_a_parte_sai_em_todo_o_documento_e_o_juiz_fica(lexicon):
         ("arrêt du 8 novembre 2000, Quintavella e.a./Conseil, point 48", "Quintavella"),
         ("representados por Verena Jonasson, Equal Opportunities Commission, e por Brocquart na fase oral.", "Brocquart"),
         ("vertreten durch den Rechtsanwaltsanwärter S. Tavernelli,“.", "Tavernelli"),
+        ("em representação do Reino Unido, por J. E. Lenaertsen, na qualidade de agente,", "Lenaertsen"),
+        ("(v. despacho Notterbaum‑Boddel, já referido, n.º 26)", "Notterbaum"),
+        ("de 25 de Julho de 1991, Quintavella e o., C-63/83, Colect., p. 1", "Quintavella"),
+        ("acórdãos do TEDH Lorenzetti c. Países Baixos de 28 de novembro de 1996", "Lorenzetti"),
+        ("El Corte Inglés v OHIM — Marlo Tavernelli and Ribeto Quendal (TamborTV)", "Quendal"),
+        ("representada por Hans Wendelmoot, Hengelbert, Kurthmann e B. Wagenaar, advogados em Lille,", "Kurthmann"),
+        ("representado por T. Lenaertsen, na qualidade de agente,", "Lenaertsen"),
+        ("exames efetuados pelos doutores Callebout, Kleinert e Mengozzo.", "Mengozzo"),
+        ("A... A..., em solteira Heirweghel, funcionária", "Heirweghel"),
+        ("v. acórdão de 19 de março de 2013, In ’t Veldhoen/Comissão (T‑301/10)", "Veldhoen"),
+        ("6. Hans Nijmanses, residente em Monteluzzo (Varenna), Itália,", "Nijmanses"),
+        ("no processo 910/79, Tarnowell contra Insurance Officer, ECR 1980, p. 1445", "Tarnowell"),
+        ("no gabinete de Van den Vossmeer, diretor do Serviço Jurídico", "Vossmeer"),
+        ("Maria D’alveringen, residente no Luxemburgo, representada", "alveringen"),
         ("escritório dos advogados Loeschner e Wolterman, 8, Luxemburgo", "Wolterman"),
         ("Acórdão de 1 de maio de 1984, Quintavellá (63/83, Recueil, p. 1).", "Quintavell"),
     ],
@@ -156,7 +171,7 @@ def test_comando_limpa_para_outra_pasta(tmp_path):
     }
     _write(source / "CJ.jsonl", [record])
     before = (source / "CJ.jsonl").read_bytes()
-    args = SimpleNamespace(entrada=source, saida=target, processos=1, sem_ner=True)
+    args = SimpleNamespace(entrada=source, saida=target, processos=1, sem_ner=True, traducoes=[])
     assert anonimizar_tjue.run(args) == 0
     clean_text = (target / "CJ.jsonl").read_text(encoding="utf-8")
     assert "Vossbergh" not in clean_text and "alertas_dados_pessoais" not in clean_text
@@ -166,4 +181,66 @@ def test_comando_limpa_para_outra_pasta(tmp_path):
 
 def test_comando_recusa_escrever_sobre_os_originais(tmp_path):
     with pytest.raises(SystemExit, match="originais"):
-        anonimizar_tjue.run(SimpleNamespace(entrada=tmp_path, saida=tmp_path, processos=1, sem_ner=True))
+        anonimizar_tjue.run(SimpleNamespace(entrada=tmp_path, saida=tmp_path, processos=1, sem_ner=True, traducoes=[]))
+
+
+def test_a_pessoa_que_deu_o_nome_a_firma_sai(lexicon):
+    lexicon.add_person("62012TJ9043", "Mohamad Belkharoun")
+    lexicon.add_company("62012TJ9043", "Belkharoun International Ltd")
+    assert "Belkharoun" not in clean("judgment of 13 November 2014, Belkharoun and Belkharoun International v Council, T‑9043/12", lexicon)
+
+
+def test_lingua_que_declina_os_nomes(lexicon):
+    lexicon.add_person("62021TO9133", "Hans Koravistrov")
+    text = {"texto": "zaudējumus, kas Koravistrovam esot nodarīti"}
+    assert "Koravistrov" not in limpeza.anonymize_document(text, lexicon, celex="62021TO9133", inflected=True)[0]["texto"]
+
+
+def test_nome_tirado_do_original_sai_da_traducao(lexicon):
+    text = {"texto": "Segundo Wendelmoot, a decisão do Conseil d'État é nula."}
+    result = limpeza.anonymize_document(text, lexicon, known=["WENDELMOOT"])[0]["texto"]
+    assert "Wendelmoot" not in result and "Conseil d'État" in result
+
+
+def test_comando_limpa_as_traducoes_para_outro_ficheiro(tmp_path):
+    source, target = tmp_path / "tjue", tmp_path / "limpo"
+    source.mkdir()
+    record = {"celex": "61990CJ0010", "titulo": "Acórdão.#Hans Vossbergh contra Comissão.#Processo C-10/90.", "texto": "Mr Vossbergh, assisted by J. Tavernelli, lawyer.", "lingua": "ENG"}
+    _write(source / "CJ.jsonl", [record])
+    translated = tmp_path / "CJ-traduzidos.jsonl.gz"
+    with gzip.open(translated, "wt", encoding="utf-8") as handle:
+        handle.write(json.dumps({"celex": "61990CJ0010", "texto_pt": "Vossbergh, com Tavernelli.", "lingua_origem": "ENG"}) + "\n")
+    before = translated.read_bytes()
+    args = SimpleNamespace(entrada=source, saida=target, processos=1, sem_ner=True, traducoes=[translated])
+    with pytest.raises(SystemExit, match="Falta a limpeza"):
+        anonimizar_tjue.run(args)
+    anonimizar_tjue.run(SimpleNamespace(**{**vars(args), "traducoes": []}))
+    assert anonimizar_tjue.run(args) == 0
+    with gzip.open(target / "traducoes" / translated.name, "rt", encoding="utf-8") as handle:
+        clean_record = json.loads(handle.read())
+    assert "Vossbergh" not in clean_record["texto_pt"] and "Tavernelli" not in clean_record["texto_pt"]
+    assert clean_record["lingua_origem"] == "ENG"
+    assert translated.read_bytes() == before
+
+
+@pytest.mark.parametrize(
+    "text, gone, kept",
+    [
+        ("residente em 8 chemin de la Fauvelle, Merlonne (província de Vaubrun), Bélgica, representada", ["Fauvelle", "Merlonne", "Vaubrun"], "Bélgica, representada"),
+        ("residente em 12 Villa Marceline Saint-Aubert, Paris, representada", ["Marceline", "Paris"], "representada"),
+        ("trabalhadores residentes na Alemanha, França e Itália", [], "residentes na Alemanha, França e Itália"),
+        ("trabalhadores residentes na Comunidade", [], "residentes na Comunidade"),
+        ("No processo entre Hans Vossbergh, Florenzella, e o Estado,\n\n## Objeto do processo", ["Florenzella"], "e o Estado"),
+        ("que tem por objeto um pedido, no litígio entre Hans Vossbergh, 17 avenue de l'Aubépine, B-9999 Velmerbeek-Oost, e o Estado,\n\n## Objeto do processo", ["Aubépine", "Velmerbeek"], "e o Estado"),
+        ("que tem por objeto um pedido, no litígio entre Hans Vossbergh, médico em Velmerdriel, e o Estado,\n\n## Objeto do processo", ["Velmerdriel"], "médico em"),
+        ("no edifício Jean Monnet, Kirchberg, recorrida,\n\n## Objeto do processo", [], "edifício Jean Monnet, Kirchberg"),
+    ],
+)
+def test_a_terra_da_pessoa_sai_e_o_pais_fica(lexicon, text, gone, kept):
+    result = clean(text, lexicon, "61990CJ0010")
+    assert not [place for place in gone if place in result]
+    assert kept in result
+
+
+def test_titulo_em_ingles():
+    assert limpeza.title_parties("Judgment.#Hans Karitsch v Council of the European Union.#Appeal")[0] == "Hans Karitsch"

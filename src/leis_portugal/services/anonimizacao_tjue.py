@@ -41,12 +41,12 @@ _U, _L = _letters("u"), _letters("l")
 _HY = "\\-\u2010\u2011"
 _AP = "'’´`"
 # Uma palavra de nome: «Schmid», «López‑Real», «O'Keeffe», «McDonald», «d'Ambrosio» (sem a partícula).
-_NW = rf"[{_U}](?:[{_AP}][{_U}])?[{_L}]+(?:[{_AP}{_HY}][{_U}]?[{_L}]+|[{_U}][{_L}]+)*"
+_NW = rf"(?:[{_U}](?:[{_AP}][{_U}])?|D[{_AP}](?=[{_L}]{{4}}))[{_L}]+(?:[{_AP}{_HY}][{_U}]?[{_L}]+|[{_U}][{_L}]+)*"
 _UW = rf"[{_U}]{{2,}}(?:[{_AP}{_HY}][{_U}]{{2,}})*"  # «GARCÍA»
 _ANY = rf"(?:{_NW}|{_UW})"
 _PART = (
     r"(?:de la|de las|de los|de|da|do|dos|das|del|della|dello|dei|degli|di|d[’']|du|des|von der|von dem|von den|von|vom|van der|van den|"
-    r"van de|van 't|van|zu|zur|zum|auf der|in 't|in de|der|den|ten|ter|te|af|av|la|le|el|y|i|Van der|Van den|Van de|Van|Von|De la|De|Del|"
+    r"van de|van 't|[Ii]n [’'´`]t|van|zu|zur|zum|auf der|in 't|in de|der|den|ten|ter|te|af|av|la|le|el|y|i|Van der|Van den|Van de|Van|Von|De la|De|Del|"
     r"Della|Di|Da|Dal|dal|Du|La|Le|Ten|Ter|Den|Mac|Mc|bin|ben|al|El|Al)"
 )
 _GAP = r"[ \u00a0]"
@@ -61,7 +61,7 @@ _TITLES = (
     r"Sig\.?ra|Sig\.ri|Sigg\.?|Sig\.?|[Ss]ignor[ae]?|[Ss]ignori|[Aa]vv\.?|Sr\.ª|Sr\.a|Sras?\.?|Srs?\.?|S\.ra|S\.r|D\.ª|D\.|Don|Doña|[Ss]eñor(?:a|es|as)?|[Ss]enhor(?:a|es|as)?|"
     r"[Pp]an(?:a|u|em|i|ią|ią)?|[Pp]án|[Pp]aní|de heer|De heer|[Mm]evrouw|dhr\.|mevr\.|[Hh]erra|[Rr]ouva|[Dd]omnul|[Dd]oamna|κ\.|[Гг][-‑]н|[Гг][-‑]жа|[Гг]оспожа|[Гг]осподин|"
     r"Prof\.?|Professor|professor|Sir|Lord|Lady|Baron|Hr\.|Fru|M[ \u00a0](?:mes?|lles?|e)(?=[ \u00a0])|[Dd]octeur|[Dd]outora?|[Dd]ottor(?:e|essa)|[Aa]dvogad[oa]|[Aa]vocat|[Aa]vvocato|[Aa]bogad[oa]|"
-    r"(?:de solteira|née?|geb\.|geborene)"
+    r"(?:(?:de|em) solteira|nascid[oa]|née?|geb\.|geborene)"
 )
 _TITLED = re.compile(rf"(?<![\w.])(?P<title>{_TITLES})\]?{_GAP}+(?:(?:{_TITLES}){_GAP}+)?(?P<name>(?:{_INIT}{_GAP}?)?{_SURS})(?![\w])")
 
@@ -70,7 +70,7 @@ _PARTICLE_NAME = re.compile(rf"(?<![\w.{_HY}/])(?:De|Del|Della|Di|D[’'](?=\w)|
 
 # «MM. Fulano, Beltrano et Sicrano»: o tratamento no plural vale para a lista toda.
 _TITLED_LIST = re.compile(
-    rf"(?<![\w.])(?:MM\.|M{_GAP}?mes|Messrs\.?|Srs\.|[Ss]enhor(?:e|a)s|[Ss]eñor(?:e|a)s|Sigg\.|Sig\.ri|[Ss]ignori|Herren|de heren|[Aa]dvogados|[Aa]vocats|[Aa]vvocati|[Ll]awyers){_GAP}(?P<names>(?:{_INIT}{_GAP}?)?{_SURS}"
+    rf"(?<![\w.])(?:MM\.|M{_GAP}?mes|Messrs\.?|Srs\.|[Ss]enhor(?:e|a)s|[Ss]eñor(?:e|a)s|Sigg\.|Sig\.ri|[Ss]ignori|Herren|de heren|[Dd]outor(?:e|a)s|[Pp]rofessores|Rechtsanw(?:ä|ae)lte|escritório de|gabinete de|[Aa]dvogados|[Aa]vocats|[Aa]vvocati|[Ll]awyers){_GAP}(?P<names>(?:{_INIT}{_GAP}?)?{_SURS}"
     rf"(?:(?:,{_GAP}|,?{_GAP}(?:e|et|and|und|y|en|ed){_GAP})(?:{_INIT}{_GAP}?)?{_SURS})*)"
 )
 # «representada por Fulana Beltrano, Equal Opportunities Commission», «e por Sicrano na fase oral»: mesmo sem a profissão.
@@ -81,6 +81,23 @@ _BY = re.compile(
 _REPRESENT = re.compile(
     r"(?i:\b(?:represent|représent|rappresent|vertreten|vertegenwoordig|reprezent|zastęp|zastoup|zastúp|képvisel|εκπροσωπ|представля|edust|företräd|repræsenter|"
     r"atstov|pārstāv|zastopa|zastupa|esinda|assist|unterstützt|abogad|avocat|advogad|Bevollmächt|Prozessbevoll|pełnomocni)\w*)"
+)
+# Quem representa ou assiste alguém: «representada por A. Fulano, Beltrano e Sicrano, do foro de Lille, com domicílio escolhido…».
+_COUNSEL = re.compile(
+    r"(?i:\b(?:representad|assistid|patrocinad)[oa]s?\b|\bem representação d)[^\n;]{0,500}?(?=\n|;|$|,? com (?:domicílio|escritório)|, (?:recorrent|recorrid|demandant|demandad|intervenient)| contra )"
+)
+_COUNSEL_NAME = re.compile(
+    rf"(?:(?<=por )|(?<=, )|(?<= e )|(?<=\be por )|(?<=advogados ))(?P<name>(?:{_INIT}{_GAP}?|[{_U}]{_GAP})?{_SURS})(?=,|;|\.?$|\n|\){_GAP}?|{_GAP}(?:e|na|no|do|da|com|em){_GAP})"
+)
+# Edifícios das instituições: «edifício Jean Monnet, Kirchberg» não é a morada de ninguém.
+_LANDMARK = re.compile(rf"(?:Jean{_GAP}Monnet|Robert{_GAP}Schuman|Konrad{_GAP}Adenauer)(?!\w)")
+_PROFESSIONS = set("Rechtsanwalt Rechtsanwälte Rechtsanwältin Rechtsanwältinnen Solicitor Solicitors Barrister Barristers Counsel Queen's King's Avocat Avvocato Abogado Advocaat Advokat Steuerberater Professor".split())
+_STREET = r"(?:chemin|rue|avenue|boulevard|place|square|route|allée|via|viale|calle|clos|val|quai|impasse|cité|drève|rua|avenida)"
+_PLACE = rf"(?:\d{{1,5}}(?:{_GAP}?[a-zA-Z](?!\w))?,?{_GAP})?(?:(?i:{_STREET}){_GAP}(?:{_PART}{_GAP}?|l[{_AP}])*)?(?:Ste?\.?{_GAP}?)?(?:{_NW}|[{_U}]\.\.\.|\d{{4,5}})(?:[/{_GAP[1:-1]}{_HY}](?:(?:{_PART}|sur|am|an|bei|lez|lès){_GAP}?)*(?:{_NW}|[{_U}]\.\.\.|\d{{1,5}}))*"
+# «residente em 8 chemin de…, Fulanópolis (província de …), Bélgica»: sai o sítio todo e fica o país.
+_HOME = re.compile(
+    rf"(?P<label>(?i:\b(?:residentes?|domiciliad[oa]s?|moradora?|com{_GAP}domicílio)){_GAP}(?:em|no|na|nos|nas){_GAP}(?:(?:município|distrito|comuna){_GAP}de{_GAP})?)"
+    rf"(?P<place>(?:{_PLACE}|\.\.\.(?:/{_PLACE}|{_GAP}(?:sur|am|an|bei|lez|lès){_GAP}{_PLACE})?)(?:(?:,{_GAP}(?:em{_GAP}|na{_GAP}|no{_GAP})?|{_GAP}?\((?:província{_GAP}d[aeo]s?{_GAP})?){_PLACE}\)?(?![\w]|{_GAP}[{_L}]{{4}}))*)"
 )
 _ADDRESS = re.compile(
     rf"(?<![\w/])(?:\d{{1,4}}[ \-]?[a-zA-Z]?,?{_GAP}(?:bis{_GAP})?(?i:rue|boulevard|bd|avenue|place|allée|route|côte|square|quai|chaussée|via|piazza|calle|street|road|rua)\b{_GAP}(?:{_PART}{_GAP}?)*{_ANY}(?:[{_GAP[1:-1]}{_HY}](?:{_PART}{_GAP}?)*{_ANY}){{0,4}}"
@@ -142,7 +159,7 @@ _STOP = set(
     Affaire Affaires Cour Conseil Parlement Communauté Communautés Européenne Européen Européennes Règlement Décision Traité États État Gouvernement Royaume République Juge Avocat Greffier Chambre
     Rechtssache Gerichtshof Gericht Kommission Rat Verordnung Richtlinie Entscheidung Vertrag Mitgliedstaat Regierung Königreich Bundesrepublik Republik Präsident Generalanwalt Kanzler Kammer Große Erste
     Causa Corte Commissione Consiglio Parlamento Regolamento Direttiva Decisione Trattato Governo Repubblica Regno Presidente Avvocato Cancelliere Sezione Comunità Asunto Consejo Comisión Reglamento
-    Decisión Tratado Gobierno Unión Sala Secretario Abogado Zaak Hof Commissie Raad Verordening Richtlijn Besluit Verdrag Regering Koninkrijk Kamer Griffier
+    Decisión Tratado Gobierno Unión Sala Secretario Abogado Zaak Hof Gerecht Commissie Raad Verordening Richtlijn Besluit Verdrag Regering Koninkrijk Kamer Griffier
     January February March April May June July August September October November December Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro
     Bélgica Alemanha França Itália Luxemburgo Holanda Países Baixos Dinamarca Irlanda Grécia Portugal Espanha Áustria Finlândia Suécia Polónia Hungria Chéquia Eslováquia Eslovénia Estónia Letónia
     Lituânia Malta Chipre Bulgária Roménia Croácia Suíça Turquia Noruega Belgium Germany France Italy Luxembourg Netherlands Denmark Ireland Greece Spain Austria Finland Sweden Poland Hungary
@@ -168,7 +185,7 @@ _INSTITUTION = (
     r"Επιτροπής|Συμβουλίου|Κοινοβουλίου|Δικαστηρίου|Комисия|CES|CESE|SEAE|EEAS|BCE|ECB|BEI|EIB|Frontex|Europol|Eurojust|ETF|EMA|EMEA|OLAF)"
 )
 _CASE_NAME = re.compile(
-    rf"(?<![\w.{_HY}/])(?P<name>{_SURS})(?:(?:{_GAP}(?:e\.{_GAP}?[ao]\.|u\.{_GAP}?a\.|y{_GAP}otros|en{_GAP}anderen|(?:e|et|and|u\.|κ\.λπ\.){_GAP}?(?:o(?:utros|\.)?|a\.|others|Others|autres|altri|a\.)?))?(?:/|{_GAP}(?:v\.?|c\.|κατά|contro|contre|gegen|contra|przeciwko|срещу){_GAP})"
+    rf"(?<![\w.{_HY}/])(?P<name>{_SURS})(?:{_GAP}(?:e\.{_GAP}?[ao]\.|u\.{_GAP}?a\.|y{_GAP}otros|en{_GAP}anderen|(?:e|et|and|u\.|κ\.λπ\.){_GAP}?(?:o(?:utros|\.)?|a\.|others|Others|autres|altri|a\.)?))?(?:(?:/|{_GAP}(?:v\.?|c\.|κατά|contro|contre|gegen|contra|przeciwko|срещу){_GAP})"
     rf"(?:the{_GAP}|la{_GAP})?{_INSTITUTION}\b|(?=,?{_GAP}?(?:n\.?[º°]{_GAP}?\d+,{_GAP})?\(?(?:processo{_GAP}|affaire{_GAP}|Case{_GAP}|aff\.{_GAP})?(?:[CTF]{_GAP}?[{_HY}–]{_GAP}?)?\d{{1,4}}[/{_HY}]\d{{2}}(?!\d)))"
 )
 # Palavras de `_STOP` que também fazem parte de nomes: «Maria May Fulano», «Maria Lo Fulano», «Ana Saint Fulano».
@@ -177,8 +194,12 @@ _STOP_IN_NAMES = set(
     "Portugal Holanda Irlanda Prado Costa Roman".split()
 )
 # Nomes próprios que também são palavras e que as listas não trazem: só contam quando o que vem a seguir é claramente um apelido.
-_DOUBTFUL_FIRST_NAMES = set("Ali Rosa Clara Marco Primo Pilar Amparo Socorro Ida Ugo Sante Mossa Bahia Saada Consuelo".split())
-_PLACES = set("Zagreb Munich Nuremberg Utrecht Tilburg Plovdiv Saarland Ivrea Chivasso Itzehoe Winterswijk Possenhofen Elgin Hambourg Düsseldorf Tehran Belfast Hoboken Bruxelas Moscou Moscovo Moskau Kiew Kiev Kyiv Lyon Liège Bonn Linz Brescia Bolzano Napoli Venezia Antwerpen Magdeburg Lübeck Nizza Justicia Justiça Regina Primeira Instância Açores Madeira Kosovo Sardegna Sardenha Gales Jaén Bruxelles București Bucureşti Greenpeace".split())
+_DOUBTFUL_FIRST_NAMES = set("Una Ali Rosa Clara Marco Primo Pilar Amparo Socorro Ida Ugo Sante Mossa Bahia Saada Consuelo".split())
+_PLACES = set("Zagreb Munich Nuremberg Utrecht Tilburg Plovdiv Saarland Ivrea Chivasso Itzehoe Winterswijk Possenhofen Elgin Hambourg Düsseldorf Tehran Belfast Hoboken Bruxelas Moscou Moscovo Moskau Kiew Kiev Kyiv Lyon Liège Bonn Linz Brescia Bolzano Napoli Venezia Antwerpen Magdeburg Lübeck Nizza Justicia Justiça Regina Primeira Instância Açores Madeira Kosovo Sardegna Sardenha Gales Jaén Bruxelles București Bucureşti Greenpeace "
+              "Cassis Dijon America Bayern Lorraine Helsinki Itália Finlandia Waddenzee Eurostat Frontex Recueil Reapreciação Spanish Église Musique Ouest Postkantoor".split())
+
+# «processo 910/79, Fulano contra Insurance Officer»: o nome vem depois do número.
+_CASE_AFTER = re.compile(rf"(?<![\w/])(?:[CTF]{_GAP}?[{_HY}–]{_GAP}?)?\d{{1,4}}/\d{{2}}{_GAP}?[,:(]{_GAP}?(?P<name>{_SURS})(?={_GAP}(?:contra|v\.?|c\.){_GAP}|/|,{_GAP}(?:Recueil|Colet|Colect|ECR|EU:C)|{_GAP}\((?:Recueil|Colet|Colect))")
 
 # Os queixosos dos processos do Tribunal Europeu dos Direitos do Homem: «Fulano c. Itália», «Fulano (Série A», «Fulano (62617/00».
 _STATES = (
@@ -199,7 +220,7 @@ _HUMAN_RIGHTS_COURT = re.compile(
 # «acórdão Fulano (23)», «the Fulano case»: um processo citado só pelo nome, sem o número ao pé.
 _NAMED_CASE = re.compile(
     rf"(?i:(?<!\w)(?:acórdãos?|despachos?|processos?|casos?|jurisprudência|judgments?|orders?|rulings?|cases?|arrêts?|ordonnances?|affaires?|urteile?n?|beschl[uü]ss\w*|rechtssachen?|sentenz[ae]|ordinanz[ae]|"
-    rf"cause|causa|sentencias?|autos?|asuntos?|arresten|arrest|zaak)),?{_GAP}(?i:(?:já{_GAP}(?:referid|citad)os?|in|the|in{_GAP}the|de|dit|précités?|cited|citata|citada),?{_GAP}){{0,2}}[«“\"]?(?P<name>{_SURS}(?:,?{_GAP}(?:e|et|and|und|y){_GAP}{_SURS})?)"
+    rf"cause|causa|sentencias?|autos?|asuntos?|arresten|arrest|zaak)),?{_GAP}(?i:(?:já{_GAP}(?:referid|citad)os?|in|the|in{_GAP}the|(?P<of>of|do|da|dos)|de|dit|précités?|cited|citata|citada),?{_GAP}){{0,2}}[«“\"]?(?P<name>{_SURS}(?:,?{_GAP}(?:e|et|and|und|y){_GAP}{_SURS})?)"
     rf"|(?<!\w)(?:19|20)\d\d,{_GAP}(?P<name3>{_SURS})(?={_GAP}?\()"
     rf"|(?<!\w)[Tt]he{_GAP}(?P<name2>{_SURS}){_GAP}(?:cases?|judgments?|line)(?!\w)"
 )
@@ -209,7 +230,7 @@ _LAWYER = re.compile(
     rf"consultor[ae]?s?{_GAP}jurídic|en{_GAP}qualité{_GAP}d|acting{_GAP}as{_GAP}|(?:member|principal|legal){_GAP}(?:of{_GAP}(?:its|the)|legal|advis[eo]r))"
 )
 # «Empresa/IHMI – Fulano (MARCA)»: quem se opôs à marca.
-_INTERVENER = re.compile(rf"(?:IHMI|OHMI|OHIM|HABM|OAMI|UAMI|BHIM|EUIPO){_GAP}?[–—-]{_GAP}?(?P<name>{_SURS})")
+_INTERVENER = re.compile(rf"(?:IHMI|OHMI|OHIM|HABM|OAMI|UAMI|BHIM|EUIPO){_GAP}?[–—-]{_GAP}?(?P<name>{_SURS}(?:,?{_GAP}(?:e|et|and|und|y){_GAP}{_SURS})?)")
 _RESIDENT = re.compile(
     rf"(?<![\w.{_HY}/])(?P<name>(?:{_NW}{_GAP}|{_INIT}{_GAP}?){{1,3}}{_SUR}(?:{_GAP}{_SUR}){{0,2}}),{_GAP}(?i:(?:cidad[ãa]o{_GAP}[^,]{{3,20}},{_GAP})?(?:residente|residing|demeurant|wohnhaft|residenti?|wonende|domiciliad[oa]{_GAP}em|living)(?!\w))"
 )
@@ -311,13 +332,13 @@ def title_parties(title: str | None) -> list[str]:
     if len(pieces) < 2:
         return []
     body = re.sub(r"\([^)]*\)", " ", _CRIMINAL.sub("", pieces[1]))
-    parts = re.split(r"\s+(?:contra|CONTRA)\s+|,?\s+ex parte:?\s+|,?\s+(?:agindo|atuando|actuando) por conta de\s+|,?\s+(?:(?:agindo )?(?:na qualidade de|como) )?mandatári[oa] (?:de|para)\s+|,?\s+em representação de\s+|\s+/\s+|,\s+|\s+e\s+(?=[^\W\d_a-zà-ÿ])|\s+e\s+o(?:utros?\b|\.|$|(?=\s))|\s+e\s+outras?|;|\s+sendo\s+interveniente\w*:?", body)
+    parts = re.split(r"\s+(?:contra|CONTRA|v\.?|gegen|contre|contro|tegen)\s+|,?\s+ex parte:?\s+|,?\s+(?:agindo|atuando|actuando) por conta de\s+|,?\s+(?:(?:agindo )?(?:na qualidade de|como) )?mandatári[oa] (?:de|para)\s+|,?\s+em representação de\s+|\s+/\s+|,\s+|\s+e\s+(?=[^\W\d_a-zà-ÿ])|\s+e\s+o(?:utros?\b|\.|$|(?=\s))|\s+e\s+outras?|\s+(?:and\s+Others|et\s+autres|and\s+(?=[^\W\d_a-zà-ÿ]))|;|\s+sendo\s+interveniente\w*:?", body)
     cleaned = (re.sub(r"^(?:contra|épouse|viúva|veuve|esposa)\s+", "", re.sub(r"\s+", " ", part).strip(" .,;:«»\"")) for part in parts if part)
     named = (_AFTER_PARTY.sub("", _person_after(part)) for part in cleaned)
     return [re.sub(rf"\s*(?:\s[{_HY}–]|[{_HY}–]\s)\s*", "-", part) for part in named if len(part) > 2]
 
 
-_NAME_PIECE = re.compile(rf"{_INIT}|{_ANY}|[{_L}]{{1,4}}|[dl][’']{_NW}|'[{_L}]")
+_NAME_PIECE = re.compile(rf"{_INIT}|{_ANY}|[{_L}]{{1,4}}|[dl][’']{_NW}|[{_AP}][{_L}]")
 
 
 @dataclass
@@ -461,6 +482,14 @@ class Lexicon:
             and all(re.fullmatch(_NW, word) for word in words)
         )
 
+    def may_be_case_name(self, name: str) -> bool:
+        """Um processo citado só pelo nome, que nenhum título da recolha explica: na dúvida é uma pessoa."""
+        words = _tokens(name)
+        return not (
+            _ORG.search(name) or key(name) in self.company_names or self.officers.get(key(name)) or key(words[0]) in self.company_leads
+            or any(self.common(word) or word.isupper() or word in _COUNTRIES or re.match(rf"{_STATES}\w*$", word) for word in words)
+        )
+
     def is_officer(self, first: str, surname: str) -> bool:
         letters = self.officers.get(key(surname))
         return bool(letters) and (not first or first[0].upper() in letters or not letters - {""})
@@ -557,6 +586,14 @@ def _company_at(text: str, start: int, end: int) -> bool:
                 or re.search(r"&", tail[:4]) or re.search(r"(?:Société|Firma|Établissements|Etablissements|Ets|Fratelli|Gebr|Gebrüder|Fundação|Fondation|Stiftung|Stichting|Hospital|Hotel|Universidade|Université|University|Universität|Banco|Banca|Bank|&)\W*$", head))
 
 
+def _opening_end(text: str) -> int:
+    """Onde acaba a parte que nomeia as partes. Nos reenvios antigos elas vêm depois de «que tem por objeto um pedido…», antes de «## Objeto»."""
+    for mark in (r"## Objeto", r"## Fundamentação", r"tem por objec?to"):
+        if found := re.search(mark, text[:12000]):
+            return found.start()
+    return 0
+
+
 def find_people(text: str, view: str, lexicon: Lexicon) -> list[tuple[int, int, str, str, str]]:
     """Os nomes de pessoas de um texto: (início, fim, nomes próprios, apelidos, regra). `view` é o texto em escrita normal."""
     found: list[tuple[int, int, str, str, str]] = []
@@ -584,6 +621,9 @@ def find_people(text: str, view: str, lexicon: Lexicon) -> list[tuple[int, int, 
             end = match.end()
         return surname[:end]
 
+    # Na abertura, onde estão as partes, um nome próprio basta: o apelido pode ser uma palavra comum.
+    opening = min(_opening_end(view), 6000)
+
     for match in _INITIAL_NAME.finditer(view):
         first = match.group("first")
         if first.split(".")[0] in _NOT_INITIAL or re.fullmatch(r"[IVXL]\.", first) and lexicon.common(_tokens(match.group("sur") + " ")[0] if _tokens(match.group("sur")) else "O"):
@@ -602,7 +642,8 @@ def find_people(text: str, view: str, lexicon: Lexicon) -> list[tuple[int, int, 
             name = trim(piece.group("sur"), lenient=False)
             if name and _tokens(name):
                 start = match.start("names") + piece.start()
-                found.append((start, match.start("names") + piece.start("sur") + len(name), (piece.group("first") or "").strip(), name, "tratamento"))
+                kind = "advogado" if re.match(r"(?i:advogad|avocat|avvocat|lawyer|doutor|rechtsanw|escritório|gabinete)", match.group(0)) else "tratamento"
+                found.append((start, match.start("names") + piece.start("sur") + len(name), (piece.group("first") or "").strip(), name, kind))
     for match in _BY.finditer(view):
         words = _tokens(match.group("name"))
         if words and in_representation(match.start()) and not any(lexicon.common(word) for word in words) and not _ORG.search(match.group("name")):
@@ -626,7 +667,7 @@ def find_people(text: str, view: str, lexicon: Lexicon) -> list[tuple[int, int, 
             position = match.start() + len(first)
             continue
         body = view[match.end("first") : match.end()]
-        surname = trim(body.lstrip(" \u00a0"), lenient=in_representation(match.start()))
+        surname = trim(body.lstrip(" \u00a0"), lenient=match.start() < opening or in_representation(match.start()))
         lead = len(body) - len(body.lstrip(" \u00a0"))
         if surname:
             end = match.end("first") + lead + len(surname)
@@ -649,23 +690,31 @@ def anonymize_document(
     *,
     celex: str = "",
     entities: Iterable[str] = (),
+    known: Iterable[str] = (),
+    inflected: bool = False,
 ) -> tuple[dict[str, str], list[Change]]:
     """Limpa os textos de um documento; os nomes achados num campo saem de todos.
 
     `entities` são nomes de pessoas que o reconhecimento de entidades achou (usa-se nos textos em grego, em que o
-    título traz as partes noutro alfabeto)."""
+    título traz as partes noutro alfabeto). `known` são os nomes que já se tiraram do original, quando o texto é uma
+    tradução; `inflected` diz que o texto está numa língua que declina os nomes."""
     text_all = "\n\n".join(fields.values())
     views = {}
     for name, text in fields.items():
         paragraphs = re.split(r"(\n+)", text)
         views[name] = "".join(truecase(part, lexicon) if mostly_upper(part) else part for part in paragraphs)
+        views[name] = _LANDMARK.sub(lambda match: match.group(0).lower(), views[name])
     # Quem é parte: neste processo e nos que ele cita. Estes nomes saem mesmo que um juiz tenha o mesmo apelido.
-    own = lexicon.people.get(case_key(celex) or ("", 0, 0), set())
+    own = set(lexicon.people.get(case_key(celex) or ("", 0, 0), set()))
+    own |= {name for view in views.values() for name in residents_in(view) if lexicon.is_person(name) is not False}
+    own_full = {key(party) for party in own}
     parties = set(own) | {name for name in entities if lexicon.may_be_person(name)}
     for case in cited_cases(text_all):
         parties |= lexicon.people.get(case, set())
     firms = {firm for case in ({case_key(celex)} | cited_cases(text_all)) for firm in lexicon.companies.get(case, ())}
     firm_words = {key(firm) for firm in firms} | {key(_tokens(firm)[0]) for firm in firms if _tokens(firm)}
+    # «Fulano e Fulano International/Conselho»: a pessoa que deu o nome à firma sai, e leva o nome da firma atrás.
+    firm_words -= {key(name) for party in parties for name in (lexicon.split_party(party)[1], *_tokens(party)[-1:])}
     surnames: dict[str, str] = {}  # apelido -> regra
     own_keys: set[str] = set()
     for party in parties:
@@ -690,7 +739,7 @@ def anonymize_document(
     for name, view in views.items():
         for start, end, first, surname, kind in find_people(fields[name], view, lexicon):
             full = key(view[start:end])
-            if _company_at(view, start, end) or (kind == "nome" and (_ORG.search(view[start:end]) or full in lexicon.company_names)):
+            if (_company_at(view, start, end) and full not in own_full) or (kind == "nome" and (_ORG.search(view[start:end]) or full in lexicon.company_names)):
                 kept[name].append((start, end))
                 continue
             own_party = key(surname) in own_keys
@@ -702,7 +751,7 @@ def anonymize_document(
                     title_first, surname = initial.group(0), surname[initial.end() :].strip()
                 elif len(words) > 1 and lexicon.is_first(words[0]):
                     title_first, surname = words[0], surname[surname.index(words[0]) + len(words[0]) :].strip()
-            if not own_party and (lexicon.is_officer(first or title_first, surname) or lexicon.officers.get(full)):
+            if not own_party and kind != "advogado" and (lexicon.is_officer(first or title_first, surname) or ((not re.match(_INIT, first or title_first) or len(_tokens(surname)) > 1) and lexicon.officers.get(full))):
                 kept[name].append((start, end))
                 continue
             if not own_party and kind != "tratamento" and _WORK_AFTER.match(view[end : end + 90]):
@@ -715,10 +764,43 @@ def anonymize_document(
                 for word in (words[0], words[-1]):
                     surnames.setdefault(word, kind)
 
+    if inflected:  # «Fulanam», «Fulanovi»: o radical do apelido de uma parte, com outra terminação
+        stems = {word[:-1] if word[-1] in "aeiouysš" else word for party in own for word in _tokens(lexicon.split_party(party)[1]) if len(word) > 4 and not lexicon.common(word)}
+        if stems:
+            declined = re.compile(rf"(?<![\w{_HY}])(?:{'|'.join(sorted(map(_flexible, stems), key=len, reverse=True))})[{_L}]{{1,5}}(?![\w])")
+            for name, view in views.items():
+                spans[name] += [(*match.span(), "apelido") for match in declined.finditer(_fold(view)) if not lexicon.common(view[match.start() : match.end()])]
+    already = {name for name in known if any(word not in _STOP and not lexicon.common(word) for word in _tokens(truecase_names(name))) and len(key(name)) > 2}
+    for name in list(already):  # «J. Fulano» no original pode ser só «Fulano» na tradução
+        surname = lexicon.split_party(truecase_names(name))[1]
+        if len(key(surname)) > 3 and not all(word in _STOP or lexicon.common(word) for word in _tokens(surname)) and not lexicon.is_officer("", surname) and key(surname) not in firm_words:
+            already.add(surname)
+    if already:
+        forms = {_flexible(form) for name in already for form in (name, truecase_names(name))}
+        again = re.compile(rf"(?<![\w{_HY}])(?:{'|'.join(sorted(forms, key=len, reverse=True))})(?![\w])")
+        for name, view in views.items():
+            for match in again.finditer(_fold(view)):
+                if not any(a <= match.start() and match.end() <= b for a, b in kept[name]) and not _company_at(view, *match.span()):
+                    spans[name].append((*match.span(), "original"))
+
+    # Os advogados e agentes: um juiz não representa ninguém, por isso aqui o apelido de um juiz não protege.
+    for name, view in views.items():
+        for block in _COUNSEL.finditer(view):
+            for match in _COUNSEL_NAME.finditer(view, block.start(), block.end()):
+                words = _tokens(match.group("name"))
+                if not words or _ORG.search(match.group("name")) or any(word in _PROFESSIONS for word in words) or any(word in _STOP and word not in _STOP_IN_NAMES or word in _PLACES or word in _COUNTRIES or word.isupper() for word in words):
+                    continue
+                if len(words) == 1 and words[0] in _STOP or (all(lexicon.common(word) for word in words) and not re.match(_INIT, match.group("name"))) or _company_at(view, *match.span("name")):
+                    continue
+                spans[name].append((*match.span("name"), "advogado"))
+                if not lexicon.is_officer("", words[-1]) and not lexicon.common(words[-1]):
+                    surnames.setdefault(words[-1], "advogado")
+
     # Os queixosos citados do Tribunal Europeu dos Direitos do Homem saem também onde o texto só repete o apelido.
     for name, view in views.items():
         for match in (*_HUMAN_RIGHTS.finditer(view), *_HUMAN_RIGHTS_COURT.finditer(view)):
             for piece in re.split(rf",?{_GAP}(?:e|et|and|und|y){_GAP}|,{_GAP}", match.group("name")):
+                piece = re.sub(rf"^(?:{_PART}{_GAP})?(?:{_UW}{_GAP})+(?={_NW})", "", piece)  # «acórdãos do TEDH Fulano c. Itália»
                 words = _tokens(piece)
                 if not words or _ORG.search(piece) or re.match(_STATES, piece) or any(word in _STOP or word.isupper() for word in words) or all(lexicon.common(word) for word in words):
                     continue
@@ -745,18 +827,24 @@ def anonymize_document(
         for name, view in views.items():
             for match in loose.finditer(_fold(view)):
                 start, end = match.span()
-                if any(a <= start and end <= b for a, b in kept[name]) or _company_at(view, start, end):
+                if any(a <= start and end <= b for a, b in kept[name]) or (_company_at(view, start, end) and key(view[start:end]) not in own_full):
                     continue
                 spans[name].append((start, end, "apelido"))
+    cited: set[str] = set()
     for name, view in views.items():
         for match in _CASE_NAME.finditer(view):
-            called = match.group("name")
+            called = re.sub(rf"^[Ii]n{_GAP}[{_AP}]t{_GAP}", "", match.group("name"))
             if any(word in _STOP or word.isupper() for word in _tokens(called)) or all(word in _PLACES or word in _COUNTRIES for word in _tokens(called)) or _ORG.search(called) or key(called) in firm_words or lexicon.officers.get(key(called)):
                 continue
             case = next(iter(cited_cases(view[match.end("name") : match.end() + 45])), None)
             unknown = case and case not in lexicon.people and case not in lexicon.companies  # um processo que não temos
             if key(called) in lexicon.surnames or (case in lexicon.people and key(called) not in lexicon.company_names and case not in lexicon.companies) or (unknown and not any(lexicon.common(word) for word in _tokens(called))):
                 spans[name].append((match.start("name"), match.end("name"), "citacao"))
+        for match in _CASE_AFTER.finditer(view):
+            called = match.group("name")
+            case = next(iter(cited_cases(view[match.start() : match.start("name")])), None)
+            if key(called) not in firm_words and case not in lexicon.companies and (key(called) in lexicon.surnames or lexicon.may_be_case_name(called)):
+                spans[name].append((*match.span("name"), "citacao"))
         for match in _CASE_BEFORE.finditer(view):
             cases = cited_cases(match.group("cases"))
             if any(case in lexicon.people for case in cases) and not _ORG.search(match.group("name")):
@@ -765,28 +853,41 @@ def anonymize_document(
                         spans[name].append((match.start("name") + word.start(), match.start("name") + word.end(), "citacao"))
         for pattern, kind in ((_NAMED_CASE, "citacao"), (_INTERVENER, "citacao"), (_LAWYER, "advogado")):
             for match in pattern.finditer(view):
-                group = next(name for name, value in match.groupdict().items() if value)
+                group = next(name for name, value in match.groupdict().items() if value and name.startswith("name"))
+                through = match.groupdict().get("of")  # «processo da Bosch», «acórdão do Bundesgerichtshof»: só apelidos conhecidos
                 offset = match.start(group)
                 for piece in re.finditer(rf"(?:{_INIT}{_GAP}?)?{_SURS}", match.group(group)):
                     words = _tokens(piece.group(0))
                     odd = {word for word in words if word in _STOP or word in _PLACES or word.isupper()}
-                    if kind == "advogado" and len(words) > 1 and words[0] not in odd:
+                    if (kind == "advogado" and len(words) > 1 and words[0] not in odd) or (pattern is _INTERVENER and len(words) > 1):
                         odd -= _STOP_IN_NAMES
                     if not words or odd or _ORG.search(piece.group(0)):
                         continue
                     if kind == "advogado":
                         cut = not all(lexicon.common(word) for word in words) and not _company_at(view, offset + piece.start(), offset + piece.end())
                     elif pattern is _INTERVENER:
-                        cut = key(piece.group(0)) in lexicon.surnames or lexicon.is_first(words[0]) or any(key(word) in lexicon.known_surnames for word in words)
+                        cut = key(piece.group(0)) in lexicon.surnames or lexicon.is_first(words[0]) or any(key(word) in lexicon.known_surnames for word in words) or (
+                            len(words) > 1 and key(piece.group(0)) not in lexicon.company_names and key(words[0]) not in lexicon.company_leads and not all(lexicon.common(word) for word in words)
+                        )
                     else:
                         called = key(piece.group(0))
                         known = called in lexicon.surnames or (group == "name3" and called in lexicon.common_surnames)
-                        cut = known and called not in firm_words
+                        unknown = group == "name" and not through and lexicon.may_be_case_name(piece.group(0))
+                        cut = (known or unknown) and called not in firm_words
+                        if cut and len(called) > 4 and not all(lexicon.common(word) for word in words):
+                            cited.add(piece.group(0))
                     if cut:
                         spans[name].append((offset + piece.start(), offset + piece.end(), kind))
+    # O nome por que se citou um processo sai também onde o texto só o repete.
+    again = re.compile(rf"(?<![\w{_HY}])(?:{'|'.join(sorted(map(_flexible, cited), key=len, reverse=True))})(?![\w])") if cited else None
+    for name, view in views.items():
+        if again:
+            for match in again.finditer(_fold(view)):
+                if not any(a <= match.start() and match.end() <= b for a, b in kept[name]) and not _company_at(view, *match.span()):
+                    spans[name].append((*match.span(), "citacao"))
         spans[name] = [_extend(view, span, lexicon) for span in spans[name]]
     for name, text in fields.items():
-        result[name] = _apply(text, spans[name], changes)
+        result[name] = _cut_home_town(_apply(text, spans[name], changes), lexicon, changes)
         result[name] = _remove_contacts(result[name], changes)
     return result, changes
 
@@ -845,5 +946,46 @@ def _remove_contacts(text: str, changes: list[Change]) -> str:
     text = _PHONE.sub(cut("telefone", 1), text)
     text = _BIRTH.sub(cut("nascimento", 1), text)
     text = _ADDRESS.sub(cut("morada"), text)
+    text = _HOME.sub(lambda match: _without_home(match, changes), text)
     residence = cut("residencia", "place")
-    return _RESIDENCE.sub(lambda match: match.group(0) if re.split(rf"[\s{_HY}]", match.group("place"))[0].rstrip("s") + "s" in _COUNTRIES or match.group("place").split()[0] in _COUNTRIES else residence(match), text)
+    return _RESIDENCE.sub(lambda match: match.group(0) if _is_country(match.group("place")) else residence(match), text)
+
+
+_CITIES = set(
+    "Bruxelas Brussels Bruxelles Paris Londres London Roma Rome Milão Milan Milano Lisboa Porto Madrid Barcelona Berlim Berlin Hamburg Hamburgo München Munique Köln Colónia Frankfurt Wien Viena Atenas Dublin Haia "
+    "Amsterdam Amesterdão Rotterdam Roterdão Copenhaga Estocolmo Helsínquia Varsóvia Praga Budapeste Strasbourg Estrasburgo Genebra Lugano Nice Oviedo Munich Nuremberg Lyon Liège Bonn Turim Nápoles".split()
+)
+_HOME_TOWN = re.compile(
+    rf"(?P<who>(?:[{_U}]\.\.\.{_GAP}?)+,{_GAP}(?:(?:médic|comerciante|agricultor|estudante|advogad|empresári|engenheir|arquitet|notári)\w*{_GAP}em{_GAP}|de{_GAP}|em{_GAP}|\.\.\.,{_GAP})?)"
+    rf"(?P<place>(?:[A-Z]{{1,2}}-)?{_PLACE}(?:,{_GAP}(?:[A-Z]{{1,2}}-)?\d{{4,5}}{_GAP}{_NW}(?:[{_HY}{_GAP[1:-1]}]{_NW})*)?)(?=,|;|\n|\.\n|{_GAP}\(|{_GAP}e{_GAP}|$)"
+)
+
+
+def _cut_home_town(text: str, lexicon: Lexicon, changes: list[Change]) -> str:
+    """«F... B..., Florença,»: nos acórdãos antigos a terra da parte vem logo a seguir ao nome, na abertura."""
+    end = _opening_end(text)
+
+    def cut(match: re.Match[str]) -> str:
+        place = match.group("place")
+        words = _tokens(place)
+        if not words or _is_country(place) or _ORG.search(" ".join(words)) or any(word in _PROFESSIONS for word in words) or (words[0] not in _CITIES and all(lexicon.common(word) for word in words)):
+            return match.group(0)
+        changes.append(Change("residencia", place, "..."))
+        return match.group("who") + "..."
+
+    return _HOME_TOWN.sub(cut, text[:end]) + text[end:]
+
+
+def _is_country(place: str) -> bool:
+    first = re.split(rf"[\s{_HY}]", place)[0]
+    return first in _COUNTRIES or first + "s" in _COUNTRIES or first in ("Grão", "Comunidade", "Comunidades", "EFTA", "EEE")
+
+
+def _without_home(match: re.Match[str], changes: list[Change]) -> str:
+    pieces = [piece for piece in re.split(rf",{_GAP}(?:em{_GAP}|na{_GAP}|no{_GAP})?|{_GAP}?\((?:província{_GAP}d[aeo]s?{_GAP})?|\)", match.group("place")) if piece]
+    countries = [piece for piece in pieces if _is_country(piece)]
+    if len(countries) == len(pieces) or pieces == ["..."]:
+        return match.group(0)
+    if set(pieces) - set(countries) != {"..."}:
+        changes.append(Change("residencia", match.group("place"), "..."))
+    return match.group("label") + ", ".join(["...", *countries])

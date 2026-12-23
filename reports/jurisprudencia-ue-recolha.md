@@ -92,13 +92,29 @@ Leram-se amostras ao acaso, cada uma de documentos que não tinham servido para 
 | 1.ª (semente 777) | 100 | cerca de 21 |
 | 2.ª (semente 888) | 100 | cerca de 17 |
 | 3.ª (semente 999) | 100 | 12 ou 13 |
-| 4.ª (semente 1234), a versão final | 100 | 9 |
+| 4.ª (semente 1234), a última que se leu | 100 | 9 |
 
-Depois de cada leitura corrigiram-se as regras e limpou-se tudo de novo, por isso cada número vale só para a versão que se leu. Com n=100, os 9 da versão final querem dizer entre cerca de 5 % e 16 % (intervalo de confiança de 95 %), e a diferença entre a 3.ª e a 4.ª amostra pode ser só acaso.
+Depois de cada leitura corrigiram-se as regras e limpou-se tudo de novo, por isso cada número vale só para a versão que se leu. Com n=100, os 9 da última amostra querem dizer entre cerca de 5 % e 16 % (intervalo de confiança de 95 %), e a diferença entre a 3.ª e a 4.ª amostra pode ser só acaso.
 
-Na 4.ª amostra, seis dos nove documentos citam outro processo pelo apelido de uma parte, dois trazem o mesmo agente de um Governo, que tem o apelido de um juiz, e um traz um nome declinado em letão. As regras não foram mexidas depois desta leitura.
+Na 4.ª amostra, seis dos nove documentos citam outro processo pelo apelido de uma parte, dois trazem o mesmo agente de um Governo, que tem o apelido de um juiz, e um traz um nome declinado em letão. As regras mudaram depois desta leitura, por causa das traduções, e a recolha limpou-se de novo. Os originais não voltaram a ser medidos com as regras novas: os 9 em 100 valem para a versão anterior.
+
+### As traduções
+
+`leis-portugal anonimizar-tjue --traducoes FICHEIRO...` limpa as traduções, depois de a recolha estar limpa, e grava-as em `<saida>/traducoes/`. Além das regras, tira da tradução os nomes que já tinham saído do original do mesmo processo. A 23/12/2026 limparam-se assim os 2.829 acórdãos do Tribunal de Justiça já traduzidos.
+
+Leram-se três amostras ao acaso, sem documentos repetidos nem usados para afinar. Conta-se à parte o documento em que ficou a terra ou a morada de um particular.
+
+| Amostra de traduções | n | Com um apelido que escapou | Com a terra ou a morada |
+|---|--:|--:|--:|
+| 1.ª (semente 4242) | 100 | 12 | não se contou |
+| 2.ª (semente 8181) | 100 | 4 | pelo menos 8 |
+| 3.ª (semente 9393), a versão final | 100 | 5 | 2 |
+
+Os 5 da versão final querem dizer entre cerca de 2 % e 11 % (intervalo de confiança de 95 %). A diferença entre a 2.ª e a 3.ª não quer dizer nada, com este n. Entre a 1.ª e a 2.ª leram-se mais 300 traduções só para afinar.
+
+Na 3.ª amostra, os cinco são um professor que assistia uma parte, o representante de uma empresa, um de vários armadores numa lista e dois processos citados pelo apelido de um funcionário. As duas terras são a morada desse professor e a cidade de uma parte. As regras não foram mexidas depois desta leitura.
 
 ## O que falta
 
-- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta também limpar as traduções. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta limpar as traduções das conclusões, e as outras, quando estiverem feitas. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.

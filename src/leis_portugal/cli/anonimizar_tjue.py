@@ -1,7 +1,8 @@
-"""anonimizar-tjue: retira os nomes de particulares da recolha dos tribunais da UE (`collect tjue`)."""
+"""anonimizar-tjue: retira os nomes de particulares da recolha dos tribunais da UE (`collect tjue`) e das suas traduções."""
 
 from __future__ import annotations
 
+import gzip
 import json
 import multiprocessing
 import re
@@ -17,6 +18,8 @@ CHUNKS = 8
 GREEK_MODEL = "el_core_news_md"
 # Campos que não passam para a cópia limpa: podem repetir os dados que se retiram.
 DROPPED = ("alertas_dados_pessoais",)
+# Línguas que declinam os nomes: o título traz o nominativo e o texto pode trazer outra terminação.
+INFLECTED = {"LAV", "LIT", "EST", "FIN", "HUN", "POL", "CES", "SLK", "SLV", "HRV"}
 _WORD = re.compile(r"[^\W\d_]{2,}")
 _lexicon: limpeza.Lexicon | None = None
 
@@ -30,6 +33,13 @@ def register(commands) -> None:
     parser.add_argument("--saida", type=Path, default=Path("recolhas/tjue-limpo"), help="Pasta da cópia limpa (fora do git).")
     parser.add_argument("--processos", type=int, default=4, help="Processos em paralelo (por omissão 4).")
     parser.add_argument("--sem-ner", action="store_true", help="Sem o reconhecimento de nomes nos textos em grego. NÃO serve para publicar.")
+    parser.add_argument(
+        "--traducoes",
+        type=Path,
+        nargs="+",
+        default=[],
+        help="Ficheiros .jsonl.gz com traduções (celex, texto_pt). Só estes se limpam, para <saida>/traducoes; a recolha tem de já ter sido limpa.",
+    )
     parser.set_defaults(handler=run)
 
 
@@ -92,7 +102,7 @@ def _clean(job: tuple[Path, int, Path, dict[str, list[str]]]):
     with clean_path.open("w", encoding="utf-8") as clean, log_path.open("w", encoding="utf-8") as log:
         for number, record in _records(path, chunk):
             documents += 1
-            result, changes = limpeza.anonymize_document(_fields(record), _lexicon, celex=record["celex"], entities=names.get(record["celex"], ()))
+            result, changes = limpeza.anonymize_document(_fields(record), _lexicon, celex=record["celex"], entities=names.get(record["celex"], ()), inflected=record.get("lingua") in INFLECTED)
             for name, value in result.items():
                 if name.startswith("anexos."):
                     record["anexos"][name.split(".", 1)[1]] = value
@@ -106,6 +116,55 @@ def _clean(job: tuple[Path, int, Path, dict[str, list[str]]]):
             pairs = sorted({(change.kind, change.original, change.replacement) for change in changes})
             log.write(f"{number}\t{json.dumps({'celex': record['celex'], 'substituicoes': pairs}, ensure_ascii=False)}\n")
     return documents, kinds
+
+
+# Do que se cortou no original, o que é nome de pessoa: serve para o cortar também na tradução.
+NAME_KINDS = {"parte", "apelido", "inicial", "nome", "tratamento", "particula", "advogado", "citacao"}
+
+
+def _clean_translations(job: tuple[Path, int, Path]):
+    """Uma fatia de um ficheiro de traduções: (linha, registo limpo, substituições)."""
+    path, chunk, registry = job
+    with gzip.open(path, "rt", encoding="utf-8") as handle:
+        records = [(number, json.loads(line)) for number, line in enumerate(handle) if number % CHUNKS == chunk and line.strip()]
+    wanted = {record["celex"] for _, record in records}
+    known: dict[str, set[str]] = {celex: set() for celex in wanted}
+    seen = set()
+    for log in sorted(registry.glob("*.jsonl")):
+        with log.open(encoding="utf-8") as handle:
+            for line in handle:
+                entry = json.loads(line)
+                if entry["celex"] in wanted:
+                    seen.add(entry["celex"])
+                    known[entry["celex"]] |= {original for kind, original, _ in entry["substituicoes"] if kind in NAME_KINDS}
+    if wanted - seen:
+        raise ValueError(f"Traduções de documentos que não estão na recolha limpa: {', '.join(sorted(wanted - seen)[:5])}")
+    done = []
+    for number, record in records:
+        result, changes = limpeza.anonymize_document({"texto_pt": record["texto_pt"]}, _lexicon, celex=record["celex"], known=known[record["celex"]])
+        record["texto_pt"] = result["texto_pt"]
+        record["anonimizacao"] = {"substituicoes": len(changes)}
+        done.append((number, record, sorted({(change.kind, change.original, change.replacement) for change in changes}), Counter(change.kind for change in changes)))
+    return done
+
+
+def _run_translations(args, context) -> int:
+    registry = args.saida / "substituicoes"
+    if not any(registry.glob("*.jsonl")):
+        raise SystemExit(f"Falta a limpeza da recolha em {registry}: corre primeiro o comando sem --traducoes.")
+    target, target_log = args.saida / "traducoes", registry / "traducoes"
+    target.mkdir(exist_ok=True)
+    target_log.mkdir(exist_ok=True)
+    for path in args.traducoes:
+        with context.Pool(args.processos) as pool:
+            done = sorted((item for part in pool.imap_unordered(_clean_translations, [(path, chunk, registry) for chunk in range(CHUNKS)]) for item in part), key=lambda item: item[0])
+        with gzip.open(target / path.name, "wt", encoding="utf-8") as clean, (target_log / path.name.removesuffix(".gz")).open("w", encoding="utf-8") as log:
+            for _, record, pairs, _ in done:
+                clean.write(json.dumps(record, ensure_ascii=False) + "\n")
+                log.write(json.dumps({"celex": record["celex"], "substituicoes": pairs}, ensure_ascii=False) + "\n")
+        kinds = sum((counts for *_, counts in done), Counter())
+        print(f"anonimizar-tjue: {len(done)} traduções ({', '.join(f'{kind}: {count}' for kind, count in kinds.most_common())}); em {target / path.name}")
+    return 0
 
 
 def _join(out: Path, stem: str, suffix: str, target: Path) -> None:
@@ -168,6 +227,9 @@ def run(args) -> int:
         for celex, party in doubtful:
             _lexicon.add_doubtful(celex, party)
     progress(f"Juízes e outros membros: {len(_lexicon.officers)}; processos com pessoas como partes: {len(_lexicon.people)}")
+
+    if args.traducoes:
+        return _run_translations(args, context)
 
     names: dict[str, list[str]] = {}
     if args.sem_ner:
