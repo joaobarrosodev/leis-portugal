@@ -121,3 +121,23 @@ sources:
     limits:
       known: "Não há API: páginas HTML geradas do Word. A jurisprudência do site não tem carácter autêntico. As decisões sumárias não estão incluídas."
       rate_limit_policy: "1 pedido por segundo, com novas tentativas exponenciais em erros 5xx/429."
+  - id: camaras-municipais
+    name: Sites das câmaras municipais
+    jurisdiction: municipal
+    publisher: Cada câmara municipal
+    homepage: https://github.com/joaobarrosodev/leis-portugal/tree/main/data/municipios
+    access:
+      type: html-listing-file-download
+      metadata_endpoint: null
+      content_endpoint: null
+    status:
+      operational: operational
+      last_verified_at: "2026-12-23"
+      verified_scope: "Documentos das páginas de regulamentos de 58 câmaras que usam a plataforma da Wiremaze, recolhidos a 23/12/2026: 4.678, dos quais 3.700 publicados (os outros ficaram retidos por poderem ter nomes, por estarem mal lidos ou por não terem texto)."
+    reuse:
+      status: unresolved
+      reference: null
+      summary: "Cada câmara é uma fonte com as suas condições. Só se recolheu onde as páginas lidas e o robots.txt não o impediam; nenhuma câmara deu autorização expressa. Cada registo liga ao documento original, que é o que faz fé."
+    limits:
+      known: "Os sites nem sempre dizem se um documento está em vigor nem a data, e há documentos repetidos. Os textos de digitalizações são OCR sem revisão. Os dados de particulares foram cortados por regra e pode ter escapado algum. Estes registos não entram no índice de pesquisa nem nas contagens do acervo."
+      rate_limit_policy: "1 pedido a cada 2 segundos por câmara."
