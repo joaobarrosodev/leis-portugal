@@ -53,24 +53,36 @@ As regras foram afinadas nos 5.077 atos de 2025 e nos 3.764 de 2026 destes tipos
 - **2.ª leitura:** um nome completo e números de militar em listas de aposentados, e um primeiro nome estrangeiro isolado. Corrigido antes da 3.ª.
 - **Busca em todos os 5.091 atos de 2023:** nenhum nome completo por cortar nas linhas e nas células. Em cerca de 8 atos sobrava um apelido que também é palavra comum, ao lado de uma marca. Foi corrigido **depois** da 3.ª leitura, e a correção mudou 33 atos de 2023, 28 de 2024, 40 de 2025 e 6 de 2026. Não houve nova leitura em atos por ver.
 - **Barreira final:** nos quatro anos, nenhum ato ficou por publicar.
-- **Históricos dos consolidados:** dos 485 da 2.ª Série que estão no acervo, 366 têm cortes, e depois da limpeza as regras não encontram mais nada na última versão de cada um. Não foram lidos um a um.
+- **Históricos dos consolidados:** dos 485 da 2.ª Série que estão no acervo, 333 têm cortes (com as regras finais), e depois da limpeza as regras não encontram mais nada na última versão de cada um. Não foram lidos um a um.
 
-Atos com algum corte, por tipo:
+### Correção dos cortes a mais
+
+A regra destas leituras cortava a mais: num ensaio em 5.000 atos ao acaso, de todos os anos, cerca de 15 % tinham pelo menos um corte sem nome próprio conhecido (freguesias, classes de espaço dos planos, expressões com «Não», escolas, ruas, postos militares e algumas assinaturas). Passaram a ficar as terras com mais de uma palavra (`config/lugares-compostos.txt`), as listas de freguesias, os nomes de ruas e de equipamentos públicos e os titulares de cargos públicos. Nesses 5.000 atos, que serviram para afinar, os cortes de nomes desceram de 15.830 para cerca de 12.800.
+
+Para ver se a correção deixava passar particulares, compararam-se as duas versões em todos os 19.078 atos de 2023 a 2026:
+
+- Há 16.541 passagens que estavam cortadas e voltaram a aparecer.
+- As que têm forma de nome e não estão ao pé de um cargo foram vistas uma vez cada, menos as que estão na lista de terras ou vêm a seguir a «Rua», «Escola», «freguesia» e palavras assim.
+- As que estão ao pé de um cargo foram verificadas por programa (cargo público ou assinatura junto do nome). Leram-se as 135 que o programa não confirmou e 130 das outras, ao acaso.
+- **Não se viu nenhum nome de particular.** São titulares de cargos públicos, lugares, ruas, escolas, unidades de saúde e autores citados.
+
+Atos com algum corte, por tipo, com as regras finais:
 
 | Tipo | 2023 | 2024 | 2026 |
 |---|--:|--:|--:|
-| Deliberação | 518 de 618 | 691 de 824 | 768 de 882 |
-| Edital | 1.751 de 2.091 | 1.519 de 1.852 | 464 de 583 |
-| Regulamento | 591 de 1.335 | 649 de 1.476 | 734 de 1.685 |
-| Aviso | 267 de 330 | 304 de 359 | 239 de 272 |
-| Aviso (extrato) | 67 de 136 | 107 de 193 | 75 de 136 |
-| Despacho | 312 de 466 | 208 de 283 | 61 de 97 |
+| Deliberação | 490 de 618 | 661 de 824 | 732 de 882 |
+| Edital | 1.570 de 2.091 | 1.339 de 1.852 | 402 de 583 |
+| Regulamento | 377 de 1.335 | 427 de 1.476 | 479 de 1.685 |
+| Aviso | 258 de 330 | 292 de 359 | 231 de 272 |
+| Aviso (extrato) | 52 de 136 | 81 de 193 | 64 de 136 |
+| Despacho | 257 de 466 | 170 de 283 | 52 de 97 |
 | Despacho (extrato) | 46 de 52 | 61 de 63 | 64 de 65 |
-| Declaração | 40 de 58 | 63 de 85 | 37 de 41 |
+| Declaração | 36 de 58 | 58 de 85 | 35 de 41 |
 
 ## Ressalvas
 
 - 0 em 150 é compatível com uma taxa real até cerca de 2,5 % dos atos (limite de 95 %), e só para os tipos e a mistura lidos.
+- A comparação das duas versões só mostra o que voltou a aparecer, não o que nenhuma das duas apanhou. Quantos cortes a mais ficam não foi medido.
 - Os atos que já estão no acervo não mudam com esta alteração: só os que uma recolha voltar a gravar. A limpeza deles é feita à parte.
 - Um ato cortado com regras antigas não melhora com regras novas: é preciso repor primeiro o original.
 - Na primeira medição, 1 em 225 é compatível com uma taxa real até cerca de 2,5 % dos atos (limite de 95 %). Espera-se por isso que, de vez em quando, passe um apelido ou um número.
