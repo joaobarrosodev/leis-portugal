@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40799
 title: Autorização da CNPD n.º 606/2012
 short_title: null
-summary: CLÍNICA DENTÁRIA DRª ANGÉLICA PINTO — gestão de processo clínicos e prescrição medicamentosa electrónica
+summary: CLÍNICA DENTÁRIA DRª [nome] — gestão de processo clínicos e prescrição medicamentosa electrónica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CLÍNICA DENTÁRIA DRª ANGÉLICA PINTO'
+- 'Entidade: CLÍNICA DENTÁRIA DRª [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n.º 17825/2011
 AUTORIZAÇÃO Nº 606 / 2012
 I. Pedido de autorização
-A Clínica Dentária Dra. Angélica Pinto, Unipessoal, Lda. notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+A [nome], Unipessoal, Lda. notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Gestão de consultas;
@@ -114,7 +114,7 @@ Quanto à segurança da informação, deve o responsável pelo tratamento adopta
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados – cf. artigos 7.º n.º 2, e n.º4, 28.º n.º 1 al.
 a), 23.º n.º 1 al. b) e 30º da Lei n.º 67/98 – com as condições acima referidas. Termos do tratamento:
-1. Responsável: Clínica Dentária Dra. Angélica Pinto, Unipessoal, Lda.
+1. Responsável: Clínica Dentária Dra. [nome], Unipessoal, Lda.
 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica,
 

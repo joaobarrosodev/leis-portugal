@@ -17,6 +17,18 @@ def test_reconhece_o_nome_de_uma_pessoa(entidade):
 
 
 @pytest.mark.parametrize(
+    ("entidade", "nome"),
+    [
+        ("FARMÁCIA EXEMPLO (ZULMIRA XAREPE VENTURA)", "ZULMIRA XAREPE VENTURA"),
+        ("Clínica Dentária Dr.ª Zulmira Xarepe", "Zulmira Xarepe"),
+        ("ZULMIRA XAREPE VENTURA (JORGE BAR)", "ZULMIRA XAREPE VENTURA"),
+    ],
+)
+def test_encontra_o_dono_ao_lado_do_nome_da_loja(entidade, nome):
+    assert pessoa(entidade, NOMES, APELIDOS) == nome
+
+
+@pytest.mark.parametrize(
     "entidade", ["Xarepe & Ventura, Lda", "Município de Lugar Nenhum", "Universidade do Exemplo", "Cáritas Diocesana do Exemplo"]
 )
 def test_uma_empresa_ou_entidade_publica_nao_e_uma_pessoa(entidade):

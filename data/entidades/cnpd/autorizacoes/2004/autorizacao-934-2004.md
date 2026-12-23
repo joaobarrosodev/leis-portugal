@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8357
 title: Autorização da CNPD n.º 934/2004
 short_title: null
-summary: LIVING OPERA DE CARLOS R. FORTUNA & GONÇALO ROMÃO — Videovigilância, discoteca
+summary: LIVING OPERA DE [nome] & [nome] — Videovigilância, discoteca
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LIVING OPERA DE CARLOS R. FORTUNA & GONÇALO ROMÃO'
+- 'Entidade: LIVING OPERA DE [nome] & [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

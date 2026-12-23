@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6662
 title: Autorização da CNPD n.º 740/2005
 short_title: null
-summary: FARMÁCIA ARCUENSE - Mª ARMANDA PAULO DIAS ARAÚJO — Videovigilância
+summary: FARMÁCIA ARCUENSE - [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA ARCUENSE - Mª ARMANDA PAULO DIAS ARAÚJO'
+- 'Entidade: FARMÁCIA ARCUENSE - [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
