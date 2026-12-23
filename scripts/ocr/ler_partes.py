@@ -4,9 +4,10 @@ Os PDF vêm em partes (`parte-NNN-K.tar`, até 420 MB cada, com `lista-NNN.jsonl
 `sumario`, `pdf` e `ficheiro`). Para cada parte escreve `lido-NNN.json.gz` ({ficheiro: {"pag": tsv, "col": tsv}}), que
 `scripts/ocr/cortar_partes.py` corta em diplomas.
 
-A página lê-se inteira. Se algum diploma do PDF não se conseguir cortar, lê-se outra vez coluna a coluna com o modelo
-`tessdata_best` («col»). As leis e os diplomas em vigor (nível 1 e 2) leem-se logo com o `tessdata_best`, que acerta mais
-números; os outros com o modelo do Ubuntu, três vezes mais rápido e igual nas palavras (medido em 45 diplomas).
+Até dezembro de 1913 a página parte-se pelos fios das três colunas (`tres_colunas.py`). Daí em diante lê-se inteira e, se
+algum diploma do PDF não se conseguir cortar, lê-se outra vez coluna a coluna («col»). As leis e os diplomas em vigor
+(nível 1 e 2) leem-se com o modelo `tessdata_best`, que acerta mais números; os outros, e os PDF com mais de 10 páginas, com
+o modelo do Ubuntu, três vezes mais rápido e igual nas palavras (medido em 45 diplomas).
 
     sudo apt-get install -y tesseract-ocr tesseract-ocr-por poppler-utils
     python3 scripts/ocr/ler_partes.py /mnt/project-files/dre-ocr --maquina 0/5
@@ -34,8 +35,9 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT / "src"), str(ROOT / "scripts")]
+sys.path[:0] = [str(ROOT / "src"), str(ROOT / "scripts"), str(ROOT / "scripts" / "ocr")]
 
+import tres_colunas  # noqa: E402
 from joacores_colunas import _load, bands  # noqa: E402
 
 from leis_portugal.sources.dre import corte  # noqa: E402
@@ -45,6 +47,8 @@ FAST = Path("/usr/share/tesseract-ocr/5/tessdata")
 WORK = Path(tempfile.gettempdir()) / "dre-ocr"
 BEST = WORK / "best"
 BEST_URL = "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/por.traineddata"
+# O Diário passou de três para duas colunas a 1 de janeiro de 1914 (os nomes dos ficheiros começam pela data).
+THREE_COLUMNS_UNTIL = "1914_01"
 ENV = {**os.environ, "OMP_THREAD_LIMIT": "1"}
 
 
@@ -74,43 +78,71 @@ def _rows(table: str, size: tuple[int, int], x: int = 0, y: int = 0) -> list[str
     return out
 
 
-def _page(image: Path, mode: str, model: Path, cache: Path) -> list[str]:
-    """Lê uma página. A mesma página vem em vários PDF: guarda-se pelo conteúdo da imagem."""
-    key = cache / f"{hashlib.md5(image.read_bytes()).hexdigest()}-{mode}-{model.name}"
+def _write(image: Path, pixels) -> Path:
+    path = image.with_suffix(".parte.pgm")
+    path.write_bytes(b"P5\n%d %d\n255\n" % (pixels.shape[1], pixels.shape[0]) + pixels.tobytes())
+    return path
+
+
+def _three_columns(image: Path, pixels, model: Path) -> list[list[str]]:
+    """Uma lista de linhas por célula. Uma coluna fica com a largura de meia página, para o corte a tratar como coluna."""
+    height, width = pixels.shape
+    out = []
+    for cell in tres_colunas.cells(pixels):
+        piece = tres_colunas.cut_cell(pixels, cell)
+        full = piece.shape[1] > 0.8 * width
+        rows = _rows(_tesseract(_write(image, piece), model, 3 if full else 4), (piece.shape[1], height), 0, cell[0])
+        if not full:
+            split = [row.split("\t", 4) for row in rows]
+            rows = [f"{0.03 + 0.46 * float(x0):.4f}\t{y0}\t{0.03 + 0.46 * float(x1):.4f}\t{y1}\t{text}" for x0, y0, x1, y1, text in split]
+        out.append(rows)
+    return out
+
+
+def _page(image: Path, mode: str, model: Path, cache: Path) -> list[list[str]]:
+    """Lê uma página, dividida em células (uma só, menos nas de três colunas). A mesma página vem em vários PDF: guarda-se
+    pelo conteúdo da imagem."""
+    key = cache / f"{hashlib.md5(image.read_bytes()).hexdigest()}-{mode}-{model.name}.json"
     if key.exists():
-        return key.read_text(encoding="utf-8").splitlines()
+        return json.loads(key.read_text(encoding="utf-8"))
     pixels = _load(image)
     height, width = pixels.shape
     rows: list[str] = []
-    if mode == "pag":
-        rows = _rows(_tesseract(image, model, 3), (width, height))
+    if mode == "tres":
+        result = _three_columns(image, pixels, model)
+    elif mode == "pag":
+        result = [_rows(_tesseract(image, model, 3), (width, height))]
     else:
         for top, bottom, split in bands(pixels):
             for x0, x1 in [(0, width)] if split is None else [(0, split), (split, width)]:
-                piece = pixels[top:bottom, x0:x1]
-                path = image.with_suffix(".parte.pgm")
-                path.write_bytes(b"P5\n%d %d\n255\n" % (piece.shape[1], piece.shape[0]) + piece.tobytes())
+                path = _write(image, pixels[top:bottom, x0:x1])
                 rows += _rows(_tesseract(path, model, 3 if split is None else 6), (width, height), x0, top)
+        result = [rows]
     partial = key.with_suffix(f".{os.getpid()}")
-    partial.write_text("\n".join(rows), encoding="utf-8")
+    partial.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
     partial.rename(key)
-    return rows
+    return result
 
 
-def _read(job: tuple[Path, list[dict], Path]) -> tuple[str, dict[str, str]]:
+def _read(job: tuple[Path, list[dict], Path]) -> tuple[str, dict]:
     pdf, records, cache = job
-    model = BEST if min(record["nivel"] for record in records) <= 2 else FAST
-    result: dict[str, str] = {}
+    result: dict = {}
     with tempfile.TemporaryDirectory(dir=WORK) as name:
         subprocess.run(["pdftoppm", "-gray", "-r", "300", str(pdf), f"{name}/p"], check=False, capture_output=True, timeout=1800)
         images = sorted(Path(name).glob("p-*.pgm"))
+        result["paginas"] = len(images)
 
         def whole(mode: str, model: Path) -> str:
-            return "".join(f"{number}\t{row}\n" for number, image in enumerate(images, 1) for row in _page(image, mode, model, cache))
+            blocks = [rows for image in images for rows in _page(image, mode, model, cache)]
+            return "".join(f"{number}\t{row}\n" for number, rows in enumerate(blocks, 1) for row in rows)
 
-        result["pag"] = whole("pag", model)
-        if len(images) <= 30 and any(corte.cut(result["pag"], record["num"], record["sumario"])[0] is None for record in records):
-            result["col"] = whole("col", BEST)
+        if pdf.name < THREE_COLUMNS_UNTIL:
+            result["pag"] = whole("tres", FAST)
+            return pdf.name, result
+        important = min(record["nivel"] for record in records) <= 2 and len(images) <= 10
+        result["pag"] = whole("pag", BEST if important else FAST)
+        if len(images) <= 10 and any(corte.cut(result["pag"], record["num"], record["sumario"])[0] is None for record in records):
+            result["col"] = whole("col", FAST)
     return pdf.name, result
 
 

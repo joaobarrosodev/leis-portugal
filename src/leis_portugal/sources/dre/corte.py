@@ -32,12 +32,27 @@ _OPENING = re.compile(r"^\W*(?:em nome da nacao|usando da faculdade|manda o gove
 _PRICE = re.compile(r"preco d\w{1,4} numero|preco dos anuncios|assinaturas|as 3 series")
 # O cabeçalho do número acaba, no máximo, isto abaixo da linha do preço (fração da altura da página).
 MASTHEAD_BELOW = 0.088
-_KINDS = ("decreto", "decreto-lei", "portaria", "despacho", "rectificacao", "declaracao", "aviso", "edital", "resolucao", "assento", "acordao")
+_KINDS = (
+    "decreto",
+    "decreto-lei",
+    "portaria",
+    "despacho",
+    "rectificacao",
+    "declaracao",
+    "aviso",
+    "edital",
+    "resolucao",
+    "assento",
+    "acordao",
+)
 _WORD = re.compile(r"[^\W\d_]{5,}")
 MIN_LEFT = 0.03
 MAX_TITLE = 0.36
 MIN_SIMILAR = 0.55
+# Como acaba um diploma: «Paços do Govêrno, …», «Publique-se», «… 5 de Maio de 1935. — O Ministro …».
+_SIGNED = re.compile(r"pacos do|publique-se|cumpra-se|para ser publicad|\d{1,2} de [a-z]+ de 1\W?9\W?\d\W?\d\W")
 MARGIN = 0.12
+MAX_REPEATED = 0.6
 
 
 @dataclass(frozen=True)
@@ -71,10 +86,35 @@ def _stems(text: str) -> set[str]:
     return {word[:6] for word in _WORD.findall(ocr._plain(text))}
 
 
+def _plain_summary(summary: str) -> str:
+    """Sem o «Decreto n.º 2609-F,» ou «Lei de 9 de Maio,» do princípio."""
+    return re.sub(r"^\W*\w[\w-]* (?:n\W*º [\d:.]+[\w-]*|(?:com for\w+ de lei )?de \d+\W* de \w+(?: de \d+)?),?", "", summary)
+
+
 def similarity(summary: str, text: str) -> float:
     """A parte das palavras do sumário (com 5 letras ou mais, pelas 6 primeiras) que está no texto."""
-    wanted = _stems(re.sub(r"^\W*\w[\w-]* n\.º [\d:.]+[\w-]*,?", "", summary))
+    wanted = _stems(_plain_summary(summary))
     return len(wanted & _stems(text)) / len(wanted) if len(wanted) >= 3 else 0.0
+
+
+def _is_contents(summary: str, text: str) -> bool:
+    """É o «SUMÁRIO» da 1.ª página, que repete o sumário do registo quase letra a letra, e não o diploma?"""
+    if _SIGNED.search(ocr._plain(text)[-500:]):
+        return False
+    wanted, own = (re.findall(r"\w+", ocr._plain(value)) for value in (_plain_summary(summary), text))
+    triples = {tuple(wanted[i : i + 3]) for i in range(len(wanted) - 2)}
+    return len(triples) >= 4 and len(triples & {tuple(own[i : i + 3]) for i in range(len(own) - 2)}) > MAX_REPEATED * len(triples)
+
+
+def _stands_out(summary: str, text: str, others: list[str]) -> bool:
+    """O texto parece-se com o sumário claramente mais do que os outros? As palavras que quase todos têm («Câmara
+    Municipal», «autorizada») contam pouco: o que distingue dois diplomas vizinhos é «Elvas» ou «Aljezur»."""
+    if not others:
+        return True
+    wanted, own, rest = _stems(_plain_summary(summary)), _stems(text), [_stems(other) for other in others]
+    weight = {word: 1 / (1 + sum(word in other for other in rest)) for word in wanted}
+    score = sum(weight[word] for word in wanted & own)
+    return score > 0 and all(score - sum(weight[word] for word in wanted & other) >= MARGIN * sum(weight.values()) for other in rest)
 
 
 def trusted(lines: list[Line]) -> bool:
@@ -104,7 +144,9 @@ def _without_masthead(lines: list[Line]) -> list[Line]:
         prices = [line for line in on_page if line.y0 < 0.25 and _PRICE.search(ocr._plain(line.text))]
         if prices:
             limit = min(line.y1 for line in prices) + MASTHEAD_BELOW
-            contents = min((line.y0 for line in on_page if line.y0 > prices[0].y0 and ocr._plain(line.text).startswith("sumario")), default=limit)
+            contents = min(
+                (line.y0 for line in on_page if line.y0 > prices[0].y0 and ocr._plain(line.text).startswith("sumario")), default=limit
+            )
             on_page = [line for line in on_page if line.y0 >= min(limit, contents)]
         kept.extend(line for line in on_page if not _noise(line))
     return kept
@@ -113,6 +155,10 @@ def _without_masthead(lines: list[Line]) -> list[Line]:
 def _noise(line: Line) -> bool:
     """Um risco, uma vinheta ou uma sujidade da digitalização: nem uma palavra de 3 letras nem um algarismo."""
     return not re.search(r"\d|[^\W\d_]{3,}", line.text) and not re.search(r"\b(?:de|da|do|a|o|e|os|as)\b", line.text)
+
+
+def _closed(lines: list[Line]) -> bool:
+    return any(ocr._CLOSING.search(ocr._plain(line.text)) for line in lines)
 
 
 def _body(lines: list[Line], start: int, bounds: dict[tuple[int, str], tuple[float, float]]) -> list[Line]:
@@ -124,8 +170,7 @@ def _body(lines: list[Line], start: int, bounds: dict[tuple[int, str], tuple[flo
             end = index
             break
         # Depois da assinatura, a abertura de outro diploma com o título ilegível.
-        recent = [ocr._plain(previous.text) for previous in lines[max(start + 1, index - 12) : index]]
-        if _OPENING.match(ocr._plain(line.text)) and any(ocr._CLOSING.search(text) for text in recent):
+        if _OPENING.match(ocr._plain(line.text)) and _closed(lines[max(start + 1, index - 12) : index]):
             end = index - 1 if lines[index - 1].width < MAX_TITLE and re.search(r"\d", lines[index - 1].text) else index
             break
     keep = end
@@ -160,6 +205,9 @@ def cut(tsv: str, number: str | None, summary: str) -> tuple[Cut | None, str]:
     wanted = re.sub(r"\D", "", number or "")
     starts: list[tuple[int, int]] = []  # (linha, algarismos trocados; 99 sem número)
     for index, line in enumerate(lines):
+        # Em 1910-1913 muitos diplomas não têm título: um risco e logo «Em nome da Nação…» ou «Atendendo a…».
+        if _OPENING.match(ocr._plain(line.text)) and _closed(lines[max(0, index - 8) : index]):
+            starts.append((index - 1, 99))
         if not _is_title(line, bounds):
             continue
         digits = loose_title(line.text)
@@ -178,15 +226,17 @@ def cut(tsv: str, number: str | None, summary: str) -> tuple[Cut | None, str]:
     if exact:
         chosen, how = max(exact, key=lambda option: option[1]), "número"
     else:
-        ranked = sorted(options, key=lambda option: -option[1])
+        ranked = sorted(
+            (option for option in options if not _is_contents(summary, option[2])), key=lambda option: (-option[1], -len(option[2]))
+        )
         if not ranked:
             return None, "título não encontrado"
         allowed = (1 if len(wanted) < 4 else 2) if wanted else 99
         chosen, how = ranked[0], "número parecido" if wanted else "sumário"
-        others = [option[1] for option in ranked[1:] if option[2] not in chosen[2] and chosen[2] not in option[2]]
+        others = [option for option in ranked[1:] if option[2] not in chosen[2] and chosen[2] not in option[2]]
         if chosen[0] > allowed:
             return None, "título não encontrado"
-        if chosen[1] < MIN_SIMILAR or (others and chosen[1] - max(others) < MARGIN):
+        if chosen[1] < MIN_SIMILAR or not _stands_out(summary, chosen[2], [option[2] for option in others]):
             return None, "título mal lido e o sumário não o confirma"
     if not trusted(chosen[3]):
         return None, "ordem das linhas sem confiança"

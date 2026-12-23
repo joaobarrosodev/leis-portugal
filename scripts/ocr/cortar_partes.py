@@ -66,8 +66,7 @@ def _one(job: tuple[dict, dict[str, str]]) -> tuple[dict, list, set[str]]:
     out = {key: record[key] for key in ("id", "caminho", "tipo", "num", "data", "estado", "pdf", "nivel", "sumario")}
     if result is None:
         return out | {"motivo": reason}, [], set()
-    pages = len({line.split("\t", 1)[0] for line in read["pag"].splitlines() if line})
-    out |= {"texto": result.text, "corte": result.how, "parecido": result.similar, "paginas": pages}
+    out |= {"texto": result.text, "corte": result.how, "parecido": result.similar, "paginas": read["paginas"]}
     text = nomes.joined(_SIGNATURE.sub(" ", result.text))
     findings, holders = nomes.scan(text, anon.person_entities(_nlp, text))
     return out | {"ruido": round(anon.ocr_noise(_nlp.vocab, result.text), 3)}, findings, holders
