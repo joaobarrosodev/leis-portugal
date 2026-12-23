@@ -185,12 +185,20 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
   - **As outras recolhas não têm este defeito.** O DRE por datas dá código 1 com qualquer falha e volta a tentar o dia (os números 1 a 245 da 1.ª Série de 2026 estão todos no acervo, o que não prova que cada número esteja completo). O TC, a CNPD e a 2.ª Série releem a listagem inteira. Nestes três, uma falha parcial só ficava na lista de falhas; agora sai também um aviso.
 - **Lacunas conferidas:** uma falha nova não tem `nota`, e a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota (`reports/*_failures.jsonl`). É de propósito.
 - **3 só existem no sitemap** (o Regulamento n.º 470-A/2015, uma Declaração de Rectificação n.º 7/2022 `…-180477395` e o Decreto n.º 2069-D/1916, que é o 2609-D): não se sabe se existem; ficam com nota.
+- **Casos soltos, fechados a 23/12.** Dos 32 nacionais e 3 regionais que a comparação de 27/10 dava em falta, só a Declaração de Rectificação n.º 7/2022 `…-180477395` continua por identificar (ficha vazia no DRE, ver o ponto anterior). Os outros já estavam no acervo, quase todos com outra chave.
+  - **Ourém, Pombal e Vila de Rei:** publicam os regulamentos como editais, avisos e extratos, e não com o tipo «Regulamento». Da pesquisa do DR por emitente, com um assunto de regulamento, taxas, postura ou código de conduta, 205 já estavam no acervo e entraram os 177 que faltavam (projetos e consultas públicas incluídos). Vila de Rei só anuncia: o texto dos regulamentos está no site do município.
+  - **Os sitemaps do DRE não listam tudo:** 107 desses 177 não estão neles, entre eles o Edital n.º 242/2022 e a Deliberação n.º 129/2011, que são de tipos dados como completos. As percentagens de cobertura são face aos sitemaps, não face a tudo o que o DR publicou. Falta medir quanto falta no resto do país.
+  - **Tribunal Constitucional:** dos 13 acórdãos sem texto no site, o 652/2021 (extrato) e o 405/2004 vieram da 2.ª Série do DR. Os outros 11 não têm texto no site nem nas cópias do arquivo.pt que se conseguiram abrir, e o DR não os dá na pesquisa.
+- **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
+- **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
 ## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
 
 - **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
 - **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
-- **Por fazer:** acabar o índice; medir a triagem pelo sumário em atos que não serviram para a desenhar; recolher os textos pela ordem do relatório, depois de acabar a descarga da 1.ª Série; limpar e medir os nomes antes de publicar.
+- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2026 (3.124 dias, 804.986 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a seguir às portarias; limpar e medir os nomes antes de publicar.
+- **Portarias de 2015 a 2021 (23/12):** 3.882 no acervo e 1.546 de fora (atos sobre pessoas, 36 retidas na revisão e 28 que identificam o prédio de um particular). Recolher outra vez as 7 com nomes em iniciais (`notes`) repõe os nomes.
 - **Por decidir (João):** o que fazer aos atos sobre pessoas.
 
 ## Numeração dos artigos

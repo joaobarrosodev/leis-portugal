@@ -11,9 +11,15 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - Os atos retidos ficam em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` deixam de os trazer. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
 - O filtro retém cerca de metade destes atos (medição e ressalvas em `reports/filtro-serie-ii-diaria.md`): a ausência de um ato da 2.ª Série no acervo não quer dizer que não exista.
 
+### Portarias da 2.ª Série de 2015 a 2021
+- 3.882 portarias que faltavam, porque os sitemaps do DRE não as listam. Em 7, os nomes de particulares passaram a iniciais e o registo di-lo em `notes`. Ficam de fora 1.546 (`reports/serie-ii-por-recolher.md`).
+
 ### 2.ª Série do DR: índice por número do Diário
 - `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
 - O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
+
+### Contagens do site, do README e do COMUNICACAO.md
+- `leis-portugal contagens` (novo) acerta-as pelo `reports/coverage.json`. Corre a seguir ao `reports` na atualização diária e na recolha semanal, que passam a publicar também estes ficheiros, e o site volta a ser publicado no fim de cada uma.
 
 ### Jornal Oficial dos Açores: texto dos números completos
 - `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.

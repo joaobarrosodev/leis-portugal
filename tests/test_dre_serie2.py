@@ -180,3 +180,22 @@ def test_textos_por_classe_com_retoma_e_atos_sem_texto(tmp_path):
     again = FakeSource()
     second = serie2.collect_texts(again, store, acts)
     assert again.asked == ["/dr/detalhe/aviso/3"] and (second.saved, second.skipped) == (1, 2)
+
+
+def test_textos_so_dos_tipos_e_classes_pedidos(tmp_path, monkeypatch, capsys):
+    from leis_portugal import cli
+    from leis_portugal.infrastructure.repository import Acervo
+
+    acts = [("portaria/1-2021-11", "Fixa as regras"), ("aviso/2-2021-12", "Regulamento de taxas"), ("portaria/3-2021-13", "Nomeação de A")]
+    issue = {"id": "1", "titulo": "DR", "atos": [serie2.act_entry({"LinkSitemap": f"/dr/detalhe/{ref}", "Sumario": text}) for ref, text in acts]}
+    JsonlStore(tmp_path, key="dia").append("indice-2021", {"dia": "2021-03-01", "numeros": [issue]})
+    monkeypatch.setattr(Acervo, "index", lambda self: {})
+    asked: list[str] = []
+
+    def fake(source, store, wanted, **options):
+        asked.extend(act["ref"] for act in wanted)
+        return serie2.RunSummary(saved=1)
+
+    monkeypatch.setattr(serie2, "collect_texts", fake)
+    assert cli.main(["collect", "dre-serie2", "textos", "--tipos", "portaria", "--classes", "regras", "--saida", str(tmp_path)]) == 0
+    assert asked == ["/dr/detalhe/portaria/1-2021-11"]

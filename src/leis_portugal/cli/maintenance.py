@@ -1,4 +1,4 @@
-"""link | validate | reports | sources | export | textos-manuais | versoes-futuras"""
+"""link | validate | reports | contagens | sources | export | textos-manuais | versoes-futuras"""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ from leis_portugal.cli.output import acervo, progress
 from leis_portugal.infrastructure.config import load_source_registry
 from leis_portugal.services.export import export_acervo
 from leis_portugal.services.linking import link_eu_records, link_republications, resolve_references, scan_entries
+from leis_portugal.services.public_counts import update_public_counts
 from leis_portugal.services.reporting import generate_reports
 from leis_portugal.services.validation import validate_repository
 from leis_portugal.services.versions import advance_due_versions
@@ -28,6 +29,9 @@ def register(commands) -> None:
         help="Gravar nos registos os textos transcritos do PDF oficial (reports/textos-manuais.jsonl), onde a fonte serve o texto de outro diploma ou nenhum.",
     ).set_defaults(handler=manual_texts)
     commands.add_parser("reports", help="Gerar relatórios a partir dos registos existentes.").set_defaults(handler=reports)
+    commands.add_parser(
+        "contagens", help="Acertar as contagens do site, do README e do COMUNICACAO.md pelo reports/coverage.json (depois de `reports`)."
+    ).set_defaults(handler=public_counts)
     commands.add_parser("sources", help="Listar o estado registado das fontes.").set_defaults(handler=sources)
     export = commands.add_parser("export", help="Exportar o índice de relações e os metadados (JSONL, SQLite, Parquet).")
     export.add_argument("--output", default="exports", help="Pasta de destino, relativa à raiz do repositório (por omissão: exports).")
@@ -67,6 +71,14 @@ def link(args) -> int:
     )
     for item in republished.unresolved:
         print(f"  diploma original não encontrado: {item}")
+    return 0
+
+
+def public_counts(args) -> int:
+    changes = update_public_counts(acervo(args).root)
+    for change in changes:
+        print(change)
+    print(f"Contagens acertadas: {len(changes)}" if changes else "As contagens já estavam certas.")
     return 0
 
 

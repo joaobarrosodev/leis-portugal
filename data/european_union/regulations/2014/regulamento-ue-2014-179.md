@@ -107,6 +107,22 @@ relationships:
   target: pt:dre:1062762371:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:117484666:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:122014584:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:127764933:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:128712081:por
+  label: null
+  source: null
 - type: cites
   target: celex:32006R0247
   label: null

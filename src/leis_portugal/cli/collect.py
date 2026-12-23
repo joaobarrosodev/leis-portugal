@@ -353,6 +353,10 @@ def register(commands) -> None:
         "--classes", default=dre_serie2.RULES,
         help=f"Nos textos, as classes a recolher, separadas por vírgulas (válidas: {','.join(dre_serie2.CLASSES)}).",
     )
+    serie2_parser.add_argument(
+        "--tipos", default=None,
+        help="Nos textos, só estes tipos do vocabulário, separados por vírgulas (p. ex. portaria,declaracao-retificacao).",
+    )
     serie2_parser.add_argument("--limit", type=int, default=None, help="No máximo N dias (índice) ou N atos (textos) nesta corrida.")
     serie2_parser.add_argument("--minutos", type=float, default=None, help="Acabar a corrida ao fim destes minutos; a seguinte retoma.")
     serie2_parser.add_argument(
@@ -991,7 +995,7 @@ def collect_dre_serie2(args) -> int:
 
     from leis_portugal.domain.identifiers import pt_record_id
     from leis_portugal.infrastructure.http import HttpClient
-    from leis_portugal.sources.dre.client import DreClient, DreSession
+    from leis_portugal.sources.dre.client import DreClient, DreSession, split_sitemap_ref
     from leis_portugal.sources.dre.source import DreSource
     from leis_portugal.sources.recolha_local import JsonlStore
 
@@ -1002,6 +1006,11 @@ def collect_dre_serie2(args) -> int:
     unknown = [item for item in classes if item not in dre_serie2.CLASSES]
     if unknown:
         raise ValueError(f"Classes desconhecidas: {', '.join(unknown)} (válidas: {', '.join(dre_serie2.CLASSES)})")
+    registry = acervo(args).types
+    kinds = {item.strip() for item in args.tipos.split(",") if item.strip()} if args.tipos else None
+    if kinds and (unknown := sorted(item for item in kinds if not registry.resolve(item).known)):
+        raise ValueError(f"Tipos desconhecidos: {', '.join(unknown)}")
+    slugs = {registry.resolve(item).slug for item in kinds} if kinds else None
     seconds = args.minutos * 60 if args.minutos else None
     session = DreSession(HttpClient(min_interval=max(args.intervalo, 1.0), max_retries=3, max_backoff=30))
     if args.fase == "indice":
@@ -1025,9 +1034,13 @@ def collect_dre_serie2(args) -> int:
             for name in dre_serie2.CLASSES:
                 print(f"{name}\tno acervo: {counts[name, True]}\tem falta: {counts[name, False]}")
             return 0
-        wanted = (act for act in acts if act["classe"] in classes and pt_record_id(act["id"]) not in present)
+        wanted = (
+            act for act in acts
+            if act["classe"] in classes and pt_record_id(act["id"]) not in present
+            and (slugs is None or registry.resolve(split_sitemap_ref(act["ref"])[0]).slug in slugs)
+        )
         summary = dre_serie2.collect_texts(
-            DreSource(acervo(args).types, DreClient(session)), JsonlStore(folder, key="id"), wanted,
+            DreSource(registry, DreClient(session)), JsonlStore(folder, key="id"), wanted,
             limit=args.limit, max_seconds=seconds, progress=progress,
         )
         print(
