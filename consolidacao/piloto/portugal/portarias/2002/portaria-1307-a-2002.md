@@ -22,7 +22,7 @@ Ouvido o Conselho Cinegético Municipal de Ourique:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a José Francisco Vilhena de Matos, entidade equiparada a pessoa colectiva com o n.º 807887013 e sede no Monte Novo das Piedades, 7670-171 Garvão, a zona de caça turística do Garvão (processo n.º 3204-DGF), englobando os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique, com uma área de 1864,2965 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística do Garvão (processo n.º 3204-DGF), englobando os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique, com uma área de 1864,2965 ha.
 
 > Alterado pelo/a [Portaria n.º 237/2003](https://diariodarepublica.pt/dr/detalhe/portaria/237-2003-216154), publicado em 2003-03-18.
 

@@ -126,7 +126,7 @@ b) A sul:
 
 [nome], residente em Queijas;
 
-Grandrup Gens, residente na [morada]
+[nome], residente na [morada]
 
 c) A nascente:
 
@@ -184,7 +184,7 @@ d) Aplicar, nos termos do artigo 24.º do [Decreto-Lei n.º 597/73](https://diar
 
 Art. 6.º Das decisões tomadas nos termos das alíneas b) e d) do artigo anterior cabe recurso para o Ministro dos Transportes e Comunicações.
 
-José Baptista Pinheiro de Azevedo - [nome] - José Augusto Fernandes.
+José Baptista Pinheiro de Azevedo - João de Deus Pinheiro Farinha - José Augusto Fernandes.
 
 Promulgado em 12 de Abril de 1976.
 

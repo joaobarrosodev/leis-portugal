@@ -195,7 +195,7 @@ José Reis Dinis Fragoso:
 
 53 - Couto do Vale Figueira. - Situado na freguesia de Montalvão, concelho de Nisa, matriz cadastral 1-BB, com a área de 697,4000 ha.
 
-José Rodrigues Vaz Monteiro:
+[nome]:
 
 (Deste proprietário foram expropriados vários prédios rústicos pelas Portarias n.os [560/75](https://diariodarepublica.pt/dr/detalhe/portaria/560-1975-307375) e [680/75](https://diariodarepublica.pt/dr/detalhe/portaria/680-1975-310415).)
 
@@ -323,7 +323,7 @@ Maria Doroteia Dias Coutinho:
 
 95 - Velhinhos de Baixo. - Situado na freguesia de Vila Fernando, concelho de Elvas, matriz cadastral 3-H, com a área de 69,4500 ha.
 
-Maria Fernanda Caldeira de Moura, Francisco Fernandes Caldeira de Moura, José Maria Caldeira de Moura e Fernando Fernandes Caldeira de Moura:
+Maria Fernanda Caldeira de Moura, [nome], José Maria Caldeira de Moura e Fernando Fernandes Caldeira de Moura:
 
 96 - Herdade de Cabeça Gorda. - Situado na freguesia de Vaiamonte, concelho de Monforte, matriz cadastral 2-G, com a área de 306,7250 ha (57688,77 pontos).
 
