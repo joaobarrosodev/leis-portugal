@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30064513:por
 title: Declaração n.º 10/90
 short_title: null
-summary: "Rectifica a Resolução nº 60/90, de 3 de Abril, publicada no Jornal Oficial, I Série, nº 14, de 3 de Abril de 1990.\
-  \ (Cede, a Adriano Paim de Lima Andrade, uma gleba de terreno, sita ao lugar da Silveira, da freguesia de São Pedro, concelho\
-  \ de Angra).\0"
+summary: Rectifica a Resolução nº 60/90, de 3 de Abril, publicada no Jornal Oficial, I Série, nº 14, de 3 de Abril de 1990.
+  (Cede, a [nome], uma gleba de terreno, sita ao lugar da Silveira, da freguesia de São Pedro, concelho de Angra).
 jurisdiction: regional
 territory: acores
 document_type: declaracao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

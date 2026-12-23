@@ -5,9 +5,8 @@ title: Resolução n.º 94/2022
 short_title: null
 summary: Autoriza, para os efeitos previstos no n.º 2 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de
   abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho, a realização das operações urbanísticas
-  que Maria de Fátima Tavares Costa Alberto Moniz, se propõe realizar, tendo em vista a construção de um hotel, na categoria
-  de cinco estrelas, na freguesia de São Vicente Ferreira, concelho de Ponta Delgada com uma capacidade prevista de 208 novas
-  camas.
+  que [nome], se propõe realizar, tendo em vista a construção de um hotel, na categoria de cinco estrelas, na freguesia de
+  São Vicente Ferreira, concelho de Ponta Delgada com uma capacidade prevista de 208 novas camas.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -39,7 +38,8 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -104,7 +104,7 @@ O Decreto Legislativo Regional n.º 38/2008/A, de 11 de agosto, que aprovou Plan
 
 Não obstante a referida suspensão daquele instrumento de gestão territorial, foram aprovadas medidas cautelares que garantem o devido enquadramento nas orientações globais do POTRAA, não desvirtuando as medidas e regime nele estabelecidas.
 
-No âmbito das medidas de suspensão do POTRAA, o projeto de construção de um novo empreendimento turístico, na tipologia de hotel, com a categoria de cinco estrelas, localizado na freguesia de São Vicente Ferreira, concelho de Ponta Delgada promovido por Maria de Fátima Tavares Costa Alberto Moniz, com uma capacidade prevista de 208 novas camas, deve ser submetido ao procedimento previsto nos n.ºs 2, 3 e 5 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho.
+No âmbito das medidas de suspensão do POTRAA, o projeto de construção de um novo empreendimento turístico, na tipologia de hotel, com a categoria de cinco estrelas, localizado na freguesia de São Vicente Ferreira, concelho de Ponta Delgada promovido por [nome], com uma capacidade prevista de 208 novas camas, deve ser submetido ao procedimento previsto nos n.ºs 2, 3 e 5 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho.
 
 O empreendimento turístico projetado evidencia uma forte componente de animação turística, pois está dotado de equipamentos distintos, nomeadamente uma piscina exterior, com tanque para adultos e crianças, piscina interior aquecida, ginásio, área de SPA, com 5 valências: sauna, banho turco, duche escocês, jacuzzi e 2 salas de massagens – e, ainda, um Centro de Congressos, dotado de uma sala de conferências, pelo que a sua execução representará uma mais valia para a qualidade urbanística do concelho de Ponta Delgada, bem como para o crescimento da oferta de camas, em unidades turísticas de cinco estrelas, na Ilha de São Miguel.
 
@@ -112,7 +112,7 @@ A Direção Regional de Turismo pronunciou-se no sentido de integrar o enquadram
 
 Assim, nos termos do disposto nas alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugadas com o n.º 2 e alínea c) do n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho, o Conselho do Governo resolve: 
 
-1 – Autorizar, para os efeitos previstos no n.º 2 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho, a realização das operações urbanísticas que Maria de Fátima Tavares Costa Alberto Moniz, se propõe realizar, tendo em vista a construção de um hotel, na categoria de cinco estrelas, na freguesia de São Vicente Ferreira, concelho de Ponta com uma capacidade prevista de 208 novas camas.
+1 – Autorizar, para os efeitos previstos no n.º 2 do artigo 5.º do Decreto Legislativo Regional n.º 13/2010/A, de 7 de abril, alterado pelo Decreto Legislativo Regional n.º 17/2019/A, de 24 de julho, a realização das operações urbanísticas que [nome], se propõe realizar, tendo em vista a construção de um hotel, na categoria de cinco estrelas, na freguesia de São Vicente Ferreira, concelho de Ponta com uma capacidade prevista de 208 novas camas.
 
 2 – A autorização prevista no número anterior caduca no prazo de um ano, a contar da data de publicação da presente Resolução, caso a obra de construção do empreendimento referido no número anterior não tenha sido iniciada.
 

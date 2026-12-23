@@ -5,7 +5,7 @@ title: Declaração de Rectificação n.º 728/2010
 short_title: null
 summary: Declaração de rectificação do despacho n.º 6162/2010, publicado no Diário da República, 2.ª série, n.º 67, de 7 de
   Abril de 2010, da nomeação do júri para deliberar sobre o pedido de reconhecimento de habilitações estrangeiras, requerido
-  por Maria Regina Santos de Oliveira
+  por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -90,7 +91,7 @@ validation:
 
 Por se ter verificado um lapso no teor do despacho n.º 6162, publicado no Diário de República, 2.ª série, n.º 67, de 7 de Abril de 2010, a p. 17788, procede-se à respectiva rectificação nos seguintes termos:
 
-Nos termos do n.º 1 do artigo 17.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, nomeio, para deliberar sobre o pedido de reconhecimento de habilitações ao nível de licenciatura apresentado nesta Universidade por Maria Regina Santos de Oliveira, os seguintes elementos:
+Nos termos do n.º 1 do artigo 17.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, nomeio, para deliberar sobre o pedido de reconhecimento de habilitações ao nível de licenciatura apresentado nesta Universidade por [nome], os seguintes elementos:
 
 Doutora Maria Margarida Sá Nogueira Lalanda Gonçalves, professora auxiliar da Universidade dos Açores, que presidirá.
 

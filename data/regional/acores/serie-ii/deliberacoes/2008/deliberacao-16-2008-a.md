@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956789:por
 title: Deliberação n.º 16/2008/A
 short_title: null
-summary: Rescisão de contrato individual de trabalho de Cristiane Rodrigues
+summary: Rescisão de contrato individual de trabalho de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 16/2008/A
 
-Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada EPE de 05 de Março de 2008, foi autorizado a rescisão do Contrato Individual de Trabalho à Enfermeira Nível I, Cristiane de Pina Rodrigues com efeitos a 01 de Abril de 2008.
+Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada EPE de 05 de Março de 2008, foi autorizado a rescisão do Contrato Individual de Trabalho à Enfermeira Nível I, [nome] com efeitos a 01 de Abril de 2008.
 
 25 de Março de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

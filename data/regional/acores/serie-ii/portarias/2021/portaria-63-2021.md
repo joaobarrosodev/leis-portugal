@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:155601345:por
 title: Portaria n.º 63/2021
 short_title: null
-summary: Anula a Portaria n.º 2461/2021, de 31 de dezembro por erro de forma na publicação do ato. (Nomeia o licenciado 9102817
+summary: Anula a Portaria n.º 2461/2021, de 31 de dezembro por erro de forma na publicação do ato. (Nomeia o licenciado [número]
   Subtenente Técnico Naval Fernando Henrique Teixeira Sanhudo de Barros Barreira, para desempenhar, em regime de comissão
   de serviço, as funções de Adjunto de Gabinete, da Secretaria Regional do Mar e das Pescas.)
 jurisdiction: regional
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

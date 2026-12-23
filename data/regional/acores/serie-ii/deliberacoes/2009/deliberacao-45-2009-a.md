@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:874540:por
 title: Deliberação n.º 45/2009/A
 short_title: null
-summary: Deliberação de licença parental de Paulo Jorge Botelho Pires
+summary: Deliberação de licença parental de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,7 +83,7 @@ validation:
 
 # Deliberação n.º 45/2009/A
 
-Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 03 de Março de 2009, foi autorizada a Licença Parental de 15 dias do Assistente Operacional Paulo Jorge Botelho Pires a partir do dia 13 de Março de 2009.
+Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 03 de Março de 2009, foi autorizada a Licença Parental de 15 dias do Assistente Operacional [nome] a partir do dia 13 de Março de 2009.
 
 16 de Abril de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.
 

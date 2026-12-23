@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30931690:por
 title: Despacho Normativo n.º 17/88
 short_title: null
-summary: "Autoriza Alice dos Santos Alves, na situação de aposentada, a exercer funções docentes, como contratada, no Conservatório\
-  \ Regional de Angra do Heroísmo durante o ano lectivo de 1987/1988.\0"
+summary: Autoriza [nome], na situação de aposentada, a exercer funções docentes, como contratada, no Conservatório Regional
+  de Angra do Heroísmo durante o ano lectivo de 1987/1988.
 jurisdiction: regional
 territory: acores
 document_type: despacho-normativo
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

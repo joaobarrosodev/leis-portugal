@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:31104623:por
 title: Declaração n.º 43/2000
 short_title: null
-summary: "Rectifica a Resolução nº 163/2000, de 12 de Outubro, publicada no Jornal Oficial, I Série, nº 41, de 12 de Outubro\
-  \ de 2000, que defere, a reclamação apresentada por Manuel Francisco Travassos, ENI, relativa ao processo 960480, nos termos\
-  \ e fundamentos do parecer do Conselho Regional de Incentivos de 27 de Julho de 2000.\0"
+summary: Rectifica a Resolução nº 163/2000, de 12 de Outubro, publicada no Jornal Oficial, I Série, nº 41, de 12 de Outubro
+  de 2000, que defere, a reclamação apresentada por [nome], ENI, relativa ao processo 960480, nos termos e fundamentos do
+  parecer do Conselho Regional de Incentivos de 27 de Julho de 2000.
 jurisdiction: regional
 territory: acores
 document_type: declaracao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

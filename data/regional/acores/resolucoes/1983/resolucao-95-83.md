@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30978180:por
 title: Resolução n.º 95/83
 short_title: null
-summary: "É atribuido ao técnico superior António Jorge Aguiar da Câmara, em regime de coabitação, o apartamento tipo T2,\
-  \ no bloco habitacional nº2, sito na Rua Marcelino LIma, na cidade da Horta.\0"
+summary: É atribuido ao técnico superior [nome], em regime de coabitação, o apartamento tipo T2, [morada].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

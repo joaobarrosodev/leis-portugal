@@ -5,7 +5,7 @@ title: Resolução n.º 9/2015
 short_title: null
 summary: Atribui um apoio financeiro, no âmbito do Mercado Social de Emprego à Associação Cristã da Mocidade da Ilha Terceira,
   I.P.S.S., à Associação Portuguesa para as Perturbações do Desenvolvimento e Autismo de São Miguel e Santa Maria, I.P.S.S.,
-  à A ALTERNATIVA – Associação Contra as Dependências, I.P.S.S. e ao empresário Marco César Aguiar Luís.
+  à A ALTERNATIVA – Associação Contra as Dependências, I.P.S.S. e ao empresário [nome].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -86,4 +87,4 @@ validation:
 
 # Resolução n.º 9/2015
 
-Atribui um apoio financeiro, no âmbito do Mercado Social de Emprego à Associação Cristã da Mocidade da Ilha Terceira, I.P.S.S., à Associação Portuguesa para as Perturbações do Desenvolvimento e Autismo de São Miguel e Santa Maria, I.P.S.S., à A ALTERNATIVA – Associação Contra as Dependências, I.P.S.S. e ao empresário Marco César Aguiar Luís.
+Atribui um apoio financeiro, no âmbito do Mercado Social de Emprego à Associação Cristã da Mocidade da Ilha Terceira, I.P.S.S., à Associação Portuguesa para as Perturbações do Desenvolvimento e Autismo de São Miguel e Santa Maria, I.P.S.S., à A ALTERNATIVA – Associação Contra as Dependências, I.P.S.S. e ao empresário [nome].

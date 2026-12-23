@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30936722:por
 title: Resolução n.º 98/88
 short_title: null
-summary: "Autoriza a cessão, a título definitivo e oneroso, da faixa de terreno com a área aproximada de 25 m2, ao Dr. Jaime\
-  \ Forjaz de Sampaio, a desanexar do prédio rústico que integra o património da Região, denominado \"Quinta de S. Gonçalo\"\
-  .\0"
+summary: Autoriza a cessão, a título definitivo e oneroso, da faixa de terreno com a área aproximada de 25 m2, ao Dr. [nome],
+  a desanexar do prédio rústico que integra o património da Região, denominado "Quinta de S. Gonçalo".
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

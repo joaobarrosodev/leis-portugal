@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395782:por
 title: Deliberação n.º 32/2009/A
 short_title: null
-summary: Cláudia Patrícia Gil Romeiro - terapeuta da fala de 1ª classe, escalão 1, índice 128
+summary: '[nome] - terapeuta da fala de 1ª classe, escalão 1, índice 128'
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E. P. E., de 3 de Fevereiro de 2009, foi nomeada Terapêutica da Fala de 1ª Classe, Escalão 1, Índice 128
 
-Cláudia Patrícia Gil Romeiro
+[nome]
 
 5 de Fevereiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

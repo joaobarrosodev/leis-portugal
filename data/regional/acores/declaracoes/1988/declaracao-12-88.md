@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30930981:por
 title: Declaração n.º 12/88
 short_title: null
-summary: "Rectifica a Resolução nº 77/88, publicada no Jornal Oficial I Série, nº 18 de 3 de Maio. (Determina o descongelamento\
-  \ e autorização da admissão do Dr. Cidálio Jorge da Cruz para desempenhar funções no Hospital de Ponta Delgada).\0"
+summary: Rectifica a Resolução nº 77/88, publicada no Jornal Oficial I Série, nº 18 de 3 de Maio. (Determina o descongelamento
+  e autorização da admissão do Dr. [nome] para desempenhar funções no Hospital de Ponta Delgada).
 jurisdiction: regional
 territory: acores
 document_type: declaracao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

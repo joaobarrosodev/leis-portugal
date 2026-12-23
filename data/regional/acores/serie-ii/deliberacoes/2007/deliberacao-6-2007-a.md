@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1801770:por
 title: Deliberação n.º 6/2007/A
 short_title: null
-summary: Nomeação da Dr.ª Ana Teresa Ferreira Raposo como assistente hospitalar de pediatria
+summary: Nomeação da Dr.ª [nome] como assistente hospitalar de pediatria
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 6/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 29 de Novembro de 2006, foi a Dr.ª Ana Teresa Ferreira Raposo nomeada assistente hospitalar de pediatria, escalão 1, índice 120, sem dedicação exclusiva, com efeitos a 27 de Dezembro de 2006.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 29 de Novembro de 2006, foi a Dr.ª [nome] nomeada assistente hospitalar de pediatria, escalão 1, índice 120, sem dedicação exclusiva, com efeitos a 27 de Dezembro de 2006.
 
 5 de Fevereiro de 2007. - O Administrador-Delegado, António Vasco Vieira Neto de Viveiros.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30994556:por
 title: Resolução n.º 65/81
 short_title: null
-summary: "Concede novo aval até 3 500 contos a Gabriel Carreiro Faria, para instalação de um estabelecimento de restauração.por\
-  \ ter caducado o prazo do aval concedido por Resolução nº 152/80 de 31 de Dezembro (2º supl).\0"
+summary: Concede novo aval até 3 500 contos a [nome], para instalação de um estabelecimento de restauração.por ter caducado
+  o prazo do aval concedido por Resolução nº 152/80 de 31 de Dezembro (2º supl).
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

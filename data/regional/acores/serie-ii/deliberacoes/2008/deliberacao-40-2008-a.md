@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1738281:por
 title: Deliberação n.º 40/2008/A
 short_title: null
-summary: Nomeação da Dr.ª Zélia Maria Nunes Páscoa Soares Rego
+summary: Nomeação da Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -90,6 +91,6 @@ validation:
 
 # Deliberação n.º 40/2008/A
 
-Dr.ª Zélia Maria Nunes Páscoa Soares Rego, assistente de radiologia do quadro Regional da Ilha de São Miguel, afecta ao quadro de pessoal deste hospital, homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com efeitos a partir de 22 de Março de 2008, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
+Dr.ª [nome], assistente de radiologia do quadro Regional da Ilha de São Miguel, afecta ao quadro de pessoal deste hospital, homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com efeitos a partir de 22 de Março de 2008, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
 
 21 de Julho de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

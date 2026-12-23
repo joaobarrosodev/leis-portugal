@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30992977:por
 title: Resolução n.º 31/82
 short_title: null
-summary: "Autoriza António Bernardo Pinheiro de Araújo, Director Regional, por substituição, da J.A.E.A., a exercer funções\
-  \ públicas no Gabinete de Apoio e Reconstrução.\0"
+summary: Autoriza [nome], Director Regional, por substituição, da J.A.E.A., a exercer funções públicas no Gabinete de Apoio
+  e Reconstrução.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

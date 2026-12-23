@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2467791:por
 title: Deliberação n.º 27/2009/A
 short_title: null
-summary: Nomeação de Maria Julieta Martins Ferreira Pereira
+summary: Nomeação de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 27/2009/A
 
-Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada, E.P.E., de 6 de Janeiro de 2009, foi nomeada Técnica Especialista Ortopedista de 1.ª Classe, Escalão 2, Índice 205, Maria Julieta Martins Ferreira Pereira.
+Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada, E.P.E., de 6 de Janeiro de 2009, foi nomeada Técnica Especialista Ortopedista de 1.ª Classe, Escalão 2, Índice 205, [nome].
 
 14 de Janeiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2281594:por
 title: Deliberação n.º 53/2008/A
 short_title: null
-summary: Nomeacao- Joao Manuel Coelho Furtado Estrela da Graca Gomes de Almeida Ferreira
+summary: Nomeacao- [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,8 +85,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, de 29 de Outubro de 2008, foram nomeados técnicos especialistas de cardiopneumologia, escalão I, índice 175.
 
-João Manuel Coelho Furtado
+[nome]
 
-Estrela da Graça Gomes de Almeida Ferreira Neves
+[nome]
 
 28 de Novembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

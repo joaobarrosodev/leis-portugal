@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594958:por
 title: Deliberação n.º 36/2007/A
 short_title: null
-summary: Nomeação de Sónia Patrícia Brasil Oliveira Borges na categoria de técnico de 1.ª classe de anatomia patológica, citológica
-  e tanatológica
+summary: Nomeação de [nome] na categoria de técnico de 1.ª classe de anatomia patológica, citológica e tanatológica
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -83,6 +83,6 @@ validation:
 
 # Deliberação n.º 36/2007/A
 
-Por deliberação do conselho de administração de 13 de Setembro de 2007, foi Sónia Patrícia Brasil Oliveira Borges provida, por promoção, na categoria de técnico de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Santo Espírito de Angra do Heroísmo, E. P. E.
+Por deliberação do conselho de administração de 13 de Setembro de 2007, foi [nome] provida, por promoção, na categoria de técnico de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Santo Espírito de Angra do Heroísmo, E. P. E.
 
 18 de Setembro de 2007. - O Vogal do Conselho de Administração, Filipe Alexandre Veiga Rocha.
