@@ -14,6 +14,7 @@ from collections.abc import Iterable
 from datetime import date
 from typing import Any
 
+from leis_portugal.domain.identifiers import parse_celex
 from leis_portugal.errors import MetadataError
 from leis_portugal.sources.content import SourceContent
 from leis_portugal.sources.eurlex.client import (
@@ -27,6 +28,7 @@ from leis_portugal.sources.eurlex.client import (
     relations_from_rows,
     values_from_rows,
 )
+from leis_portugal.sources.eurlex.pdf import act_text, to_markdown
 
 
 Rows = list[dict[str, str]]
@@ -250,5 +252,11 @@ class ReplayCellarClient(CellarClient):
         stored = self.entry.get("pdf")
         if not stored or stored["url"] != url:
             raise MetadataError(f"O lote não tem o PDF {url}.")
-        # Os bytes não se guardam (são centenas de KB por ato): ficam o SHA-256 e o texto extraído.
-        return SourceContent(url=url, content=b"", media_type="application/pdf", sha256=stored["sha256"])
+        # Os bytes não se guardam (são centenas de KB por ato): ficam o SHA-256 e o texto. Sem o título do ato no
+        # texto, não se sabe onde começa, e o registo liga só ao PDF.
+        parts = parse_celex(self.entry["celex"])
+        cut = act_text(stored["pages"], year=parts.year, number=parts.number)
+        markdown, articles = to_markdown(cut.lines) if cut.start_found else (None, 0)
+        return SourceContent(
+            url=url, content=b"", media_type="application/pdf", sha256=stored["sha256"], pdf_markdown=markdown, pdf_articles=articles
+        )

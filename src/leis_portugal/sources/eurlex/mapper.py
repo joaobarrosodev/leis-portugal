@@ -334,6 +334,11 @@ class EurLexMapper:
 
     def _body(self, content: SourceContent, *, title: str, warnings: list[str]) -> tuple[str, ArticleStructure, str | None]:
         """Markdown, estrutura e data de publicação indicada no próprio texto (se houver)."""
+        if content.pdf_markdown:
+            note = f"> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original]({content.url})."
+            method = "Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte"
+            structure = ArticleStructure(article_count=content.pdf_articles, section_count=0, extraction_method=method)
+            return f"# {title}\n\n{note}\n\n{content.pdf_markdown}", structure, None
         if content.media_type == "application/pdf":
             body = (
                 f"# {title}\n\n> O texto deste ato não está disponível em formato eletrónico no CELLAR. "

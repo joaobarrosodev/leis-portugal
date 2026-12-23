@@ -11,6 +11,9 @@ from leis_portugal.sources.eurlex import mapper
 from leis_portugal.sources.eurlex.client import CellarClient
 
 
+PDF_TEXT_WARNING = "Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura."
+
+
 class EurLexSource:
     def __init__(self, client: CellarClient | None = None) -> None:
         self.client = client or CellarClient()
@@ -50,7 +53,7 @@ class EurLexSource:
                 # Só existe o PDF (ou uma digitalização): regista-se o ato com os metadados
                 # e a ligação ao PDF oficial, como nos diplomas portugueses digitalizados.
                 content = self.client.fetch_pdf(expression.pdf_url)
-                warnings.append(f"Sem texto eletrónico no CELLAR ({exc}); o registo liga apenas ao PDF oficial.")
+                warnings.append(PDF_TEXT_WARNING if content.pdf_markdown else f"Sem texto eletrónico no CELLAR ({exc}); o registo liga apenas ao PDF oficial.")
 
         return self.mapper.document(
             normalized,
