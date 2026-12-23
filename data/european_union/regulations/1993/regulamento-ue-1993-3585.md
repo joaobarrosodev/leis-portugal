@@ -1,0 +1,317 @@
+---
+schema_version: '1.0'
+id: eu:celex:31993R3585:por
+title: Regulamento (CE) nº 3585/93 da Comissão, de 27 de Dezembro de 1993
+short_title: null
+summary: Regulamento (CE) nº 3585/93 da Comissão, de 27 de Dezembro de 1993, que fixa os direitos niveladores na importação
+  de bovinos vivos bem como de carnes de bovinos não congeladas
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1993/3585
+official_date: null
+publication_date: '1993-12-28'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 326 de 28.12.1993
+  number: '326'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/75105df4-b841-41c4-9ea0-96f2bf2ae63d.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31993R3585
+  eli: http://data.europa.eu/eli/reg/1993/3585/oj
+  oj: oj:JOL_1993_326_R_0037_047
+  dre: null
+  dre_path: null
+  internal: eu:celex:31993R3585:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31993R3585
+  metadata_url: http://publications.europa.eu/resource/cellar/75105df4-b841-41c4-9ea0-96f2bf2ae63d.0009
+  content_url: http://publications.europa.eu/resource/cellar/75105df4-b841-41c4-9ea0-96f2bf2ae63d.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:00Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-09T15:06:40.062+02:00'
+integrity:
+  source_sha256: be5a84e91458c8763d9cd487e358eb521c9957176ad2bf2e3335a2bc1a604923
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:00Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:00Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) nº 3585/93 da Comissão, de 27 de Dezembro de 1993
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/75105df4-b841-41c4-9ea0-96f2bf2ae63d.0009.01/DOC_1).
+
+REGULAMENTO (CE) N.º 3585/93 DA COMISSÃO de 27 de Dezembro de 1993 que fixa os direitos niveladores na importação de bovinos vivos bem como de carnes de bovinos não congeladas
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 805/68 do Conselho, de 27 de Junho de 1968 , que estabelece a organização comum de mercados no sector da carne de bovino ('), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 747/93 (2), e, nomeadamente, o n.º 8 do artigo 12?,
+
+Considerando que um direito nivelador é aplicável por força do artigo 9? do Regulamento (CEE) n.º 805/68 , aos produtos referidos no n.º 1 , alínea a), do artigo 1 ? desse regulamento ; que no artigo 12? se definiu o montante do direito nivelador aplicável relacionando-o com uma percentagem do direito nivelador de base ;
+
+Considerando que o direito nivelador de base relativamente aos bovinos se determina com base na diferença existente entre o preço de orientação e o preço de oferta franco-fronteira da Comunidade acrescido da incidência do direito aduaneiro ; que o preço de oferta franco-fronteira da Comunidade é estabelecido em função das possibilidades de compra mais representativas, no que respeita à qualidade e à quantidade, verificadas durante um certo período, relativamente aos bovinos assim como às carnes frescas ou refrigeradas constantes da secção a) do anexo do referido regulamento dos códigos NC 0201 10 00, 0201 10 90, 0201 20 20 a 0201 20 50, tendo em consideração, nomeadamente, a situação da oferta e da procura, dos preços do mercado mundial das carnes congeladas de uma categoria convencional das carnes frescas ou refrigeradas e a experiência adquirida ;
+
+Considerando que, se se verificar que o preço de bovinos adultos nos mercados representativos da Comunidade é superior ao preço de orientação, o direito nivelador aplicável, em relação ao direito nivelador de base, é igual a :
+
+a) 75 % , se o preço de mercado for inferior ou igual a 102 % do preço de orientação ;
+
+b) 50 % , se o preço de mercado for superior a 102 % e inferior ou igual a 104 % do preço de orientação ;
+
+c) 25 %, se o preço de mercado for superior a 104 % e inferior ou igual a 106% do preço de orientação ;
+
+d) 0 % , se o preço de mercado for superior a 106 % do preço de orientação ;
+
+que, se se verificar que o preço de bovinos adultos nos mercados representativos da Comunidade é igual ou infe ­ (') JO n.º L 148 de 28 . 6 . 1968, p. 24.
+
+0 JO n.º L 77 de 31 . 3. 1993, p. 15.
+
+rior ao preço de orientação, o direito nivelador aplicavel em relação ao direito nivelador de base é igual a :
+
+a) 100 % , se o preço de mercado for superior ou igual a 98 % do preço de orientação ;
+
+b) 105 %, se o preço de mercado for inferior a 98 % e superior ou igual a 96 % do preço de orientação ;
+
+c) 110 %, se o preço de mercado for inferior a 96 % e superior ou igual a 90 % do preço de orientação ;
+
+d) 114 %, se o preço de mercado for inferior a 90 % do preço de orientação ;
+
+Considerando que, por força do n.º 4 do artigo 10? do Regulamento (CEE) n.º 805/68 , o direito nivelador de base em relação às carnes constantes das alíneas a), c) e d) do
+
+anexo é igual ao direito nivelador de base determinado relativamente aos bovinos, ponderado por um coeficiente forfetário fixado em relação a cada um dos produtos em causa ; que esses coeficientes são fixados pelo Regulamento (CEE) n.º 586/77 da Comissão, de 18 de Março de 1977, que fixa as modalidades de aplicação dos direitos niveladores no sector da carne de bovino e altera o Regulamento (CEE) n.º 950/68, relativo à Pauta Aduaneira Comum (3), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3661 /92 (4) ;
+
+Considerando que os preços de orientação dos bovinos adultos válidos para a campanha de comercialização 1993/ 1994 foram fixados pelo Regulamento (CEE) n.º 1563/93 do Conselho ^;
+
+Considerando que o Regulamento (CEE) n.º 1753/93 da Comissão (6) determinou certos preços fixados em ecus no sector da carne de bovino na sequência dos realinhamentos monetários da campanha de 1992/ 1993 ;
+
+Considerando que no Regulamento (CEE) n.º 586/77 se prevê que o direito nivelador de base é calculado de acordo com o método constante do artigo 3 ? e com base no conjunto dos preços de oferta franco-fronteira representativos da Comunidade, estabelecidos relativamente a cada uma das categorias e apresentações previstas no artigo 2? e que resultam nomeadamente dos preços indicados nos documentos aduaneiros que acompanham os produtos importados provenientes de países terceiros ou de outras informações relativas aos preços praticados na exportação por esses países terceiros ;
+
+Considerando, todavia, que não devem ser considerados os preços de oferta que não correspondam às possibilidades de compra reais ou que não incidam sobre quantidades (>) ju nv L /ò de 15 . 5 . iy //, p. iu .
+
+(4) JO n.º L 370 de 19. 12. 1992, p. 16.
+
+(s) JO n.º L 154 de 25. 6. 1993, p. 35.
+
+(6) JO n.º L 161 de 2. 7. 1993, p. 44.
+
+não representativas ; que se devem igualmente ser excluídos os preços de oferta relativamente aos quais a evolução dos preços em geral ou as informações disponíveis permitem considerá-los não representativos da tendência real dos preços dos países de proveniência ;
+
+Considerando que, se em relação a uma ou várias das categorias de animais vivos ou de apresentações de carnes, um preço de oferta franco-fronteira não pode ser verificado, no cálculo deve ser tido em consideração o último preço disponível ;
+
+Considerando que, se o preço de oferta franco-fronteira difere de menos de 0,60 ecu por 100 quilogramas de peso, em vivo, do anteriormente considerado no cálculo do direito nivelador, deve ser considerado este último preço ;
+
+Considerando que, por força do n.º 3 do artigo 10? do Regulamento (CEE) n.º 805/68, um direito nivelador de base específico se determina em relação a certos países terceiros com base na diferença existente entre o preço de orientação e a média dos preços verificados durante um certo período acrescida da incidência do direito aduaneiro ;
+
+Considerando que no Regulamento (CEE) n.º 611 /77 da Comissão ('), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1049/92 (2), se previu a determinação do direito nivelador específico relativamente aos produtos originários e provenientes da Áustria, da Grécia e da Suíça com base na média ponderada das cotações de bovinos adultos verificadas nos mercados representativos desses países terceiros ; que os coeficientes de ponderação e os mercados representativos são fixados nos anexos do Regulamento (CEE) n.º 611 /77 ;
+
+Considerando que a Decisão 92/232/CEE do Conselho, de 1 de Outubro de 1991 , relativa à celebração de um Acordo sob forma de troca de cartas entre a Comunidade Económica Europeia e a República de Áustria relativo à adaptação do regime à importação na Comunidade aplicável a certos produtos do sector da carne de bovino, originários da Áustria (3), adoptou novas disposições para as importações, com regime preferencial, no âmbito de um contingente pautal distinto ; que tal deve ser tido em conta aquando da fixação dos direitos niveladores ;
+
+Considerando que a média dos preços relativamente ao cálculo do direito nivelador específico só é tida em consideração quando o montante for pelo menos superior a 1,25 ecus por quilograma, em peso, em vivo, ao preço de oferta franco-fronteira determinado de acordo com o n.º 2 do artigo 10? do Regulamento (CEE) n.º 805/68 ;
+
+Considerando que, se a média dos preços difere em menos de 0,60 ecu por 100 quilogramas, em peso, em vivo, da anteriormente tida em consideração no cálculo do direito nivelador, pode ser tida em consideração esta última ;
+
+Considerando que, se um ou vários países terceiros acima referidos tomam medidas, nomeadamente, por motivos (') JO n.º L 77 de 25. 3. 1977, p. 14.
+
+(2) JO n.º L 111 de 29. 4. 1992, p. 7.
+
+O JO n.º L 111 de 29. 4. 1992, p. 16.
+
+sanitarios, que afectam as cotações registadas no respectivo mercado, a Comissão pode levar em consideração as últimas cotações registadas antes da execução dessas medidas ;
+
+Considerando que, por força do n.º 6 do artigo 12? do Regulamento (CEE) n.º 805/68, o preço de bovinos adultos dos mercados representativos da Comunidade é o preço estabelecido a partir dos preços verificados durante um período a determinar no ou nos mercados representativos de cada Estado-membro relativamente às diversas categorias de bovinos adultos ou de carnes provenientes desses animais, tendo em consideração a importância de cada uma dessas categorias e a importância relativa do efectivo bovino de cada Estado-membro ;
+
+Considerando que os mercados representativos, as categorias, as qualidades dos produtos e os coeficientes de ponderação estão fixados no anexo II do Regulamento
+
+(CEE) n.º 610/77 da Comissão, de 18 de Março de 1977, relativo à determinação dos preços de bovinos adultos verificados nos mercados representativos da Comunidade e à recolha dos preços de certos bovinos na Comunidade
+
+(4), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1460/93 (*) ;
+
+Considerando que, em relaç ~ao aos Estados-membros com vários mercados representativos, o preço de cada categoria e qualidade é igual à média aritmética das cotações registadas em cada um desses mercados ; que, em relação aos mercados representativos realizados várias vezes durante o período de sete dias, o preço de cada categoria e qualidade é igual à média aritmética das cotações registadas em cada mercado ; que relativamente à Itália, o preço de cada categoria e qualidade é igual à média ponderada pelos coeficientes de ponderação especiais fixados no anexo II do Regulamento (CEE) n.º 610/77 dos preços registados nas zonas excedentárias e deficitárias ;
+
+que o preço registado na zona excedentária é igual à média aritmética das cotações registadas em cada um dos mercados no interior dessa zona ; que, relativamente ao Reino Unido, os preços médios ponderados de bovinos adultos verificados nos mercados representativos da Grã
+
+- Bretanha e Irlanda do Norte são afastados pelo coeficiente fixado no referido anexo II ;
+
+Considerando que, se as cotações não resultarem de preço, peso em vivo, taxas não incluídas, as cotações das diferentes categorias e qualidades são afectadas pelos coeficientes de conversão, peso em vivo, fixados no anexo II do referido regulamento e, relativamente à Itália, previamente acrescidos ou diminuídos dos montantes de correcção fixados no referido anexo ;
+
+Considerando, que, se um ou vários Estados-membros tomam medidas, nomeadamente por razões veterinárias ou sanitárias, que afectam a evolução normal das cotações registadas nos respectivos mercados, a Comissão pode não levar em consideração as cotações registadas no mercado ou mercados em causa ou considerar as últimas cotações registadas no ou nos mercados em causa antes da execução dessas medidas ;
+
+(4) JO n°. L 77 de 25. 3 . 1977, p. 1 .
+
+O JO n.º L 143 de 15. 6. 1993, p. 5.
+
+Considerando que, na falta de informação, as cotações registadas nos mercados representativos da Comunidade são determinadas tendo em consideração, nomeadamente, as últimas cotações conhecidas ;
+
+Considerando que, enquanto os preços de bovinos adultos verificados nos mercados representativos da Comunidade, diferem de menos de 0,24 ecu por 100 quilogramas de peso, em vivo, do seu preço anteriormente considerado, será mantido este último ;
+
+Considerando que os direitos niveladores devem ser fixados de modo a respeitar as obrigações que decorrem dos acordos internacionais concluídos pela Comunidade ;
+
+Considerando que, para além disso, é necessário ter em conta a Decisão 93/239/CEE do Conselho, de 15 de Março de 1993, relativa à celebração dos acordos sob forma de troca de cartas entre a Comunidade Económica Europeia, por um lado, e a República da Áustria, a República da Finlândia, a República da Islândia, o Reino da Noruega e o Reino da Suécia, por outro, relativos à aplicação provisória dos acordos respeitantes a determinados convénios no domínio da agricultura, assinados pelas mesmas partes no Porto, em 2 de Maio de 1992 (') ; que o Regulamento (CEE) n.º 11 80/93 (2) estabelece, para 1993, as normas de execução relativas à importação destes produtos originários da Suécia ;
+
+Considerando que foram apresentadas declarações da República Checa e da República Eslovaca informando as Comunidades de que tanto a República Checa como a República Eslovaca continuarão a assumir todas as obrigações decorrentes, inter alia, do acordo provisório entre as Comunidades e a República Federativa Checa e Eslovaca, relativamente à dissolução, em 31 Dezembro de 1992, desta última, e que, por conseguinte, as concessões fixadas no acordo provisório deveriam ser acordadas, sem distinção, para os produtos oriundos da República Checa e da República Esclovaca ;
+
+Considerando que o Regulamento (CEE) n.º 715/90 do Conselho (3), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 444/92 (4), definiu o regime aplicável a certos produtos agrícolas e mercadorias que resultam da transformação de produtos agrícolas originários dos Estados de África, das Caraíbas e do Pacífico ;
+
+Considerando que os Regulamentos (CEE) n.º 51 8/92 (5), alterado pelo Regulamento (CEE) n.º 2233/93 (6), (CEE) n? 519/92 Q, alterado pelo Regulamento (CEE) n.º 2234/93
+
+(8), e (CEE) n.º 520/92 (9), alterado pelo Regulamento (CEE) n.º 2235/93 (10) do Conselho, de 27 de Fevereiro de 1992, relativos a certas modalidades de aplicação do acordo provisório relativo ao comércio e a medidas de acompanhamento entre a Comunidade Económica Europeia e a Comunidade Europeia do Carvão e do Aço, por um lado, e, respectivamente, a República da Polónia, a República da Hungria e Repúblicas Checa e Eslovaca, por outro, (') JO n.º L 109 de 1 . 5. 1993, p. 1 .
+
+O JO n.º L 120 de 15. 5. 1993, p. 14.
+
+O JO n.º L 84 de 30. 3. 1990, p. 85.
+
+(4) JO n.º L 52 de 27. 2. 1992, p. 7.
+
+O JO n.º L 56 de 29. 2. 1992, p. 3.
+
+(6) JO n.º L 200 de 10. 8. 1993, p. 3.
+
+O JO n.º L 56 de 29. 2. 1992, p. 6.
+
+(8) JO n.º L 200 de 10. 8. 1993, p. 4.
+
+O JO n.º L 56 de 29. 2. 1992, p. 9 .
+
+(,0) JO n.º L 200 de 10. 8 . 1993, p. 5 .
+
+instauraram um regime de redução de direitos niveladores de importação para certos produtos ; que o Regulamento
+
+(CEE) n.º 2697/93 da Comissão ("), alterado pelo Regulamento (CEE) n.º 3558/93 (12), estabeleceu as regras de execução no sector da carne de bovino ;
+
+Considerando que, em conformidade com o n.º 1 do artigo 101 ? da Decisão 91 /482/CEE do Conselho, de 25 de Julho de 1991 , relativa à associação dos países e territórios ultramarinos à Comunidade Económica Europeia (13), não são aplicados direitos niveladores aos produtos originários dos países e territórios ultramarinos ;
+
+Considerando que as diferentes apresentações das carnes de bovinos foram definidas pelo Regulamento (CEE) n.º 586/77 ;
+
+Considerando que, em conformidade com o n.º 2 do artigo 33? do Regulamento (CEE) n.º 805/68, a nomenclatura prevista no presente regulamento consta da Nomenclatura Combinada ;
+
+Considerando que os direitos niveladores e os direitos niveladores específicos são fixados antes do dia 27 de cada mês e aplicáveis a partir da primeira segunda-feira do mês seguinte ; que esses direitos niveladores podem ser alterados no intervalo de duas fixações em caso de alteração do direito nivelador de base, do direito nivelador de base específico ou em função da variação dos preços verificados nos mercados representativos da Comunidade ;
+
+Considerando que as taxas representativas de mercado, definidas no artigo 1 ? do Regulamento (CEE) n.º 3813/92 do Conselho (H), alterado pelo Regulamento (CE) n? 3528/93 (15), são utilizadas para converter o montante expresso em moedas dos países terceiros e estão na base de determinação das taxas de conversão agrícolas das moedas dos Estados-membros ; que as regras de aplicação e determinação relativas a essas conversões foram estabelecidas no Regulamento (CEE) n.º 1068/93 da Comissão (lé) ;
+
+Considerando que resulta das disposições dos regulamentos acima mencionados e, nomeadamente, dos dados e cotações de que a Comissão teve conhecimento, que os direitos niveladores relativamente aos bovinos adultos e às carnes bovinas não congeladas, devem ser fixados de acordo com o anexo do presente regulamento,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+Os direitos niveladores na importação de bovinos vivos assim como de carnes de bovinos não congeladas são fixados no anexo do presente regulamento.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 3 de Janeiro de 1994.
+
+(") JO n . L 245 de 1 . 10 . 1993, p. 75.
+
+(I2) JO n.º L 324 de 24. 12. 1993, p. 38.
+
+(,3) JO n.º L 263 de 19. 9. 1991 , p. 1 .
+
+(14) JO n.º L 387 de 3Í. 12. 1992, p. 1 .
+
+(") JO n.º L 320 de 22. 12. 1993, p. 32.
+
+(,é) JO n.º L 108 de 1 . 5. 1993, p. 106.
+
+O presente regulamento e obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 27 de Dezembro de 1993.
+
+Pela Comissão René STEICHEN Membro da Comissão
+
+ANEXO do regulamento da Comissão, de 27 de Dezembro de 1993, que fixa os direitos niveladores na importação de bovinos vivos bem como de carnes de bovinos não congeladas (Em ECU/100 kg)
+
+Codigo NC | Áustria (3) | Suécia/Suíça | Outros países
+
+terceiros (2)
+
+— Peso em vivo —
+
+| 0102 90 05 | 17,086 | 12,844 | 131,433 (') |
+| --- | --- | --- | --- |
+| 0102 90 21 | 17,086 | 12,844 | 131,433 (') |
+| 0102 90 29 | 17,086 | 12,844 | 131,433 (') |
+| 0102 90 41 | 17,086 | 12,844 | 131,433 (') (s) |
+| 0102 90 49 | 17,086 | 12,844 | 131,433 00 |
+| 0102 90 51 | 17,086 | 12,844 | 131,433 (') |
+| 0102 90 59 | 17,086 | 12,844 | 131,433 (') |
+| 0102 90 61 | 17,086 | 12,844 | 131,433 0 |
+| 0102 90 69 | 17,086 | 12,844 | 131,433 (') |
+| 0102 90 71 | 17,086 | 12,844 | 131,433 0 |
+| 0102 90 79 | 17,086 | 12,844 | 131,433 (') |
+
+— Peso líquido —
+
+| 0201 10 00 | 32,464 | 24,404 (6) | 249,723 (') (4) |
+| --- | --- | --- | --- |
+| 0201 20 20 | 32,464 | 24,404 (6) | 249,723 (') (4) |
+| 0201 20 30 | 25,971 | 19,524 (é) | 199,778 (<)(4) |
+| 0201 20 50 | 38,957 | 29,285 (6) | 299,667 (') (4) |
+| 0201 20 90 | 48,696 | 36,607 (6) | 374,583 (') (4) |
+| 0201 30 00 | 55,701 | 41,872 O | 428,471 C )(4) |
+| 0206 10 95 | 55,701 | 41,872 | 428,471 (') |
+| 0210 20 10 | 48,696 | 36,607 | 374,583 |
+| 0210 20 90 | 55,701 | 41,872 | 428,471 |
+| 0210 90 41 | 55,701 | 41,872 | 428,471 |
+| 0210 90 90 | 55,701 | 41,872 | 428,471 |
+| 1602 50 10 | 55,701 | 41,872 | 428,471 |
+| 1602 90 61 | 55,701 | 41,872 | 428,471 |
+
+(') De acordo com o Regulamento (CEE) n.º 715/90 alterado, os direitos niveladores não são aplicados aos produtos originários dos Estados de África, das Caraíbas e do Pacífico e importados directamente nos departamentos ultramarinos franceses .
+
+(2) Em conformidade com o n.º 1 do artigo 101 ? da Decisão 91 /482/CEE, não são aplicados direitos niveladores aos produtos originários dos PTU.
+
+(3) O direito nivelador aplica-se apenas aos produtos que obedecem às disposições do acordo entre a CEE e a Áustria (JO n.º L 111 de 29 . 4. 1992, p. 21 ).
+
+(*) Os produtos deste código importados da Polónia, das Repúblicas Checa e Eslovaca ou da Hungria no âmbito dos acordos provisórios concluídos entre estes países e a Comunidade, e para os quais seja apresentado um certificado EUR 1 emitido nas condições previstas no Regulamento (CEE) n.º 2697/93 da Comissão, alterado, estão sujeitos aos direitos niveladores indicados no anexo do mesmo regulamento.
+
+O Os produtos deste código importados da Polónia, dos territórios da antiga República Federativa Checa e Eslovaca ou da Hungria no âmbito dos acordos provisórios concluídos entre estes países e a Comunidade, e para os quais seja apresentado um certificado EUR 1 emitido nas condições previstas no Regulamento (CEE) n.º 247/93 da Comissão (JO n.º L 28 de 5. 2. 1993, p. 39), estão sujeitos aos direitos niveladores indicados no anexo do mesmo regulamento.
+
+(6) O direito nivelador pode ser reduzido em conformidade com as disposições resultantes do acordo entre a Comunidade e a Suécia (JO n.º L 109 de 1 . 5. 1993 , p . 59) e do Regulamento (CEE) n.º 1180/93.

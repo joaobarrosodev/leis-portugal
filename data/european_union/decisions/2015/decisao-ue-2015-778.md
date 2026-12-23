@@ -130,6 +130,26 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/37dd15ff-924f-4d1a-8768-efaf2320104f
   date: '2012-11-09'
+- type: cited_by
+  target: pt:dre:108068721:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:122345262:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:128770432:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:134676818:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:73864805:por
+  label: null
+  source: null
 - type: cites
   target: celex:32009D0937
   label: null

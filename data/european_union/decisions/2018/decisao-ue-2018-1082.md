@@ -87,6 +87,14 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/8518ca15-129e-41c1-899e-e53b5e378021
   date: '2016-06-09'
+- type: cited_by
+  target: pt:dre:122216584:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:134676816:por
+  label: null
+  source: null
 - type: cites
   target: celex:32015D0528
   label: null

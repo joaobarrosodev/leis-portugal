@@ -162,6 +162,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:73973880:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:904575650:por
   label: null
   source: null

@@ -1,0 +1,152 @@
+---
+schema_version: '1.0'
+id: eu:celex:31998R2597:por
+title: Regulamento (CE) nº 2597/98 da Comissão de 2 de Dezembro de 1998
+short_title: null
+summary: Regulamento (CE) nº 2597/98 da Comissão de 2 de Dezembro de 1998 que fixa os preços representativos e os montantes
+  dos direitos adicionais aplicáveis na importação dos melaços no sector do açúcar
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1998/2597
+official_date: null
+publication_date: '1998-12-03'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 325 de 3.12.1998
+  number: '325'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/0516f906-b1d8-4fb5-b9f3-a38e69012533.0002.01/DOC_1
+entry_into_force_dates:
+- '1998-12-03'
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31998R2597
+  eli: http://data.europa.eu/eli/reg/1998/2597/oj
+  oj: oj:JOL_1998_325_R_0007_004
+  dre: null
+  dre_path: null
+  internal: eu:celex:31998R2597:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31998R2597
+  metadata_url: http://publications.europa.eu/resource/cellar/0516f906-b1d8-4fb5-b9f3-a38e69012533.0002
+  content_url: http://publications.europa.eu/resource/cellar/0516f906-b1d8-4fb5-b9f3-a38e69012533.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:32Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-04T11:45:49.790+02:00'
+integrity:
+  source_sha256: d5bad9ab96887fb477500e378fc9b097dec8d4893f69a2eabb0099f7b389d2c6
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:32Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- direitos da pauta aduaneira comum
+- importação
+- melaço
+- preço representativo
+relationships:
+- type: based_on
+  target: celex:31981R1785
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4e240696-46b3-403f-ac09-f5bdb75c7ad7
+  date: '1981-07-01'
+- type: based_on
+  target: celex:31995R1422
+  label: null
+  source: http://publications.europa.eu/resource/cellar/fb35aab2-da42-4b55-afe9-cc24b8ec4ded
+  date: '1995-06-24'
+- type: cites
+  target: celex:31968R0785
+  label: null
+  source: http://publications.europa.eu/resource/cellar/e8d126af-f567-4463-bcc0-6fb72472ae79
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:32Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) nº 2597/98 da Comissão de 2 de Dezembro de 1998
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/0516f906-b1d8-4fb5-b9f3-a38e69012533.0002.01/DOC_1).
+
+REGULAMENTO (CE) Në 2597/98 DA COMISSÃO de 2 de Dezembro de 1998 que fixa os preços representativos e os montantes dos direitos adicionais aplicá- veis na importação dos melaços no sector do açúcar
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) në 1785/81 do Conselho, de 30 de Junho de 1981, que estabelece a organização comum de mercado no sector do açúcar ( 1 ), com a última redacção que lhe foi dada pelo Regulamento
+
+(CE) në 1148/98 ( 2 ),
+
+Tendo em conta o Regulamento (CE) në 1422/95 da Comissão, de 23 de Junho de 1995, que estabelece as regras de aplicação relativas à importação de melaços no sector do açúcar e que altera o Regulamento (CEE) në 785/68 ( 3 ), e, nomeadamente, o në 2 do seu artigo 1ë e o në 1 do seu artigo 3ë,
+
+Considerando que o Regulamento (CE) në 1422/95 prevê que o preço CIF de importação do melaço, a seguir desig- nado «preço representativo», é estabelecido em conformi- dade com o Regulamento (CEE) në 785/68 da Comissão ( 4 ); que este preço se entende fixado para a qualidade-tipo definida no artigo 1ë do citado regula- mento;
+
+Considerando que o preço representativo do melaço é calculado relativamente a um local de passagem da fron- teira da Comunidade, que é Amesterdão; que esse preço deve ser calculado a partir das possibilidades de compra mais favoráveis no mercado mundial estabelecidas com base nas cotações ou preços desse mercado ajustados em função das eventuais diferenças de qualidade relativa- mente à qualidade-tipo; que a qualidade-tipo do melaço foi definida pelo Regulamento (CEE) në 785/68;
+
+Considerando que, para a determinação das possibilidades de compra mais favoráveis no mercado mundial, devem ser tidas em conta todas as informações relativas às ofertas feitas no mercado mundial, aos preços registados nos mercados importantes de países terceiros e às operações de venda concluídas no âmbito do comércio interna- cional, de que a Comissão tem conhecimento, quer através dos Estados-membros quer pelos seus próprios meios; que, aquando dessa determinação, se pode tomar por base, nos termos do artigo 7ë do Regulamento (CEE) në 785/68, uma média de vários preços, desde que essa média possa ser considerada representativa da tendência efectiva do mercado;
+
+Considerando que aquelas informações não são tidas em conta quando a mercadoria não tiver qualidade sã, leal e comerciável ou quando o preço de oferta indicado apenas ( 1 ) JO L 177 de 1. 7. 1981, p. 4.
+
+( 2 ) JO L 159 de 3. 6. 1998, p. 38.
+
+( 3 ) JO L 141 de 24. 6. 1995, p. 12.
+
+( 4 ) JO L 145 de 27. 6. 1968, p. 12.
+
+se referir a uma pequena quantidade não representativa do mercado; que os preços de oferta que possam ser conside- rados não representativos da tendência efectiva do mercado devem igualmente ser excluídos;
+
+Considerando que, a fim de se obterem dados compará- veis relativos ao melaço da qualidade-tipo, é necessário, consoante a qualidade do melaço objecto de oferta, aumentar ou diminuir os preços em função dos resultados obtidos mediante aplicação do artigo 6ë do Regulamento
+
+(CEE) në 785/68;
+
+Considerando que um preço representativo pode ser excepcionalmente mantido a um nível constante durante um período limitado se o preço de oferta que serviu de base para o estabelecimento anterior do preço representa- tivo não tiver chegado ao conhecimento da Comissão e se os preços de oferta disponíveis, afigurando-se insuficiente- mente representativos da tendência efectiva do mercado, implicarem alterações bruscas e consideráveis do preço representativo;
+
+Considerando que, quando o preço de desencadeamento relativo ao produto em causa e o preço representativo forem diferentes, devem ser fixados direitos de importação adicionais nas condições referidas no artigo 3ë do Regula- mento (CE) në 1422/95; que, no caso de suspensão dos direitos de importação em aplicação do artigo 5ë do Regu- lamento (CE) në 1422/95, devem ser fixados montantes específicos para esses direitos;
+
+Considerando que a aplicação dessas disposições conduz à fixação dos preços representativos e dos direitos adicionais de importação dos produtos em causa conforme indicado no anexo do presente regulamento;
+
+Considerando que as medidas previstas no presente regu- lamento estão em conformidade com o parecer do Comité de Gestão do Açúcar,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+Artigo 1ë Os preços representativos e os direitos adicionais aplicá- veis na importação dos produtos referidos no artigo 1ë do

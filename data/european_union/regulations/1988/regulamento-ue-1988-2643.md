@@ -1,0 +1,155 @@
+---
+schema_version: '1.0'
+id: eu:celex:31988R2643:por
+title: Regulamento (CEE) nº 2643/88 da Comissão, de 25 de Agosto de 1988
+short_title: null
+summary: Regulamento (CEE) nº 2643/88 da Comissão, de 25 de Agosto de 1988, que fixa as restituições à produção nos sectores
+  dos cereais e do arroz
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1988/2643
+official_date: null
+publication_date: '1988-08-26'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 236 de 26.8.1988
+  number: '236'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/cc948581-4ddd-4dd6-b4cb-9b4ef9a1d3d4.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31988R2643
+  eli: http://data.europa.eu/eli/reg/1988/2643/oj
+  oj: oj:JOL_1988_236_R_0049_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31988R2643:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31988R2643
+  metadata_url: http://publications.europa.eu/resource/cellar/cc948581-4ddd-4dd6-b4cb-9b4ef9a1d3d4.0009
+  content_url: http://publications.europa.eu/resource/cellar/cc948581-4ddd-4dd6-b4cb-9b4ef9a1d3d4.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:20Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-05-13T06:41:53.003+02:00'
+integrity:
+  source_sha256: 8e120ec8fee33de51a8e1527c411c6ffce75cadae3a675b0c21d0b6d9db6f8d3
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:20Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 1
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:20Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 2643/88 da Comissão, de 25 de Agosto de 1988
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/cc948581-4ddd-4dd6-b4cb-9b4ef9a1d3d4.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 2643/88 DA COMISSÃO de 25 de Agosto de 1988 que fixa as restituições à produção nos sectores dos cereais e do arroz
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Acto de Adesão de Espanha e de Portugal,
+
+Tendo em conta o Regulamento (CEE) n.º 2727/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector dos cereais ('), com a última redacção que lhe foi dada pelo Regulamento
+
+(CEE) n.º 2221 /88 (2), e, nomeadamente, o n.º 5 do seu artigo 11 ? A,
+
+Tendo em conta o Regulamento (CEE) n.º 1009/86 do Conselho, de 25 de Março de 1986, que estabelece as regras gerais aplicáveis às restituições à produção no sector dos cereais e do arroz (3), e, nomeadamente, o seu artigo 6?,
+
+Considerando que o artigo 2? do Regulamento (CEE) n.º 2169/86 da Comiçsão, que determina as modalidades de controlo e de pagamento das restituições à produção nos sectores dos cereais e do arroz (4), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1806/ /87 (*), prevê que a restituição à produção seja fixada trimestralmente mediante utilização da diferença entre o preço de intervenção do milho, válido durante o primeiro mês do período de fixação, e o preço CIF utilizado para o cálculo do direito nivelador à importação do milho, multiplicada por um coeficiente de 1,6 ; que o mesmo artigo prevê que a restituição assim calculada possa ser alterada se os preços do milho e do trigo sofrerem alterações significativas ;
+
+n.º 1009/86, fixar separadamente as restituições à produção para o amido de milho e para a fécula de batata, o amido de trigo e o amido de arroz ; que o artigo 10? do Regulamento (CEE) n.º 2169/86 prevê que a restituição a pagar, caso a prova da origem do amido não seja fornecida, corresponda à restituição fixada para o amido de trigo, ajustada, se for caso disso, pelos coeficientes indicados no anexo do Regulamento (CEE) n.º 2169/86 ;
+
+Considerando que, dado o importante aumento do preço do milho no mercado mundial, é necessário adaptar o nível das restituições à produção ;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão dos Cereais,
+
+ADOPTOU O PRESENTE REGULAMENTO
+
+###### Artigo 1.º
+
+As restituições à produção a pagar nos sectores dos cereais e do arroz, nos termos do disposto no Regulamento (CEE) n.º 1009/86 e calculadas em conformidade com o disposto no Regulamento (CEE) n.º 2169/86, alterado, são fixadas do seguinte modo :
+
+ECUs/tonelada í) Para o amido de milho e os produtos derivados a partir do amido de milho :
+
+91,20
+
+ii) Para o amido de arroz e os produtos
+
+Considerando que as restituições à produção a fixar no | derivados a partir do amido de arroz : | 88,00
+
+presente regulamento devem ser ajustadas pelos coeficientes indicados no anexo do Regulamento (CEE)
+
+iii) Para o amido de trigo e os produtos
+
+n.º 2169/86, a fim de se determinar o montante exacto a | derivados a partir do amido do trigo : | 89,60
+
+pagar ;
+
+Considerando que e necessário, durante o período transitório referido no Título II do Regulamento (CEE) (') JO n.º L 281 de 1 . 11 . 1975, p. 1 .
+
+O JO n.º L 197 de 26. 7. 1988, p. 16.
+
+O JO n.º L 94 de 9. 4. 1986, p. 6.
+
+O JO n.º L 189 de 11 . 7. 1986, p. 12.
+
+O JO n.º L 170 de 30. 6. 1987, p. 19.
+
+iv) Pará a fécula de batata e os produtos derivados a partir da fécula de batata :
+
+91,20 Artigo 2.'
+
+O presente regulamento entra em vigor em 26 de Agosto de 1988 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 25 de Agosto de 1988 .
+
+Pela Comissão Frans ANDRIESSEN Vice-Presidente
