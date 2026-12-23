@@ -203,18 +203,20 @@ SELECT DISTINCT ?act ?celex WHERE {{
         )
 
 
-def pack(content: SourceContent) -> dict[str, str]:
+def pack(content: SourceContent) -> dict[str, Any]:
     """Um ficheiro da fonte em JSON. Só os bytes que não são UTF-8 vão em base64."""
     try:
         body = {"text": content.content.decode("utf-8")}
     except UnicodeDecodeError:
         body = {"base64": base64.b64encode(content.content).decode("ascii")}
-    return {"url": content.url, "media_type": content.media_type, "sha256": content.sha256, **body}
+    return {"url": content.url, "media_type": content.media_type, "sha256": content.sha256, **body, **({"skipped_images": content.skipped_images} if content.skipped_images else {})}
 
 
-def unpack(data: dict[str, str]) -> SourceContent:
+def unpack(data: dict[str, Any]) -> SourceContent:
     content = data["text"].encode("utf-8") if "text" in data else base64.b64decode(data.get("base64", ""))
-    return SourceContent(url=data["url"], content=content, media_type=data["media_type"], sha256=data["sha256"])
+    return SourceContent(
+        url=data["url"], content=content, media_type=data["media_type"], sha256=data["sha256"], skipped_images=data.get("skipped_images", 0)
+    )
 
 
 class ReplayCellarClient(CellarClient):

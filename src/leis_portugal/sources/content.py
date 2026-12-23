@@ -18,6 +18,8 @@ class SourceContent:
     # Só nos PDF: o texto já tirado dele, em Markdown, e quantos artigos tem.
     pdf_markdown: str | None = None
     pdf_articles: int = 0
+    # Ilustrações que vinham como ficheiros ao lado do texto e não se guardam.
+    skipped_images: int = 0
 
 
 @dataclass

@@ -258,16 +258,23 @@ SELECT DISTINCT ?celex WHERE {{
         if not expression.text_items:
             raise MetadataError("A expressão não tem manifestação XHTML nem HTML.")
         parts = []
+        images = 0
         for item in expression.text_items:
             response = self.http.get(item, headers={"Accept": "application/xhtml+xml, application/xml;q=0.9, */*;q=0.1"})
             media_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+            # Uma versão consolidada pode trazer as ilustrações como ficheiros ao lado do texto.
+            if media_type.startswith("image/"):
+                images += 1
+                continue
             if media_type not in _TEXT_MEDIA_TYPES:
                 raise FetchError(f"Tipo de conteúdo inesperado para o XHTML: {media_type or 'desconhecido'}")
             if not response.content:
                 raise FetchError(f"Resposta vazia para {item}")
             parts.append((response.url, response.content, media_type))
+        if not parts:
+            raise FetchError(f"Só há imagens em {expression.uri}")
         content = b"\n".join(part[1] for part in parts)
-        return SourceContent(url=parts[0][0], content=content, media_type=parts[0][2], sha256=_sha256(content))
+        return SourceContent(url=parts[0][0], content=content, media_type=parts[0][2], sha256=_sha256(content), skipped_images=images)
 
     def fetch_pdf(self, url: str) -> SourceContent:
         response = self.http.get(url, headers={"Accept": "application/pdf, */*;q=0.1"})

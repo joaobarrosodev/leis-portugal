@@ -55,6 +55,9 @@ class EurLexSource:
                 content = self.client.fetch_pdf(expression.pdf_url)
                 warnings.append(PDF_TEXT_WARNING if content.pdf_markdown else f"Sem texto eletrónico no CELLAR ({exc}); o registo liga apenas ao PDF oficial.")
 
+        if content.skipped_images:
+            warnings.append(f"O texto não inclui {content.skipped_images} imagem(ns) do original (figuras, formulários ou quadros digitalizados).")
+
         return self.mapper.document(
             normalized,
             language=language,

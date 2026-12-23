@@ -14,6 +14,7 @@ from leis_portugal.errors import FetchError, MetadataError
 from leis_portugal.services import eurlex_lote
 from leis_portugal.sources.content import SourceContent
 from leis_portugal.sources.eurlex.batch import BatchCellarClient, pack, unpack
+from leis_portugal.sources.eurlex.client import CellarClient, Expression
 
 
 HTML = b"<html><body><p>REGULAMENTO (CEE) N 1/73 DA COMISSAO</p><p>Artigo 1</p><p>Texto do ato.</p></body></html>"
@@ -220,3 +221,23 @@ def test_cli_lists_and_downloads_outside_the_repository(repo_root: Path, tmp_pat
     assert main([*root, "eurlex-lote", "--lista", str(target), "--destino", str(repo_root / "bruto")]) == 2
     assert main([*root, "eurlex-lote", "--lista", str(target), "--destino", str(tmp_path / "fora" / "bruto")]) == 0
     assert "Descarregados: 4 (eng: 1, fra: 1, por: 2)" in capsys.readouterr().out
+
+
+def test_images_beside_the_text_are_skipped_and_counted():
+    class Response:
+        def __init__(self, url: str, kind: str) -> None:
+            self.url, self.content, self.headers = url, HTML if kind == "text/html" else b"\xff\xd8", {"Content-Type": kind}
+
+    class Http:
+        def __init__(self, *kinds: str) -> None:
+            self.kinds = iter(kinds)
+
+        def get(self, url: str, **_: object) -> Response:
+            return Response(url, next(self.kinds))
+
+    expression = Expression(uri="http://c/x", title="t", short_title=None, last_modified=None, text_items=["http://c/1", "http://c/2"], pdf_url=None)
+    content = CellarClient(Http("text/html", "image/jpeg")).fetch_text(expression)
+    assert (content.content, content.skipped_images) == (HTML, 1)
+    assert unpack(pack(content)) == content
+    with pytest.raises(FetchError):
+        CellarClient(Http("image/jpeg", "image/jpeg")).fetch_text(expression)
