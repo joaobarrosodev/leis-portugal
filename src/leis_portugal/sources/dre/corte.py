@@ -28,7 +28,13 @@ _LOOSE = re.compile(
 _BARE = re.compile(r"^\W*(?:declaracao|declaracoes|decreto|portaria|rectificacao|rectificacoes|edital|aviso|lei|despacho|acordao)\W*$")
 # «Lei» lê-se «Le:», «Ler», «Lrr.», «Lrer», «Lu:»…
 _LAW = re.compile(r"l[a-z!1]{1,3}$")
-_OPENING = re.compile(r"^\W*(?:em nome da nacao|usando da faculdade|manda o govern|hei por bem|sob proposta d|atendendo a|tendo em )")
+_OPENING = re.compile(
+    r"^\W*(?:em nome da nacao|usando da faculdade|manda o govern|hei por bem|sob proposta d|atendendo a|tendo em |"
+    r"considerando |para os devidos e?\w?\w?eitos|d\w+lara-se |sendo |convindo |nos termos )"
+)
+# «8.ª Repartição» lida «8.2 Repartição», e o risco ondulado entre dois diplomas lido «BOQCDICOLDOSSDLD<XI».
+_OFFICE = re.compile(r"^\W*\d{1,2}\W{0,3}\w?\W*\s*(?:repart|secc|divis|direc)")
+_WAVE = re.compile(r"^(?=.*[<>|\[\]])(?!.*[a-zà-ÿ]{3})(?=(?:.*?[A-ZÀ-Ü]){14}).{20,}$")
 _PRICE = re.compile(r"preco d\w{1,4} numero|preco dos anuncios|assinaturas|as 3 series")
 # O cabeçalho do número acaba, no máximo, isto abaixo da linha do preço (fração da altura da página).
 MASTHEAD_BELOW = 0.088
@@ -51,6 +57,7 @@ MAX_TITLE = 0.36
 MIN_SIMILAR = 0.55
 # Como acaba um diploma: «Paços do Govêrno, …», «Publique-se», «… 5 de Maio de 1935. — O Ministro …».
 _SIGNED = re.compile(r"pacos do|publique-se|cumpra-se|para ser publicad|\d{1,2} de [a-z]+ de 1\W?9\W?\d\W?\d\W")
+_DATED = re.compile(r"\bem \d{1,2} d[eo] [a-z]+ d[eo] 1\W?9\W?\d\W?\d\W")
 MARGIN = 0.12
 MAX_REPEATED = 0.6
 
@@ -158,7 +165,8 @@ def _noise(line: Line) -> bool:
 
 
 def _closed(lines: list[Line]) -> bool:
-    return any(ocr._CLOSING.search(ocr._plain(line.text)) for line in lines)
+    """Há aqui o fecho de um diploma, ou a data e a assinatura de um despacho?"""
+    return any(ocr._CLOSING.search(text) or _DATED.search(text) for text in (ocr._plain(line.text) for line in lines))
 
 
 def _body(lines: list[Line], start: int, bounds: dict[tuple[int, str], tuple[float, float]]) -> list[Line]:
@@ -166,7 +174,11 @@ def _body(lines: list[Line], start: int, bounds: dict[tuple[int, str], tuple[flo
     end = len(lines)
     for index in range(start + 1, len(lines)):
         line = lines[index]
-        if ocr._boundary(line, bounds, lines[start + 1 : index]) or (_is_title(line, bounds) and loose_title(line.text)):
+        if (
+            ocr._boundary(line, bounds, lines[start + 1 : index])
+            or _WAVE.match(line.text)
+            or (_is_title(line, bounds) and (loose_title(line.text) or _OFFICE.match(ocr._plain(line.text))))
+        ):
             end = index
             break
         # Depois da assinatura, a abertura de outro diploma com o título ilegível.
@@ -213,7 +225,12 @@ def cut(tsv: str, number: str | None, summary: str) -> tuple[Cut | None, str]:
         digits = loose_title(line.text)
         if digits is not None:
             starts.append((index, distance(digits, wanted) if wanted else 99))
-        elif _BARE.match(ocr._plain(line.text)) or ocr._header(line.text) and ocr._centered(line, bounds):
+        elif (
+            _BARE.match(ocr._plain(line.text))
+            or _OFFICE.match(ocr._plain(line.text))
+            or ocr._header(line.text)
+            and ocr._centered(line, bounds)
+        ):
             starts.append((index, 99))
     options = []
     for index, wrong in starts:
